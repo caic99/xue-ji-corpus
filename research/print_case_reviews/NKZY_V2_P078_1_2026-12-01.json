@@ -1,0 +1,124 @@
+{
+  "case_id": "XJ-NKZY-C-V2-P078-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKZY_target_spots_2026-10-27.json",
+  "pdf_page": 73,
+  "render_sha256": "dcc3df97192f48cd9ada329d796c25663b557a615657ab2365e3b3e352a9d9be",
+  "render_command": "pdftoppm -f 73 -l 73 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第73页左半叶第3至9列接第74页右半叶第1至2列，止「而瘥」；右第3列另起男子咳嗽案。",
+  "scan_columns": [
+    "一童子年十四發熱吐血余謂宜補中益氣以滋",
+    "化源不信用寒涼降火愈甚始謂余曰童子未室",
+    "何腎虛之有參芪補氣奚為用之余述丹溪先生",
+    "云腎主閉藏肝主疏泄二臟俱有相火而其系上",
+    "屬於心心為君火為物所感則易於動心動則相",
+    "火翕然而隨雖不交會其精亦暗耗矣又精血篇",
+    "云男子精未滿而御女以通其精則五臟有不滿",
+    "之處異日有難狀之疾遂用補中益氣及地黃丸",
+    "而瘥"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 73,
+      "page_half": "left",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 73,
+      "page_half": "left",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 73,
+      "page_half": "left",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 73,
+      "page_half": "left",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 73,
+      "page_half": "left",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 73,
+      "page_half": "left",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 73,
+      "page_half": "left",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 74,
+      "page_half": "right",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 74,
+      "page_half": "right",
+      "column_from_right": 2
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，保留见证读法与冻结案界；现代句读、训点另记。",
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "page_renders": [
+    {
+      "pdf_page": 73,
+      "render_sha256": "dcc3df97192f48cd9ada329d796c25663b557a615657ab2365e3b3e352a9d9be",
+      "render_command": "pdftoppm -f 73 -l 73 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    },
+    {
+      "pdf_page": 74,
+      "render_sha256": "78fba431d64a3cdaf5971ce27f189ccab63f1704310f825b886ff9941181fb6a",
+      "render_command": "pdftoppm -f 74 -l 74 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    }
+  ],
+  "alignment_blocks": [
+    {
+      "working": "一童子年十四發熱吐血余謂宜補中益氣以滋化源不信用寒涼降火愈甚始謂余曰童子未室何腎虛之有參",
+      "scan": "一童子年十四發熱吐血余謂宜補中益氣以滋化源不信用寒涼降火愈甚始謂余曰童子未室何腎虛之有參",
+      "kind": "equal"
+    },
+    {
+      "working": "耆",
+      "scan": "芪",
+      "kind": "substitution"
+    },
+    {
+      "working": "補氣奚為用之余述丹溪先生云腎主閉藏肝主疏泄二臟俱有相火而其",
+      "scan": "補氣奚為用之余述丹溪先生云腎主閉藏肝主疏泄二臟俱有相火而其",
+      "kind": "equal"
+    },
+    {
+      "working": "繫",
+      "scan": "系",
+      "kind": "substitution"
+    },
+    {
+      "working": "上屬於心心為君火為物所感則",
+      "scan": "上屬於心心為君火為物所感則",
+      "kind": "equal"
+    },
+    {
+      "working": "易動於心心動",
+      "scan": "易於動心動",
+      "kind": "substitution"
+    },
+    {
+      "working": "則相火翕然而隨雖不交會其精亦暗耗矣又精血篇云男子精未滿而御女以通其精則五臟有不滿之處異日有難狀之疾遂用補中益氣及地黃丸而瘥",
+      "scan": "則相火翕然而隨雖不交會其精亦暗耗矣又精血篇云男子精未滿而御女以通其精則五臟有不滿之處異日有難狀之疾遂用補中益氣及地黃丸而瘥",
+      "kind": "equal"
+    }
+  ]
+}

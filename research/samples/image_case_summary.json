@@ -1,8 +1,8 @@
 {
   "scope": "combined_model_image_comparisons_not_expert_collation",
-  "cases": 100,
-  "compared_body_characters": 7846,
-  "pdf_cases": 88,
+  "cases": 103,
+  "compared_body_characters": 8108,
+  "pdf_cases": 91,
   "iiif_cases": 5,
   "works": [
     "BYCY",
@@ -19,7 +19,7 @@
     "KCLY": 13,
     "LYJY": 8,
     "NKCZ": 20,
-    "NKZY": 17,
+    "NKZY": 20,
     "WKSY": 9,
     "ZTLY": 8,
     "LZWKFH": 5
@@ -29,13 +29,13 @@
     "KCLY": 1013,
     "LYJY": 568,
     "NKCZ": 1216,
-    "NKZY": 1529,
+    "NKZY": 1791,
     "WKSY": 1011,
     "ZTLY": 737,
     "LZWKFH": 258
   },
-  "equal_length_different_positions": 205,
-  "reviewed_block_difference_events": 4,
+  "equal_length_different_positions": 210,
+  "reviewed_block_difference_events": 7,
   "pending_model_image_readings": 1,
   "viewed_iiif_canvases": 14,
   "page_counting_note": "PDF pages, IIIF canvases and DjVu pages are separate source units",
