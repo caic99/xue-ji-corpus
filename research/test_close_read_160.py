@@ -1208,12 +1208,13 @@ class DjvuCaseTests(unittest.TestCase):
         self.assertEqual(sum(r['compared_body_characters'] for r in rows), 640)
         self.assertEqual(sum(len(r['expected_differences']) for r in rows), 21)
         summary = iiif.summarize(iiif.build())
-        self.assertEqual(summary['cases'], 103)
-        self.assertEqual(summary['iiif_cases'], 5)
-        self.assertEqual(summary['compared_body_characters'], 8108)
+        self.assertEqual(summary['cases'], 105)
+        self.assertEqual(summary['iiif_cases'], 7)
+        self.assertEqual(summary['compared_body_characters'], 8191)
         self.assertEqual(summary['cases_by_work']['NKCZ'], 20)
         self.assertEqual(summary['cases_by_work']['NKZY'], 20)
         self.assertEqual(summary['cases_by_work']['BYCY'], 20)
+        self.assertEqual(summary['cases_by_work']['LZWKFH'], 7)
 
     def test_same_iiif_case_cannot_count_twice(self):
         import check_iiif_case as iiif

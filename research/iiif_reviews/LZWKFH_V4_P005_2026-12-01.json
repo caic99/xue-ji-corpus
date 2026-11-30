@@ -1,0 +1,68 @@
+{
+  "case_id": "XJ-LZWKFH-C-V4-P005-1",
+  "review_date": "2026-12-01",
+  "work_ref": "XJ-LZWKFH",
+  "method": "model_visual_full_case_iiif_image_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "manifest_snapshot": "research/iiif_reviews/LZWKFH_utokyo_manifest_vol3_2026-11-11.json",
+  "manifest_sha256": "a57e01d0a7c463b71772eb45da4fabba4b994e780d26b9ffd3c29313b2f5bc55",
+  "manifest_uri": "https://da.dl.itc.u-tokyo.ac.jp/portal/repo/iiif/177e2e34-3d82-91a3-52d3-26ec8aa24f43/manifest",
+  "catalogue_url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/177e2e34-3d82-91a3-52d3-26ec8aa24f43",
+  "catalogue_claim": {
+    "title": "立齋外科發揮 8巻 [2]",
+    "holding": "東京大学総合図書館",
+    "shelfmark": "V11:1104",
+    "year": "1661",
+    "status": "institutional_catalogue_page_read_not_colophon_reverified"
+  },
+  "viewed_canvases": [
+    {
+      "ordinal_one_based": 29,
+      "canvas_uri": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/177e2e34-3d82-91a3-52d3-26ec8aa24f43/canvas/p29",
+      "image_service": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/002/V11_1104_002_0029.tif",
+      "requested_width": 3600,
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/002/V11_1104_002_0029.tif/full/3600,/0/default.jpg",
+      "bytes": 664693,
+      "sha256": "98ea7e055d00c2780c8b7a3e7e2e378605d3638c15a59975e95d94514b64b52e"
+    }
+  ],
+  "case_canvas_ordinal_one_based": 29,
+  "location": "第29幅右半叶第2至5列，从「一男子足指患之」到「潰脫而愈」；第6列另起足指大痛案。",
+  "scan_columns": [
+    "一男子足指患之色紫不痛隔蒜灸",
+    "五十餘壯尚不知痛又明灸百壯",
+    "始痛更投仙方活命飲四劑乃以",
+    "托裏藥潰脫而愈"
+  ],
+  "column_locations": [
+    {
+      "page_half": "right",
+      "column_from_right": 2
+    },
+    {
+      "page_half": "right",
+      "column_from_right": 3
+    },
+    {
+      "page_half": "right",
+      "column_from_right": 4
+    },
+    {
+      "page_half": "right",
+      "column_from_right": 5
+    }
+  ],
+  "expected_substitutions": [
+    {
+      "working": "趾",
+      "scan": "指"
+    },
+    {
+      "working": "裡",
+      "scan": "裏"
+    }
+  ]
+}
