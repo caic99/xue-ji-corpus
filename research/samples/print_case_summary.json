@@ -1,6 +1,6 @@
 {
   "scope": "full_case_model_image_comparisons_not_expert_collation",
-  "cases": 80,
+  "cases": 88,
   "case_ids": [
     "XJ-BYCY-C-V5-L0021",
     "XJ-BYCY-C-V5-L0026",
@@ -61,8 +61,16 @@
     "XJ-NKZY-C-V1-P020-1",
     "XJ-NKZY-C-V1-P021-1",
     "XJ-NKZY-C-V1-P023-1",
+    "XJ-NKZY-C-V1-P046-1",
+    "XJ-NKZY-C-V1-P056-1",
     "XJ-NKZY-C-V1-P062-1",
     "XJ-NKZY-C-V1-P063-1",
+    "XJ-NKZY-C-V1-P075-1",
+    "XJ-NKZY-C-V1-P098-1",
+    "XJ-NKZY-C-V1-P107-1",
+    "XJ-NKZY-C-V1-P120-1",
+    "XJ-NKZY-C-V1-P126-1",
+    "XJ-NKZY-C-V1-P128-1",
     "XJ-NKZY-C-V2-P051-1",
     "XJ-NKZY-C-V2-P092-1",
     "XJ-WKSY-C-V1-P091-1",
@@ -83,16 +91,16 @@
     "XJ-ZTLY-C-V1-P054-1",
     "XJ-ZTLY-C-V1-P102-1"
   ],
-  "compared_body_characters": 6133,
-  "different_character_positions": 147,
-  "unique_pdf_pages": 64,
+  "compared_body_characters": 6948,
+  "different_character_positions": 174,
+  "unique_pdf_pages": 72,
   "expert_collated_cases": 0,
   "initial_query_exported": 0,
   "reviewed_block_cases": 1,
   "reviewed_block_difference_events": 4,
   "counting_note": "different_character_positions covers equal-length cases only; block events reported separately",
   "boundary_only_pdf_pages": 1,
-  "unique_pdf_pages_including_boundary_checks": 65,
+  "unique_pdf_pages_including_boundary_checks": 73,
   "pending_model_image_readings": 1,
   "pending_case_ids": [
     "XJ-KCLY-C-H2-P012-1"
@@ -102,7 +110,7 @@
     "KCLY": 13,
     "LYJY": 8,
     "NKCZ": 20,
-    "NKZY": 9,
+    "NKZY": 17,
     "WKSY": 9,
     "ZTLY": 8
   },
@@ -111,7 +119,7 @@
     "KCLY": 1013,
     "LYJY": 568,
     "NKCZ": 1216,
-    "NKZY": 714,
+    "NKZY": 1529,
     "WKSY": 1011,
     "ZTLY": 737
   }

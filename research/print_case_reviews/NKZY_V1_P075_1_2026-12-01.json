@@ -1,0 +1,101 @@
+{
+  "case_id": "XJ-NKZY-C-V1-P075-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKZY_target_spots_2026-10-27.json",
+  "pdf_page": 29,
+  "render_sha256": "cd66495402d85fd83cd6526fac0d7d230c4ca8cec9a35be9f2055dc9f3329de9",
+  "render_command": "pdftoppm -f 29 -l 29 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第29页右半叶第8至9列接左半叶第1至7列，止「晝果然」；第8列另起余母案。",
+  "scan_columns": [
+    "一上舍嘔吐痰涎發熱作渴胸膈痞滿或用清氣",
+    "化痰降火前症益甚痰涎自出余曰嘔吐痰涎胃",
+    "氣虛寒發熱作渴胃不生津胸膈痞滿脾氣虛弱",
+    "須用參芪歸术之類溫補脾胃生發陽氣諸病自",
+    "退彼不信仍服前藥虛症悉至復請治余曰飲食",
+    "不入吃逆不絕泄瀉腹痛手足逆冷是謂五虛煩",
+    "熱作渴虛陽越於外也脉洪大脉欲絕也死期迫",
+    "矣或曰若然殞於日乎夜乎余曰脉洪大當殞於",
+    "晝果然"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 29,
+      "page_half": "right",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 29,
+      "page_half": "right",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 29,
+      "page_half": "left",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 29,
+      "page_half": "left",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 29,
+      "page_half": "left",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 29,
+      "page_half": "left",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 29,
+      "page_half": "left",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 29,
+      "page_half": "left",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 29,
+      "page_half": "left",
+      "column_from_right": 7
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，保留见证读法与冻结案界；现代句读、训点另记。",
+  "expected_substitutions": [
+    {
+      "working": "耆",
+      "scan": "芪"
+    },
+    {
+      "working": "術",
+      "scan": "术"
+    },
+    {
+      "working": "髮",
+      "scan": "發"
+    },
+    {
+      "working": "脈",
+      "scan": "脉"
+    },
+    {
+      "working": "脈",
+      "scan": "脉"
+    },
+    {
+      "working": "脈",
+      "scan": "脉"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction"
+}

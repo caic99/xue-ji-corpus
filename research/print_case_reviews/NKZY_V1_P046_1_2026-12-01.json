@@ -1,0 +1,75 @@
+{
+  "case_id": "XJ-NKZY-C-V1-P046-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKZY_target_spots_2026-10-27.json",
+  "pdf_page": 18,
+  "render_sha256": "70b9cb9696c0d8a8d691831f283bfa0cc92f32cc535cf588d701eee654ec6b86",
+  "render_command": "pdftoppm -f 18 -l 18 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第18页右半叶第2至7列，止「升麻而愈」；第8列另起府庠案。",
+  "scan_columns": [
+    "儒者沈尼文内停飲食外感風寒頭痛發熱噁心",
+    "腹痛就治敝止余用人參養胃加芎芷麯檗香附",
+    "桔梗一劑而愈次日抵家前病仍作腹痛請治以",
+    "手重按痛即止此客寒乘虛而作也乃以香砂六",
+    "君加木香炮姜服之睡覺痛減六七去二香再服",
+    "飲食少進又加黃芪當歸少佐升麻而愈"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 18,
+      "page_half": "right",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 18,
+      "page_half": "right",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 18,
+      "page_half": "right",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 18,
+      "page_half": "right",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 18,
+      "page_half": "right",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 18,
+      "page_half": "right",
+      "column_from_right": 7
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，保留见证读法与冻结案界；现代句读、训点另记。",
+  "expected_substitutions": [
+    {
+      "working": "內",
+      "scan": "内"
+    },
+    {
+      "working": "曲",
+      "scan": "麯"
+    },
+    {
+      "working": "柏",
+      "scan": "檗"
+    },
+    {
+      "working": "耆",
+      "scan": "芪"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction"
+}

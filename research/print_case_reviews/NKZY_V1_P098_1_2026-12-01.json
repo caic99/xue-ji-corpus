@@ -1,0 +1,65 @@
+{
+  "case_id": "XJ-NKZY-C-V1-P098-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKZY_target_spots_2026-10-27.json",
+  "pdf_page": 37,
+  "render_sha256": "ca42f8a4942c75ece4980baaf0f40e83f353e7110e8760778206f5db42203fa1",
+  "render_command": "pdftoppm -f 37 -l 37 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第37页右半叶第1至5列，第5列录前两字「而安」；同列「此取症」以下为案后评论。",
+  "scan_columns": [
+    "先母年八十仲夏患痢腹痛作嘔不食熱渴引湯",
+    "手按腹痛稍止脉鼓指而有力真氣虛而邪氣實",
+    "也急用人參五錢白术茯苓各三錢陳皮升麻附",
+    "子炙甘草各一錢服之睡覺索食脉症頓退再劑",
+    "而安"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 37,
+      "page_half": "right",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 37,
+      "page_half": "right",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 37,
+      "page_half": "right",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 37,
+      "page_half": "right",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 37,
+      "page_half": "right",
+      "column_from_right": 5
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，保留见证读法与冻结案界；现代句读、训点另记。",
+  "expected_substitutions": [
+    {
+      "working": "脈",
+      "scan": "脉"
+    },
+    {
+      "working": "朮",
+      "scan": "术"
+    },
+    {
+      "working": "脈",
+      "scan": "脉"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction"
+}
