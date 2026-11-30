@@ -1,0 +1,83 @@
+{
+  "case_id": "XJ-NKCZ-C-V1-P147-1",
+  "review_date": "2026-11-30",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json",
+  "pdf_page": 49,
+  "render_sha256": "ea3c4fdf58e85ac0e22094ffb1947ce5a13b9b02fe0f431ea9b2b8748fe4249a",
+  "render_command": "pdftoppm -f 49 -l 49 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第49页左半叶第6至9列接第50页右半叶第1至2列，止「塗之而收入」，第3列另起案。",
+  "scan_columns": [
+    "一婦人陰中突出如菌四圍腫痛小便頻數内熱",
+    "晡熱似痒似痛小腹重墜此肝脾鬱結之症蓋肝",
+    "火濕熱而腫痛脾虛下陷而重墜也先以補中益",
+    "氣加山梔茯苓車前青皮以清肝火升脾氣漸愈",
+    "更以歸脾湯加山梔茯苓川芎調理更以生猪脂",
+    "和藜蘆末塗之而收入"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 49,
+      "page_half": "left",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 49,
+      "page_half": "left",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 49,
+      "page_half": "left",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 49,
+      "page_half": "left",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 50,
+      "page_half": "right",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 50,
+      "page_half": "right",
+      "column_from_right": 2
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，区分训点，保留见证读法与冻结案界。简体阅读另行转写。",
+  "expected_substitutions": [
+    {
+      "working": "內",
+      "scan": "内"
+    },
+    {
+      "working": "癢",
+      "scan": "痒"
+    },
+    {
+      "working": "豬",
+      "scan": "猪"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "page_renders": [
+    {
+      "pdf_page": 49,
+      "render_sha256": "ea3c4fdf58e85ac0e22094ffb1947ce5a13b9b02fe0f431ea9b2b8748fe4249a",
+      "render_command": "pdftoppm -f 49 -l 49 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    },
+    {
+      "pdf_page": 50,
+      "render_sha256": "36e2799fa8d620a1b38530c0c9fcd9c70224849160d2b732807a1eccc967aead",
+      "render_command": "pdftoppm -f 50 -l 50 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    }
+  ]
+}

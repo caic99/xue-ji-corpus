@@ -1,0 +1,1285 @@
+{
+  "case_id": "XJ-NKCZ-C-V1-P147-1",
+  "review_date": "2026-11-30",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json",
+  "pdf_page": 49,
+  "render_sha256": "ea3c4fdf58e85ac0e22094ffb1947ce5a13b9b02fe0f431ea9b2b8748fe4249a",
+  "render_command": "pdftoppm -f 49 -l 49 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第49页左半叶第6至9列接第50页右半叶第1至2列，止「塗之而收入」，第3列另起案。",
+  "scan_columns": [
+    "一婦人陰中突出如菌四圍腫痛小便頻數内熱",
+    "晡熱似痒似痛小腹重墜此肝脾鬱結之症蓋肝",
+    "火濕熱而腫痛脾虛下陷而重墜也先以補中益",
+    "氣加山梔茯苓車前青皮以清肝火升脾氣漸愈",
+    "更以歸脾湯加山梔茯苓川芎調理更以生猪脂",
+    "和藜蘆末塗之而收入"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 49,
+      "page_half": "left",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 49,
+      "page_half": "left",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 49,
+      "page_half": "left",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 49,
+      "page_half": "left",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 50,
+      "page_half": "right",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 50,
+      "page_half": "right",
+      "column_from_right": 2
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，区分训点，保留见证读法与冻结案界。简体阅读另行转写。",
+  "expected_substitutions": [
+    {
+      "working": "內",
+      "scan": "内"
+    },
+    {
+      "working": "癢",
+      "scan": "痒"
+    },
+    {
+      "working": "豬",
+      "scan": "猪"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "page_renders": [
+    {
+      "pdf_page": 49,
+      "render_sha256": "ea3c4fdf58e85ac0e22094ffb1947ce5a13b9b02fe0f431ea9b2b8748fe4249a",
+      "render_command": "pdftoppm -f 49 -l 49 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    },
+    {
+      "pdf_page": 50,
+      "render_sha256": "36e2799fa8d620a1b38530c0c9fcd9c70224849160d2b732807a1eccc967aead",
+      "render_command": "pdftoppm -f 50 -l 50 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    }
+  ],
+  "edition_date_verification": "inherited_metadata_not_reverified_from_images",
+  "bibliographic_metadata_origin": "existing_corpus_metadata_not_new_titlepage_audit",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "5a1ca1684c2fde14f7e80a851005cd959bc01e64ea9632354f704ce87f5b3944",
+  "pdf_sha256": "658b94353204ca6fc3654b52598c338e1e2a4efd0208b95a50e50ddc00a2ec4d",
+  "pdf_bytes": 28822686,
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 123,
+      "raw_quote": "一婦人陰中突出如菌，四圍腫痛，小便頻數，內熱晡熱，似癢似痛，小腹重墜，此肝脾鬱結之症，蓋肝火濕熱而腫痛，脾虛下陷而重墜也。先以補中益氣加山梔、茯苓、車前、青皮以清肝火升脾氣，漸愈。更以歸脾湯加山梔、茯苓、川芎調理，更以生豬脂和藜蘆末，塗之而收入。"
+    }
+  ],
+  "scan_reading": "一婦人陰中突出如菌四圍腫痛小便頻數内熱晡熱似痒似痛小腹重墜此肝脾鬱結之症蓋肝火濕熱而腫痛脾虛下陷而重墜也先以補中益氣加山梔茯苓車前青皮以清肝火升脾氣漸愈更以歸脾湯加山梔茯苓川芎調理更以生猪脂和藜蘆末塗之而收入",
+  "compared_body_characters_excluding_modern_punctuation": 104,
+  "differences": [
+    {
+      "ordinal": 18,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 20,
+      "source_end_char_exclusive": 21,
+      "working": "內",
+      "scan": "内",
+      "status": "different_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 18
+    },
+    {
+      "ordinal": 23,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 26,
+      "source_end_char_exclusive": 27,
+      "working": "癢",
+      "scan": "痒",
+      "status": "different_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 4
+    },
+    {
+      "ordinal": 94,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 110,
+      "source_end_char_exclusive": 111,
+      "working": "豬",
+      "scan": "猪",
+      "status": "different_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 18
+    }
+  ],
+  "alignment": [
+    {
+      "ordinal": 1,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 1,
+      "working": "一",
+      "scan": "一",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 1
+    },
+    {
+      "ordinal": 2,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 1,
+      "source_end_char_exclusive": 2,
+      "working": "婦",
+      "scan": "婦",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 2
+    },
+    {
+      "ordinal": 3,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 2,
+      "source_end_char_exclusive": 3,
+      "working": "人",
+      "scan": "人",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 3
+    },
+    {
+      "ordinal": 4,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 3,
+      "source_end_char_exclusive": 4,
+      "working": "陰",
+      "scan": "陰",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 4
+    },
+    {
+      "ordinal": 5,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 4,
+      "source_end_char_exclusive": 5,
+      "working": "中",
+      "scan": "中",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 5
+    },
+    {
+      "ordinal": 6,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 5,
+      "source_end_char_exclusive": 6,
+      "working": "突",
+      "scan": "突",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 6
+    },
+    {
+      "ordinal": 7,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 6,
+      "source_end_char_exclusive": 7,
+      "working": "出",
+      "scan": "出",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 7
+    },
+    {
+      "ordinal": 8,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 7,
+      "source_end_char_exclusive": 8,
+      "working": "如",
+      "scan": "如",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 8
+    },
+    {
+      "ordinal": 9,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 8,
+      "source_end_char_exclusive": 9,
+      "working": "菌",
+      "scan": "菌",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 9
+    },
+    {
+      "ordinal": 10,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 10,
+      "source_end_char_exclusive": 11,
+      "working": "四",
+      "scan": "四",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 10
+    },
+    {
+      "ordinal": 11,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 11,
+      "source_end_char_exclusive": 12,
+      "working": "圍",
+      "scan": "圍",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 11
+    },
+    {
+      "ordinal": 12,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 12,
+      "source_end_char_exclusive": 13,
+      "working": "腫",
+      "scan": "腫",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 12
+    },
+    {
+      "ordinal": 13,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 13,
+      "source_end_char_exclusive": 14,
+      "working": "痛",
+      "scan": "痛",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 13
+    },
+    {
+      "ordinal": 14,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 15,
+      "source_end_char_exclusive": 16,
+      "working": "小",
+      "scan": "小",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 14
+    },
+    {
+      "ordinal": 15,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 16,
+      "source_end_char_exclusive": 17,
+      "working": "便",
+      "scan": "便",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 15
+    },
+    {
+      "ordinal": 16,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 17,
+      "source_end_char_exclusive": 18,
+      "working": "頻",
+      "scan": "頻",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 16
+    },
+    {
+      "ordinal": 17,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 18,
+      "source_end_char_exclusive": 19,
+      "working": "數",
+      "scan": "數",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 17
+    },
+    {
+      "ordinal": 18,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 20,
+      "source_end_char_exclusive": 21,
+      "working": "內",
+      "scan": "内",
+      "status": "different_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 18
+    },
+    {
+      "ordinal": 19,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 21,
+      "source_end_char_exclusive": 22,
+      "working": "熱",
+      "scan": "熱",
+      "status": "same_model_reading",
+      "scan_column_index": 1,
+      "scan_column_char_index": 19
+    },
+    {
+      "ordinal": 20,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 22,
+      "source_end_char_exclusive": 23,
+      "working": "晡",
+      "scan": "晡",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 1
+    },
+    {
+      "ordinal": 21,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 23,
+      "source_end_char_exclusive": 24,
+      "working": "熱",
+      "scan": "熱",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 2
+    },
+    {
+      "ordinal": 22,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 25,
+      "source_end_char_exclusive": 26,
+      "working": "似",
+      "scan": "似",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 3
+    },
+    {
+      "ordinal": 23,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 26,
+      "source_end_char_exclusive": 27,
+      "working": "癢",
+      "scan": "痒",
+      "status": "different_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 4
+    },
+    {
+      "ordinal": 24,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 27,
+      "source_end_char_exclusive": 28,
+      "working": "似",
+      "scan": "似",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 5
+    },
+    {
+      "ordinal": 25,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 28,
+      "source_end_char_exclusive": 29,
+      "working": "痛",
+      "scan": "痛",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 6
+    },
+    {
+      "ordinal": 26,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 30,
+      "source_end_char_exclusive": 31,
+      "working": "小",
+      "scan": "小",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 7
+    },
+    {
+      "ordinal": 27,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 31,
+      "source_end_char_exclusive": 32,
+      "working": "腹",
+      "scan": "腹",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 8
+    },
+    {
+      "ordinal": 28,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 32,
+      "source_end_char_exclusive": 33,
+      "working": "重",
+      "scan": "重",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 9
+    },
+    {
+      "ordinal": 29,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 33,
+      "source_end_char_exclusive": 34,
+      "working": "墜",
+      "scan": "墜",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 10
+    },
+    {
+      "ordinal": 30,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 35,
+      "source_end_char_exclusive": 36,
+      "working": "此",
+      "scan": "此",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 11
+    },
+    {
+      "ordinal": 31,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 36,
+      "source_end_char_exclusive": 37,
+      "working": "肝",
+      "scan": "肝",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 12
+    },
+    {
+      "ordinal": 32,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 37,
+      "source_end_char_exclusive": 38,
+      "working": "脾",
+      "scan": "脾",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 13
+    },
+    {
+      "ordinal": 33,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 38,
+      "source_end_char_exclusive": 39,
+      "working": "鬱",
+      "scan": "鬱",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 14
+    },
+    {
+      "ordinal": 34,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 39,
+      "source_end_char_exclusive": 40,
+      "working": "結",
+      "scan": "結",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 15
+    },
+    {
+      "ordinal": 35,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 40,
+      "source_end_char_exclusive": 41,
+      "working": "之",
+      "scan": "之",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 16
+    },
+    {
+      "ordinal": 36,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 41,
+      "source_end_char_exclusive": 42,
+      "working": "症",
+      "scan": "症",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 17
+    },
+    {
+      "ordinal": 37,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 43,
+      "source_end_char_exclusive": 44,
+      "working": "蓋",
+      "scan": "蓋",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 18
+    },
+    {
+      "ordinal": 38,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 44,
+      "source_end_char_exclusive": 45,
+      "working": "肝",
+      "scan": "肝",
+      "status": "same_model_reading",
+      "scan_column_index": 2,
+      "scan_column_char_index": 19
+    },
+    {
+      "ordinal": 39,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 45,
+      "source_end_char_exclusive": 46,
+      "working": "火",
+      "scan": "火",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 1
+    },
+    {
+      "ordinal": 40,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 46,
+      "source_end_char_exclusive": 47,
+      "working": "濕",
+      "scan": "濕",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 2
+    },
+    {
+      "ordinal": 41,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 47,
+      "source_end_char_exclusive": 48,
+      "working": "熱",
+      "scan": "熱",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 3
+    },
+    {
+      "ordinal": 42,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 48,
+      "source_end_char_exclusive": 49,
+      "working": "而",
+      "scan": "而",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 4
+    },
+    {
+      "ordinal": 43,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 49,
+      "source_end_char_exclusive": 50,
+      "working": "腫",
+      "scan": "腫",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 5
+    },
+    {
+      "ordinal": 44,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 50,
+      "source_end_char_exclusive": 51,
+      "working": "痛",
+      "scan": "痛",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 6
+    },
+    {
+      "ordinal": 45,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 52,
+      "source_end_char_exclusive": 53,
+      "working": "脾",
+      "scan": "脾",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 7
+    },
+    {
+      "ordinal": 46,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 53,
+      "source_end_char_exclusive": 54,
+      "working": "虛",
+      "scan": "虛",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 8
+    },
+    {
+      "ordinal": 47,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 54,
+      "source_end_char_exclusive": 55,
+      "working": "下",
+      "scan": "下",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 9
+    },
+    {
+      "ordinal": 48,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 55,
+      "source_end_char_exclusive": 56,
+      "working": "陷",
+      "scan": "陷",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 10
+    },
+    {
+      "ordinal": 49,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 56,
+      "source_end_char_exclusive": 57,
+      "working": "而",
+      "scan": "而",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 11
+    },
+    {
+      "ordinal": 50,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 57,
+      "source_end_char_exclusive": 58,
+      "working": "重",
+      "scan": "重",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 12
+    },
+    {
+      "ordinal": 51,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 58,
+      "source_end_char_exclusive": 59,
+      "working": "墜",
+      "scan": "墜",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 13
+    },
+    {
+      "ordinal": 52,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 59,
+      "source_end_char_exclusive": 60,
+      "working": "也",
+      "scan": "也",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 14
+    },
+    {
+      "ordinal": 53,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 61,
+      "source_end_char_exclusive": 62,
+      "working": "先",
+      "scan": "先",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 15
+    },
+    {
+      "ordinal": 54,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 62,
+      "source_end_char_exclusive": 63,
+      "working": "以",
+      "scan": "以",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 16
+    },
+    {
+      "ordinal": 55,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 63,
+      "source_end_char_exclusive": 64,
+      "working": "補",
+      "scan": "補",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 17
+    },
+    {
+      "ordinal": 56,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 64,
+      "source_end_char_exclusive": 65,
+      "working": "中",
+      "scan": "中",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 18
+    },
+    {
+      "ordinal": 57,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 65,
+      "source_end_char_exclusive": 66,
+      "working": "益",
+      "scan": "益",
+      "status": "same_model_reading",
+      "scan_column_index": 3,
+      "scan_column_char_index": 19
+    },
+    {
+      "ordinal": 58,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 66,
+      "source_end_char_exclusive": 67,
+      "working": "氣",
+      "scan": "氣",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 1
+    },
+    {
+      "ordinal": 59,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 67,
+      "source_end_char_exclusive": 68,
+      "working": "加",
+      "scan": "加",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 2
+    },
+    {
+      "ordinal": 60,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 68,
+      "source_end_char_exclusive": 69,
+      "working": "山",
+      "scan": "山",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 3
+    },
+    {
+      "ordinal": 61,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 69,
+      "source_end_char_exclusive": 70,
+      "working": "梔",
+      "scan": "梔",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 4
+    },
+    {
+      "ordinal": 62,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 71,
+      "source_end_char_exclusive": 72,
+      "working": "茯",
+      "scan": "茯",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 5
+    },
+    {
+      "ordinal": 63,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 72,
+      "source_end_char_exclusive": 73,
+      "working": "苓",
+      "scan": "苓",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 6
+    },
+    {
+      "ordinal": 64,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 74,
+      "source_end_char_exclusive": 75,
+      "working": "車",
+      "scan": "車",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 7
+    },
+    {
+      "ordinal": 65,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 75,
+      "source_end_char_exclusive": 76,
+      "working": "前",
+      "scan": "前",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 8
+    },
+    {
+      "ordinal": 66,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 77,
+      "source_end_char_exclusive": 78,
+      "working": "青",
+      "scan": "青",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 9
+    },
+    {
+      "ordinal": 67,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 78,
+      "source_end_char_exclusive": 79,
+      "working": "皮",
+      "scan": "皮",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 10
+    },
+    {
+      "ordinal": 68,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 79,
+      "source_end_char_exclusive": 80,
+      "working": "以",
+      "scan": "以",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 11
+    },
+    {
+      "ordinal": 69,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 80,
+      "source_end_char_exclusive": 81,
+      "working": "清",
+      "scan": "清",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 12
+    },
+    {
+      "ordinal": 70,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 81,
+      "source_end_char_exclusive": 82,
+      "working": "肝",
+      "scan": "肝",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 13
+    },
+    {
+      "ordinal": 71,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 82,
+      "source_end_char_exclusive": 83,
+      "working": "火",
+      "scan": "火",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 14
+    },
+    {
+      "ordinal": 72,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 83,
+      "source_end_char_exclusive": 84,
+      "working": "升",
+      "scan": "升",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 15
+    },
+    {
+      "ordinal": 73,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 84,
+      "source_end_char_exclusive": 85,
+      "working": "脾",
+      "scan": "脾",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 16
+    },
+    {
+      "ordinal": 74,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 85,
+      "source_end_char_exclusive": 86,
+      "working": "氣",
+      "scan": "氣",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 17
+    },
+    {
+      "ordinal": 75,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 87,
+      "source_end_char_exclusive": 88,
+      "working": "漸",
+      "scan": "漸",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 18
+    },
+    {
+      "ordinal": 76,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 88,
+      "source_end_char_exclusive": 89,
+      "working": "愈",
+      "scan": "愈",
+      "status": "same_model_reading",
+      "scan_column_index": 4,
+      "scan_column_char_index": 19
+    },
+    {
+      "ordinal": 77,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 90,
+      "source_end_char_exclusive": 91,
+      "working": "更",
+      "scan": "更",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 1
+    },
+    {
+      "ordinal": 78,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 91,
+      "source_end_char_exclusive": 92,
+      "working": "以",
+      "scan": "以",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 2
+    },
+    {
+      "ordinal": 79,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 92,
+      "source_end_char_exclusive": 93,
+      "working": "歸",
+      "scan": "歸",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 3
+    },
+    {
+      "ordinal": 80,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 93,
+      "source_end_char_exclusive": 94,
+      "working": "脾",
+      "scan": "脾",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 4
+    },
+    {
+      "ordinal": 81,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 94,
+      "source_end_char_exclusive": 95,
+      "working": "湯",
+      "scan": "湯",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 5
+    },
+    {
+      "ordinal": 82,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 95,
+      "source_end_char_exclusive": 96,
+      "working": "加",
+      "scan": "加",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 6
+    },
+    {
+      "ordinal": 83,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 96,
+      "source_end_char_exclusive": 97,
+      "working": "山",
+      "scan": "山",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 7
+    },
+    {
+      "ordinal": 84,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 97,
+      "source_end_char_exclusive": 98,
+      "working": "梔",
+      "scan": "梔",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 8
+    },
+    {
+      "ordinal": 85,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 99,
+      "source_end_char_exclusive": 100,
+      "working": "茯",
+      "scan": "茯",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 9
+    },
+    {
+      "ordinal": 86,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 100,
+      "source_end_char_exclusive": 101,
+      "working": "苓",
+      "scan": "苓",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 10
+    },
+    {
+      "ordinal": 87,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 102,
+      "source_end_char_exclusive": 103,
+      "working": "川",
+      "scan": "川",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 11
+    },
+    {
+      "ordinal": 88,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 103,
+      "source_end_char_exclusive": 104,
+      "working": "芎",
+      "scan": "芎",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 12
+    },
+    {
+      "ordinal": 89,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 104,
+      "source_end_char_exclusive": 105,
+      "working": "調",
+      "scan": "調",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 13
+    },
+    {
+      "ordinal": 90,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 105,
+      "source_end_char_exclusive": 106,
+      "working": "理",
+      "scan": "理",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 14
+    },
+    {
+      "ordinal": 91,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 107,
+      "source_end_char_exclusive": 108,
+      "working": "更",
+      "scan": "更",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 15
+    },
+    {
+      "ordinal": 92,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 108,
+      "source_end_char_exclusive": 109,
+      "working": "以",
+      "scan": "以",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 16
+    },
+    {
+      "ordinal": 93,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 109,
+      "source_end_char_exclusive": 110,
+      "working": "生",
+      "scan": "生",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 17
+    },
+    {
+      "ordinal": 94,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 110,
+      "source_end_char_exclusive": 111,
+      "working": "豬",
+      "scan": "猪",
+      "status": "different_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 18
+    },
+    {
+      "ordinal": 95,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 111,
+      "source_end_char_exclusive": 112,
+      "working": "脂",
+      "scan": "脂",
+      "status": "same_model_reading",
+      "scan_column_index": 5,
+      "scan_column_char_index": 19
+    },
+    {
+      "ordinal": 96,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 112,
+      "source_end_char_exclusive": 113,
+      "working": "和",
+      "scan": "和",
+      "status": "same_model_reading",
+      "scan_column_index": 6,
+      "scan_column_char_index": 1
+    },
+    {
+      "ordinal": 97,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 113,
+      "source_end_char_exclusive": 114,
+      "working": "藜",
+      "scan": "藜",
+      "status": "same_model_reading",
+      "scan_column_index": 6,
+      "scan_column_char_index": 2
+    },
+    {
+      "ordinal": 98,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 114,
+      "source_end_char_exclusive": 115,
+      "working": "蘆",
+      "scan": "蘆",
+      "status": "same_model_reading",
+      "scan_column_index": 6,
+      "scan_column_char_index": 3
+    },
+    {
+      "ordinal": 99,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 115,
+      "source_end_char_exclusive": 116,
+      "working": "末",
+      "scan": "末",
+      "status": "same_model_reading",
+      "scan_column_index": 6,
+      "scan_column_char_index": 4
+    },
+    {
+      "ordinal": 100,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 117,
+      "source_end_char_exclusive": 118,
+      "working": "塗",
+      "scan": "塗",
+      "status": "same_model_reading",
+      "scan_column_index": 6,
+      "scan_column_char_index": 5
+    },
+    {
+      "ordinal": 101,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 118,
+      "source_end_char_exclusive": 119,
+      "working": "之",
+      "scan": "之",
+      "status": "same_model_reading",
+      "scan_column_index": 6,
+      "scan_column_char_index": 6
+    },
+    {
+      "ordinal": 102,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 119,
+      "source_end_char_exclusive": 120,
+      "working": "而",
+      "scan": "而",
+      "status": "same_model_reading",
+      "scan_column_index": 6,
+      "scan_column_char_index": 7
+    },
+    {
+      "ordinal": 103,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 120,
+      "source_end_char_exclusive": 121,
+      "working": "收",
+      "scan": "收",
+      "status": "same_model_reading",
+      "scan_column_index": 6,
+      "scan_column_char_index": 8
+    },
+    {
+      "ordinal": 104,
+      "source_ref": "XJ-NKCZ-V1-P147",
+      "source_start_char": 121,
+      "source_end_char_exclusive": 122,
+      "working": "入",
+      "scan": "入",
+      "status": "same_model_reading",
+      "scan_column_index": 6,
+      "scan_column_char_index": 9
+    }
+  ],
+  "limitations": [
+    "Program validates recorded alignment and provenance, not the model visual reading.",
+    "One printed witness cannot adjudicate other editions or correct the frozen corpus.",
+    "Punctuation, kundoku marks and paleographic glyph variants are not fully collated."
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "case_id": "XJ-NKCZ-C-V1-P146-1",
+  "review_date": "2026-11-30",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json",
+  "pdf_page": 49,
+  "render_sha256": "ea3c4fdf58e85ac0e22094ffb1947ce5a13b9b02fe0f431ea9b2b8748fe4249a",
+  "render_command": "pdftoppm -f 49 -l 49 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第49页右半叶第9列接左半叶第1至5列，止「而愈」，第6列另起 P147。",
+  "scan_columns": [
+    "一婦人胸膈不利内熱作渴飲食不甘肢體倦怠",
+    "陰中悶痒小便赤濇此鬱怒所致用歸脾加山梔",
+    "而愈後因怒患處并小腹脹痛用小柴胡加山梔",
+    "芎歸芍藥而愈但内熱晡熱用逍遙散加山梔而",
+    "愈後因勞役發熱患處腫脹小便仍濇用補中益",
+    "氣加山梔茯苓丹皮而愈"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 49,
+      "page_half": "right",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 49,
+      "page_half": "left",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 49,
+      "page_half": "left",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 49,
+      "page_half": "left",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 49,
+      "page_half": "left",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 49,
+      "page_half": "left",
+      "column_from_right": 5
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，区分训点，保留见证读法与冻结案界。简体阅读另行转写。",
+  "expected_substitutions": [
+    {
+      "working": "內",
+      "scan": "内"
+    },
+    {
+      "working": "癢",
+      "scan": "痒"
+    },
+    {
+      "working": "澀",
+      "scan": "濇"
+    },
+    {
+      "working": "並",
+      "scan": "并"
+    },
+    {
+      "working": "內",
+      "scan": "内"
+    },
+    {
+      "working": "澀",
+      "scan": "濇"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction"
+}

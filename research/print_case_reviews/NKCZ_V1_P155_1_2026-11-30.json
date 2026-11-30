@@ -1,0 +1,75 @@
+{
+  "case_id": "XJ-NKCZ-C-V1-P155-1",
+  "review_date": "2026-11-30",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json",
+  "pdf_page": 52,
+  "render_sha256": "ead0e7acc62715a288ffd019f72f69c74f5fd68225004075a4ede950b93f4099",
+  "render_command": "pdftoppm -f 52 -l 52 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第52页右半叶第1至6列，第6列只录首两字「而瘥」，第7列另起案。",
+  "scan_columns": [
+    "一婦人陰腫下墜悶痛出水胸腹不利小便頻數",
+    "内熱晡熱口苦耳鳴先用小柴胡加車前胆草苓",
+    "术升麻二劑稍緩又用加味逍遙加升麻數劑稍",
+    "愈乃以加味歸脾加升麻柴胡并補中益氣加山",
+    "梔數劑漸愈仍用加味逍遙加味芎歸二藥調理",
+    "而瘥"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 52,
+      "page_half": "right",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 52,
+      "page_half": "right",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 52,
+      "page_half": "right",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 52,
+      "page_half": "right",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 52,
+      "page_half": "right",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 52,
+      "page_half": "right",
+      "column_from_right": 6
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，区分训点，保留见证读法与冻结案界。简体阅读另行转写。",
+  "expected_substitutions": [
+    {
+      "working": "內",
+      "scan": "内"
+    },
+    {
+      "working": "膽",
+      "scan": "胆"
+    },
+    {
+      "working": "朮",
+      "scan": "术"
+    },
+    {
+      "working": "並",
+      "scan": "并"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction"
+}
