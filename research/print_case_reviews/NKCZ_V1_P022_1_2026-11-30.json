@@ -1,0 +1,83 @@
+{
+  "case_id": "XJ-NKCZ-C-V1-P022-1",
+  "review_date": "2026-11-30",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json",
+  "pdf_page": 11,
+  "render_sha256": "45484a6ea120bd83ff0ebfc6c09f1e6c117a1b3c7e315a8ee14f537091ab4919",
+  "render_command": "pdftoppm -f 11 -l 11 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第11页左半叶第9列接第12页右半叶第1至5列，第5列只取前两字「前藥」；紧接的「若胃熱」另起条件通论。",
+  "scan_columns": [
+    "一婦人多怒經行或數日或半月即止三年後淋",
+    "瀝無期肌體倦瘦口乾内熱盜汗如洗日晡熱甚",
+    "余用參芪歸术茯神遠志棗仁麥門五味丹皮龍",
+    "眼肉炙草柴胡升麻治之獲痊此症先因怒動肝",
+    "火血熱妄行後乃脾氣下陷不能攝血歸源故用",
+    "前藥"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 11,
+      "page_half": "left",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 5
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，以常用字编码，区分旁注及训点，保留用字差异与冻结案界。",
+  "expected_substitutions": [
+    {
+      "working": "內",
+      "scan": "内"
+    },
+    {
+      "working": "耆",
+      "scan": "芪"
+    },
+    {
+      "working": "朮",
+      "scan": "术"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "page_renders": [
+    {
+      "pdf_page": 11,
+      "render_sha256": "45484a6ea120bd83ff0ebfc6c09f1e6c117a1b3c7e315a8ee14f537091ab4919",
+      "render_command": "pdftoppm -f 11 -l 11 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    },
+    {
+      "pdf_page": 12,
+      "render_sha256": "4a3bf36f906b9b4fdd5fef5577f10b7a3d1254bcf5f9d00e288cf7ee8187bbfa",
+      "render_command": "pdftoppm -f 12 -l 12 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    }
+  ]
+}
