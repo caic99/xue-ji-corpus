@@ -1,0 +1,87 @@
+{
+  "case_id": "XJ-NKCZ-C-V1-P033-1",
+  "review_date": "2026-11-30",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json",
+  "pdf_page": 15,
+  "render_sha256": "15614a7de250fc285ae94b7c7a2b8b03fb985cbd69a70966ce4bd01d63aaa2c1",
+  "render_command": "pdftoppm -f 15 -l 15 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第15页左半叶第8至9列接第16页右半叶第1至4列，止「諸症悉愈」；右半叶第5列另起一妇人案。",
+  "scan_columns": [
+    "一婦人年六十有四久鬱怒頭痛寒熱春間乳内",
+    "時痛服流氣飲之類益甚不時有血如經行又大",
+    "驚恐飲食不進夜寐不寧乳腫及兩脇焮痛如炙",
+    "午後色赤余以為肝脾鬱火血燥先以逍遙散加",
+    "酒炒黒龍胆一錢山梔一錢五分二劑腫痛頓退",
+    "又二劑而全消再用歸脾加炒梔貝母諸症悉愈"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 15,
+      "page_half": "left",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 15,
+      "page_half": "left",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 16,
+      "page_half": "right",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 16,
+      "page_half": "right",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 16,
+      "page_half": "right",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 16,
+      "page_half": "right",
+      "column_from_right": 4
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，以常用字编码，区分旁注及训点，保留用字差异与冻结案界。",
+  "expected_substitutions": [
+    {
+      "working": "內",
+      "scan": "内"
+    },
+    {
+      "working": "脅",
+      "scan": "脇"
+    },
+    {
+      "working": "黑",
+      "scan": "黒"
+    },
+    {
+      "working": "膽",
+      "scan": "胆"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "page_renders": [
+    {
+      "pdf_page": 15,
+      "render_sha256": "15614a7de250fc285ae94b7c7a2b8b03fb985cbd69a70966ce4bd01d63aaa2c1",
+      "render_command": "pdftoppm -f 15 -l 15 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    },
+    {
+      "pdf_page": 16,
+      "render_sha256": "e38b48d146653deb7a6640594a6c3b4dfae64713f1d201e3624386813353eb89",
+      "render_command": "pdftoppm -f 16 -l 16 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    }
+  ]
+}
