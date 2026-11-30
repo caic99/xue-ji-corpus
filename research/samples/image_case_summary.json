@@ -1,8 +1,8 @@
 {
   "scope": "combined_model_image_comparisons_not_expert_collation",
-  "cases": 90,
-  "compared_body_characters": 6752,
-  "pdf_cases": 78,
+  "cases": 92,
+  "compared_body_characters": 7031,
+  "pdf_cases": 80,
   "iiif_cases": 5,
   "works": [
     "BYCY",
@@ -19,7 +19,7 @@
     "KCLY": 13,
     "LYJY": 8,
     "NKCZ": 20,
-    "NKZY": 7,
+    "NKZY": 9,
     "WKSY": 9,
     "ZTLY": 8,
     "LZWKFH": 5
@@ -29,12 +29,12 @@
     "KCLY": 1013,
     "LYJY": 568,
     "NKCZ": 1216,
-    "NKZY": 435,
+    "NKZY": 714,
     "WKSY": 1011,
     "ZTLY": 737,
     "LZWKFH": 258
   },
-  "equal_length_different_positions": 173,
+  "equal_length_different_positions": 178,
   "reviewed_block_difference_events": 4,
   "pending_model_image_readings": 1,
   "viewed_iiif_canvases": 14,

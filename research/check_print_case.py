@@ -10,7 +10,7 @@ import build_close_read_160 as core
 ROOT=core.ROOT
 INPUT=ROOT/'research/print_case_reviews/KCLY_H3_P005_2026-10-28.json'
 OUT=ROOT/'research/samples/print_case_kcly_h3_p005.json'
-PUNCTUATION=set('，。；：！？、')
+PUNCTUATION=set('，。；：！？、?《》')
 
 def align_blocks(blocks,chars,reading):
     if ''.join(b['working'] for b in blocks)!=''.join(c[2] for c in chars) or ''.join(b['scan'] for b in blocks)!=reading:
