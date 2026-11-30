@@ -1,0 +1,69 @@
+{
+  "case_id": "XJ-NKCZ-C-V1-P038-1",
+  "review_date": "2026-11-30",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json",
+  "pdf_page": 16,
+  "render_sha256": "e38b48d146653deb7a6640594a6c3b4dfae64713f1d201e3624386813353eb89",
+  "render_command": "pdftoppm -f 16 -l 16 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第16页左半叶第9列接第17页右半叶第1至4列，止「血自歸經矣」；右半叶第5列另起一妇人案。",
+  "scan_columns": [
+    "一婦人面黃或赤時覺腰間或臍下作痛四肢困",
+    "倦煩熱不安其經若行先發寒熱兩肋如束其血",
+    "如崩此脾胃虧損元氣下陷與相火濕熱所致用",
+    "補中益氣加防風芍藥炒黑黃栢間以歸脾湯調",
+    "補化源血自歸經矣"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 16,
+      "page_half": "left",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 17,
+      "page_half": "right",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 17,
+      "page_half": "right",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 17,
+      "page_half": "right",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 17,
+      "page_half": "right",
+      "column_from_right": 4
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，以常用字编码，区分旁注及训点，保留用字差异与冻结案界。",
+  "expected_substitutions": [
+    {
+      "working": "柏",
+      "scan": "栢"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "page_renders": [
+    {
+      "pdf_page": 16,
+      "render_sha256": "e38b48d146653deb7a6640594a6c3b4dfae64713f1d201e3624386813353eb89",
+      "render_command": "pdftoppm -f 16 -l 16 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    },
+    {
+      "pdf_page": 17,
+      "render_sha256": "b97301568a29b3b65e03925908d221a74e9b747d94b49aff71cedb7733915e9e",
+      "render_command": "pdftoppm -f 17 -l 17 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    }
+  ]
+}
