@@ -1,0 +1,123 @@
+{
+  "case_id": "XJ-LZWKFH-C-V5-P030-1",
+  "review_date": "2026-12-01",
+  "work_ref": "XJ-LZWKFH",
+  "method": "model_visual_full_case_iiif_image_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "manifest_snapshot": "research/iiif_reviews/LZWKFH_utokyo_manifest_2026-11-01.json",
+  "manifest_sha256": "68515bd79c17017d8314296af9d6f40bc15c30e33b0d41897efdad8b667bd83c",
+  "manifest_uri": "https://da.dl.itc.u-tokyo.ac.jp/portal/repo/iiif/f5da8d18-31e7-8864-2fbc-18507c563722/manifest",
+  "catalogue_url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/f5da8d18-31e7-8864-2fbc-18507c563722",
+  "catalogue_claim": {
+    "title": "立齋外科發揮 8巻 [3]",
+    "holding": "東京大学総合図書館",
+    "shelfmark": "V11:1104",
+    "year": "1661",
+    "status": "institutional_catalogue_page_read_not_colophon_reverified"
+  },
+  "viewed_canvases": [
+    {
+      "ordinal_one_based": 10,
+      "canvas_uri": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/f5da8d18-31e7-8864-2fbc-18507c563722/canvas/p10",
+      "image_service": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/003/V11_1104_003_0010.tif",
+      "requested_width": 1800,
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/003/V11_1104_003_0010.tif/full/1800,/0/default.jpg",
+      "bytes": 211335,
+      "sha256": "68bdc0e0c82e780488dcb7b0da88759ae1150efaeda5457b3e0c98f0c8928ea0"
+    }
+  ],
+  "case_canvas_ordinal_one_based": 10,
+  "location": "第10幅右半叶第10至17列接左半叶第1至3列，止「遂致不救」。同列下接「經云」通论。",
+  "scan_columns": [
+    "一室女年十七患瘰癧久不愈月水",
+    "尚未通發熱咳嗽飲食少思有老",
+    "媼欲用巴豆肉桂之類先通其經",
+    "予謂此證潮熱經候不調者不治",
+    "但喜脉不濇且不潮熱尚可治須",
+    "養氣血益津液其經自行彼惑於",
+    "速效之説仍用之予曰非其治也",
+    "此類乃慓悍之劑大助陽火陰血",
+    "得之則妄行脾胃得之則愈虛經",
+    "果通而不止飲食愈少更加潮熱",
+    "遂致不救"
+  ],
+  "column_locations": [
+    {
+      "page_half": "right",
+      "column_from_right": 10
+    },
+    {
+      "page_half": "right",
+      "column_from_right": 11
+    },
+    {
+      "page_half": "right",
+      "column_from_right": 12
+    },
+    {
+      "page_half": "right",
+      "column_from_right": 13
+    },
+    {
+      "page_half": "right",
+      "column_from_right": 14
+    },
+    {
+      "page_half": "right",
+      "column_from_right": 15
+    },
+    {
+      "page_half": "right",
+      "column_from_right": 16
+    },
+    {
+      "page_half": "right",
+      "column_from_right": 17
+    },
+    {
+      "page_half": "left",
+      "column_from_right": 1
+    },
+    {
+      "page_half": "left",
+      "column_from_right": 2
+    },
+    {
+      "page_half": "left",
+      "column_from_right": 3
+    }
+  ],
+  "expected_substitutions": [
+    {
+      "working": "余",
+      "scan": "予"
+    },
+    {
+      "working": "脈",
+      "scan": "脉"
+    },
+    {
+      "working": "澀",
+      "scan": "濇"
+    },
+    {
+      "working": "說",
+      "scan": "説"
+    },
+    {
+      "working": "余",
+      "scan": "予"
+    },
+    {
+      "working": "比",
+      "scan": "此"
+    },
+    {
+      "working": "剽",
+      "scan": "慓"
+    }
+  ]
+}

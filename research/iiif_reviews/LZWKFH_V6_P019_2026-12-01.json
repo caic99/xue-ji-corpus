@@ -1,0 +1,65 @@
+{
+  "case_id": "XJ-LZWKFH-C-V6-P019-1",
+  "review_date": "2026-12-01",
+  "work_ref": "XJ-LZWKFH",
+  "method": "model_visual_full_case_iiif_image_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "manifest_snapshot": "research/iiif_reviews/LZWKFH_utokyo_manifest_2026-11-01.json",
+  "manifest_sha256": "68515bd79c17017d8314296af9d6f40bc15c30e33b0d41897efdad8b667bd83c",
+  "manifest_uri": "https://da.dl.itc.u-tokyo.ac.jp/portal/repo/iiif/f5da8d18-31e7-8864-2fbc-18507c563722/manifest",
+  "catalogue_url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/f5da8d18-31e7-8864-2fbc-18507c563722",
+  "catalogue_claim": {
+    "title": "立齋外科發揮 8巻 [3]",
+    "holding": "東京大学総合図書館",
+    "shelfmark": "V11:1104",
+    "year": "1661",
+    "status": "institutional_catalogue_page_read_not_colophon_reverified"
+  },
+  "viewed_canvases": [
+    {
+      "ordinal_one_based": 38,
+      "canvas_uri": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/f5da8d18-31e7-8864-2fbc-18507c563722/canvas/p38",
+      "image_service": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/003/V11_1104_003_0038.tif",
+      "requested_width": 1800,
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/003/V11_1104_003_0038.tif/full/1800,/0/default.jpg",
+      "bytes": 203362,
+      "sha256": "4fd34712fef0eb6be48dfb16b20f58f0858b90009a06572a61ff656b573a820d"
+    }
+  ],
+  "case_canvas_ordinal_one_based": 38,
+  "location": "第38幅左半叶第10至11列，止「頓愈」；下一列另起男子口舌糜烂案。",
+  "scan_columns": [
+    "一男子口舌生瘡飲不甘勞而愈甚",
+    "以理中湯治之頓愈"
+  ],
+  "column_locations": [
+    {
+      "page_half": "left",
+      "column_from_right": 10
+    },
+    {
+      "page_half": "left",
+      "column_from_right": 11
+    }
+  ],
+  "alignment_blocks": [
+    {
+      "working": "一男子口舌生瘡飲",
+      "scan": "一男子口舌生瘡飲",
+      "kind": "equal"
+    },
+    {
+      "working": "食",
+      "scan": "",
+      "kind": "deletion_in_print"
+    },
+    {
+      "working": "不甘勞而愈甚以理中湯治之頓愈",
+      "scan": "不甘勞而愈甚以理中湯治之頓愈",
+      "kind": "equal"
+    }
+  ]
+}

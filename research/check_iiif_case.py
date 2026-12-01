@@ -28,6 +28,10 @@ ADDITIONAL_CASES = (
      ROOT/'research/samples/iiif_case_lzwkfh_v4_p086.json'),
     (ROOT/'research/iiif_reviews/LZWKFH_V4_P090_2026-12-01.json',
      ROOT/'research/samples/iiif_case_lzwkfh_v4_p090.json'),
+    (ROOT/'research/iiif_reviews/LZWKFH_V5_P030_2026-12-01.json',
+     ROOT/'research/samples/iiif_case_lzwkfh_v5_p030.json'),
+    (ROOT/'research/iiif_reviews/LZWKFH_V6_P019_2026-12-01.json',
+     ROOT/'research/samples/iiif_case_lzwkfh_v6_p019.json'),
 )
 
 def build(record=None):

@@ -1,0 +1,379 @@
+{
+  "case_id": "XJ-LZWKFH-C-V6-P019-1",
+  "review_date": "2026-12-01",
+  "work_ref": "XJ-LZWKFH",
+  "method": "model_visual_full_case_iiif_image_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "manifest_snapshot": "research/iiif_reviews/LZWKFH_utokyo_manifest_2026-11-01.json",
+  "manifest_sha256": "68515bd79c17017d8314296af9d6f40bc15c30e33b0d41897efdad8b667bd83c",
+  "manifest_uri": "https://da.dl.itc.u-tokyo.ac.jp/portal/repo/iiif/f5da8d18-31e7-8864-2fbc-18507c563722/manifest",
+  "catalogue_url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/f5da8d18-31e7-8864-2fbc-18507c563722",
+  "catalogue_claim": {
+    "title": "立齋外科發揮 8巻 [3]",
+    "holding": "東京大学総合図書館",
+    "shelfmark": "V11:1104",
+    "year": "1661",
+    "status": "institutional_catalogue_page_read_not_colophon_reverified"
+  },
+  "viewed_canvases": [
+    {
+      "ordinal_one_based": 38,
+      "canvas_uri": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/f5da8d18-31e7-8864-2fbc-18507c563722/canvas/p38",
+      "image_service": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/003/V11_1104_003_0038.tif",
+      "requested_width": 1800,
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/003/V11_1104_003_0038.tif/full/1800,/0/default.jpg",
+      "bytes": 203362,
+      "sha256": "4fd34712fef0eb6be48dfb16b20f58f0858b90009a06572a61ff656b573a820d"
+    }
+  ],
+  "case_canvas_ordinal_one_based": 38,
+  "location": "第38幅左半叶第10至11列，止「頓愈」；下一列另起男子口舌糜烂案。",
+  "scan_columns": [
+    "一男子口舌生瘡飲不甘勞而愈甚",
+    "以理中湯治之頓愈"
+  ],
+  "column_locations": [
+    {
+      "page_half": "left",
+      "column_from_right": 10
+    },
+    {
+      "page_half": "left",
+      "column_from_right": 11
+    }
+  ],
+  "alignment_blocks": [
+    {
+      "working": "一男子口舌生瘡飲",
+      "scan": "一男子口舌生瘡飲",
+      "kind": "equal"
+    },
+    {
+      "working": "食",
+      "scan": "",
+      "kind": "deletion_in_print"
+    },
+    {
+      "working": "不甘勞而愈甚以理中湯治之頓愈",
+      "scan": "不甘勞而愈甚以理中湯治之頓愈",
+      "kind": "equal"
+    }
+  ],
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "760197fbde0c49c5e33c68c0d4a5c899c2df8c71c3d12919d36866b5714a9bdd",
+  "compared_body_characters": 23,
+  "scan_reading": "一男子口舌生瘡飲不甘勞而愈甚以理中湯治之頓愈",
+  "case_canvas_uri": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/f5da8d18-31e7-8864-2fbc-18507c563722/canvas/p38",
+  "scan_body_characters": 22,
+  "reviewed_alignment": [
+    {
+      "working": "一男子口舌生瘡飲",
+      "scan": "一男子口舌生瘡飲",
+      "kind": "equal",
+      "working_start_ordinal_zero_based": 0,
+      "working_end_ordinal_exclusive": 8,
+      "scan_start_ordinal_zero_based": 0,
+      "scan_end_ordinal_exclusive": 8,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 0,
+          "source_end_char_exclusive": 1
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 1,
+          "source_end_char_exclusive": 2
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 2,
+          "source_end_char_exclusive": 3
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 3,
+          "source_end_char_exclusive": 4
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 4,
+          "source_end_char_exclusive": 5
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 5,
+          "source_end_char_exclusive": 6
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 6,
+          "source_end_char_exclusive": 7
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 8,
+          "source_end_char_exclusive": 9
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "page_half": "left",
+          "column_from_right": 10,
+          "scan_column_char_index": 1,
+          "scan_char": "一"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 10,
+          "scan_column_char_index": 2,
+          "scan_char": "男"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 10,
+          "scan_column_char_index": 3,
+          "scan_char": "子"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 10,
+          "scan_column_char_index": 4,
+          "scan_char": "口"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 10,
+          "scan_column_char_index": 5,
+          "scan_char": "舌"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 10,
+          "scan_column_char_index": 6,
+          "scan_char": "生"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 10,
+          "scan_column_char_index": 7,
+          "scan_char": "瘡"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 10,
+          "scan_column_char_index": 8,
+          "scan_char": "飲"
+        }
+      ]
+    },
+    {
+      "working": "食",
+      "scan": "",
+      "kind": "deletion_in_print",
+      "working_start_ordinal_zero_based": 8,
+      "working_end_ordinal_exclusive": 9,
+      "scan_start_ordinal_zero_based": 8,
+      "scan_end_ordinal_exclusive": 8,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 9,
+          "source_end_char_exclusive": 10
+        }
+      ],
+      "scan_character_refs": []
+    },
+    {
+      "working": "不甘勞而愈甚以理中湯治之頓愈",
+      "scan": "不甘勞而愈甚以理中湯治之頓愈",
+      "kind": "equal",
+      "working_start_ordinal_zero_based": 9,
+      "working_end_ordinal_exclusive": 23,
+      "scan_start_ordinal_zero_based": 8,
+      "scan_end_ordinal_exclusive": 22,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 10,
+          "source_end_char_exclusive": 11
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 11,
+          "source_end_char_exclusive": 12
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 13,
+          "source_end_char_exclusive": 14
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 14,
+          "source_end_char_exclusive": 15
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 15,
+          "source_end_char_exclusive": 16
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 16,
+          "source_end_char_exclusive": 17
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 18,
+          "source_end_char_exclusive": 19
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 19,
+          "source_end_char_exclusive": 20
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 20,
+          "source_end_char_exclusive": 21
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 21,
+          "source_end_char_exclusive": 22
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 23,
+          "source_end_char_exclusive": 24
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 24,
+          "source_end_char_exclusive": 25
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 25,
+          "source_end_char_exclusive": 26
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 26,
+          "source_end_char_exclusive": 27
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "page_half": "left",
+          "column_from_right": 10,
+          "scan_column_char_index": 9,
+          "scan_char": "不"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 10,
+          "scan_column_char_index": 10,
+          "scan_char": "甘"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 10,
+          "scan_column_char_index": 11,
+          "scan_char": "勞"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 10,
+          "scan_column_char_index": 12,
+          "scan_char": "而"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 10,
+          "scan_column_char_index": 13,
+          "scan_char": "愈"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 10,
+          "scan_column_char_index": 14,
+          "scan_char": "甚"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 11,
+          "scan_column_char_index": 1,
+          "scan_char": "以"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 11,
+          "scan_column_char_index": 2,
+          "scan_char": "理"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 11,
+          "scan_column_char_index": 3,
+          "scan_char": "中"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 11,
+          "scan_column_char_index": 4,
+          "scan_char": "湯"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 11,
+          "scan_column_char_index": 5,
+          "scan_char": "治"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 11,
+          "scan_column_char_index": 6,
+          "scan_char": "之"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 11,
+          "scan_column_char_index": 7,
+          "scan_char": "頓"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 11,
+          "scan_column_char_index": 8,
+          "scan_char": "愈"
+        }
+      ]
+    }
+  ],
+  "block_differences": [
+    {
+      "working": "食",
+      "scan": "",
+      "kind": "deletion_in_print",
+      "working_start_ordinal_zero_based": 8,
+      "working_end_ordinal_exclusive": 9,
+      "scan_start_ordinal_zero_based": 8,
+      "scan_end_ordinal_exclusive": 8,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-LZWKFH-V6-P019",
+          "source_start_char": 9,
+          "source_end_char_exclusive": 10
+        }
+      ],
+      "scan_character_refs": []
+    }
+  ],
+  "differences": [],
+  "difference_counting_scope": "block_events_not_character_position_differences"
+}

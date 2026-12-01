@@ -1208,14 +1208,14 @@ class DjvuCaseTests(unittest.TestCase):
         self.assertEqual(sum(r['compared_body_characters'] for r in rows), 640)
         self.assertEqual(sum(len(r['expected_differences']) for r in rows), 21)
         summary = iiif.summarize(iiif.build())
-        self.assertEqual(summary['cases'], 106)
-        self.assertEqual(summary['iiif_cases'], 8)
-        self.assertEqual(summary['compared_body_characters'], 8231)
-        self.assertEqual(summary['reviewed_block_difference_events'], 9)
+        self.assertEqual(summary['cases'], 108)
+        self.assertEqual(summary['iiif_cases'], 10)
+        self.assertEqual(summary['compared_body_characters'], 8389)
+        self.assertEqual(summary['reviewed_block_difference_events'], 10)
         self.assertEqual(summary['cases_by_work']['NKCZ'], 20)
         self.assertEqual(summary['cases_by_work']['NKZY'], 20)
         self.assertEqual(summary['cases_by_work']['BYCY'], 20)
-        self.assertEqual(summary['cases_by_work']['LZWKFH'], 8)
+        self.assertEqual(summary['cases_by_work']['LZWKFH'], 10)
 
     def test_iiif_unequal_case_preserves_source_and_image_coordinates(self):
         import json
