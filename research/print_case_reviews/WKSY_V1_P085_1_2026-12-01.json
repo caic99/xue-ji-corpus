@@ -1,0 +1,189 @@
+{
+  "case_id": "XJ-WKSY-C-V1-P085-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/WKSY_target_spots_2026-10-28.json",
+  "pdf_page": 38,
+  "render_sha256": "1411b98ce1509acd1ef30a85308d64da0550dea540538b5445a3f87756f27c69",
+  "render_command": "pdftoppm -f 38 -l 38 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第38页右半叶第5至9列接左半叶第1列，止「而殁」，左第2列另起通论。",
+  "scan_columns": [
+    "御醫王彭峯之内年踰四十背疽不起發泄瀉作",
+    "嘔食少厥逆脉息如無屬陽氣虛寒用大補劑加",
+    "附子姜桂不應再加附子二劑瀉愈甚更以大附",
+    "子姜桂各三錢參芪歸术各五錢作一劑腹内始",
+    "熱嘔瀉乃止手足漸温脉息遂復更用大補而潰",
+    "再用托裏而斂十年後仍患脾胃虛寒而殁"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 38,
+      "page_half": "right",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 38,
+      "page_half": "right",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 38,
+      "page_half": "right",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 38,
+      "page_half": "right",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 38,
+      "page_half": "right",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 38,
+      "page_half": "left",
+      "column_from_right": 1
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，书影原字照录，现代标点、训点另记。",
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "alignment_blocks": [
+    {
+      "working": "御醫王彭",
+      "scan": "御醫王彭",
+      "kind": "equal"
+    },
+    {
+      "working": "峰",
+      "scan": "峯",
+      "kind": "substitution"
+    },
+    {
+      "working": "之",
+      "scan": "之",
+      "kind": "equal"
+    },
+    {
+      "working": "內",
+      "scan": "内",
+      "kind": "substitution"
+    },
+    {
+      "working": "年",
+      "scan": "年",
+      "kind": "equal"
+    },
+    {
+      "working": "逾",
+      "scan": "踰",
+      "kind": "substitution"
+    },
+    {
+      "working": "四十背疽不起發泄瀉作嘔食少厥逆",
+      "scan": "四十背疽不起發泄瀉作嘔食少厥逆",
+      "kind": "equal"
+    },
+    {
+      "working": "脈",
+      "scan": "脉",
+      "kind": "substitution"
+    },
+    {
+      "working": "息如無屬陽氣虛寒用大補劑加附子",
+      "scan": "息如無屬陽氣虛寒用大補劑加附子",
+      "kind": "equal"
+    },
+    {
+      "working": "薑",
+      "scan": "姜",
+      "kind": "substitution"
+    },
+    {
+      "working": "桂不應再加附子二劑瀉愈甚更以大附子",
+      "scan": "桂不應再加附子二劑瀉愈甚更以大附子",
+      "kind": "equal"
+    },
+    {
+      "working": "薑",
+      "scan": "姜",
+      "kind": "substitution"
+    },
+    {
+      "working": "桂各三錢參",
+      "scan": "桂各三錢參",
+      "kind": "equal"
+    },
+    {
+      "working": "耆",
+      "scan": "芪",
+      "kind": "substitution"
+    },
+    {
+      "working": "歸",
+      "scan": "歸",
+      "kind": "equal"
+    },
+    {
+      "working": "術",
+      "scan": "术",
+      "kind": "substitution"
+    },
+    {
+      "working": "各五錢作一劑腹",
+      "scan": "各五錢作一劑腹",
+      "kind": "equal"
+    },
+    {
+      "working": "內",
+      "scan": "内",
+      "kind": "substitution"
+    },
+    {
+      "working": "始熱嘔瀉乃止手足漸",
+      "scan": "始熱嘔瀉乃止手足漸",
+      "kind": "equal"
+    },
+    {
+      "working": "溫",
+      "scan": "温",
+      "kind": "substitution"
+    },
+    {
+      "working": "脈",
+      "scan": "脉",
+      "kind": "substitution"
+    },
+    {
+      "working": "息遂復更用大補而潰再用托",
+      "scan": "息遂復更用大補而潰再用托",
+      "kind": "equal"
+    },
+    {
+      "working": "裡",
+      "scan": "裏",
+      "kind": "substitution"
+    },
+    {
+      "working": "而斂十年後仍患脾胃虛寒",
+      "scan": "而斂十年後仍患脾胃虛寒",
+      "kind": "equal"
+    },
+    {
+      "working": "",
+      "scan": "而",
+      "kind": "insertion_in_print"
+    },
+    {
+      "working": "歿",
+      "scan": "殁",
+      "kind": "substitution"
+    }
+  ]
+}
