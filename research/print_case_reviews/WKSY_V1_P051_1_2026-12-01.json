@@ -1,0 +1,51 @@
+{
+  "case_id": "XJ-WKSY-C-V1-P051-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/WKSY_target_spots_2026-10-28.json",
+  "pdf_page": 24,
+  "render_sha256": "3455c13f46b9d4117436a9837ae1a70279ef6eab98023b36601721e5f63afe0c",
+  "render_command": "pdftoppm -f 24 -l 24 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第24页右半叶第9列接左半叶第1至3列，止「而瘡斂矣」；左第4列另起昆庠王子案。",
+  "scan_columns": [
+    "銀臺鄭敬齋腿患癰瘡口不斂余考績到京請治",
+    "者皆用十宣散之類云旬日收斂至今未應何也",
+    "余診其脉浮大按之微細此因脾氣虛弱遂用補",
+    "中益氣加茯苓半夏壯其脾胃不數日而瘡斂矣"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 24,
+      "page_half": "right",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 24,
+      "page_half": "left",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 24,
+      "page_half": "left",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 24,
+      "page_half": "left",
+      "column_from_right": 3
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，书影原字照录，现代标点与训点另记。",
+  "expected_substitutions": [
+    {
+      "working": "脈",
+      "scan": "脉"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction"
+}

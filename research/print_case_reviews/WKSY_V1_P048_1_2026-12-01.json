@@ -1,0 +1,45 @@
+{
+  "case_id": "XJ-WKSY-C-V1-P048-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/WKSY_target_spots_2026-10-28.json",
+  "pdf_page": 23,
+  "render_sha256": "d59fbba400d991c265455b8d4c38b8981ef0e5e39de9f2ca68c87c733212b934",
+  "render_command": "pdftoppm -f 23 -l 23 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第23页右半叶第3至5列，止「而安」；同列「若肝膽」以下续论。",
+  "scan_columns": [
+    "一婦人脇下作痛色赤寒熱用小柴胡湯加山梔",
+    "川芎以清肝火而愈但經行之後患處作痛用八",
+    "珍湯以補氣血而安"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 23,
+      "page_half": "right",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 23,
+      "page_half": "right",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 23,
+      "page_half": "right",
+      "column_from_right": 5
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，书影原字照录，现代标点与训点另记。",
+  "expected_substitutions": [
+    {
+      "working": "脅",
+      "scan": "脇"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction"
+}
