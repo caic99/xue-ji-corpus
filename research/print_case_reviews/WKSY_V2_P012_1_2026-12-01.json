@@ -1,0 +1,51 @@
+{
+  "case_id": "XJ-WKSY-C-V2-P012-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/WKSY_target_spots_2026-10-28.json",
+  "pdf_page": 48,
+  "render_sha256": "40bb4fd3814889fd8195038d35d7bab0e3295b1c7bb87aecc152eaf7a9841240",
+  "render_command": "pdftoppm -f 48 -l 48 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第48页左半叶第1至4列，止「梔而愈」；左第5列另起耳内作痛案。",
+  "scan_columns": [
+    "一婦人經行後因怒氣勞役發熱寒熱耳内作痛",
+    "余以經行為血虛用八珍湯加柴胡怒氣為肝火",
+    "用加味逍遙散勞役為氣傷用補中益氣湯加山",
+    "梔而愈"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 48,
+      "page_half": "left",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 48,
+      "page_half": "left",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 48,
+      "page_half": "left",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 48,
+      "page_half": "left",
+      "column_from_right": 4
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，书影原字照录，现代标点与训点另记。",
+  "expected_substitutions": [
+    {
+      "working": "內",
+      "scan": "内"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction"
+}
