@@ -1,0 +1,613 @@
+{
+  "case_id": "XJ-LZWKFH-C-V4-P090-1",
+  "review_date": "2026-12-01",
+  "work_ref": "XJ-LZWKFH",
+  "method": "model_visual_full_case_iiif_image_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "manifest_snapshot": "research/iiif_reviews/LZWKFH_utokyo_manifest_vol3_2026-11-11.json",
+  "manifest_sha256": "a57e01d0a7c463b71772eb45da4fabba4b994e780d26b9ffd3c29313b2f5bc55",
+  "manifest_uri": "https://da.dl.itc.u-tokyo.ac.jp/portal/repo/iiif/177e2e34-3d82-91a3-52d3-26ec8aa24f43/manifest",
+  "catalogue_url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/177e2e34-3d82-91a3-52d3-26ec8aa24f43",
+  "catalogue_claim": {
+    "title": "立齋外科發揮 8巻 [2]",
+    "holding": "東京大学総合図書館",
+    "shelfmark": "V11:1104",
+    "year": "1661",
+    "status": "institutional_catalogue_page_read_not_colophon_reverified"
+  },
+  "viewed_canvases": [
+    {
+      "ordinal_one_based": 39,
+      "canvas_uri": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/177e2e34-3d82-91a3-52d3-26ec8aa24f43/canvas/p39",
+      "image_service": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/002/V11_1104_002_0039.tif",
+      "requested_width": 3600,
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/002/V11_1104_002_0039.tif/full/3600,/0/default.jpg",
+      "bytes": 656867,
+      "sha256": "ebde19297baa64eee630b2d07a29b0dce845132597718f26727fee6fe99cb1d9"
+    }
+  ],
+  "case_canvas_ordinal_one_based": 39,
+  "location": "第39幅左半叶第5至7列，起「婦人小腹隱痛」，止「二劑而瘥」；第8列另起「一婦人腹脹」。",
+  "scan_columns": [
+    "婦人小腹隱痛大便秘澀腹脹轉",
+    "側作水聲脉洪數以梅仁湯一劑",
+    "諸證悉退以薏苡仁湯二劑而瘥"
+  ],
+  "column_locations": [
+    {
+      "page_half": "left",
+      "column_from_right": 5
+    },
+    {
+      "page_half": "left",
+      "column_from_right": 6
+    },
+    {
+      "page_half": "left",
+      "column_from_right": 7
+    }
+  ],
+  "alignment_blocks": [
+    {
+      "working": "一",
+      "scan": "",
+      "kind": "deletion_in_print"
+    },
+    {
+      "working": "婦人小腹隱痛大便秘澀腹脹轉側作水聲",
+      "scan": "婦人小腹隱痛大便秘澀腹脹轉側作水聲",
+      "kind": "equal"
+    },
+    {
+      "working": "脈",
+      "scan": "脉",
+      "kind": "substitution"
+    },
+    {
+      "working": "洪數以梅仁湯一劑諸證悉退以薏苡仁湯二劑而瘥",
+      "scan": "洪數以梅仁湯一劑諸證悉退以薏苡仁湯二劑而瘥",
+      "kind": "equal"
+    }
+  ],
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "27a2ff368528103092e0e8e684f1389bf0aa205caf7c4e706de795e425fe8833",
+  "compared_body_characters": 40,
+  "scan_reading": "婦人小腹隱痛大便秘澀腹脹轉側作水聲脉洪數以梅仁湯一劑諸證悉退以薏苡仁湯二劑而瘥",
+  "case_canvas_uri": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/177e2e34-3d82-91a3-52d3-26ec8aa24f43/canvas/p39",
+  "scan_body_characters": 39,
+  "reviewed_alignment": [
+    {
+      "working": "一",
+      "scan": "",
+      "kind": "deletion_in_print",
+      "working_start_ordinal_zero_based": 0,
+      "working_end_ordinal_exclusive": 1,
+      "scan_start_ordinal_zero_based": 0,
+      "scan_end_ordinal_exclusive": 0,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 0,
+          "source_end_char_exclusive": 1
+        }
+      ],
+      "scan_character_refs": []
+    },
+    {
+      "working": "婦人小腹隱痛大便秘澀腹脹轉側作水聲",
+      "scan": "婦人小腹隱痛大便秘澀腹脹轉側作水聲",
+      "kind": "equal",
+      "working_start_ordinal_zero_based": 1,
+      "working_end_ordinal_exclusive": 18,
+      "scan_start_ordinal_zero_based": 0,
+      "scan_end_ordinal_exclusive": 17,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 1,
+          "source_end_char_exclusive": 2
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 2,
+          "source_end_char_exclusive": 3
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 3,
+          "source_end_char_exclusive": 4
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 4,
+          "source_end_char_exclusive": 5
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 5,
+          "source_end_char_exclusive": 6
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 6,
+          "source_end_char_exclusive": 7
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 8,
+          "source_end_char_exclusive": 9
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 9,
+          "source_end_char_exclusive": 10
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 10,
+          "source_end_char_exclusive": 11
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 11,
+          "source_end_char_exclusive": 12
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 12,
+          "source_end_char_exclusive": 13
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 13,
+          "source_end_char_exclusive": 14
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 15,
+          "source_end_char_exclusive": 16
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 16,
+          "source_end_char_exclusive": 17
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 17,
+          "source_end_char_exclusive": 18
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 18,
+          "source_end_char_exclusive": 19
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 19,
+          "source_end_char_exclusive": 20
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_column_char_index": 1,
+          "scan_char": "婦"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_column_char_index": 2,
+          "scan_char": "人"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_column_char_index": 3,
+          "scan_char": "小"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_column_char_index": 4,
+          "scan_char": "腹"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_column_char_index": 5,
+          "scan_char": "隱"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_column_char_index": 6,
+          "scan_char": "痛"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_column_char_index": 7,
+          "scan_char": "大"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_column_char_index": 8,
+          "scan_char": "便"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_column_char_index": 9,
+          "scan_char": "秘"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_column_char_index": 10,
+          "scan_char": "澀"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_column_char_index": 11,
+          "scan_char": "腹"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_column_char_index": 12,
+          "scan_char": "脹"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_column_char_index": 13,
+          "scan_char": "轉"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_column_char_index": 1,
+          "scan_char": "側"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_column_char_index": 2,
+          "scan_char": "作"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_column_char_index": 3,
+          "scan_char": "水"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_column_char_index": 4,
+          "scan_char": "聲"
+        }
+      ]
+    },
+    {
+      "working": "脈",
+      "scan": "脉",
+      "kind": "substitution",
+      "working_start_ordinal_zero_based": 18,
+      "working_end_ordinal_exclusive": 19,
+      "scan_start_ordinal_zero_based": 17,
+      "scan_end_ordinal_exclusive": 18,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 21,
+          "source_end_char_exclusive": 22
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_column_char_index": 5,
+          "scan_char": "脉"
+        }
+      ]
+    },
+    {
+      "working": "洪數以梅仁湯一劑諸證悉退以薏苡仁湯二劑而瘥",
+      "scan": "洪數以梅仁湯一劑諸證悉退以薏苡仁湯二劑而瘥",
+      "kind": "equal",
+      "working_start_ordinal_zero_based": 19,
+      "working_end_ordinal_exclusive": 40,
+      "scan_start_ordinal_zero_based": 18,
+      "scan_end_ordinal_exclusive": 39,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 22,
+          "source_end_char_exclusive": 23
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 23,
+          "source_end_char_exclusive": 24
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 25,
+          "source_end_char_exclusive": 26
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 26,
+          "source_end_char_exclusive": 27
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 27,
+          "source_end_char_exclusive": 28
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 28,
+          "source_end_char_exclusive": 29
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 30,
+          "source_end_char_exclusive": 31
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 31,
+          "source_end_char_exclusive": 32
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 32,
+          "source_end_char_exclusive": 33
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 33,
+          "source_end_char_exclusive": 34
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 34,
+          "source_end_char_exclusive": 35
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 35,
+          "source_end_char_exclusive": 36
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 37,
+          "source_end_char_exclusive": 38
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 38,
+          "source_end_char_exclusive": 39
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 39,
+          "source_end_char_exclusive": 40
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 40,
+          "source_end_char_exclusive": 41
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 41,
+          "source_end_char_exclusive": 42
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 43,
+          "source_end_char_exclusive": 44
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 44,
+          "source_end_char_exclusive": 45
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 45,
+          "source_end_char_exclusive": 46
+        },
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 46,
+          "source_end_char_exclusive": 47
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_column_char_index": 6,
+          "scan_char": "洪"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_column_char_index": 7,
+          "scan_char": "數"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_column_char_index": 8,
+          "scan_char": "以"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_column_char_index": 9,
+          "scan_char": "梅"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_column_char_index": 10,
+          "scan_char": "仁"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_column_char_index": 11,
+          "scan_char": "湯"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_column_char_index": 12,
+          "scan_char": "一"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_column_char_index": 13,
+          "scan_char": "劑"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_column_char_index": 1,
+          "scan_char": "諸"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_column_char_index": 2,
+          "scan_char": "證"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_column_char_index": 3,
+          "scan_char": "悉"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_column_char_index": 4,
+          "scan_char": "退"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_column_char_index": 5,
+          "scan_char": "以"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_column_char_index": 6,
+          "scan_char": "薏"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_column_char_index": 7,
+          "scan_char": "苡"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_column_char_index": 8,
+          "scan_char": "仁"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_column_char_index": 9,
+          "scan_char": "湯"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_column_char_index": 10,
+          "scan_char": "二"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_column_char_index": 11,
+          "scan_char": "劑"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_column_char_index": 12,
+          "scan_char": "而"
+        },
+        {
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_column_char_index": 13,
+          "scan_char": "瘥"
+        }
+      ]
+    }
+  ],
+  "block_differences": [
+    {
+      "working": "一",
+      "scan": "",
+      "kind": "deletion_in_print",
+      "working_start_ordinal_zero_based": 0,
+      "working_end_ordinal_exclusive": 1,
+      "scan_start_ordinal_zero_based": 0,
+      "scan_end_ordinal_exclusive": 0,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 0,
+          "source_end_char_exclusive": 1
+        }
+      ],
+      "scan_character_refs": []
+    },
+    {
+      "working": "脈",
+      "scan": "脉",
+      "kind": "substitution",
+      "working_start_ordinal_zero_based": 18,
+      "working_end_ordinal_exclusive": 19,
+      "scan_start_ordinal_zero_based": 17,
+      "scan_end_ordinal_exclusive": 18,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-LZWKFH-V4-P090",
+          "source_start_char": 21,
+          "source_end_char_exclusive": 22
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_column_char_index": 5,
+          "scan_char": "脉"
+        }
+      ]
+    }
+  ],
+  "differences": [],
+  "difference_counting_scope": "block_events_not_character_position_differences"
+}

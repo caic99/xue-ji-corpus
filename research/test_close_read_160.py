@@ -1208,13 +1208,31 @@ class DjvuCaseTests(unittest.TestCase):
         self.assertEqual(sum(r['compared_body_characters'] for r in rows), 640)
         self.assertEqual(sum(len(r['expected_differences']) for r in rows), 21)
         summary = iiif.summarize(iiif.build())
-        self.assertEqual(summary['cases'], 105)
-        self.assertEqual(summary['iiif_cases'], 7)
-        self.assertEqual(summary['compared_body_characters'], 8191)
+        self.assertEqual(summary['cases'], 106)
+        self.assertEqual(summary['iiif_cases'], 8)
+        self.assertEqual(summary['compared_body_characters'], 8231)
+        self.assertEqual(summary['reviewed_block_difference_events'], 9)
         self.assertEqual(summary['cases_by_work']['NKCZ'], 20)
         self.assertEqual(summary['cases_by_work']['NKZY'], 20)
         self.assertEqual(summary['cases_by_work']['BYCY'], 20)
-        self.assertEqual(summary['cases_by_work']['LZWKFH'], 7)
+        self.assertEqual(summary['cases_by_work']['LZWKFH'], 8)
+
+    def test_iiif_unequal_case_preserves_source_and_image_coordinates(self):
+        import json
+        import check_iiif_case as iiif
+        path = iiif.ROOT / 'research/iiif_reviews/LZWKFH_V4_P090_2026-12-01.json'
+        record = json.loads(path.read_text())
+        case = iiif.build(record)
+        deletion, substitution = case['block_differences']
+        self.assertEqual((deletion['working'], deletion['scan']), ('一', ''))
+        self.assertEqual(deletion['working_character_refs'][0]['source_start_char'], 0)
+        self.assertEqual(deletion['scan_character_refs'], [])
+        self.assertEqual(substitution['scan_character_refs'], [{
+            'page_half': 'left', 'column_from_right': 6, 'scan_column_char_index': 5, 'scan_char': '脉',
+        }])
+        record['alignment_blocks'][0]['working'] = '二'
+        with self.assertRaisesRegex(ValueError, 'cover both full texts'):
+            iiif.build(record)
 
     def test_same_iiif_case_cannot_count_twice(self):
         import check_iiif_case as iiif
