@@ -1,0 +1,73 @@
+{
+  "case_id": "XJ-LZWKFH-C-V2-P006-1",
+  "review_date": "2026-12-01",
+  "work_ref": "XJ-LZWKFH",
+  "method": "model_visual_full_case_iiif_image_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "manifest_snapshot": "research/iiif_reviews/LZWKFH_utokyo_manifest_book1.json",
+  "manifest_sha256": "b017d46f781e82151f2ba7791d56cd1f2ceeb94716024f9504dabba21cd0b352",
+  "manifest_uri": "https://da.dl.itc.u-tokyo.ac.jp/portal/repo/iiif/2d9cec70-2bad-a047-9bce-0142ee4185f8/manifest",
+  "catalogue_url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/2d9cec70-2bad-a047-9bce-0142ee4185f8",
+  "catalogue_claim": {
+    "title": "立齋外科發揮 8巻 [1]",
+    "holding": "東京大学総合図書館",
+    "shelfmark": "V11:1104",
+    "year": "1661",
+    "status": "institutional_catalogue_page_read_not_colophon_reverified"
+  },
+  "viewed_canvases": [
+    {
+      "ordinal_one_based": 22,
+      "canvas_uri": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/2d9cec70-2bad-a047-9bce-0142ee4185f8/canvas/p22",
+      "image_service": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/001/V11_1104_001_0022.tif",
+      "requested_width": 2600,
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/001/V11_1104_001_0022.tif/full/2600,/0/default.jpg",
+      "bytes": 372527,
+      "sha256": "6b61e19ba5c50d68c74ee1f2961cd4e5b9c867c5ea71fc67df5604990d9fce50"
+    }
+  ],
+  "case_canvas_ordinal_one_based": 22,
+  "location": "册一第22幅右半叶第15–17列。右14列承前案止「而安」，右18列另起「一男子潰而惡寒」。",
+  "scan_columns": [
+    "一男子潰後發熱頭微痛日晡尤甚",
+    "脉浮按之則濇以人參養榮湯加",
+    "柴胡地骨皮而愈又月餘而歛"
+  ],
+  "column_locations": [
+    {
+      "canvas_ordinal_one_based": 22,
+      "page_half": "right",
+      "column_from_right": 15,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 22,
+      "page_half": "right",
+      "column_from_right": 16,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 22,
+      "page_half": "right",
+      "column_from_right": 17,
+      "start_char_one_based": 1
+    }
+  ],
+  "expected_substitutions": [
+    {
+      "working": "脈",
+      "scan": "脉"
+    },
+    {
+      "working": "澀",
+      "scan": "濇"
+    },
+    {
+      "working": "斂",
+      "scan": "歛"
+    }
+  ]
+}

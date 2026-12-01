@@ -1,0 +1,44 @@
+{
+  "validation": "executed_locally",
+  "base_main": "6b50198a599aa5ce2ef156a581d58e4a194f2e3c",
+  "checker": "check_iiif_case.build per case",
+  "checked": [
+    "manifest identity and digest",
+    "actual IIIF JPEG digests",
+    "frozen case and span offsets",
+    "complete alignment",
+    "reading and evidence coverage"
+  ],
+  "cases": [
+    {
+      "case_id": "XJ-LZWKFH-C-V2-P006-1",
+      "base_characters": 39,
+      "witness_characters": 39,
+      "evidence": "research/iiif_reviews/LZWKFH_V2_P006_1_2026-12-01.json",
+      "alignment": "research/samples/iiif_case_lzwkfh_v2_p006_1.json",
+      "reading": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V2-P006-1.md",
+      "pending": [],
+      "case_text_sha256": "1d8a4bde62930ec88a8363496f5c71fec694ff589e6b745977af53cbcc3252f0"
+    },
+    {
+      "case_id": "XJ-LZWKFH-C-V2-P015-1",
+      "base_characters": 63,
+      "witness_characters": 63,
+      "evidence": "research/iiif_reviews/LZWKFH_V2_P015_1_2026-12-01.json",
+      "alignment": "research/samples/iiif_case_lzwkfh_v2_p015_1.json",
+      "reading": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V2-P015-1.md",
+      "pending": [],
+      "case_text_sha256": "66a2199459ac76dc158a3a2d058827f32820efac7fe372eba32505662ca79e83"
+    },
+    {
+      "case_id": "XJ-LZWKFH-C-V2-P057-2",
+      "base_characters": 82,
+      "witness_characters": 83,
+      "evidence": "research/iiif_reviews/LZWKFH_V2_P057_2_2026-12-01.json",
+      "alignment": "research/samples/iiif_case_lzwkfh_v2_p057_2.json",
+      "reading": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V2-P057-2.md",
+      "pending": [],
+      "case_text_sha256": "dd2678d2cf3eca21989051809a04065cf04fb6dcdfea4b39fad5e9befcaa27ed"
+    }
+  ]
+}

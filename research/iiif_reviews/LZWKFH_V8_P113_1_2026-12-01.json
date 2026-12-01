@@ -1,0 +1,87 @@
+{
+  "case_id": "XJ-LZWKFH-C-V8-P113-1",
+  "review_date": "2026-12-01",
+  "work_ref": "XJ-LZWKFH",
+  "method": "model_visual_full_case_iiif_image_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "manifest_snapshot": "research/iiif_reviews/LZWKFH_utokyo_manifest_book4.json",
+  "manifest_sha256": "a7df547220cc9f629c00cc95619a75df2158c4daf788bc6db6bedcd1ec4854ba",
+  "manifest_uri": "https://da.dl.itc.u-tokyo.ac.jp/portal/repo/iiif/b4f98876-011c-8fd2-92c4-9ed20cca5f35/manifest",
+  "catalogue_url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/b4f98876-011c-8fd2-92c4-9ed20cca5f35",
+  "catalogue_claim": {
+    "title": "立齋外科發揮 8巻 [4]",
+    "holding": "東京大学総合図書館",
+    "shelfmark": "V11:1104",
+    "year": "1661",
+    "status": "institutional_catalogue_page_read_not_colophon_reverified"
+  },
+  "viewed_canvases": [
+    {
+      "ordinal_one_based": 33,
+      "canvas_uri": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/b4f98876-011c-8fd2-92c4-9ed20cca5f35/canvas/p33",
+      "image_service": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/004/V11_1104_004_0033.tif",
+      "requested_width": 2600,
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/004/V11_1104_004_0033.tif/full/2600,/0/default.jpg",
+      "bytes": 380333,
+      "sha256": "46750246efe9dc51a39d3f62774480146db6856e9320c4618c37b23fa16a6c59"
+    }
+  ],
+  "case_canvas_ordinal_one_based": 33,
+  "location": "册四第33幅左半叶第10–14列。左9列止前案「二劑而愈」，本案止「而歛」，同列「大抵」起通论。",
+  "scan_columns": [
+    "一男子損臂出血過多又下之致煩",
+    "熱不止瘀肉不腐以聖愈湯四劑",
+    "少安以八珍湯加五味子麥門冬",
+    "而安更以六君子湯加芎歸黄芪",
+    "數劑而潰又二十餘劑而歛"
+  ],
+  "column_locations": [
+    {
+      "canvas_ordinal_one_based": 33,
+      "page_half": "left",
+      "column_from_right": 10,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 33,
+      "page_half": "left",
+      "column_from_right": 11,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 33,
+      "page_half": "left",
+      "column_from_right": 12,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 33,
+      "page_half": "left",
+      "column_from_right": 13,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 33,
+      "page_half": "left",
+      "column_from_right": 14,
+      "start_char_one_based": 1
+    }
+  ],
+  "expected_substitutions": [
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "耆",
+      "scan": "芪"
+    },
+    {
+      "working": "斂",
+      "scan": "歛"
+    }
+  ]
+}

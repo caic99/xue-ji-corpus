@@ -1,0 +1,36 @@
+{
+  "validation": "executed_locally",
+  "base_main": "6b50198a599aa5ce2ef156a581d58e4a194f2e3c",
+  "checker": "check_iiif_case.build per case",
+  "checked": [
+    "manifest identity and digest",
+    "actual IIIF JPEG digests",
+    "frozen case and span offsets",
+    "complete alignment",
+    "reading and evidence coverage"
+  ],
+  "cases": [
+    {
+      "case_id": "XJ-LZWKFH-C-V7-P117-1",
+      "base_characters": 41,
+      "witness_characters": 41,
+      "evidence": "research/iiif_reviews/LZWKFH_V7_P117_1_2026-12-01.json",
+      "alignment": "research/samples/iiif_case_lzwkfh_v7_p117_1.json",
+      "reading": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V7-P117-1.md",
+      "pending": [],
+      "case_text_sha256": "12fb4b20f3c989c111a498f5df03e0586db370cbf029806f095419aa87aeb0e7"
+    },
+    {
+      "case_id": "XJ-LZWKFH-C-V7-P122-1",
+      "base_characters": 35,
+      "witness_characters": 35,
+      "evidence": "research/iiif_reviews/LZWKFH_V7_P122_1_2026-12-01.json",
+      "alignment": "research/samples/iiif_case_lzwkfh_v7_p122_1.json",
+      "reading": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V7-P122-1.md",
+      "pending": [
+        "脉「细而滑／细而微」。底本作「滑」，册四第16幅左3列同位可见彳旁，读作「微」，脉象意义不同，待独立见证复核。"
+      ],
+      "case_text_sha256": "fb8fab48c856186818484fe6731554a12edfa7c6688978aac8cc97406881c7fd"
+    }
+  ]
+}

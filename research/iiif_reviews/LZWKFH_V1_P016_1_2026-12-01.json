@@ -1,0 +1,65 @@
+{
+  "case_id": "XJ-LZWKFH-C-V1-P016-1",
+  "review_date": "2026-12-01",
+  "work_ref": "XJ-LZWKFH",
+  "method": "model_visual_full_case_iiif_image_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "manifest_snapshot": "research/iiif_reviews/LZWKFH_utokyo_manifest_book1.json",
+  "manifest_sha256": "b017d46f781e82151f2ba7791d56cd1f2ceeb94716024f9504dabba21cd0b352",
+  "manifest_uri": "https://da.dl.itc.u-tokyo.ac.jp/portal/repo/iiif/2d9cec70-2bad-a047-9bce-0142ee4185f8/manifest",
+  "catalogue_url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/2d9cec70-2bad-a047-9bce-0142ee4185f8",
+  "catalogue_claim": {
+    "title": "立齋外科發揮 8巻 [1]",
+    "holding": "東京大学総合図書館",
+    "shelfmark": "V11:1104",
+    "year": "1661",
+    "status": "institutional_catalogue_page_read_not_colophon_reverified"
+  },
+  "viewed_canvases": [
+    {
+      "ordinal_one_based": 9,
+      "canvas_uri": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/2d9cec70-2bad-a047-9bce-0142ee4185f8/canvas/p9",
+      "image_service": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/001/V11_1104_001_0009.tif",
+      "requested_width": 2600,
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/001/V11_1104_001_0009.tif/full/2600,/0/default.jpg",
+      "bytes": 395551,
+      "sha256": "fc9987733c9b124e5ea83d20bd20a36dac96458f17f1de38d7572f4e5cc18c84"
+    }
+  ],
+  "case_canvas_ordinal_one_based": 9,
+  "location": "册一第9幅左半叶第2–4列。左1列承前案止「潰之而愈」，本案止「餘而瘳」，左5列另起男子脓熟不溃案。",
+  "scan_columns": [
+    "一男子臂患癰不作膿灸以豆豉餅",
+    "及飲托裏藥三十餘劑而潰又月",
+    "餘而瘳"
+  ],
+  "column_locations": [
+    {
+      "canvas_ordinal_one_based": 9,
+      "page_half": "left",
+      "column_from_right": 2,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 9,
+      "page_half": "left",
+      "column_from_right": 3,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 9,
+      "page_half": "left",
+      "column_from_right": 4,
+      "start_char_one_based": 1
+    }
+  ],
+  "expected_substitutions": [
+    {
+      "working": "裡",
+      "scan": "裏"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "validation": "executed_locally",
+  "base_main": "6b50198a599aa5ce2ef156a581d58e4a194f2e3c",
+  "checker": "check_iiif_case.build per case",
+  "checked": [
+    "manifest identity and digest",
+    "actual IIIF JPEG digests",
+    "frozen case and span offsets",
+    "complete alignment",
+    "reading and evidence coverage"
+  ],
+  "cases": [
+    {
+      "case_id": "XJ-LZWKFH-C-V8-P086-1",
+      "base_characters": 27,
+      "witness_characters": 27,
+      "evidence": "research/iiif_reviews/LZWKFH_V8_P086_1_2026-12-01.json",
+      "alignment": "research/samples/iiif_case_lzwkfh_v8_p086_1.json",
+      "reading": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V8-P086-1.md",
+      "pending": [
+        "归稍／归梢。冻结底本「歸稍」与本见证字形均读「稍」，保留原读；需查独立版本确认本处是否药名「归梢」的写法。"
+      ],
+      "case_text_sha256": "e8b63d0d885661e4fae910cee96b325606c9f382234c1c35845fcfe06b09e665"
+    },
+    {
+      "case_id": "XJ-LZWKFH-C-V8-P113-1",
+      "base_characters": 64,
+      "witness_characters": 64,
+      "evidence": "research/iiif_reviews/LZWKFH_V8_P113_1_2026-12-01.json",
+      "alignment": "research/samples/iiif_case_lzwkfh_v8_p113_1.json",
+      "reading": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V8-P113-1.md",
+      "pending": [],
+      "case_text_sha256": "6d32d3b092c6ce9508c86bd5ad6e86cc7d607f6abef41b4c8231bb859227caf8"
+    },
+    {
+      "case_id": "XJ-LZWKFH-C-V8-P118-1",
+      "base_characters": 62,
+      "witness_characters": 62,
+      "evidence": "research/iiif_reviews/LZWKFH_V8_P118_1_2026-12-01.json",
+      "alignment": "research/samples/iiif_case_lzwkfh_v8_p118_1.json",
+      "reading": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V8-P118-1.md",
+      "pending": [
+        "穿山甲／川山甲。底本作「穿」，书影第34幅左11列可见「川」。正文暂依底本的药名写法，异文待异本复核。"
+      ],
+      "case_text_sha256": "853a157b3755fc84f3402beccbd0b7b8e2036301507bad360e8ab769c51d2645"
+    }
+  ]
+}

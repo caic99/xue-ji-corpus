@@ -1,0 +1,87 @@
+{
+  "case_id": "XJ-LZWKFH-C-V2-P015-1",
+  "review_date": "2026-12-01",
+  "work_ref": "XJ-LZWKFH",
+  "method": "model_visual_full_case_iiif_image_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "manifest_snapshot": "research/iiif_reviews/LZWKFH_utokyo_manifest_book1.json",
+  "manifest_sha256": "b017d46f781e82151f2ba7791d56cd1f2ceeb94716024f9504dabba21cd0b352",
+  "manifest_uri": "https://da.dl.itc.u-tokyo.ac.jp/portal/repo/iiif/2d9cec70-2bad-a047-9bce-0142ee4185f8/manifest",
+  "catalogue_url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/2d9cec70-2bad-a047-9bce-0142ee4185f8",
+  "catalogue_claim": {
+    "title": "立齋外科發揮 8巻 [1]",
+    "holding": "東京大学総合図書館",
+    "shelfmark": "V11:1104",
+    "year": "1661",
+    "status": "institutional_catalogue_page_read_not_colophon_reverified"
+  },
+  "viewed_canvases": [
+    {
+      "ordinal_one_based": 23,
+      "canvas_uri": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/2d9cec70-2bad-a047-9bce-0142ee4185f8/canvas/p23",
+      "image_service": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/001/V11_1104_001_0023.tif",
+      "requested_width": 2600,
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/001/V11_1104_001_0023.tif/full/2600,/0/default.jpg",
+      "bytes": 374312,
+      "sha256": "a1ba1c7792524f39e70be52660f0c84532394cd1ff418ff31ef3e19952735911"
+    }
+  ],
+  "case_canvas_ordinal_one_based": 23,
+  "location": "册一第23幅右半叶第16–18列接左半叶第1–2列。前案止「清凉飲治之」；本案止「而痊」，同列「東垣云」接通论。",
+  "scan_columns": [
+    "一男子膿熟不潰微痛少食倦怠發",
+    "熱予為針之膿湧出熱益甚乃虛",
+    "也急以人參黄芪湯二劑熱愈甚",
+    "此藥力尚未及也又二劑果應再",
+    "以當歸補血湯數劑而痊"
+  ],
+  "column_locations": [
+    {
+      "canvas_ordinal_one_based": 23,
+      "page_half": "right",
+      "column_from_right": 16,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 23,
+      "page_half": "right",
+      "column_from_right": 17,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 23,
+      "page_half": "right",
+      "column_from_right": 18,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 23,
+      "page_half": "left",
+      "column_from_right": 1,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 23,
+      "page_half": "left",
+      "column_from_right": 2,
+      "start_char_one_based": 1
+    }
+  ],
+  "expected_substitutions": [
+    {
+      "working": "余",
+      "scan": "予"
+    },
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "耆",
+      "scan": "芪"
+    }
+  ]
+}

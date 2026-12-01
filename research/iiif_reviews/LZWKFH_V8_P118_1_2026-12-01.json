@@ -1,0 +1,95 @@
+{
+  "case_id": "XJ-LZWKFH-C-V8-P118-1",
+  "review_date": "2026-12-01",
+  "work_ref": "XJ-LZWKFH",
+  "method": "model_visual_full_case_iiif_image_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "manifest_snapshot": "research/iiif_reviews/LZWKFH_utokyo_manifest_book4.json",
+  "manifest_sha256": "a7df547220cc9f629c00cc95619a75df2158c4daf788bc6db6bedcd1ec4854ba",
+  "manifest_uri": "https://da.dl.itc.u-tokyo.ac.jp/portal/repo/iiif/b4f98876-011c-8fd2-92c4-9ed20cca5f35/manifest",
+  "catalogue_url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/b4f98876-011c-8fd2-92c4-9ed20cca5f35",
+  "catalogue_claim": {
+    "title": "立齋外科發揮 8巻 [4]",
+    "holding": "東京大学総合図書館",
+    "shelfmark": "V11:1104",
+    "year": "1661",
+    "status": "institutional_catalogue_page_read_not_colophon_reverified"
+  },
+  "viewed_canvases": [
+    {
+      "ordinal_one_based": 34,
+      "canvas_uri": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/b4f98876-011c-8fd2-92c4-9ed20cca5f35/canvas/p34",
+      "image_service": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/004/V11_1104_004_0034.tif",
+      "requested_width": 2600,
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/004/V11_1104_004_0034.tif/full/2600,/0/default.jpg",
+      "bytes": 380580,
+      "sha256": "04d2ca1bf66cc1b919f6d30d6e86c6cfaf61cf82ccb66fb531859ac23114d041"
+    }
+  ],
+  "case_canvas_ordinal_one_based": 34,
+  "location": "册四第34幅左半叶第9–13列。左8列止前案「而愈」，本案左13列止「而愈」，左14列另起风犬所伤案。",
+  "scan_columns": [
+    "一男子青腫作痛以蘿蔔汁調梔子",
+    "末敷之以四物湯加柴胡黄芩天",
+    "花粉川山甲二劑少愈更以托裏",
+    "散加生地黄柴胡紅花數劑而潰",
+    "再以托裏健脾藥而愈"
+  ],
+  "column_locations": [
+    {
+      "canvas_ordinal_one_based": 34,
+      "page_half": "left",
+      "column_from_right": 9,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 34,
+      "page_half": "left",
+      "column_from_right": 10,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 34,
+      "page_half": "left",
+      "column_from_right": 11,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 34,
+      "page_half": "left",
+      "column_from_right": 12,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 34,
+      "page_half": "left",
+      "column_from_right": 13,
+      "start_char_one_based": 1
+    }
+  ],
+  "expected_substitutions": [
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "穿",
+      "scan": "川"
+    },
+    {
+      "working": "裡",
+      "scan": "裏"
+    },
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "裡",
+      "scan": "裏"
+    }
+  ]
+}

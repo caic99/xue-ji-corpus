@@ -1,0 +1,139 @@
+{
+  "case_id": "XJ-LZWKFH-C-V2-P057-2",
+  "review_date": "2026-12-01",
+  "work_ref": "XJ-LZWKFH",
+  "method": "model_visual_full_case_iiif_image_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "manifest_snapshot": "research/iiif_reviews/LZWKFH_utokyo_manifest_book1.json",
+  "manifest_sha256": "b017d46f781e82151f2ba7791d56cd1f2ceeb94716024f9504dabba21cd0b352",
+  "manifest_uri": "https://da.dl.itc.u-tokyo.ac.jp/portal/repo/iiif/2d9cec70-2bad-a047-9bce-0142ee4185f8/manifest",
+  "catalogue_url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/2d9cec70-2bad-a047-9bce-0142ee4185f8",
+  "catalogue_claim": {
+    "title": "立齋外科發揮 8巻 [1]",
+    "holding": "東京大学総合図書館",
+    "shelfmark": "V11:1104",
+    "year": "1661",
+    "status": "institutional_catalogue_page_read_not_colophon_reverified"
+  },
+  "viewed_canvases": [
+    {
+      "ordinal_one_based": 33,
+      "canvas_uri": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/2d9cec70-2bad-a047-9bce-0142ee4185f8/canvas/p33",
+      "image_service": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/001/V11_1104_001_0033.tif",
+      "requested_width": 2600,
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/001/V11_1104_001_0033.tif/full/2600,/0/default.jpg",
+      "bytes": 397959,
+      "sha256": "9fa7e2085d6404761f24232269f682028fed3fa5f03d8ffead3901b4865784d1"
+    }
+  ],
+  "case_canvas_ordinal_one_based": 33,
+  "location": "册一第33幅右半叶第8–14列。右7列「歿」收上一男子案，右8列「一老婦」起本案；右14列止「亦歿」，同列「大抵發背」以下属通论。",
+  "scan_columns": [
+    "一老婦患之初生三頭皆如粟腫硬",
+    "木悶煩躁至六日其頭甚多脉大",
+    "按之沉細為隔蒜灸及托裏漸起",
+    "發尚不潰又數劑内外雖腐惟筋",
+    "所隔膿不得出致脹痛不安予謂",
+    "須開之彼不從後雖自穿毒已攻",
+    "深矣亦歿"
+  ],
+  "column_locations": [
+    {
+      "canvas_ordinal_one_based": 33,
+      "page_half": "right",
+      "column_from_right": 8,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 33,
+      "page_half": "right",
+      "column_from_right": 9,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 33,
+      "page_half": "right",
+      "column_from_right": 10,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 33,
+      "page_half": "right",
+      "column_from_right": 11,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 33,
+      "page_half": "right",
+      "column_from_right": 12,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 33,
+      "page_half": "right",
+      "column_from_right": 13,
+      "start_char_one_based": 1
+    },
+    {
+      "canvas_ordinal_one_based": 33,
+      "page_half": "right",
+      "column_from_right": 14,
+      "start_char_one_based": 1
+    }
+  ],
+  "alignment_blocks": [
+    {
+      "working": "",
+      "scan": "一",
+      "kind": "insertion_in_print"
+    },
+    {
+      "working": "老婦患之初生三頭皆如粟腫硬木悶煩躁至六日其頭甚多",
+      "scan": "老婦患之初生三頭皆如粟腫硬木悶煩躁至六日其頭甚多",
+      "kind": "equal"
+    },
+    {
+      "working": "脈",
+      "scan": "脉",
+      "kind": "substitution"
+    },
+    {
+      "working": "大按之沉細為隔蒜灸及托",
+      "scan": "大按之沉細為隔蒜灸及托",
+      "kind": "equal"
+    },
+    {
+      "working": "裡",
+      "scan": "裏",
+      "kind": "substitution"
+    },
+    {
+      "working": "漸起發尚不潰又數劑",
+      "scan": "漸起發尚不潰又數劑",
+      "kind": "equal"
+    },
+    {
+      "working": "內",
+      "scan": "内",
+      "kind": "substitution"
+    },
+    {
+      "working": "外雖腐惟筋所隔膿不得出致脹痛不安",
+      "scan": "外雖腐惟筋所隔膿不得出致脹痛不安",
+      "kind": "equal"
+    },
+    {
+      "working": "余",
+      "scan": "予",
+      "kind": "substitution"
+    },
+    {
+      "working": "謂須開之彼不從後雖自穿毒已攻深矣亦歿",
+      "scan": "謂須開之彼不從後雖自穿毒已攻深矣亦歿",
+      "kind": "equal"
+    }
+  ]
+}
