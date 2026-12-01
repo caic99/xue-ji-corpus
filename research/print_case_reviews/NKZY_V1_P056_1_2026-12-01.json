@@ -1,0 +1,55 @@
+{
+  "case_id": "XJ-NKZY-C-V1-P056-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKZY_target_spots_2026-10-27.json",
+  "pdf_page": 21,
+  "render_sha256": "ca73b9c35c0c0def83f8254ee41c27ed3cbaa2b0df878e1afac05538752314c9",
+  "render_command": "pdftoppm -f 21 -l 21 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第21页右半叶第5至8列，止「形體充」；同列「此症若不用」以下另列为案后论述。",
+  "scan_columns": [
+    "廷評張汝翰胸膈作痞飲食難化服枳术丸久而",
+    "形體消瘦發熱口乾脉浮大而微用補中益氣加",
+    "薑桂諸症悉退惟見脾胃虛寒遂用八味丸補命",
+    "門火不月而飲食進三月而形體充"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 21,
+      "page_half": "right",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 21,
+      "page_half": "right",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 21,
+      "page_half": "right",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 21,
+      "page_half": "right",
+      "column_from_right": 8
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，保留见证读法与冻结案界；现代句读、训点另记。",
+  "expected_substitutions": [
+    {
+      "working": "朮",
+      "scan": "术"
+    },
+    {
+      "working": "脈",
+      "scan": "脉"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction"
+}

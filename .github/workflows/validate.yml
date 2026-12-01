@@ -61,3 +61,8 @@ jobs:
 
       - name: Publication metadata boundary
         run: python3 research/check_publication.py
+
+      - name: Reproduce the simplified reading drafts
+        run: |
+          python3 -m pip install --no-deps 'opencc==1.4.2'
+          python3 -m unittest discover -s research -p 'test_simplified_reading.py' -v

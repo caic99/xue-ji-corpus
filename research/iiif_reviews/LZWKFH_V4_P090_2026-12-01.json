@@ -1,0 +1,75 @@
+{
+  "case_id": "XJ-LZWKFH-C-V4-P090-1",
+  "review_date": "2026-12-01",
+  "work_ref": "XJ-LZWKFH",
+  "method": "model_visual_full_case_iiif_image_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "manifest_snapshot": "research/iiif_reviews/LZWKFH_utokyo_manifest_vol3_2026-11-11.json",
+  "manifest_sha256": "a57e01d0a7c463b71772eb45da4fabba4b994e780d26b9ffd3c29313b2f5bc55",
+  "manifest_uri": "https://da.dl.itc.u-tokyo.ac.jp/portal/repo/iiif/177e2e34-3d82-91a3-52d3-26ec8aa24f43/manifest",
+  "catalogue_url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/177e2e34-3d82-91a3-52d3-26ec8aa24f43",
+  "catalogue_claim": {
+    "title": "立齋外科發揮 8巻 [2]",
+    "holding": "東京大学総合図書館",
+    "shelfmark": "V11:1104",
+    "year": "1661",
+    "status": "institutional_catalogue_page_read_not_colophon_reverified"
+  },
+  "viewed_canvases": [
+    {
+      "ordinal_one_based": 39,
+      "canvas_uri": "https://iiif.dl.itc.u-tokyo.ac.jp/repo/iiif/177e2e34-3d82-91a3-52d3-26ec8aa24f43/canvas/p39",
+      "image_service": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/002/V11_1104_002_0039.tif",
+      "requested_width": 3600,
+      "download_url": "https://iiif.dl.itc.u-tokyo.ac.jp/iiif/soto_gakken/V11_1104/002/V11_1104_002_0039.tif/full/3600,/0/default.jpg",
+      "bytes": 656867,
+      "sha256": "ebde19297baa64eee630b2d07a29b0dce845132597718f26727fee6fe99cb1d9"
+    }
+  ],
+  "case_canvas_ordinal_one_based": 39,
+  "location": "第39幅左半叶第5至7列，起「婦人小腹隱痛」，止「二劑而瘥」；第8列另起「一婦人腹脹」。",
+  "scan_columns": [
+    "婦人小腹隱痛大便秘澀腹脹轉",
+    "側作水聲脉洪數以梅仁湯一劑",
+    "諸證悉退以薏苡仁湯二劑而瘥"
+  ],
+  "column_locations": [
+    {
+      "page_half": "left",
+      "column_from_right": 5
+    },
+    {
+      "page_half": "left",
+      "column_from_right": 6
+    },
+    {
+      "page_half": "left",
+      "column_from_right": 7
+    }
+  ],
+  "alignment_blocks": [
+    {
+      "working": "一",
+      "scan": "",
+      "kind": "deletion_in_print"
+    },
+    {
+      "working": "婦人小腹隱痛大便秘澀腹脹轉側作水聲",
+      "scan": "婦人小腹隱痛大便秘澀腹脹轉側作水聲",
+      "kind": "equal"
+    },
+    {
+      "working": "脈",
+      "scan": "脉",
+      "kind": "substitution"
+    },
+    {
+      "working": "洪數以梅仁湯一劑諸證悉退以薏苡仁湯二劑而瘥",
+      "scan": "洪數以梅仁湯一劑諸證悉退以薏苡仁湯二劑而瘥",
+      "kind": "equal"
+    }
+  ]
+}

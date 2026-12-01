@@ -1,0 +1,63 @@
+{
+  "case_id": "XJ-NKZY-C-V2-P062-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKZY_target_spots_2026-10-27.json",
+  "pdf_page": 70,
+  "render_sha256": "6ff633bd5b906a02e1e063daa4cbe154eeeb095d8be0cf35b0be3be5a9b5aad3",
+  "render_command": "pdftoppm -f 70 -l 70 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第70页右半叶第7至9列接左半叶第1列，止「五味而痊」；左第2列另起余甥凌雲漢案。",
+  "scan_columns": [
+    "余甥居宏年十四而娶至二十形体豐厚發熱作",
+    "渴面赤作脹或外為砭血内用降火肢体倦怠痰",
+    "涎愈多脉洪數鼓指用六味丸及大補湯加麥門",
+    "五味而痊"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 70,
+      "page_half": "right",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 70,
+      "page_half": "right",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 70,
+      "page_half": "right",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 70,
+      "page_half": "left",
+      "column_from_right": 1
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，保留见证读法与冻结案界；现代句读、训点另记。",
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "expected_substitutions": [
+    {
+      "working": "體",
+      "scan": "体"
+    },
+    {
+      "working": "內",
+      "scan": "内"
+    },
+    {
+      "working": "體",
+      "scan": "体"
+    },
+    {
+      "working": "脈",
+      "scan": "脉"
+    }
+  ]
+}

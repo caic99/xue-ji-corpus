@@ -1,0 +1,77 @@
+{
+  "case_id": "XJ-NKZY-C-V1-P107-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKZY_target_spots_2026-10-27.json",
+  "pdf_page": 40,
+  "render_sha256": "5ab16416f99fcf5d4eea2ae8c7dd50835892dd711387cbbdbb7506f0d74d736a",
+  "render_command": "pdftoppm -f 40 -l 40 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第40页右半叶第2至8列，止「形體充實」；第9列另起一妇人案。",
+  "scan_columns": [
+    "一上舍每至夏秋非停食作瀉必瘧痢霍亂遇勞",
+    "吐痰頭眩體倦發熱惡寒用四物二陳芩連枳實",
+    "山梔之類患瘧服止截之藥前症益甚時或遍身",
+    "如芒刺然余以補中益氣加茯苓半夏内參芪各",
+    "用三錢歸术各二錢十餘劑少愈若間斷其藥諸",
+    "病仍至連服三十餘劑全愈又服還少丹半載形",
+    "體充實"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 8
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，保留见证读法与冻结案界；现代句读、训点另记。",
+  "expected_substitutions": [
+    {
+      "working": "內",
+      "scan": "内"
+    },
+    {
+      "working": "耆",
+      "scan": "芪"
+    },
+    {
+      "working": "術",
+      "scan": "术"
+    }
+  ],
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction"
+}

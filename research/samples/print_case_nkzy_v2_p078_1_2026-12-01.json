@@ -1,0 +1,2384 @@
+{
+  "case_id": "XJ-NKZY-C-V2-P078-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKZY_target_spots_2026-10-27.json",
+  "pdf_page": 73,
+  "render_sha256": "dcc3df97192f48cd9ada329d796c25663b557a615657ab2365e3b3e352a9d9be",
+  "render_command": "pdftoppm -f 73 -l 73 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第73页左半叶第3至9列接第74页右半叶第1至2列，止「而瘥」；右第3列另起男子咳嗽案。",
+  "scan_columns": [
+    "一童子年十四發熱吐血余謂宜補中益氣以滋",
+    "化源不信用寒涼降火愈甚始謂余曰童子未室",
+    "何腎虛之有參芪補氣奚為用之余述丹溪先生",
+    "云腎主閉藏肝主疏泄二臟俱有相火而其系上",
+    "屬於心心為君火為物所感則易於動心動則相",
+    "火翕然而隨雖不交會其精亦暗耗矣又精血篇",
+    "云男子精未滿而御女以通其精則五臟有不滿",
+    "之處異日有難狀之疾遂用補中益氣及地黃丸",
+    "而瘥"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 73,
+      "page_half": "left",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 73,
+      "page_half": "left",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 73,
+      "page_half": "left",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 73,
+      "page_half": "left",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 73,
+      "page_half": "left",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 73,
+      "page_half": "left",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 73,
+      "page_half": "left",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 74,
+      "page_half": "right",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 74,
+      "page_half": "right",
+      "column_from_right": 2
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，保留见证读法与冻结案界；现代句读、训点另记。",
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "page_renders": [
+    {
+      "pdf_page": 73,
+      "render_sha256": "dcc3df97192f48cd9ada329d796c25663b557a615657ab2365e3b3e352a9d9be",
+      "render_command": "pdftoppm -f 73 -l 73 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    },
+    {
+      "pdf_page": 74,
+      "render_sha256": "78fba431d64a3cdaf5971ce27f189ccab63f1704310f825b886ff9941181fb6a",
+      "render_command": "pdftoppm -f 74 -l 74 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    }
+  ],
+  "alignment_blocks": [
+    {
+      "working": "一童子年十四發熱吐血余謂宜補中益氣以滋化源不信用寒涼降火愈甚始謂余曰童子未室何腎虛之有參",
+      "scan": "一童子年十四發熱吐血余謂宜補中益氣以滋化源不信用寒涼降火愈甚始謂余曰童子未室何腎虛之有參",
+      "kind": "equal"
+    },
+    {
+      "working": "耆",
+      "scan": "芪",
+      "kind": "substitution"
+    },
+    {
+      "working": "補氣奚為用之余述丹溪先生云腎主閉藏肝主疏泄二臟俱有相火而其",
+      "scan": "補氣奚為用之余述丹溪先生云腎主閉藏肝主疏泄二臟俱有相火而其",
+      "kind": "equal"
+    },
+    {
+      "working": "繫",
+      "scan": "系",
+      "kind": "substitution"
+    },
+    {
+      "working": "上屬於心心為君火為物所感則",
+      "scan": "上屬於心心為君火為物所感則",
+      "kind": "equal"
+    },
+    {
+      "working": "易動於心心動",
+      "scan": "易於動心動",
+      "kind": "substitution"
+    },
+    {
+      "working": "則相火翕然而隨雖不交會其精亦暗耗矣又精血篇云男子精未滿而御女以通其精則五臟有不滿之處異日有難狀之疾遂用補中益氣及地黃丸而瘥",
+      "scan": "則相火翕然而隨雖不交會其精亦暗耗矣又精血篇云男子精未滿而御女以通其精則五臟有不滿之處異日有難狀之疾遂用補中益氣及地黃丸而瘥",
+      "kind": "equal"
+    }
+  ],
+  "edition_date_verification": "inherited_metadata_not_reverified_from_images",
+  "bibliographic_metadata_origin": "existing_corpus_metadata_not_new_titlepage_audit",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "2ebe658b9c98a060fbe49e971036682a68370371a5144b6237b5aa0cd441ae23",
+  "pdf_sha256": "31242d851036ad788b187f52f606dcc130b83606da845232fd91549b4f54106c",
+  "pdf_bytes": 26304363,
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-NKZY-V2-P078",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 185,
+      "raw_quote": "一童子，年十四，發熱吐血，余謂宜補中益氣以滋化源。不信，用寒涼降火，愈甚。始謂余曰：童子未室，何腎虛之有?參、耆補氣，奚為用之？余述丹溪先生云：腎主閉藏，肝主疏泄，二臟俱有相火，而其繫上屬於心，心為君火，為物所感則易動於心，心動則相火翕然而隨，雖不交會，其精亦暗耗矣。又《精血篇》云：男子精未滿而御女以通其精，則五臟有不滿之處，異日有難狀之疾。遂用補中益氣及地黃丸而瘥。"
+    }
+  ],
+  "scan_reading": "一童子年十四發熱吐血余謂宜補中益氣以滋化源不信用寒涼降火愈甚始謂余曰童子未室何腎虛之有參芪補氣奚為用之余述丹溪先生云腎主閉藏肝主疏泄二臟俱有相火而其系上屬於心心為君火為物所感則易於動心動則相火翕然而隨雖不交會其精亦暗耗矣又精血篇云男子精未滿而御女以通其精則五臟有不滿之處異日有難狀之疾遂用補中益氣及地黃丸而瘥",
+  "compared_body_characters_excluding_modern_punctuation": 155,
+  "scan_body_characters": 154,
+  "reviewed_alignment": [
+    {
+      "working": "一童子年十四發熱吐血余謂宜補中益氣以滋化源不信用寒涼降火愈甚始謂余曰童子未室何腎虛之有參",
+      "scan": "一童子年十四發熱吐血余謂宜補中益氣以滋化源不信用寒涼降火愈甚始謂余曰童子未室何腎虛之有參",
+      "kind": "equal",
+      "working_start_ordinal_zero_based": 0,
+      "working_end_ordinal_exclusive": 44,
+      "scan_start_ordinal_zero_based": 0,
+      "scan_end_ordinal_exclusive": 44,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 0,
+          "source_end_char_exclusive": 1
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 1,
+          "source_end_char_exclusive": 2
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 2,
+          "source_end_char_exclusive": 3
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 4,
+          "source_end_char_exclusive": 5
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 5,
+          "source_end_char_exclusive": 6
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 6,
+          "source_end_char_exclusive": 7
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 8,
+          "source_end_char_exclusive": 9
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 9,
+          "source_end_char_exclusive": 10
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 10,
+          "source_end_char_exclusive": 11
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 11,
+          "source_end_char_exclusive": 12
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 13,
+          "source_end_char_exclusive": 14
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 14,
+          "source_end_char_exclusive": 15
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 15,
+          "source_end_char_exclusive": 16
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 16,
+          "source_end_char_exclusive": 17
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 17,
+          "source_end_char_exclusive": 18
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 18,
+          "source_end_char_exclusive": 19
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 19,
+          "source_end_char_exclusive": 20
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 20,
+          "source_end_char_exclusive": 21
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 21,
+          "source_end_char_exclusive": 22
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 22,
+          "source_end_char_exclusive": 23
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 23,
+          "source_end_char_exclusive": 24
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 25,
+          "source_end_char_exclusive": 26
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 26,
+          "source_end_char_exclusive": 27
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 28,
+          "source_end_char_exclusive": 29
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 29,
+          "source_end_char_exclusive": 30
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 30,
+          "source_end_char_exclusive": 31
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 31,
+          "source_end_char_exclusive": 32
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 32,
+          "source_end_char_exclusive": 33
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 34,
+          "source_end_char_exclusive": 35
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 35,
+          "source_end_char_exclusive": 36
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 37,
+          "source_end_char_exclusive": 38
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 38,
+          "source_end_char_exclusive": 39
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 39,
+          "source_end_char_exclusive": 40
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 40,
+          "source_end_char_exclusive": 41
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 42,
+          "source_end_char_exclusive": 43
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 43,
+          "source_end_char_exclusive": 44
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 44,
+          "source_end_char_exclusive": 45
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 45,
+          "source_end_char_exclusive": 46
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 47,
+          "source_end_char_exclusive": 48
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 48,
+          "source_end_char_exclusive": 49
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 49,
+          "source_end_char_exclusive": 50
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 50,
+          "source_end_char_exclusive": 51
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 51,
+          "source_end_char_exclusive": 52
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 53,
+          "source_end_char_exclusive": 54
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 1,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "一"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 2,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "童"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 3,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "子"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 4,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "年"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 5,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "十"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 6,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "四"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 7,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "發"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 8,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "熱"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 9,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "吐"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 10,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "血"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 11,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "余"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 12,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "謂"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 13,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "宜"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 14,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "補"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 15,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "中"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 16,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "益"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 17,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "氣"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 18,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "以"
+        },
+        {
+          "scan_column_index": 1,
+          "scan_column_char_index": 19,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 3,
+          "scan_char": "滋"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 1,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "化"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 2,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "源"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 3,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "不"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 4,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "信"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 5,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "用"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 6,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "寒"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 7,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "涼"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 8,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "降"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 9,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "火"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 10,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "愈"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 11,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "甚"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 12,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "始"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 13,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "謂"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 14,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "余"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 15,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "曰"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 16,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "童"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 17,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "子"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 18,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "未"
+        },
+        {
+          "scan_column_index": 2,
+          "scan_column_char_index": 19,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 4,
+          "scan_char": "室"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 1,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "何"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 2,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "腎"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 3,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "虛"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 4,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "之"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 5,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "有"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 6,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "參"
+        }
+      ]
+    },
+    {
+      "working": "耆",
+      "scan": "芪",
+      "kind": "substitution",
+      "working_start_ordinal_zero_based": 44,
+      "working_end_ordinal_exclusive": 45,
+      "scan_start_ordinal_zero_based": 44,
+      "scan_end_ordinal_exclusive": 45,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 55,
+          "source_end_char_exclusive": 56
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 7,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "芪"
+        }
+      ]
+    },
+    {
+      "working": "補氣奚為用之余述丹溪先生云腎主閉藏肝主疏泄二臟俱有相火而其",
+      "scan": "補氣奚為用之余述丹溪先生云腎主閉藏肝主疏泄二臟俱有相火而其",
+      "kind": "equal",
+      "working_start_ordinal_zero_based": 45,
+      "working_end_ordinal_exclusive": 74,
+      "scan_start_ordinal_zero_based": 45,
+      "scan_end_ordinal_exclusive": 74,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 56,
+          "source_end_char_exclusive": 57
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 57,
+          "source_end_char_exclusive": 58
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 59,
+          "source_end_char_exclusive": 60
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 60,
+          "source_end_char_exclusive": 61
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 61,
+          "source_end_char_exclusive": 62
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 62,
+          "source_end_char_exclusive": 63
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 64,
+          "source_end_char_exclusive": 65
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 65,
+          "source_end_char_exclusive": 66
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 66,
+          "source_end_char_exclusive": 67
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 67,
+          "source_end_char_exclusive": 68
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 68,
+          "source_end_char_exclusive": 69
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 69,
+          "source_end_char_exclusive": 70
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 70,
+          "source_end_char_exclusive": 71
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 72,
+          "source_end_char_exclusive": 73
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 73,
+          "source_end_char_exclusive": 74
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 74,
+          "source_end_char_exclusive": 75
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 75,
+          "source_end_char_exclusive": 76
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 77,
+          "source_end_char_exclusive": 78
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 78,
+          "source_end_char_exclusive": 79
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 79,
+          "source_end_char_exclusive": 80
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 80,
+          "source_end_char_exclusive": 81
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 82,
+          "source_end_char_exclusive": 83
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 83,
+          "source_end_char_exclusive": 84
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 84,
+          "source_end_char_exclusive": 85
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 85,
+          "source_end_char_exclusive": 86
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 86,
+          "source_end_char_exclusive": 87
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 87,
+          "source_end_char_exclusive": 88
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 89,
+          "source_end_char_exclusive": 90
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 90,
+          "source_end_char_exclusive": 91
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 8,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "補"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 9,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "氣"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 10,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "奚"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 11,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "為"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 12,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "用"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 13,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "之"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 14,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "余"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 15,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "述"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 16,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "丹"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 17,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "溪"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 18,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "先"
+        },
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 19,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "生"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 1,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "云"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 2,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "腎"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 3,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "主"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 4,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "閉"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 5,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "藏"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 6,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "肝"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 7,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "主"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 8,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "疏"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 9,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "泄"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 10,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "二"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 11,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "臟"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 12,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "俱"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 13,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "有"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 14,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "相"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 15,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "火"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 16,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "而"
+        },
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 17,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "其"
+        }
+      ]
+    },
+    {
+      "working": "繫",
+      "scan": "系",
+      "kind": "substitution",
+      "working_start_ordinal_zero_based": 74,
+      "working_end_ordinal_exclusive": 75,
+      "scan_start_ordinal_zero_based": 74,
+      "scan_end_ordinal_exclusive": 75,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 91,
+          "source_end_char_exclusive": 92
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 18,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "系"
+        }
+      ]
+    },
+    {
+      "working": "上屬於心心為君火為物所感則",
+      "scan": "上屬於心心為君火為物所感則",
+      "kind": "equal",
+      "working_start_ordinal_zero_based": 75,
+      "working_end_ordinal_exclusive": 88,
+      "scan_start_ordinal_zero_based": 75,
+      "scan_end_ordinal_exclusive": 88,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 92,
+          "source_end_char_exclusive": 93
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 93,
+          "source_end_char_exclusive": 94
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 94,
+          "source_end_char_exclusive": 95
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 95,
+          "source_end_char_exclusive": 96
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 97,
+          "source_end_char_exclusive": 98
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 98,
+          "source_end_char_exclusive": 99
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 99,
+          "source_end_char_exclusive": 100
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 100,
+          "source_end_char_exclusive": 101
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 102,
+          "source_end_char_exclusive": 103
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 103,
+          "source_end_char_exclusive": 104
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 104,
+          "source_end_char_exclusive": 105
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 105,
+          "source_end_char_exclusive": 106
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 106,
+          "source_end_char_exclusive": 107
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 19,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "上"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 1,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "屬"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 2,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "於"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 3,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "心"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 4,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "心"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 5,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "為"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 6,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "君"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 7,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "火"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 8,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "為"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 9,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "物"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 10,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "所"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 11,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "感"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 12,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "則"
+        }
+      ]
+    },
+    {
+      "working": "易動於心心動",
+      "scan": "易於動心動",
+      "kind": "substitution",
+      "working_start_ordinal_zero_based": 88,
+      "working_end_ordinal_exclusive": 94,
+      "scan_start_ordinal_zero_based": 88,
+      "scan_end_ordinal_exclusive": 93,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 107,
+          "source_end_char_exclusive": 108
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 108,
+          "source_end_char_exclusive": 109
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 109,
+          "source_end_char_exclusive": 110
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 110,
+          "source_end_char_exclusive": 111
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 112,
+          "source_end_char_exclusive": 113
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 113,
+          "source_end_char_exclusive": 114
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 13,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "易"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 14,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "於"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 15,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "動"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 16,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "心"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 17,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "動"
+        }
+      ]
+    },
+    {
+      "working": "則相火翕然而隨雖不交會其精亦暗耗矣又精血篇云男子精未滿而御女以通其精則五臟有不滿之處異日有難狀之疾遂用補中益氣及地黃丸而瘥",
+      "scan": "則相火翕然而隨雖不交會其精亦暗耗矣又精血篇云男子精未滿而御女以通其精則五臟有不滿之處異日有難狀之疾遂用補中益氣及地黃丸而瘥",
+      "kind": "equal",
+      "working_start_ordinal_zero_based": 94,
+      "working_end_ordinal_exclusive": 155,
+      "scan_start_ordinal_zero_based": 93,
+      "scan_end_ordinal_exclusive": 154,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 114,
+          "source_end_char_exclusive": 115
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 115,
+          "source_end_char_exclusive": 116
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 116,
+          "source_end_char_exclusive": 117
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 117,
+          "source_end_char_exclusive": 118
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 118,
+          "source_end_char_exclusive": 119
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 119,
+          "source_end_char_exclusive": 120
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 120,
+          "source_end_char_exclusive": 121
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 122,
+          "source_end_char_exclusive": 123
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 123,
+          "source_end_char_exclusive": 124
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 124,
+          "source_end_char_exclusive": 125
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 125,
+          "source_end_char_exclusive": 126
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 127,
+          "source_end_char_exclusive": 128
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 128,
+          "source_end_char_exclusive": 129
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 129,
+          "source_end_char_exclusive": 130
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 130,
+          "source_end_char_exclusive": 131
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 131,
+          "source_end_char_exclusive": 132
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 132,
+          "source_end_char_exclusive": 133
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 134,
+          "source_end_char_exclusive": 135
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 136,
+          "source_end_char_exclusive": 137
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 137,
+          "source_end_char_exclusive": 138
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 138,
+          "source_end_char_exclusive": 139
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 140,
+          "source_end_char_exclusive": 141
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 142,
+          "source_end_char_exclusive": 143
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 143,
+          "source_end_char_exclusive": 144
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 144,
+          "source_end_char_exclusive": 145
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 145,
+          "source_end_char_exclusive": 146
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 146,
+          "source_end_char_exclusive": 147
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 147,
+          "source_end_char_exclusive": 148
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 148,
+          "source_end_char_exclusive": 149
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 149,
+          "source_end_char_exclusive": 150
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 150,
+          "source_end_char_exclusive": 151
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 151,
+          "source_end_char_exclusive": 152
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 152,
+          "source_end_char_exclusive": 153
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 153,
+          "source_end_char_exclusive": 154
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 155,
+          "source_end_char_exclusive": 156
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 156,
+          "source_end_char_exclusive": 157
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 157,
+          "source_end_char_exclusive": 158
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 158,
+          "source_end_char_exclusive": 159
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 159,
+          "source_end_char_exclusive": 160
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 160,
+          "source_end_char_exclusive": 161
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 161,
+          "source_end_char_exclusive": 162
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 162,
+          "source_end_char_exclusive": 163
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 164,
+          "source_end_char_exclusive": 165
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 165,
+          "source_end_char_exclusive": 166
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 166,
+          "source_end_char_exclusive": 167
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 167,
+          "source_end_char_exclusive": 168
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 168,
+          "source_end_char_exclusive": 169
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 169,
+          "source_end_char_exclusive": 170
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 170,
+          "source_end_char_exclusive": 171
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 172,
+          "source_end_char_exclusive": 173
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 173,
+          "source_end_char_exclusive": 174
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 174,
+          "source_end_char_exclusive": 175
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 175,
+          "source_end_char_exclusive": 176
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 176,
+          "source_end_char_exclusive": 177
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 177,
+          "source_end_char_exclusive": 178
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 178,
+          "source_end_char_exclusive": 179
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 179,
+          "source_end_char_exclusive": 180
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 180,
+          "source_end_char_exclusive": 181
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 181,
+          "source_end_char_exclusive": 182
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 182,
+          "source_end_char_exclusive": 183
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 183,
+          "source_end_char_exclusive": 184
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 18,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "則"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 19,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "相"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 1,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "火"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 2,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "翕"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 3,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "然"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 4,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "而"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 5,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "隨"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 6,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "雖"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 7,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "不"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 8,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "交"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 9,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "會"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 10,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "其"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 11,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "精"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 12,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "亦"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 13,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "暗"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 14,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "耗"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 15,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "矣"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 16,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "又"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 17,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "精"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 18,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "血"
+        },
+        {
+          "scan_column_index": 6,
+          "scan_column_char_index": 19,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 8,
+          "scan_char": "篇"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 1,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "云"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 2,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "男"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 3,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "子"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 4,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "精"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 5,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "未"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 6,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "滿"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 7,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "而"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 8,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "御"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 9,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "女"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 10,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "以"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 11,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "通"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 12,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "其"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 13,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "精"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 14,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "則"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 15,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "五"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 16,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "臟"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 17,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "有"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 18,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "不"
+        },
+        {
+          "scan_column_index": 7,
+          "scan_column_char_index": 19,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 9,
+          "scan_char": "滿"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 1,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "之"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 2,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "處"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 3,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "異"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 4,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "日"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 5,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "有"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 6,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "難"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 7,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "狀"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 8,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "之"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 9,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "疾"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 10,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "遂"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 11,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "用"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 12,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "補"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 13,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "中"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 14,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "益"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 15,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "氣"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 16,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "及"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 17,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "地"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 18,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "黃"
+        },
+        {
+          "scan_column_index": 8,
+          "scan_column_char_index": 19,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 1,
+          "scan_char": "丸"
+        },
+        {
+          "scan_column_index": 9,
+          "scan_column_char_index": 1,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 2,
+          "scan_char": "而"
+        },
+        {
+          "scan_column_index": 9,
+          "scan_column_char_index": 2,
+          "pdf_page": 74,
+          "page_half": "right",
+          "column_from_right": 2,
+          "scan_char": "瘥"
+        }
+      ]
+    }
+  ],
+  "block_differences": [
+    {
+      "working": "耆",
+      "scan": "芪",
+      "kind": "substitution",
+      "working_start_ordinal_zero_based": 44,
+      "working_end_ordinal_exclusive": 45,
+      "scan_start_ordinal_zero_based": 44,
+      "scan_end_ordinal_exclusive": 45,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 55,
+          "source_end_char_exclusive": 56
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "scan_column_index": 3,
+          "scan_column_char_index": 7,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 5,
+          "scan_char": "芪"
+        }
+      ]
+    },
+    {
+      "working": "繫",
+      "scan": "系",
+      "kind": "substitution",
+      "working_start_ordinal_zero_based": 74,
+      "working_end_ordinal_exclusive": 75,
+      "scan_start_ordinal_zero_based": 74,
+      "scan_end_ordinal_exclusive": 75,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 91,
+          "source_end_char_exclusive": 92
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "scan_column_index": 4,
+          "scan_column_char_index": 18,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 6,
+          "scan_char": "系"
+        }
+      ]
+    },
+    {
+      "working": "易動於心心動",
+      "scan": "易於動心動",
+      "kind": "substitution",
+      "working_start_ordinal_zero_based": 88,
+      "working_end_ordinal_exclusive": 94,
+      "scan_start_ordinal_zero_based": 88,
+      "scan_end_ordinal_exclusive": 93,
+      "working_character_refs": [
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 107,
+          "source_end_char_exclusive": 108
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 108,
+          "source_end_char_exclusive": 109
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 109,
+          "source_end_char_exclusive": 110
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 110,
+          "source_end_char_exclusive": 111
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 112,
+          "source_end_char_exclusive": 113
+        },
+        {
+          "source_ref": "XJ-NKZY-V2-P078",
+          "source_start_char": 113,
+          "source_end_char_exclusive": 114
+        }
+      ],
+      "scan_character_refs": [
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 13,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "易"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 14,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "於"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 15,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "動"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 16,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "心"
+        },
+        {
+          "scan_column_index": 5,
+          "scan_column_char_index": 17,
+          "pdf_page": 73,
+          "page_half": "left",
+          "column_from_right": 7,
+          "scan_char": "動"
+        }
+      ]
+    }
+  ],
+  "differences": [],
+  "difference_counting_scope": "block_events_not_character_position_differences",
+  "limitations": [
+    "Manual model alignment is not expert collation or an automatic correction.",
+    "Insertion/deletion labels are relative to frozen working text, not edition history."
+  ]
+}

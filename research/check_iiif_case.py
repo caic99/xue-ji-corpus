@@ -6,7 +6,7 @@ import hashlib
 import json
 from pathlib import Path
 import build_close_read_160 as core
-from check_print_case import PUNCTUATION
+from check_print_case import PUNCTUATION, align_blocks
 
 ROOT=core.ROOT
 INPUT=ROOT/'research/iiif_reviews/LZWKFH_V5_P183_2026-11-01.json'
@@ -22,6 +22,12 @@ ADDITIONAL_CASES = (
      ROOT/'research/samples/iiif_case_lzwkfh_v3_p088.json'),
     (ROOT/'research/iiif_reviews/LZWKFH_V3_P091_2026-11-19.json',
      ROOT/'research/samples/iiif_case_lzwkfh_v3_p091.json'),
+    (ROOT/'research/iiif_reviews/LZWKFH_V4_P005_2026-12-01.json',
+     ROOT/'research/samples/iiif_case_lzwkfh_v4_p005.json'),
+    (ROOT/'research/iiif_reviews/LZWKFH_V4_P086_2026-12-01.json',
+     ROOT/'research/samples/iiif_case_lzwkfh_v4_p086.json'),
+    (ROOT/'research/iiif_reviews/LZWKFH_V4_P090_2026-12-01.json',
+     ROOT/'research/samples/iiif_case_lzwkfh_v4_p090.json'),
 )
 
 def build(record=None):
@@ -69,16 +75,34 @@ def build(record=None):
     chars=[(seg['source_ref'],p,index[seg['source_ref']][p]) for seg in case['segments']
            for p in range(seg['start'],seg['end']) if index[seg['source_ref']][p] not in PUNCTUATION]
     reading=''.join(r['scan_columns'])
+    evidence = {
+        **r,
+        'source_git_blob': core.base.BLOB_SHA_AT_FREEZE,
+        'case_text_sha256': hashlib.sha256(case['body'].encode()).hexdigest(),
+        'compared_body_characters': len(chars),
+        'scan_reading': reading,
+    }
+    if 'alignment_blocks' in r:
+        blocks = align_blocks(r['alignment_blocks'], chars, reading)
+        for block in blocks:
+            start = block['scan_start_ordinal_zero_based']
+            stop = block['scan_end_ordinal_exclusive']
+            block['scan_character_refs'] = [
+                {**position, 'scan_char': char}
+                for position, char in zip(positions[start:stop], reading[start:stop])
+            ]
+        return {**evidence, 'case_canvas_uri': case_page['canvas_uri'], 'scan_body_characters': len(reading),
+                'reviewed_alignment': blocks,
+                'block_differences': [b for b in blocks if b['kind'] != 'equal'],
+                'differences': [], 'difference_counting_scope': 'block_events_not_character_position_differences'}
     if len(chars)!=len(reading):raise ValueError('Full-case character count mismatch')
     alignment=[{'source_ref':sid,'source_start_char':p,'source_end_char_exclusive':p+1,
                 'working':w,'scan':s,**loc} for (sid,p,w),s,loc in zip(chars,reading,positions)]
     differences=[x for x in alignment if x['working']!=x['scan']]
     if [{'working':x['working'],'scan':x['scan']} for x in differences]!=r['expected_substitutions']:
         raise ValueError('IIIF differences drift')
-    return {**r,'source_git_blob':core.base.BLOB_SHA_AT_FREEZE,
-            'case_text_sha256':hashlib.sha256(case['body'].encode()).hexdigest(),
-            'compared_body_characters':len(chars),'scan_reading':reading,'alignment':alignment,
-            'differences':differences,'case_canvas_uri':case_page['canvas_uri']}
+    return {**evidence, 'alignment': alignment, 'differences': differences,
+            'case_canvas_uri': case_page['canvas_uri']}
 
 def build_additional():
     return [(output, build(json.loads(source.read_text()))) for source, output in ADDITIONAL_CASES]
@@ -101,7 +125,8 @@ def summarize(row, extra_rows=None):
             'compared_body_characters_by_work':{**pdf['compared_body_characters_by_work'],
                 'LZWKFH':pdf['compared_body_characters_by_work'].get('LZWKFH',0)+iiif_chars},
             'equal_length_different_positions':pdf['different_character_positions']+sum(len(case['differences']) for case in iiif),
-            'reviewed_block_difference_events':pdf['reviewed_block_difference_events'],
+            'reviewed_block_difference_events':pdf['reviewed_block_difference_events']+
+                sum(len(case.get('block_differences', [])) for case in iiif),
             'pending_model_image_readings':pdf['pending_model_image_readings'],
             'viewed_iiif_canvases':len({canvas['canvas_uri'] for case in iiif for canvas in case['viewed_canvases']}),
             'page_counting_note':'IIIF canvases are not PDF pages; manifest identifiers retained separately',

@@ -1,0 +1,52 @@
+{
+  "case_id": "XJ-NKZY-C-V2-P007-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/NKZY_target_spots_2026-10-27.json",
+  "pdf_page": 56,
+  "render_sha256": "6cee6945c4f19a1a5e2ba226bd38f482d08f27682e9dc34e0e5675dc3a70a3c5",
+  "render_command": "pdftoppm -f 56 -l 56 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第56页左半叶第1列「後」字起，接第2至4列，止「惜哉」；左第5列另起男子案。",
+  "scan_columns": [
+    "後余應杭",
+    "人之請桐石房勞過度亦患前症或用清氣化痰",
+    "愈甚顧曰我病是腎虛不能納氣歸源治者不悟",
+    "而殁惜哉"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 56,
+      "page_half": "left",
+      "column_from_right": 1,
+      "start_char_one_based": 16
+    },
+    {
+      "pdf_page": 56,
+      "page_half": "left",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 56,
+      "page_half": "left",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 56,
+      "page_half": "left",
+      "column_from_right": 4
+    }
+  ],
+  "transcription_policy": "逐列录正文大字，保留见证读法与冻结案界；现代句读、训点另记。",
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "expected_substitutions": [
+    {
+      "working": "歿",
+      "scan": "殁"
+    }
+  ]
+}
