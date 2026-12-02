@@ -9,3 +9,6 @@
 
 ## 第二轮（v0.2 增量）
 父提交 3ef22241f53557d33f21f0276732f9440abd7e56；上游未变。首批十名称 122 组全部逐组审查：{"explicit":41,"relative":13,"explicit_cross_reference":58,"name_only":6,"explicit_multispan":2,"relative_multispan":2}。新增 35 个候选文献见证，累计 58 个；57 条引用目标候选、41 条组成词元记录、8项待核证据。复用女科既有图读，未新看影像。保留 v0.1 文件不变，round2/group_audit 为增量映射，下一轮统一多跨度 schema 和 loader；临床默认关闭。807条使用候选及11条上下文复核未变。生成阶段 JS 断言通过（7个新增测试）；容器 git ls-remote DNS 失败，Python/JSON Schema 未执行。PR #8 draft 不合并。当前提交 SHA 由分支 ref 解析。
+
+## 第三轮（v0.3 / B03）
+统一研究视图：1242 组索引、58 版本、58 概念、48 候选关系、807 用方记录。远端固定全文复读，1,921 次引文跨度检查、971 条旧 Schema 记录、1,300 条统一视图 Schema 记录及 6 个负向 Schema 测试均无错误。JS 实现覆盖实际使用的 Schema 关键字；不是 Python jsonschema 实际运行。Python loader、旧 Python 校验器和上游全库校验未执行；容器 DNS 失败。保留 v0.1/v0.2 原数据；未补药量、未新核书影、未改变临床隔离。见 unified/HANDOFF.md。下一轮 B04。

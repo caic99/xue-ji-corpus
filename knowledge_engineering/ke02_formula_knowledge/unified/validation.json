@@ -1,0 +1,41 @@
+{
+  "batch": "B03",
+  "version": "0.3.0",
+  "baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "parent": "e07acaa6d5cf262a0d9b121edd3bb533b0d36756",
+  "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "inventory": 1242,
+  "groups_reviewed": 122,
+  "versions": 58,
+  "concepts": 58,
+  "relations": 48,
+  "references": 57,
+  "clauses": 41,
+  "issues": 8,
+  "usage": 807,
+  "usage_roles_reviewed": 11,
+  "usage_roles_unresolved": 796,
+  "source_check": {
+    "method": "GitHub fixed-commit full UTF-8 text readback; JavaScript Unicode code-point spans, metadata parser and structural checks",
+    "source_records": 5361,
+    "cases": 1532,
+    "formula_checks": 8490,
+    "inventory_usage_checks": 6546,
+    "formula_evidence_checks": 1103,
+    "usage_evidence_checks": 818,
+    "errors": 0
+  },
+  "schema_check": {
+    "method": "JavaScript evaluator for every keyword present in existing five schemas plus two new unified schemas; not Python jsonschema",
+    "existing_records_checked": 971,
+    "new_view_records_checked": 1300,
+    "negative_schema_tests_passed": 6,
+    "errors": 0
+  },
+  "python_full_corpus": "not_run_container_dns_failure",
+  "python_loader_execution": "not_run",
+  "upstream_global_validator": "not_run",
+  "clinical_default": false,
+  "unresolved_xref": "XJ-LZWKFH-F-V3-P012",
+  "next": "B04 independent scan and dose/processing scope review; repeat Python validators in a checkout-capable environment"
+}
