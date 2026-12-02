@@ -21,7 +21,9 @@
     "js_exact_span_and_smoke": "passed",
     "python": "not_run",
     "upstream_validators": "not_run",
-    "blocked_by": "container DNS resolution failure for github.com"
+    "blocked_by": "container DNS resolution failure for github.com",
+    "remote_readback_exact_spans": 47,
+    "diff_only_new_ke01_files": true
   },
   "next": [
     "full corpus inventory",
@@ -29,5 +31,7 @@
     "context parser and independent held-out test",
     "expand 100 then 300+ mappings"
   ],
-  "pr_status": "not yet created when state written"
+  "pr_status": "open_draft",
+  "pr_url": "https://github.com/caic99/xue-ji-corpus/pull/7",
+  "research_candidates": 43
 }
