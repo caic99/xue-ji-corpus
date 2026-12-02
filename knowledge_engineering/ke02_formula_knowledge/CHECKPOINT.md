@@ -15,3 +15,6 @@
 
 ## B04a (v0.3.1)
 完成首10见证工作稿文本剂量辖域/炮制/相对组成标注；19候选剂量辖域、21炮制候选、11相对组成词元。8项书影疑点保持open，新增图读0；5项沿用定位，东大V11:1104登记为独立平行本候选。全书溃疡门引用仍未确定。Python专项CI独立分支已创建，run 46920661429 排队中，未称通过。详见 round4a/README.md。
+
+### B03 Python 验收补记
+GitHub Actions 独立分支 research/ke02-python-acceptance，CI commit e9cfd32d08b596b0c2f67b8f4d8ceacc7d80e364，run 46920661429 / job 143600857124 已 success。实际固定语料 blob、Python v0.1、v0.2、v0.3/jsonschema 及拒绝未显式研究参数调用测试全部通过。日志与加载计数见 unified/python_acceptance.json。本次不覆盖 B04a 新增旁路数据，也不等于上游 validate-corpus 完成。此前 v0.3 validation.json 为历史检查记录，不覆盖更新。
