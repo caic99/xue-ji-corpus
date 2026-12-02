@@ -1,0 +1,118 @@
+{
+  "id": "KE02-B04-XREF-XJ-LZWKFH-F-V3-P012",
+  "from_group": "XJ-LZWKFH-F-V3-P012",
+  "source_id": "XJ-LZWKFH-V3-P012",
+  "source_quote": "小柴胡湯（方見潰瘍門）",
+  "source_span": [
+    0,
+    11
+  ],
+  "searched_source_records": 87,
+  "search_sections": [
+    "section: \"潰瘍（謂瘡瘍已出膿者）\"",
+    "section: \"潰瘍作痛\"",
+    "section: \"潰瘍發熱（附惡寒）\""
+  ],
+  "exact_mentions": [
+    {
+      "source_id": "XJ-LZWKFH-V1-P066",
+      "section_raw": "section: \"潰瘍（謂瘡瘍已出膿者）\"",
+      "matches": [
+        {
+          "start": 61,
+          "end": 65,
+          "quote": "小柴胡湯"
+        }
+      ]
+    },
+    {
+      "source_id": "XJ-LZWKFH-V2-P017",
+      "section_raw": "section: \"潰瘍發熱（附惡寒）\"",
+      "matches": [
+        {
+          "start": 43,
+          "end": 47,
+          "quote": "小柴胡湯"
+        }
+      ]
+    },
+    {
+      "source_id": "XJ-LZWKFH-V2-P040",
+      "section_raw": "section: \"潰瘍發熱（附惡寒）\"",
+      "matches": [
+        {
+          "start": 2,
+          "end": 6,
+          "quote": "小柴胡湯"
+        }
+      ]
+    }
+  ],
+  "all_written_name_heading_candidates": [
+    {
+      "source_id": "XJ-LZWKFH-V1-P042",
+      "heading_quote": "小柴胡湯（方見瘰癧門）",
+      "section_raw": "section: \"腫瘍（謂瘡瘍未出膿者）\""
+    },
+    {
+      "source_id": "XJ-LZWKFH-V2-P131",
+      "heading_quote": "小柴胡湯（方見瘰癧門）",
+      "section_raw": "section: \"腦疽\""
+    },
+    {
+      "source_id": "XJ-LZWKFH-V3-P012",
+      "heading_quote": "小柴胡湯（方見潰瘍門）",
+      "section_raw": "section: \"鬢疽\""
+    },
+    {
+      "source_id": "XJ-LZWKFH-V5-P038",
+      "heading_quote": "小柴胡湯　治瘰癧乳癰，便毒下疳，及肝膽經分，一切瘡瘍，發熱潮熱，或飲食少思。",
+      "section_raw": "section: \"瘰癧\""
+    },
+    {
+      "source_id": "XJ-LZWKFH-V5-P133",
+      "heading_quote": "小柴胡湯",
+      "section_raw": "section: \"流注\""
+    },
+    {
+      "source_id": "XJ-LZWKFH-V6-P116",
+      "heading_quote": "小柴胡湯（方見瘰癧門）",
+      "section_raw": "section: \"楊梅瘡\""
+    },
+    {
+      "source_id": "XJ-LZWKFH-V7-P023",
+      "heading_quote": "小柴胡湯（方見瘰癧門）",
+      "section_raw": "section: \"便癰\""
+    },
+    {
+      "source_id": "XJ-LZWKFH-V7-P048",
+      "heading_quote": "小柴胡湯（方見瘰癧門）",
+      "section_raw": "section: \"懸癰\""
+    },
+    {
+      "source_id": "XJ-LZWKFH-V7-P072",
+      "heading_quote": "小柴胡湯（方見瘰癧門）",
+      "section_raw": "section: \"下疳\""
+    },
+    {
+      "source_id": "XJ-LZWKFH-V7-P094",
+      "heading_quote": "小柴胡湯（方見瘰癧門）",
+      "section_raw": "section: \"囊癰\""
+    },
+    {
+      "source_id": "XJ-LZWKFH-V8-P046",
+      "heading_quote": "小柴胡湯",
+      "section_raw": "section: \"乳癰（附乳岩，並男子乳癰）\""
+    },
+    {
+      "source_id": "XJ-LZWKFH-V8-P133",
+      "heading_quote": "小柴胡湯",
+      "section_raw": "section: \"傷損脈法\""
+    }
+  ],
+  "target_group": null,
+  "conclusion": "No independent heading beginning 小柴胡湯 in the working transcription sections labelled 潰瘍; other sections contain candidate headings. Do not infer substitution of 瘰癧門 or a historical omission without scan evidence.",
+  "review_status": "text_search_complete_target_unresolved",
+  "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "default_retrieval": false
+}

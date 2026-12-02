@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/ke02-formula-knowledge",
-  "stage": "unified_research_view",
+  "stage": "B04a_text_scope_review",
   "summary": {
     "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
     "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
@@ -97,8 +97,9 @@
     "coverage_note": "Exact raw group-label mentions within individual source spans, longest match, not all aliases or unnamed prescriptions. Label buckets not identity counts. No clinical default access."
   },
   "remaining": [
-    "Python loader and existing validators execution",
-    "independent scan verification",
+    "Python acceptance run conclusion and any repairs",
+    "8 independent witness rechecks",
+    "48 remaining version textual scope reviews",
     "796 unresolved usage roles",
     "external historical source audit",
     "50-label expansion",
@@ -169,5 +170,29 @@
     "clinical_default": false,
     "unresolved_xref": "XJ-LZWKFH-F-V3-P012",
     "next": "B04 independent scan and dose/processing scope review; repeat Python validators in a checkout-capable environment"
+  },
+  "round4a": {
+    "batch": "B04a",
+    "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "parent": "37c17629fdd2e5eced9ab85b07a50909d9154aa0",
+    "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+    "reviewed_versions": 10,
+    "explicit_versions": 7,
+    "relative_versions": 3,
+    "dose_scope_candidates": 19,
+    "processing_candidates": 21,
+    "relative_operation_tokens": 11,
+    "method_evidence_count": 7,
+    "open_witness_issues": 8,
+    "new_images_viewed": 0,
+    "known_legacy_page_or_image_locators": 5,
+    "unresolved_xref": 1,
+    "text_assertions": 400,
+    "clinical_default": false,
+    "ci_acceptance_branch": "research/ke02-python-acceptance",
+    "ci_acceptance_commit": "e9cfd32d08b596b0c2f67b8f4d8ceacc7d80e364",
+    "ci_acceptance_run_id": 46920661429,
+    "ci_acceptance_result_at_submission": "queued",
+    "remaining_version_text_review": 48
   }
 }
