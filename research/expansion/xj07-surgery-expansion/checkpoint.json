@@ -1,5 +1,5 @@
 {
-  "batch": "XJ07-B01-R",
+  "batch": "XJ07-B02a",
   "date": "2026-12-02",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/xj07-surgery-expansion",
@@ -49,14 +49,22 @@
     "pairwise_count": 33704,
     "line_span_count": 122,
     "work_ref_correction": "200 missing metadata work_ref assigned by stable case_id prefix in expansion only",
-    "manual_text_pair_review": 12
+    "manual_text_pair_review": 12,
+    "reading_drafts": {
+      "count": 22,
+      "normalized_character_equivalence": 22,
+      "scan_reviewed": 0,
+      "expert_reviewed": 0
+    },
+    "electronic_variant_observations": 10,
+    "role_subunit_count": 8
   },
   "next": [
-    "核验现有GitHub Actions结果",
-    "逐叶非案分类及归属复核、完整简体和白话",
-    "取得馆藏书影",
-    "人工裁定跨书候选"
+    "全卷逐叶覆盖分类及其余两卷",
+    "补读底本图像并核定缺字、标点及作者归属",
+    "获取中医笈成固定GitLab快照、SHA256；三书书影下载仍受容器DNS限制",
+    "检查本次PR新head的CI"
   ],
   "commit_note": "本文件随成果原子提交；实际提交SHA从分支及远端核验取得，不自引用",
-  "previous_commit": "73dbe2cbda473e410b3649c0d759da18fc4f1030"
+  "previous_commit": "883a8c39c6354b9b535f72a0fed3826e02830196"
 }
