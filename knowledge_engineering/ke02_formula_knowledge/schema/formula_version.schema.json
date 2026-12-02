@@ -1,0 +1,259 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "concept_id",
+    "group_id",
+    "name",
+    "work",
+    "witness",
+    "source_author_attribution",
+    "composition_kind",
+    "composition_evidence",
+    "ingredient_mentions",
+    "dose_processing_raw",
+    "method_evidence",
+    "method_scope",
+    "group_status",
+    "review",
+    "default_retrieval"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^KE02-V-"
+    },
+    "concept_id": {
+      "type": "string"
+    },
+    "group_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "work": {
+      "type": "string"
+    },
+    "witness": {
+      "type": "string"
+    },
+    "source_author_attribution": {
+      "type": "string"
+    },
+    "composition_kind": {
+      "enum": [
+        "explicit",
+        "relative"
+      ]
+    },
+    "composition_evidence": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "start",
+        "end",
+        "quote",
+        "rights",
+        "source_status",
+        "source_url",
+        "scan_url"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string"
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rights": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scan_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "ingredient_mentions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "raw",
+          "drug_entity_id",
+          "evidence"
+        ],
+        "properties": {
+          "raw": {
+            "type": "string"
+          },
+          "drug_entity_id": {
+            "type": "null"
+          },
+          "evidence": {
+            "type": "object",
+            "required": [
+              "source_id",
+              "start",
+              "end",
+              "quote",
+              "rights",
+              "source_status",
+              "source_url",
+              "scan_url"
+            ],
+            "properties": {
+              "source_id": {
+                "type": "string"
+              },
+              "start": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "quote": {
+                "type": "string",
+                "minLength": 1
+              },
+              "rights": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source_status": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source_url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "scan_url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    },
+    "dose_processing_raw": {
+      "type": "string"
+    },
+    "method_evidence": {
+      "anyOf": [
+        {
+          "type": "object",
+          "required": [
+            "source_id",
+            "start",
+            "end",
+            "quote",
+            "rights",
+            "source_status",
+            "source_url",
+            "scan_url"
+          ],
+          "properties": {
+            "source_id": {
+              "type": "string"
+            },
+            "start": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "end": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "quote": {
+              "type": "string",
+              "minLength": 1
+            },
+            "rights": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source_status": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source_url": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "scan_url": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "method_scope": {
+      "type": "string"
+    },
+    "group_status": {
+      "type": "string"
+    },
+    "review": {
+      "type": "string"
+    },
+    "default_retrieval": {
+      "const": false
+    }
+  },
+  "additionalProperties": false
+}

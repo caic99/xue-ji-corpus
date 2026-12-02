@@ -1,0 +1,107 @@
+{
+  "version": "0.1.0",
+  "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "branch": "research/ke02-formula-knowledge",
+  "stage": "pilot_partial",
+  "summary": {
+    "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+    "source_records": 5361,
+    "cases": 1532,
+    "groups": 1242,
+    "formula_groups_excluding_diagrams": 1241,
+    "distinct_group_labels_including_diagrams": 633,
+    "distinct_formula_candidate_labels": 632,
+    "labels_with_multiple_groups": 197,
+    "exact_case_mentions": 1915,
+    "case_formula_quote_nonempty": 1085,
+    "by_book": {
+      "NKZY": {
+        "groups": 113,
+        "units": 315,
+        "cases": 216,
+        "exact_name_mentions": 149,
+        "case_formula_quote_nonempty": 198,
+        "non_formula_diagram_groups": 0
+      },
+      "NKCZ": {
+        "groups": 116,
+        "units": 337,
+        "cases": 185,
+        "exact_name_mentions": 172,
+        "case_formula_quote_nonempty": 173,
+        "non_formula_diagram_groups": 0
+      },
+      "WKSY": {
+        "groups": 156,
+        "units": 417,
+        "cases": 277,
+        "exact_name_mentions": 374,
+        "case_formula_quote_nonempty": 248,
+        "non_formula_diagram_groups": 1
+      },
+      "LZWKFH": {
+        "groups": 468,
+        "units": 668,
+        "cases": 445,
+        "exact_name_mentions": 636,
+        "case_formula_quote_nonempty": 351,
+        "non_formula_diagram_groups": 0
+      },
+      "KCLY": {
+        "groups": 88,
+        "units": 221,
+        "cases": 81,
+        "exact_name_mentions": 84,
+        "case_formula_quote_nonempty": 62,
+        "non_formula_diagram_groups": 0
+      },
+      "ZTLY": {
+        "groups": 75,
+        "units": 209,
+        "cases": 84,
+        "exact_name_mentions": 47,
+        "case_formula_quote_nonempty": 53,
+        "non_formula_diagram_groups": 0
+      },
+      "LYJY": {
+        "groups": 114,
+        "units": 220,
+        "cases": 125,
+        "exact_name_mentions": 345,
+        "case_formula_quote_nonempty": 0,
+        "non_formula_diagram_groups": 0
+      },
+      "BYCY": {
+        "groups": 112,
+        "units": 112,
+        "cases": 119,
+        "exact_name_mentions": 108,
+        "case_formula_quote_nonempty": 0,
+        "non_formula_diagram_groups": 0
+      }
+    },
+    "pilot_name_clusters": 10,
+    "pilot_concept_candidates": 23,
+    "pilot_versions": 23,
+    "pilot_explicit_composition": 15,
+    "pilot_relative_composition": 8,
+    "pilot_usage_mentions": 807,
+    "pilot_context_reviewed": 11,
+    "relations": 13,
+    "pending_group_count": 5,
+    "confirmed_distinct_formulas": null,
+    "all_corpus_composition_count": null,
+    "all_corpus_name_only_count": null,
+    "all_corpus_unnamed_count": null,
+    "coverage_note": "Exact raw group-label mentions within individual source spans, longest match, not all aliases or unnamed prescriptions. Label buckets not identity counts. No clinical default access."
+  },
+  "remaining": [
+    "full formula identity and composition audit",
+    "external historical witness verification",
+    "human review",
+    "Python validator full run"
+  ],
+  "commit_resolution": "git log -1 -- knowledge_engineering/ke02_formula_knowledge",
+  "clinical_default": false
+}

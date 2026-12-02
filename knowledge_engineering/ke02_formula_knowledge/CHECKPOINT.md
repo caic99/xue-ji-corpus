@@ -1,0 +1,8 @@
+# KE02 checkpoint 2026-12-02
+固定上游 0b6208d000c0ef2823456a970f60b14782183dfa，父 tree dc43c1df8fd319ca0263e31f266216915f7a0461，主文件 blob e8459e27e93711c44357fafcf7d106f97ecaca26。本轮通过 GitHub connector 读取完整主文件、解析全部 yaml 及来源跨度；容器 git ls-remote DNS 失败；使用 GitHub Git Data API 原子创建 tree/commit/ref。生成时执行 JavaScript assertions，详见 validation.json；Python 校验脚本未在真实全库执行。当前交付提交 SHA 无法写入自身内容，以 git log -1 或 GitHub branch ref 为准。
+
+已完成：八书全量旧组和完整方名机械命中盘点；10 个高频名称，23 个独立工作稿见证，807 条候选提及（11 条选定上下文复核），13 同名候选关系。正式与征求意见稿来源分开。详见 inventory_summary.json。
+
+待核：全库简称、同名异方/异名同方、无名方、跨行方名、仅方名和组成计数；逐组标题/组成/炮制/剂量范围、独立版本来源及书影、加减关系和治疗主体；原典、官方附件逐方对照及商业授权。六味丸旧组 needs_review 继承，不开放默认检索。四物湯、加味逍遙散等显著药量差异需书影复核，不改原文；加減八味丸至少两种显式加减表达，不得合并。
+
+下一轮：先完成上述疑点书影定位与药味/剂量逐项标注；50 个重点名称按 priority.json 扩展；逐组分类和别名词表；跑 Python 全库与 schema 校验；专家审校前仍关闭临床检索。

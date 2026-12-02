@@ -1,0 +1,1934 @@
+[
+  {
+    "rank": 1,
+    "name": "補中益氣湯",
+    "mentions": 184,
+    "group_count": 18,
+    "case_count": 174
+  },
+  {
+    "rank": 2,
+    "name": "六味丸",
+    "mentions": 101,
+    "group_count": 1,
+    "case_count": 94
+  },
+  {
+    "rank": 3,
+    "name": "八珍湯",
+    "mentions": 88,
+    "group_count": 22,
+    "case_count": 82
+  },
+  {
+    "rank": 4,
+    "name": "十全大補湯",
+    "mentions": 81,
+    "group_count": 17,
+    "case_count": 79
+  },
+  {
+    "rank": 5,
+    "name": "加味逍遙散",
+    "mentions": 79,
+    "group_count": 6,
+    "case_count": 74
+  },
+  {
+    "rank": 6,
+    "name": "小柴胡湯",
+    "mentions": 65,
+    "group_count": 18,
+    "case_count": 63
+  },
+  {
+    "rank": 7,
+    "name": "四物湯",
+    "mentions": 55,
+    "group_count": 20,
+    "case_count": 50
+  },
+  {
+    "rank": 8,
+    "name": "加減八味丸",
+    "mentions": 54,
+    "group_count": 7,
+    "case_count": 54
+  },
+  {
+    "rank": 9,
+    "name": "歸脾湯",
+    "mentions": 50,
+    "group_count": 7,
+    "case_count": 46
+  },
+  {
+    "rank": 10,
+    "name": "逍遙散",
+    "mentions": 50,
+    "group_count": 6,
+    "case_count": 47
+  },
+  {
+    "rank": 11,
+    "name": "六君子湯",
+    "mentions": 44,
+    "group_count": 17,
+    "case_count": 43
+  },
+  {
+    "rank": 12,
+    "name": "八味丸",
+    "mentions": 37,
+    "group_count": 6,
+    "case_count": 35
+  },
+  {
+    "rank": 13,
+    "name": "荊防敗毒散",
+    "mentions": 32,
+    "group_count": 13,
+    "case_count": 30
+  },
+  {
+    "rank": 14,
+    "name": "仙方活命飲",
+    "mentions": 28,
+    "group_count": 13,
+    "case_count": 28
+  },
+  {
+    "rank": 15,
+    "name": "托裡散",
+    "mentions": 22,
+    "group_count": 9,
+    "case_count": 19
+  },
+  {
+    "rank": 16,
+    "name": "托裡消毒散",
+    "mentions": 22,
+    "group_count": 11,
+    "case_count": 22
+  },
+  {
+    "rank": 17,
+    "name": "消風散",
+    "mentions": 22,
+    "group_count": 6,
+    "case_count": 21
+  },
+  {
+    "rank": 18,
+    "name": "蘆薈丸",
+    "mentions": 18,
+    "group_count": 4,
+    "case_count": 17
+  },
+  {
+    "rank": 19,
+    "name": "人參敗毒散",
+    "mentions": 17,
+    "group_count": 14,
+    "case_count": 17
+  },
+  {
+    "rank": 20,
+    "name": "益氣養榮湯",
+    "mentions": 17,
+    "group_count": 6,
+    "case_count": 17
+  },
+  {
+    "rank": 21,
+    "name": "加味歸脾湯",
+    "mentions": 15,
+    "group_count": 3,
+    "case_count": 15
+  },
+  {
+    "rank": 22,
+    "name": "防風通聖散",
+    "mentions": 15,
+    "group_count": 9,
+    "case_count": 15
+  },
+  {
+    "rank": 23,
+    "name": "十宣散",
+    "mentions": 14,
+    "group_count": 8,
+    "case_count": 14
+  },
+  {
+    "rank": 24,
+    "name": "四君子湯",
+    "mentions": 14,
+    "group_count": 12,
+    "case_count": 10
+  },
+  {
+    "rank": 25,
+    "name": "四味肥兒丸",
+    "mentions": 14,
+    "group_count": 1,
+    "case_count": 11
+  },
+  {
+    "rank": 26,
+    "name": "豆豉餅",
+    "mentions": 14,
+    "group_count": 7,
+    "case_count": 14
+  },
+  {
+    "rank": 27,
+    "name": "桔梗湯",
+    "mentions": 13,
+    "group_count": 3,
+    "case_count": 13
+  },
+  {
+    "rank": 28,
+    "name": "流氣飲",
+    "mentions": 13,
+    "group_count": 1,
+    "case_count": 12
+  },
+  {
+    "rank": 29,
+    "name": "附子餅",
+    "mentions": 13,
+    "group_count": 4,
+    "case_count": 13
+  },
+  {
+    "rank": 30,
+    "name": "龍膽瀉肝湯",
+    "mentions": 13,
+    "group_count": 4,
+    "case_count": 13
+  },
+  {
+    "rank": 31,
+    "name": "五味異功散",
+    "mentions": 12,
+    "group_count": 1,
+    "case_count": 9
+  },
+  {
+    "rank": 32,
+    "name": "清胃散",
+    "mentions": 12,
+    "group_count": 7,
+    "case_count": 12
+  },
+  {
+    "rank": 33,
+    "name": "神效栝蔞散",
+    "mentions": 12,
+    "group_count": 6,
+    "case_count": 12
+  },
+  {
+    "rank": 34,
+    "name": "聖愈湯",
+    "mentions": 12,
+    "group_count": 7,
+    "case_count": 12
+  },
+  {
+    "rank": 35,
+    "name": "金銀花散",
+    "mentions": 12,
+    "group_count": 8,
+    "case_count": 12
+  },
+  {
+    "rank": 36,
+    "name": "大防風湯",
+    "mentions": 11,
+    "group_count": 6,
+    "case_count": 10
+  },
+  {
+    "rank": 37,
+    "name": "獨參湯",
+    "mentions": 11,
+    "group_count": 7,
+    "case_count": 10
+  },
+  {
+    "rank": 38,
+    "name": "當歸膏",
+    "mentions": 11,
+    "group_count": 2,
+    "case_count": 11
+  },
+  {
+    "rank": 39,
+    "name": "九味蘆薈丸",
+    "mentions": 10,
+    "group_count": 1,
+    "case_count": 10
+  },
+  {
+    "rank": 40,
+    "name": "四神丸",
+    "mentions": 10,
+    "group_count": 3,
+    "case_count": 10
+  },
+  {
+    "rank": 41,
+    "name": "方脈流氣飲",
+    "mentions": 10,
+    "group_count": 2,
+    "case_count": 10
+  },
+  {
+    "rank": 42,
+    "name": "當歸補血湯",
+    "mentions": 10,
+    "group_count": 9,
+    "case_count": 10
+  },
+  {
+    "rank": 43,
+    "name": "腎氣丸",
+    "mentions": 10,
+    "group_count": 2,
+    "case_count": 8
+  },
+  {
+    "rank": 44,
+    "name": "萆薢湯",
+    "mentions": 10,
+    "group_count": 1,
+    "case_count": 10
+  },
+  {
+    "rank": 45,
+    "name": "制甘草",
+    "mentions": 9,
+    "group_count": 1,
+    "case_count": 6
+  },
+  {
+    "rank": 46,
+    "name": "大蘆薈丸",
+    "mentions": 9,
+    "group_count": 2,
+    "case_count": 9
+  },
+  {
+    "rank": 47,
+    "name": "犀角地黃湯",
+    "mentions": 8,
+    "group_count": 3,
+    "case_count": 8
+  },
+  {
+    "rank": 48,
+    "name": "二神丸",
+    "mentions": 7,
+    "group_count": 10,
+    "case_count": 7
+  },
+  {
+    "rank": 49,
+    "name": "加味小柴胡湯",
+    "mentions": 7,
+    "group_count": 5,
+    "case_count": 7
+  },
+  {
+    "rank": 50,
+    "name": "加減龍膽瀉肝湯",
+    "mentions": 7,
+    "group_count": 5,
+    "case_count": 7
+  },
+  {
+    "rank": 51,
+    "name": "梔子清肝散",
+    "mentions": 7,
+    "group_count": 3,
+    "case_count": 7
+  },
+  {
+    "rank": 52,
+    "name": "滋腎丸",
+    "mentions": 7,
+    "group_count": 7,
+    "case_count": 6
+  },
+  {
+    "rank": 53,
+    "name": "薏苡仁湯",
+    "mentions": 7,
+    "group_count": 2,
+    "case_count": 7
+  },
+  {
+    "rank": 54,
+    "name": "七味白朮散",
+    "mentions": 6,
+    "group_count": 5,
+    "case_count": 6
+  },
+  {
+    "rank": 55,
+    "name": "參蘇飲",
+    "mentions": 6,
+    "group_count": 2,
+    "case_count": 6
+  },
+  {
+    "rank": 56,
+    "name": "四生散",
+    "mentions": 6,
+    "group_count": 6,
+    "case_count": 6
+  },
+  {
+    "rank": 57,
+    "name": "太乙膏",
+    "mentions": 6,
+    "group_count": 2,
+    "case_count": 6
+  },
+  {
+    "rank": 58,
+    "name": "奪命丹",
+    "mentions": 6,
+    "group_count": 4,
+    "case_count": 6
+  },
+  {
+    "rank": 59,
+    "name": "易老祛風丸",
+    "mentions": 6,
+    "group_count": 1,
+    "case_count": 6
+  },
+  {
+    "rank": 60,
+    "name": "清心蓮子飲",
+    "mentions": 6,
+    "group_count": 8,
+    "case_count": 6
+  },
+  {
+    "rank": 61,
+    "name": "解毒散",
+    "mentions": 6,
+    "group_count": 5,
+    "case_count": 6
+  },
+  {
+    "rank": 62,
+    "name": "黃連解毒湯",
+    "mentions": 6,
+    "group_count": 8,
+    "case_count": 6
+  },
+  {
+    "rank": 63,
+    "name": "黑丸子",
+    "mentions": 6,
+    "group_count": 1,
+    "case_count": 6
+  },
+  {
+    "rank": 64,
+    "name": "人參養榮湯",
+    "mentions": 5,
+    "group_count": 6,
+    "case_count": 5
+  },
+  {
+    "rank": 65,
+    "name": "內疏黃連湯",
+    "mentions": 5,
+    "group_count": 4,
+    "case_count": 5
+  },
+  {
+    "rank": 66,
+    "name": "升麻湯",
+    "mentions": 5,
+    "group_count": 3,
+    "case_count": 5
+  },
+  {
+    "rank": 67,
+    "name": "必效散",
+    "mentions": 5,
+    "group_count": 4,
+    "case_count": 5
+  },
+  {
+    "rank": 68,
+    "name": "柴胡清肝散",
+    "mentions": 5,
+    "group_count": 4,
+    "case_count": 5
+  },
+  {
+    "rank": 69,
+    "name": "桃仁承氣湯",
+    "mentions": 5,
+    "group_count": 4,
+    "case_count": 5
+  },
+  {
+    "rank": 70,
+    "name": "涼膈散",
+    "mentions": 5,
+    "group_count": 6,
+    "case_count": 5
+  },
+  {
+    "rank": 71,
+    "name": "清涼飲",
+    "mentions": 5,
+    "group_count": 10,
+    "case_count": 5
+  },
+  {
+    "rank": 72,
+    "name": "清燥湯",
+    "mentions": 5,
+    "group_count": 4,
+    "case_count": 5
+  },
+  {
+    "rank": 73,
+    "name": "瀉青丸",
+    "mentions": 5,
+    "group_count": 3,
+    "case_count": 5
+  },
+  {
+    "rank": 74,
+    "name": "異功散",
+    "mentions": 5,
+    "group_count": 4,
+    "case_count": 5
+  },
+  {
+    "rank": 75,
+    "name": "越鞠丸",
+    "mentions": 5,
+    "group_count": 4,
+    "case_count": 4
+  },
+  {
+    "rank": 76,
+    "name": "黃連消毒散",
+    "mentions": 5,
+    "group_count": 3,
+    "case_count": 4
+  },
+  {
+    "rank": 77,
+    "name": "二陳湯",
+    "mentions": 4,
+    "group_count": 6,
+    "case_count": 4
+  },
+  {
+    "rank": 78,
+    "name": "人參荊芥散",
+    "mentions": 4,
+    "group_count": 2,
+    "case_count": 4
+  },
+  {
+    "rank": 79,
+    "name": "加味逍遥散",
+    "mentions": 4,
+    "group_count": 1,
+    "case_count": 4
+  },
+  {
+    "rank": 80,
+    "name": "四物二連湯",
+    "mentions": 4,
+    "group_count": 2,
+    "case_count": 4
+  },
+  {
+    "rank": 81,
+    "name": "失笑散",
+    "mentions": 4,
+    "group_count": 3,
+    "case_count": 4
+  },
+  {
+    "rank": 82,
+    "name": "如聖餅",
+    "mentions": 4,
+    "group_count": 1,
+    "case_count": 3
+  },
+  {
+    "rank": 83,
+    "name": "愈風丹",
+    "mentions": 4,
+    "group_count": 2,
+    "case_count": 4
+  },
+  {
+    "rank": 84,
+    "name": "排膿散",
+    "mentions": 4,
+    "group_count": 2,
+    "case_count": 4
+  },
+  {
+    "rank": 85,
+    "name": "潤腸丸",
+    "mentions": 4,
+    "group_count": 4,
+    "case_count": 4
+  },
+  {
+    "rank": 86,
+    "name": "烏金膏",
+    "mentions": 4,
+    "group_count": 2,
+    "case_count": 4
+  },
+  {
+    "rank": 87,
+    "name": "牛黃清心丸",
+    "mentions": 4,
+    "group_count": 1,
+    "case_count": 4
+  },
+  {
+    "rank": 88,
+    "name": "玉真散",
+    "mentions": 4,
+    "group_count": 2,
+    "case_count": 4
+  },
+  {
+    "rank": 89,
+    "name": "生脈散",
+    "mentions": 4,
+    "group_count": 4,
+    "case_count": 4
+  },
+  {
+    "rank": 90,
+    "name": "當歸拈痛湯",
+    "mentions": 4,
+    "group_count": 1,
+    "case_count": 4
+  },
+  {
+    "rank": 91,
+    "name": "當歸飲子",
+    "mentions": 4,
+    "group_count": 3,
+    "case_count": 4
+  },
+  {
+    "rank": 92,
+    "name": "神異膏",
+    "mentions": 4,
+    "group_count": 3,
+    "case_count": 4
+  },
+  {
+    "rank": 93,
+    "name": "胡麻散",
+    "mentions": 4,
+    "group_count": 1,
+    "case_count": 4
+  },
+  {
+    "rank": 94,
+    "name": "葛根牛蒡子湯",
+    "mentions": 4,
+    "group_count": 1,
+    "case_count": 4
+  },
+  {
+    "rank": 95,
+    "name": "蠟礬丸",
+    "mentions": 4,
+    "group_count": 2,
+    "case_count": 4
+  },
+  {
+    "rank": 96,
+    "name": "補陰八珍湯",
+    "mentions": 4,
+    "group_count": 1,
+    "case_count": 3
+  },
+  {
+    "rank": 97,
+    "name": "還少丹",
+    "mentions": 4,
+    "group_count": 3,
+    "case_count": 4
+  },
+  {
+    "rank": 98,
+    "name": "針頭散",
+    "mentions": 4,
+    "group_count": 3,
+    "case_count": 4
+  },
+  {
+    "rank": 99,
+    "name": "九味羌活湯",
+    "mentions": 3,
+    "group_count": 2,
+    "case_count": 3
+  },
+  {
+    "rank": 100,
+    "name": "二聖散",
+    "mentions": 3,
+    "group_count": 1,
+    "case_count": 3
+  },
+  {
+    "rank": 101,
+    "name": "五積散",
+    "mentions": 3,
+    "group_count": 1,
+    "case_count": 3
+  },
+  {
+    "rank": 102,
+    "name": "參附湯",
+    "mentions": 3,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 103,
+    "name": "四七湯",
+    "mentions": 3,
+    "group_count": 5,
+    "case_count": 3
+  },
+  {
+    "rank": 104,
+    "name": "大連翹飲",
+    "mentions": 3,
+    "group_count": 3,
+    "case_count": 3
+  },
+  {
+    "rank": 105,
+    "name": "天麻丸",
+    "mentions": 3,
+    "group_count": 2,
+    "case_count": 3
+  },
+  {
+    "rank": 106,
+    "name": "安胎飲",
+    "mentions": 3,
+    "group_count": 1,
+    "case_count": 3
+  },
+  {
+    "rank": 107,
+    "name": "承氣湯",
+    "mentions": 3,
+    "group_count": 1,
+    "case_count": 3
+  },
+  {
+    "rank": 108,
+    "name": "散腫潰堅湯",
+    "mentions": 3,
+    "group_count": 2,
+    "case_count": 3
+  },
+  {
+    "rank": 109,
+    "name": "椒仁丸",
+    "mentions": 3,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 110,
+    "name": "瓜子仁湯",
+    "mentions": 3,
+    "group_count": 1,
+    "case_count": 3
+  },
+  {
+    "rank": 111,
+    "name": "當歸六黃湯",
+    "mentions": 3,
+    "group_count": 3,
+    "case_count": 3
+  },
+  {
+    "rank": 112,
+    "name": "瘡科流氣飲",
+    "mentions": 3,
+    "group_count": 2,
+    "case_count": 3
+  },
+  {
+    "rank": 113,
+    "name": "破棺丹",
+    "mentions": 3,
+    "group_count": 4,
+    "case_count": 3
+  },
+  {
+    "rank": 114,
+    "name": "神功散",
+    "mentions": 3,
+    "group_count": 4,
+    "case_count": 3
+  },
+  {
+    "rank": 115,
+    "name": "紫菀茸湯",
+    "mentions": 3,
+    "group_count": 1,
+    "case_count": 3
+  },
+  {
+    "rank": 116,
+    "name": "肥兒丸",
+    "mentions": 3,
+    "group_count": 1,
+    "case_count": 3
+  },
+  {
+    "rank": 117,
+    "name": "芍藥湯",
+    "mentions": 3,
+    "group_count": 1,
+    "case_count": 3
+  },
+  {
+    "rank": 118,
+    "name": "藜蘆膏",
+    "mentions": 3,
+    "group_count": 1,
+    "case_count": 3
+  },
+  {
+    "rank": 119,
+    "name": "補隂八珍湯",
+    "mentions": 3,
+    "group_count": 1,
+    "case_count": 3
+  },
+  {
+    "rank": 120,
+    "name": "附子理中湯",
+    "mentions": 3,
+    "group_count": 4,
+    "case_count": 3
+  },
+  {
+    "rank": 121,
+    "name": "香砂六君子湯",
+    "mentions": 3,
+    "group_count": 5,
+    "case_count": 3
+  },
+  {
+    "rank": 122,
+    "name": "香連丸",
+    "mentions": 3,
+    "group_count": 2,
+    "case_count": 3
+  },
+  {
+    "rank": 123,
+    "name": "香附餅",
+    "mentions": 3,
+    "group_count": 1,
+    "case_count": 3
+  },
+  {
+    "rank": 124,
+    "name": "黃連丸",
+    "mentions": 3,
+    "group_count": 1,
+    "case_count": 3
+  },
+  {
+    "rank": 125,
+    "name": "五香連翹湯",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 126,
+    "name": "人參丸",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 127,
+    "name": "人參固本丸",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 128,
+    "name": "人參平肺散",
+    "mentions": 2,
+    "group_count": 5,
+    "case_count": 2
+  },
+  {
+    "rank": 129,
+    "name": "內塞散",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 130,
+    "name": "內托復煎散",
+    "mentions": 2,
+    "group_count": 3,
+    "case_count": 2
+  },
+  {
+    "rank": 131,
+    "name": "內托羌活湯",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 132,
+    "name": "內托黃耆酒煎湯",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 133,
+    "name": "內補黃耆湯",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 134,
+    "name": "八正散",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 135,
+    "name": "加味四物湯",
+    "mentions": 2,
+    "group_count": 3,
+    "case_count": 2
+  },
+  {
+    "rank": 136,
+    "name": "加味敗毒散",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 137,
+    "name": "加味清胃散",
+    "mentions": 2,
+    "group_count": 3,
+    "case_count": 2
+  },
+  {
+    "rank": 138,
+    "name": "四順散",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 139,
+    "name": "地骨皮散",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 140,
+    "name": "大黃湯",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 141,
+    "name": "射干湯",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 142,
+    "name": "導水丸",
+    "mentions": 2,
+    "group_count": 3,
+    "case_count": 2
+  },
+  {
+    "rank": 143,
+    "name": "復元活血湯",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 144,
+    "name": "復元通氣散",
+    "mentions": 2,
+    "group_count": 3,
+    "case_count": 2
+  },
+  {
+    "rank": 145,
+    "name": "托裏散",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 146,
+    "name": "托裡當歸湯",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 147,
+    "name": "抱龍丸",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 148,
+    "name": "換肌消毒散",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 149,
+    "name": "散腫潰堅丸",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 150,
+    "name": "木香餅",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 151,
+    "name": "梅仁湯",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 152,
+    "name": "法制清氣化痰丸",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 153,
+    "name": "清咽利膈湯",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 154,
+    "name": "牛黄解毒丸",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 155,
+    "name": "玉露散",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 156,
+    "name": "理中湯",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 157,
+    "name": "甘桔湯",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 158,
+    "name": "生地黃丸",
+    "mentions": 2,
+    "group_count": 3,
+    "case_count": 2
+  },
+  {
+    "rank": 159,
+    "name": "當歸地黃湯",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 160,
+    "name": "白芷升麻湯",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 161,
+    "name": "砭法",
+    "mentions": 2,
+    "group_count": 4,
+    "case_count": 2
+  },
+  {
+    "rank": 162,
+    "name": "神效當歸膏",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 163,
+    "name": "秦艽防風湯",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 164,
+    "name": "羌活散",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 165,
+    "name": "羌活當歸散",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 166,
+    "name": "藿香正氣散",
+    "mentions": 2,
+    "group_count": 3,
+    "case_count": 2
+  },
+  {
+    "rank": 167,
+    "name": "蛇床子散",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 168,
+    "name": "補氣瀉榮湯",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 169,
+    "name": "連翹飲子",
+    "mentions": 2,
+    "group_count": 3,
+    "case_count": 2
+  },
+  {
+    "rank": 170,
+    "name": "雙解散",
+    "mentions": 2,
+    "group_count": 2,
+    "case_count": 2
+  },
+  {
+    "rank": 171,
+    "name": "雲母膏",
+    "mentions": 2,
+    "group_count": 1,
+    "case_count": 2
+  },
+  {
+    "rank": 172,
+    "name": "三因勝駿丸",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 173,
+    "name": "三生飲",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 174,
+    "name": "三黃丸",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 175,
+    "name": "不換金正氣散",
+    "mentions": 1,
+    "group_count": 4,
+    "case_count": 1
+  },
+  {
+    "rank": 176,
+    "name": "九味解毒散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 177,
+    "name": "乳香定痛散",
+    "mentions": 1,
+    "group_count": 5,
+    "case_count": 1
+  },
+  {
+    "rank": 178,
+    "name": "五利大黃湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 179,
+    "name": "五苓散",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 180,
+    "name": "交加散",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 181,
+    "name": "人參五味子湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 182,
+    "name": "人參安胃散",
+    "mentions": 1,
+    "group_count": 3,
+    "case_count": 1
+  },
+  {
+    "rank": 183,
+    "name": "人參橘皮湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 184,
+    "name": "人參補肺湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 185,
+    "name": "人參養肺湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 186,
+    "name": "人參養胃湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 187,
+    "name": "人參黃耆湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 188,
+    "name": "內托黃耆柴胡湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 189,
+    "name": "分心氣飲",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 190,
+    "name": "加味四君子湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 191,
+    "name": "加味四斤丸",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 192,
+    "name": "加味消毒散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 193,
+    "name": "加味理中湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 194,
+    "name": "加味芎歸湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 195,
+    "name": "加減金匱腎氣丸",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 196,
+    "name": "化毒丹",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 197,
+    "name": "升陽益胃湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 198,
+    "name": "半夏左經湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 199,
+    "name": "參苓白朮散",
+    "mentions": 1,
+    "group_count": 3,
+    "case_count": 1
+  },
+  {
+    "rank": 200,
+    "name": "參苓白术散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 201,
+    "name": "和肝補脾湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 202,
+    "name": "四生丸",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 203,
+    "name": "地黃清肺飲",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 204,
+    "name": "大芎黃湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 205,
+    "name": "大黃左經湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 206,
+    "name": "安腎丸",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 207,
+    "name": "定痛托裡散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 208,
+    "name": "寧肺散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 209,
+    "name": "寧肺湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 210,
+    "name": "寶鑑換肌散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 211,
+    "name": "射干連翹散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 212,
+    "name": "小續命湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 213,
+    "name": "局方換腿丸",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 214,
+    "name": "托裡榮衛湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 215,
+    "name": "托裡溫中湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 216,
+    "name": "托裡溫經湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 217,
+    "name": "托裡養榮湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 218,
+    "name": "抵當湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 219,
+    "name": "搜風順氣丸",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 220,
+    "name": "柴芍參苓散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 221,
+    "name": "栁華散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 222,
+    "name": "栝子仁湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 223,
+    "name": "槐花散",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 224,
+    "name": "樺皮散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 225,
+    "name": "清中解鬱湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 226,
+    "name": "清咽消毒散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 227,
+    "name": "清心湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 228,
+    "name": "清熱消毒散",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 229,
+    "name": "清肝益榮湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 230,
+    "name": "清肝解鬱湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 231,
+    "name": "濟生犀角地黃湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 232,
+    "name": "濟陰地黃丸",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 233,
+    "name": "火龍膏",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 234,
+    "name": "犀角升麻湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 235,
+    "name": "犀角地黄湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 236,
+    "name": "獨活寄生湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 237,
+    "name": "獨活湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 238,
+    "name": "玄參升麻湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 239,
+    "name": "玉燭散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 240,
+    "name": "當歸川芎散",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 241,
+    "name": "當歸郁李仁湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 242,
+    "name": "當歸飲",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 243,
+    "name": "當歸龍薈丸",
+    "mentions": 1,
+    "group_count": 5,
+    "case_count": 1
+  },
+  {
+    "rank": 244,
+    "name": "皁角子丸",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 245,
+    "name": "益氣聰明湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 246,
+    "name": "益脾清肝散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 247,
+    "name": "神應養真丹",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 248,
+    "name": "秦艽升麻湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 249,
+    "name": "秦艽地黃湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 250,
+    "name": "秦艽蒼朮湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 251,
+    "name": "竹葉黃耆湯",
+    "mentions": 1,
+    "group_count": 5,
+    "case_count": 1
+  },
+  {
+    "rank": 252,
+    "name": "羌活勝濕湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 253,
+    "name": "羌活白芷散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 254,
+    "name": "羌活防風湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 255,
+    "name": "羌活附子湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 256,
+    "name": "胃苓散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 257,
+    "name": "芍藥參苓飲",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 258,
+    "name": "花蕊石散",
+    "mentions": 1,
+    "group_count": 3,
+    "case_count": 1
+  },
+  {
+    "rank": 259,
+    "name": "茵陳五苓散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 260,
+    "name": "葶藶散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 261,
+    "name": "薄荷丹",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 262,
+    "name": "解毒防風湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 263,
+    "name": "連翹飲",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 264,
+    "name": "遇仙無比丸",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 265,
+    "name": "選奇湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 266,
+    "name": "阿魏膏",
+    "mentions": 1,
+    "group_count": 4,
+    "case_count": 1
+  },
+  {
+    "rank": 267,
+    "name": "附子六物湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 268,
+    "name": "除濕和血湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 269,
+    "name": "陰陽散",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 270,
+    "name": "青龍湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 271,
+    "name": "麥門冬湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 272,
+    "name": "麻黃左經湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 273,
+    "name": "黃耆人參湯",
+    "mentions": 1,
+    "group_count": 2,
+    "case_count": 1
+  },
+  {
+    "rank": 274,
+    "name": "黃耆六一湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  },
+  {
+    "rank": 275,
+    "name": "黃芩清肺飲",
+    "mentions": 1,
+    "group_count": 3,
+    "case_count": 1
+  },
+  {
+    "rank": 276,
+    "name": "龍膽㵼肝湯",
+    "mentions": 1,
+    "group_count": 1,
+    "case_count": 1
+  }
+]

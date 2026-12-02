@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "identity_status",
+    "aliases",
+    "version_ids",
+    "review",
+    "default_retrieval"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^KE02-C-"
+    },
+    "name": {
+      "type": "string"
+    },
+    "identity_status": {
+      "type": "string"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "raw",
+          "evidence",
+          "status"
+        ],
+        "properties": {
+          "raw": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "object",
+            "required": [
+              "source_id",
+              "start",
+              "end",
+              "quote",
+              "rights",
+              "source_status",
+              "source_url",
+              "scan_url"
+            ],
+            "properties": {
+              "source_id": {
+                "type": "string"
+              },
+              "start": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "quote": {
+                "type": "string",
+                "minLength": 1
+              },
+              "rights": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source_status": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source_url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "scan_url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false
+          },
+          "status": {
+            "const": "local_alias_only"
+          }
+        }
+      }
+    },
+    "version_ids": {
+      "type": "array"
+    },
+    "review": {
+      "type": "string"
+    },
+    "default_retrieval": {
+      "const": false
+    }
+  },
+  "additionalProperties": false
+}

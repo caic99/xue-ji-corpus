@@ -1,0 +1,45 @@
+[
+  {
+    "title": "古代经典名方目录（第一批）",
+    "year": 2018,
+    "status": "published",
+    "url": "https://mpa.yn.gov.cn/zfxxgk/zcwj/qtwj/gjwj/201804/t20180418_1224045.html",
+    "license": "official notice; attachments/third party transcription rights not audited; link only"
+  },
+  {
+    "title": "古代经典名方目录（第二批）",
+    "year": 2023,
+    "status": "published",
+    "url": "https://www.cpi.ac.cn/tggg/qtggtg/202309/t20230906_388725.html",
+    "license": "link only; no imported data"
+  },
+  {
+    "title": "古代经典名方关键信息表（旋覆代赭汤等43首方剂）",
+    "year": 2025,
+    "status": "published",
+    "url": "https://www.cpi.ac.cn/tggg/qtggtg/202502/t20250225_426092.html",
+    "license": "link only; modern reference isolated"
+  },
+  {
+    "title": "古代经典名方关键信息表（茵陈蒿汤等88首方剂）（征求意见稿）",
+    "year": 2026,
+    "status": "consultation_draft_final_not_verified",
+    "url": "https://www.cpi.ac.cn/tggg/qtggtg/202610/t20261026_431250.html",
+    "license": "link only; no final status assumed"
+  },
+  {
+    "title": "中医笈成",
+    "status": "upstream_provenance_CC0_as_stated_in_NOTICE",
+    "url": "https://jicheng.tw/tcm/copyright.html"
+  },
+  {
+    "title": "Kanripo",
+    "status": "upstream_CC_BY_SA_version_unspecified",
+    "url": "https://www.kanripo.org/"
+  },
+  {
+    "title": "Wikisource 四库本",
+    "status": "upstream_CC_BY_SA_4.0",
+    "url": "https://zh.wikisource.org/wiki/薛氏醫案_(四庫全書本)"
+  }
+]

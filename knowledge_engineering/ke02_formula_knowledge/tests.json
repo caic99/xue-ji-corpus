@@ -1,0 +1,47 @@
+[
+  {
+    "query": "加減八味丸",
+    "expect_group_ids": [
+      "XJ-NKZY-F-V1-P170",
+      "XJ-WKSY-F-V4-P173"
+    ],
+    "mode": "name",
+    "must_not_merge": true
+  },
+  {
+    "query": "腎氣丸",
+    "expect_group_ids": [
+      "XJ-NKZY-F-V1-P171"
+    ],
+    "mode": "local_alias",
+    "must_not_merge": true
+  },
+  {
+    "query": "五味子",
+    "expect_group_ids": [
+      "XJ-WKSY-F-V4-P173",
+      "XJ-LZWKFH-F-V5-P167"
+    ],
+    "mode": "ingredient_mention",
+    "must_not_merge": true
+  },
+  {
+    "query": "四物湯",
+    "expect_group_ids": [
+      "XJ-NKZY-F-V1-P138",
+      "XJ-NKCZ-F-V2-P242"
+    ],
+    "mode": "name",
+    "must_not_merge": true
+  },
+  {
+    "query": "XJ-NKZY-C-V1-P022-1",
+    "expect_role": "proposed_not_documented_as_administered",
+    "mode": "case"
+  },
+  {
+    "query": "XJ-NKCZ-C-V2-P075-1",
+    "expect_role": "other_person_actual_reported",
+    "mode": "case"
+  }
+]
