@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KE01 research pilot",
+  "type": "object",
+  "required": [
+    "version",
+    "upstream_commit",
+    "concepts",
+    "ancient_terms",
+    "modern_variants",
+    "mappings",
+    "negative_rules",
+    "cases",
+    "context_contract",
+    "tests",
+    "results"
+  ],
+  "properties": {
+    "version": {
+      "const": "0.1.0"
+    },
+    "upstream_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "concepts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "definition_scope",
+          "kind",
+          "attributes",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "pattern": "^KE01-S-[0-9]{4}$"
+          },
+          "kind": {
+            "const": "symptom_or_sign"
+          },
+          "attributes": {
+            "type": "object",
+            "required": [
+              "anatomy",
+              "quality",
+              "severity",
+              "time",
+              "frequency",
+              "trigger",
+              "relief"
+            ]
+          }
+        }
+      }
+    },
+    "ancient_terms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "normalized",
+          "attested_simplified",
+          "traditional_attested",
+          "original_glyph_verification",
+          "physician",
+          "work_id"
+        ],
+        "properties": {
+          "id": {
+            "pattern": "^KE01-A-[0-9]{4}$"
+          }
+        }
+      }
+    },
+    "modern_variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "concept_id",
+          "text",
+          "origin"
+        ],
+        "properties": {
+          "origin": {
+            "const": "synthetic_ai_not_patient"
+          }
+        }
+      }
+    },
+    "mappings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "concept_id",
+          "ancient_id",
+          "relation",
+          "scope",
+          "rationale",
+          "counterevidence",
+          "evidence",
+          "external_references",
+          "source_status",
+          "review_status",
+          "default_retrieval",
+          "research_candidate",
+          "license",
+          "clinical_use_eligible"
+        ],
+        "properties": {
+          "id": {
+            "pattern": "^KE01-M-[0-9]{4}$"
+          },
+          "relation": {
+            "enum": [
+              "exact",
+              "near",
+              "modern_broader",
+              "modern_narrower",
+              "partial",
+              "contextual",
+              "related",
+              "not_equivalent",
+              "uncertain"
+            ]
+          },
+          "default_retrieval": {
+            "const": false
+          },
+          "clinical_use_eligible": {
+            "const": false
+          },
+          "research_candidate": {
+            "type": "boolean"
+          },
+          "review_status": {
+            "const": "model_draft_pending_expert"
+          },
+          "evidence": {
+            "type": "object",
+            "required": [
+              "case_id",
+              "source_ids",
+              "frozen_case_spans",
+              "source_path",
+              "source_url",
+              "commit",
+              "blob",
+              "coordinate_system",
+              "start",
+              "end_exclusive",
+              "quote",
+              "context",
+              "raw_term_spans",
+              "scan_and_alignment_links"
+            ],
+            "properties": {
+              "start": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_exclusive": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "source_ids": {
+                "type": "array",
+                "minItems": 1
+              },
+              "scan_and_alignment_links": {
+                "type": "array",
+                "minItems": 1
+              },
+              "raw_term_spans": {
+                "type": "null"
+              },
+              "coordinate_system": {
+                "const": "simplified_body_unicode_codepoint_zero_based_half_open"
+              }
+            }
+          }
+        }
+      }
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "case_id",
+          "work_id",
+          "source_path",
+          "source_url",
+          "blob",
+          "body",
+          "source_case_spans",
+          "scan_and_alignment_links",
+          "source_status",
+          "partition"
+        ],
+        "properties": {
+          "partition": {
+            "enum": [
+              "development",
+              "holdout"
+            ]
+          }
+        }
+      }
+    },
+    "negative_rules": {
+      "type": "array"
+    },
+    "context_contract": {
+      "type": "object"
+    },
+    "tests": {
+      "type": "array"
+    },
+    "results": {
+      "type": "object"
+    }
+  }
+}
