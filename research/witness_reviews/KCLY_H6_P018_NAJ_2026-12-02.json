@@ -1,0 +1,19 @@
+{
+  "case_id": "XJ-KCLY-C-H6-P018-1",
+  "review_date": "2026-12-02",
+  "human_adjudication": "pending",
+  "scope": "targeted_reading_in_second_holding_not_separate_case_count",
+  "holding_institution": "日本国立公文书馆内阁文库",
+  "title": "薛氏医按 · 口歯類要巻１",
+  "shelfmark": "302-0001-0038",
+  "catalogue_url": "https://www.digital.archives.go.jp/item/578380",
+  "manifest_url": "https://www.digital.archives.go.jp/api/iiif/578380/manifest.json",
+  "manifest_sha256": "04985f15eaa8af02bfabcd6626ec6063650b1590677ba73c156da3350133cbd4",
+  "canvas_ordinal": 22,
+  "canvas_uri": "https://www.digital.archives.go.jp/api/iiif/578380/canvas/C103127631400",
+  "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127631400/iiif/M1000000000000091687_0022.jp2/full/max/0/native.jpg",
+  "image_sha256": "c91f09e41652a98bc3227f7bc4d0ca34e1ddd9c547cfaa50bcb1292c888813ff",
+  "location": "第22图右半叶，中段「而談笑舉動」下连续可见两个「一」。",
+  "scan_text": "而談笑舉動一一如常矣",
+  "finding": "两「一」分列为相邻两个字位，确认国图相同字串中的训点不计入正文。"
+}

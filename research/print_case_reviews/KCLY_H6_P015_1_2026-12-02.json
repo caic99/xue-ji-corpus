@@ -1,0 +1,107 @@
+{
+  "case_id": "XJ-KCLY-C-H6-P015-1",
+  "review_date": "2026-12-02",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "expert_collated_cases": 0,
+  "full_case_model_image_comparisons": 1,
+  "pdf_record": "research/scan_reviews/KCLY_target_spots_2026-10-27.json",
+  "pdf_page": 23,
+  "render_sha256": "7e178833ab3a474b85613201532668a06f900be2a648314b01abf47a517b4843",
+  "render_command": "pdftoppm -f 23 -l 23 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第23页左3至9列接第24页右1列，自「憲副姜時川」起，换页在「喉／果」间，止「反速其歿」。第24页右2列另起吴上舍案。",
+  "scan_columns": [
+    "憲副姜時川癸卯冬就診于余右寸浮數有力口",
+    "中有瘡余曰此胃火傳於肺也當薄滋味慎起居",
+    "甲辰秋復就診尺脉洪數而無力余曰此肺金不",
+    "能生腎水宜靜養以滋化源彼云今喉間及耳内",
+    "不時燥痛肢體不時發熱若無根之火殞無疑矣",
+    "後謂劉古峽云立齋謂我之病可疑至乙巳孟春",
+    "古峽謂余曰姜公之病已如尊料遂同余往視喉",
+    "果腫潰脉愈洪大或用瀉火之藥反速其歿"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 23,
+      "page_half": "left",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 23,
+      "page_half": "left",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 23,
+      "page_half": "left",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 23,
+      "page_half": "left",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 23,
+      "page_half": "left",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 23,
+      "page_half": "left",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 23,
+      "page_half": "left",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 24,
+      "page_half": "right",
+      "column_from_right": 1
+    }
+  ],
+  "transcription_policy": "逐列保留正文大字，训点及现代标点不入录文。",
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "expected_substitutions": [
+    {
+      "working": "於",
+      "scan": "于"
+    },
+    {
+      "working": "予",
+      "scan": "余"
+    },
+    {
+      "working": "脈",
+      "scan": "脉"
+    },
+    {
+      "working": "內",
+      "scan": "内"
+    },
+    {
+      "working": "餘",
+      "scan": "余"
+    },
+    {
+      "working": "脈",
+      "scan": "脉"
+    }
+  ],
+  "page_renders": [
+    {
+      "pdf_page": 23,
+      "render_sha256": "7e178833ab3a474b85613201532668a06f900be2a648314b01abf47a517b4843",
+      "render_command": "pdftoppm -f 23 -l 23 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    },
+    {
+      "pdf_page": 24,
+      "render_sha256": "18f8a44dbdf8360e4bc9e1e130f510d49f72fd7aeb816c90fb1bb2ab9e51c510",
+      "render_command": "pdftoppm -f 24 -l 24 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    }
+  ]
+}

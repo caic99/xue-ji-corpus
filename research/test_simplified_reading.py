@@ -1,3 +1,4 @@
+import csv
 import hashlib
 import json
 from pathlib import Path
@@ -22,6 +23,29 @@ class SimplifiedReadingTests(unittest.TestCase):
             convert_reading("乾薑、乾卦、黃栢、脇痛、脉芤而濇、澁、𤣥，&KR1792;。", convert),
             "干姜、乾卦、黄柏、胁痛、脉芤而涩、涩、𤣥，&KR1792;。",
         )
+
+    def test_case_reading_index_covers_fixed_roster(self):
+        research = SCRIPT.parent
+        reading = research / "simplified_reading"
+        with (research / "samples" / "manifest_160_v1.csv").open(encoding="utf-8", newline="") as src:
+            expected = {row["case_id"] for row in csv.DictReader(src)}
+        with (reading / "progress.csv").open(encoding="utf-8", newline="") as src:
+            rows = list(csv.DictReader(src))
+        self.assertEqual(len(rows), len(expected))
+        self.assertEqual({row["case_id"] for row in rows}, expected)
+
+        pending = (reading / "pending.md").read_text(encoding="utf-8")
+        pending_ids = set(re.findall(r"^## \[([^\]]+)\]", pending, re.MULTILINE))
+        self.assertEqual(pending_ids, {row["case_id"] for row in rows if int(row["pending_terms"])})
+        self.assertEqual(len(re.findall(r"^- ", pending, re.MULTILINE)), sum(int(row["pending_terms"]) for row in rows))
+
+        for row in rows:
+            with self.subTest(case_id=row["case_id"]):
+                path = (reading / row["reading_file"]).resolve()
+                self.assertTrue(path.is_relative_to(research.resolve()))
+                self.assertEqual(path.stem, row["case_id"])
+                self.assertTrue(path.is_file())
+                self.assertEqual((row["draft_generated"], row["case_review_completed"]), ("true", "true"))
 
     def test_full_exports_preserve_ids_source_and_missing_markers(self):
         digest = hashlib.sha256(CORPUS.read_bytes()).hexdigest()

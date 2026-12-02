@@ -1,114 +1,198 @@
 # 待核字词与读法
 
-共 30 项，涉及 27 案。计数以案内待核条目为单位。已登记但可按底本读明的异文见各案。
+固定160案的简体稿登记 **51 项**待核，涉及 **48 案**。按各案「待核」小节中的独立条目计数。仍待专家审定的状态单列。
 
-## [XJ-BYCY-C-V5-L0052](cases/BYCY/XJ-BYCY-C-V5-L0052.md)
+## [XJ-BYCY-C-V5-L0052](cases/BYCY/XJ-BYCY-C-V5-L0052.md#待核)
 
 - **膁〔待核〕**。原字两边所载一致，确切部位范围待核。
 
-## [XJ-BYCY-C-V5-L0061](cases/BYCY/XJ-BYCY-C-V5-L0061.md)
+## [XJ-BYCY-C-V5-L0061](cases/BYCY/XJ-BYCY-C-V5-L0061.md#待核)
 
 - **血盛无偶〔待核〕**。底本及书影同文，术语的具体指涉待以同书平行文复核。
 
-## [XJ-BYCY-C-V5-L0185](cases/BYCY/XJ-BYCY-C-V5-L0185.md)
+## [XJ-BYCY-C-V5-L0185](cases/BYCY/XJ-BYCY-C-V5-L0185.md#待核)
 
 - **少参史南湖孙〔待核〕**。底本「少叅史南湖孫」，书影「少參史南湖孫」。官称、人名与亲属关系的断读待核。
 - **柴胡清肝散加钩藤钩木贼草〔待核〕**。无顿号，正文沿原顺序，药列断分待同书方药记载复核。
 
-## [XJ-BYCY-C-V5-L0527](cases/BYCY/XJ-BYCY-C-V5-L0527.md)
+## [XJ-BYCY-C-V5-L0527](cases/BYCY/XJ-BYCY-C-V5-L0527.md#待核)
 
 - **三岁／二岁〔待核〕**。年龄实质异文。两读并列，待独立见证复核。
 
-## [XJ-BYCY-C-V5-L0546](cases/BYCY/XJ-BYCY-C-V5-L0546.md)
+## [XJ-BYCY-C-V5-L0546](cases/BYCY/XJ-BYCY-C-V5-L0546.md#待核)
 
 - **目劄〔待核〕**。底本和书影同字，具体目症含义待核。
 
-## [XJ-KCLY-C-H1-P006-1](cases/KCLY/XJ-KCLY-C-H1-P006-1.md)
+## [XJ-KCLY-C-H1-P006-1](cases/KCLY/XJ-KCLY-C-H1-P006-1.md#待核)
 
 - **术〔待核〕**。原案写简称，具体品种待核。
 
-## [XJ-KCLY-C-H2-P004-1](cases/KCLY/XJ-KCLY-C-H2-P004-1.md)
+## [XJ-KCLY-C-H2-P004-1](cases/KCLY/XJ-KCLY-C-H2-P004-1.md#待核)
 
 - **术〔待核〕**。「四物加参、术、柴胡」仅列简称，具体品种待核。
 
-## [XJ-KCLY-C-H4-P008-1](cases/KCLY/XJ-KCLY-C-H4-P008-1.md)
+## [XJ-KCLY-C-H4-P008-1](cases/KCLY/XJ-KCLY-C-H4-P008-1.md#待核)
 
 - **术〔待核〕**。两见证均用简称，具体品种待核。
 
-## [XJ-LYJY-C-V1-P091](cases/LYJY/XJ-LYJY-C-V1-P091.md)
+## [XJ-KCLY-C-H5-P011-1](cases/KCLY/XJ-KCLY-C-H5-P011-1.md#待核)
+
+- **自系／目系〔待核〕**。校订文已据两份书影写作「目系」。底本「自繫」的版本来源仍待查。
+
+## [XJ-LYJY-C-V1-P081](cases/LYJY/XJ-LYJY-C-V1-P081.md#待核)
+
+- **擘手／臂手〔待核〕**。第32页右8列该字上部为辟，肉旁部件形态倾向臂。按冻结底本暂写擘手，待独立见证复核。
+
+## [XJ-LYJY-C-V1-P082](cases/LYJY/XJ-LYJY-C-V1-P082.md#待核)
+
+- **痊愈／全愈〔待核〕**。两读均记最终痊愈，出版字词仍待独立见证复核。
+
+## [XJ-LYJY-C-V1-P086](cases/LYJY/XJ-LYJY-C-V1-P086.md#待核)
+
+- **恪祛风消毒〔待核〕**。冻结底本作「恪祛風消毒」，书影本轮同读。保留「恪」，其语义及有无异本待核。
+
+## [XJ-LYJY-C-V1-P087](cases/LYJY/XJ-LYJY-C-V1-P087.md#待核)
+
+- **痊／瘥〔待核〕**。见证末字从疒，内形倾向差。两者均为病愈用语，确字待核。
+
+## [XJ-LYJY-C-V1-P091](cases/LYJY/XJ-LYJY-C-V1-P091.md#待核)
 
 - **为怒〔待核〕**。底本和书影相同，句内「为」的确切语义待核。
 
-## [XJ-LZWKFH-C-V3-P091-1](cases/LZWKFH/XJ-LZWKFH-C-V3-P091-1.md)
+## [XJ-LYJY-C-V2-P002](cases/LYJY/XJ-LYJY-C-V2-P002.md#待核)
+
+- **皮热／发热〔待核〕**。冻结底本「愈加皮熱」，书影「愈加發熱」，同位确见發字形。正文依底本保留皮热，待异本互证。
+
+## [XJ-LZWKFH-C-V3-P091-1](cases/LZWKFH/XJ-LZWKFH-C-V3-P091-1.md#待核)
 
 - **二术〔待核〕**。底本作「二朮」，书影作「二术」。本案未展开二味，待对书内方药条目。
 
-## [XJ-NKCZ-C-V1-P022-1](cases/NKCZ/XJ-NKCZ-C-V1-P022-1.md)
+## [XJ-LZWKFH-C-V4-P086-1](cases/LZWKFH/XJ-LZWKFH-C-V4-P086-1.md#待核)
+
+- **待核**：查独立见证复核方名「神效栝蔞散／神効瓜蔞散」和「稍愈／少愈」。
+
+## [XJ-LZWKFH-C-V4-P090-1](cases/LZWKFH/XJ-LZWKFH-C-V4-P090-1.md#待核)
+
+- **待核**。查独立见证复核案首「一」的有无。两种读法均已保存。
+
+## [XJ-LZWKFH-C-V5-P030-1](cases/LZWKFH/XJ-LZWKFH-C-V5-P030-1.md#待核)
+
+- **待核**。查独立见证复核「剽悍／慓悍」的版本分布。
+
+## [XJ-LZWKFH-C-V6-P019-1](cases/LZWKFH/XJ-LZWKFH-C-V6-P019-1.md#待核)
+
+- **待核**。查独立见证复核「食」字有无。
+
+## [XJ-LZWKFH-C-V7-P122-1](cases/LZWKFH/XJ-LZWKFH-C-V7-P122-1.md#待核)
+
+- **待核**。脉「细而滑／细而微」。底本作「滑」，册四第16幅左3列同位可见彳旁，读作「微」，脉象意义不同，待独立见证复核。
+
+## [XJ-LZWKFH-C-V8-P086-1](cases/LZWKFH/XJ-LZWKFH-C-V8-P086-1.md#待核)
+
+- **待核**。归稍／归梢。冻结底本「歸稍」与本见证字形均读「稍」，保留原读；需查独立版本确认本处是否药名「归梢」的写法。
+
+## [XJ-LZWKFH-C-V8-P118-1](cases/LZWKFH/XJ-LZWKFH-C-V8-P118-1.md#待核)
+
+- **待核**。穿山甲／川山甲。底本作「穿」，书影第34幅左11列可见「川」。正文暂依底本的药名写法，异文待异本复核。
+
+## [XJ-NKCZ-C-V1-P022-1](cases/NKCZ/XJ-NKCZ-C-V1-P022-1.md#待核)
 
 - **术〔待核〕**。底本作「朮」，书影作「术」。此处仅列简称，具体指白术还是苍术待核。
 - **炙草〔待核〕**。底本和书影均作「炙草」。保留简称，具体药材及炮制细节以方药条目或平行医案复核。
 
-## [XJ-NKCZ-C-V1-P033-1](cases/NKCZ/XJ-NKCZ-C-V1-P033-1.md)
+## [XJ-NKCZ-C-V1-P033-1](cases/NKCZ/XJ-NKCZ-C-V1-P033-1.md#待核)
 
 - **黑龙胆〔待核〕**。底本作「黑龍膽」，书影作「黒龍胆」。字面可确认，历史名称中「黑」的具体所指待核。
 
-## [XJ-NKCZ-C-V1-P105-1](cases/NKCZ/XJ-NKCZ-C-V1-P105-1.md)
+## [XJ-NKCZ-C-V1-P105-1](cases/NKCZ/XJ-NKCZ-C-V1-P105-1.md#待核)
 
 - **安热退〔待核〕**。底本和书影均连续记「安熱退」。应否在「安」后断开、所指何症先安待核。
 
-## [XJ-NKCZ-C-V1-P146-1](cases/NKCZ/XJ-NKCZ-C-V1-P146-1.md)
+## [XJ-NKCZ-C-V1-P146-1](cases/NKCZ/XJ-NKCZ-C-V1-P146-1.md#待核)
 
 - **但内热晡热〔待核〕**。底本作「但內熱晡熱」，书影作「但内熱晡熱」。保留底本连写，「内热」「晡热」是否应拆为两项待核。
 
-## [XJ-NKCZ-C-V1-P147-1](cases/NKCZ/XJ-NKCZ-C-V1-P147-1.md)
+## [XJ-NKCZ-C-V1-P147-1](cases/NKCZ/XJ-NKCZ-C-V1-P147-1.md#待核)
 
 - **内热晡热〔待核〕**。两见证均连续书写，断读待核。
 
-## [XJ-NKCZ-C-V1-P155-1](cases/NKCZ/XJ-NKCZ-C-V1-P155-1.md)
+## [XJ-NKCZ-C-V1-P155-1](cases/NKCZ/XJ-NKCZ-C-V1-P155-1.md#待核)
 
 - **内热晡热〔待核〕**。两见证均连续书写，断读待核。
 - **苓、术〔待核〕**。两见证均只列药名简称，保留简称，具体药材待与方药条目互证。
 
-## [XJ-NKZY-C-V1-P062-1](cases/NKZY/XJ-NKZY-C-V1-P062-1.md)
+## [XJ-NKZY-C-V1-P046-1](cases/NKZY/XJ-NKZY-C-V1-P046-1.md#待核)
+
+- **待核**：方药并列中的「柏／檗」需比对独立见证，当前正文保留底本「柏」。
+
+## [XJ-NKZY-C-V1-P062-1](cases/NKZY/XJ-NKZY-C-V1-P062-1.md#待核)
 
 - **原医者扬喜而迎〔待核〕**。「揚／楊」可能影响句读和是否涉及姓氏，待其他见证复核。
 
-## [XJ-WKSY-C-V1-P091-1](cases/WKSY/XJ-WKSY-C-V1-P091-1.md)
+## [XJ-NKZY-C-V1-P075-1](cases/NKZY/XJ-NKZY-C-V1-P075-1.md#待核)
+
+- **待核**：底本「生髮」的来源及是否应改作「生發」，待独立见证校读。
+
+## [XJ-NKZY-C-V2-P078-1](cases/NKZY/XJ-NKZY-C-V2-P078-1.md#待核)
+
+- **待核**：查独立见证复核「易動於心心動／易於動心動」及其句读。
+
+## [XJ-WKSY-C-V1-P051-1](cases/WKSY/XJ-WKSY-C-V1-P051-1.md#待核)
+
+- **待核**。复核「余考绩到京，请治者，皆用」一处句读及「云」的发言归属。书影已确认连续字串。
+
+## [XJ-WKSY-C-V1-P085-1](cases/WKSY/XJ-WKSY-C-V1-P085-1.md#待核)
+
+- **待核**。查独立见证复核末句「而」字有无。
+
+## [XJ-WKSY-C-V1-P091-1](cases/WKSY/XJ-WKSY-C-V1-P091-1.md#待核)
 
 - **炙草〔待核〕**。底本沿用药名简称，具体药材及炮制细节待复核。
 
-## [XJ-WKSY-C-V1-P095-1](cases/WKSY/XJ-WKSY-C-V1-P095-1.md)
+## [XJ-WKSY-C-V1-P095-1](cases/WKSY/XJ-WKSY-C-V1-P095-1.md#待核)
 
 - **邪气而真气虚也〔待核〕**。底本与书影同录，句法是否有省略待核。
 
-## [XJ-WKSY-C-V1-P098-1](cases/WKSY/XJ-WKSY-C-V1-P098-1.md)
+## [XJ-WKSY-C-V1-P098-1](cases/WKSY/XJ-WKSY-C-V1-P098-1.md#待核)
 
 - **各一剂〔待核〕**。各指何剂，原文写法未明，依两见证所记保留。
 
-## [XJ-WKSY-C-V2-P121-1](cases/WKSY/XJ-WKSY-C-V2-P121-1.md)
+## [XJ-WKSY-C-V2-P121-1](cases/WKSY/XJ-WKSY-C-V2-P121-1.md#待核)
 
 - **癗〔待核〕**。两见证均作「癗」，原字保留，皮损词义待核。
 
-## [XJ-WKSY-C-V3-P017-1](cases/WKSY/XJ-WKSY-C-V3-P017-1.md)
+## [XJ-WKSY-C-V3-P017-1](cases/WKSY/XJ-WKSY-C-V3-P017-1.md#待核)
 
 - **不能溃先〔待核〕**。底本与书影同录，保持底本句读，「先」是否连属下文待核。
 
-## [XJ-ZTLY-C-V1-P034-1](cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md)
+## [XJ-ZTLY-C-V1-P022-1](cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md#待核)
+
+- **术〔待核〕**。前两处仅列简称，末处明列白术。前两处品种待与同书条目互证。
+
+## [XJ-ZTLY-C-V1-P034-1](cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md#待核)
 
 - **童便酒薄粥〔待核〕**。两录文均连续写，三者如何断读待核。
 
-## [XJ-ZTLY-C-V1-P037-1](cases/ZTLY/XJ-ZTLY-C-V1-P037-1.md)
+## [XJ-ZTLY-C-V1-P037-1](cases/ZTLY/XJ-ZTLY-C-V1-P037-1.md#待核)
 
 - **炙草〔待核〕**。保留原案简称，具体药材及炮制细节待与方药条目核对。
 
-## [XJ-ZTLY-C-V1-P038-1](cases/ZTLY/XJ-ZTLY-C-V1-P038-1.md)
+## [XJ-ZTLY-C-V1-P038-1](cases/ZTLY/XJ-ZTLY-C-V1-P038-1.md#待核)
 
 - **炙草〔待核〕**。保留原案简称，具体药材及炮制细节待核。
 
-## [XJ-ZTLY-C-V1-P040-1](cases/ZTLY/XJ-ZTLY-C-V1-P040-1.md)
+## [XJ-ZTLY-C-V1-P040-1](cases/ZTLY/XJ-ZTLY-C-V1-P040-1.md#待核)
 
 - **软柴〔待核〕**。两录文均同，具体药名简称义待核。
 
-## [XJ-ZTLY-C-V1-P054-1](cases/ZTLY/XJ-ZTLY-C-V1-P054-1.md)
+## [XJ-ZTLY-C-V1-P054-1](cases/ZTLY/XJ-ZTLY-C-V1-P054-1.md#待核)
 
 - **痓〔待核〕**。两录文均作「痓」。待复核此处与「痉」的古籍用字关系，正文暂用底本字。
+
+## [XJ-ZTLY-C-V1-P068-1](cases/ZTLY/XJ-ZTLY-C-V1-P068-1.md#待核)
+
+- **少愈更；用〔待核〕**。冻结底本在「更」后断，书影连续为「少愈更用」，待复核标点，暂保留冻结正文原标点。
+
+## [XJ-ZTLY-C-V1-P086-1](cases/ZTLY/XJ-ZTLY-C-V1-P086-1.md#待核)
+
+- **肝脉洪弦／肝脉弦洪〔待核〕**。底本首处「洪弦」、复述「弦洪」，书影两处均为「弦洪」。正文依底本保留次序异文，待其他见证复核。

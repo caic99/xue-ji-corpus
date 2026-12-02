@@ -1,0 +1,19 @@
+{
+  "case_id": "XJ-KCLY-C-H5-P011-1",
+  "review_date": "2026-12-02",
+  "human_adjudication": "pending",
+  "scope": "targeted_reading_in_second_holding_not_separate_case_count",
+  "holding_institution": "日本国立公文书馆内阁文库",
+  "title": "薛氏医按 · 口歯類要巻１",
+  "shelfmark": "302-0001-0038",
+  "catalogue_url": "https://www.digital.archives.go.jp/item/578380",
+  "manifest_url": "https://www.digital.archives.go.jp/api/iiif/578380/manifest.json",
+  "manifest_sha256": "04985f15eaa8af02bfabcd6626ec6063650b1590677ba73c156da3350133cbd4",
+  "canvas_ordinal": 18,
+  "canvas_uri": "https://www.digital.archives.go.jp/api/iiif/578380/canvas/C103127631000",
+  "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127631000/iiif/M1000000000000091687_0018.jp2/full/max/0/native.jpg",
+  "image_sha256": "04d1a916c50b5666f7ba75ed4664d2b1d5f42ae9f02becf1c204ac70e248b041",
+  "location": "第18图右半叶，中段见「血涸筋攣目係緊急頸項如拔」。",
+  "scan_text": "血涸筋攣目係緊急頸項如拔",
+  "finding": "国图与日本本均书「目係」，冻结底本「自繫」。"
+}
