@@ -1,8 +1,8 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/ke02-formula-knowledge",
-  "stage": "pilot_partial",
+  "stage": "pilot_group_audit_additive",
   "summary": {
     "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
     "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
@@ -97,11 +97,37 @@
     "coverage_note": "Exact raw group-label mentions within individual source spans, longest match, not all aliases or unnamed prescriptions. Label buckets not identity counts. No clinical default access."
   },
   "remaining": [
-    "full formula identity and composition audit",
-    "external historical witness verification",
-    "human review",
-    "Python validator full run"
+    "unified schema and loader",
+    "independent scan verification",
+    "796 unresolved usage roles",
+    "external historical source audit",
+    "Python and JSON Schema execution",
+    "50-label expansion",
+    "human review"
   ],
   "commit_resolution": "git log -1 -- knowledge_engineering/ke02_formula_knowledge",
-  "clinical_default": false
+  "clinical_default": false,
+  "round2": {
+    "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "previous_commit": "3ef22241f53557d33f21f0276732f9440abd7e56",
+    "groups_audited": 122,
+    "classification": {
+      "explicit": 41,
+      "relative": 13,
+      "explicit_cross_reference": 58,
+      "name_only": 6,
+      "explicit_multispan": 2,
+      "relative_multispan": 2
+    },
+    "new_version_candidates": 35,
+    "total_version_candidates": 58,
+    "reference_candidates": 57,
+    "composition_clause_records": 41,
+    "witness_issues": 8,
+    "legacy_usage_unchanged": 807,
+    "legacy_context_review_unchanged": 11,
+    "tests_passed": 7,
+    "clinical_default": false,
+    "limitations": "v0.2 sidecars require unified schema/loader; v0.1 records unchanged. No new scan viewing, Python/schema run or expert adjudication."
+  }
 }

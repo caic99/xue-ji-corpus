@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "concept_id",
+    "group_id",
+    "name",
+    "work",
+    "witness",
+    "composition_kind",
+    "composition_evidence",
+    "ingredient_mentions",
+    "all_group_evidence",
+    "group_status",
+    "review",
+    "upstream_commit",
+    "default_retrieval"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^KE02-V-"
+    },
+    "concept_id": {
+      "type": "string",
+      "pattern": "^KE02-C-"
+    },
+    "group_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "work": {
+      "type": "string"
+    },
+    "witness": {
+      "type": "string"
+    },
+    "composition_kind": {
+      "enum": [
+        "explicit",
+        "relative",
+        "explicit_multispan",
+        "relative_multispan"
+      ]
+    },
+    "composition_evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "all_group_evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "ingredient_mentions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "raw",
+          "drug_entity_id",
+          "evidence"
+        ],
+        "properties": {
+          "raw": {
+            "type": "string"
+          },
+          "drug_entity_id": {
+            "type": "null"
+          },
+          "evidence": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "group_status": {
+      "enum": [
+        "needs_review",
+        "source_research_with_caveats"
+      ]
+    },
+    "review": {
+      "type": "string"
+    },
+    "upstream_commit": {
+      "const": "0b6208d000c0ef2823456a970f60b14782183dfa"
+    },
+    "default_retrieval": {
+      "const": false
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "start",
+        "end",
+        "quote",
+        "source_url",
+        "scan_url",
+        "source_status",
+        "rights"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string"
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scan_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rights": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
