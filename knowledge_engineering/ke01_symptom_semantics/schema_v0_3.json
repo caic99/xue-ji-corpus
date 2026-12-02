@@ -1,0 +1,266 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KE01 consolidated v0.3",
+  "type": "object",
+  "required": [
+    "version",
+    "baseline",
+    "source_blob",
+    "authoritative",
+    "concepts",
+    "ancient_terms",
+    "modern_variants",
+    "mappings",
+    "negative_rules",
+    "context_contract"
+  ],
+  "properties": {
+    "version": {
+      "const": "0.3.0"
+    },
+    "baseline": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "source_blob": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "authoritative": {
+      "const": true
+    },
+    "concepts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/concept"
+      }
+    },
+    "ancient_terms": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/term"
+      }
+    },
+    "modern_variants": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/variant"
+      }
+    },
+    "mappings": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/mapping"
+      }
+    },
+    "negative_rules": {
+      "type": "array"
+    },
+    "context_contract": {
+      "type": "object"
+    }
+  },
+  "$defs": {
+    "concept": {
+      "type": "object",
+      "required": [
+        "id",
+        "label",
+        "kind",
+        "definition_scope",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^KE01-S-[0-9]{4}$"
+        },
+        "kind": {
+          "const": "symptom_or_sign"
+        }
+      }
+    },
+    "term": {
+      "type": "object",
+      "required": [
+        "id",
+        "attested_simplified",
+        "traditional_attested",
+        "normalized"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^KE01-A-[0-9]{4}$"
+        },
+        "traditional_attested": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "variant": {
+      "type": "object",
+      "required": [
+        "id",
+        "concept_id",
+        "text",
+        "origin"
+      ],
+      "properties": {
+        "origin": {
+          "const": "synthetic_ai_not_patient"
+        }
+      }
+    },
+    "span": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "start",
+        "end_exclusive",
+        "quote"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string"
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end_exclusive": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "mapping": {
+      "type": "object",
+      "required": [
+        "id",
+        "concept_id",
+        "ancient_id",
+        "relation",
+        "scope",
+        "rationale",
+        "counterevidence",
+        "context",
+        "evidence",
+        "source_status",
+        "review_status",
+        "license",
+        "default_retrieval",
+        "research_candidate",
+        "clinical_use_eligible"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^KE01-M-[0-9]{4}$"
+        },
+        "relation": {
+          "enum": [
+            "exact",
+            "near",
+            "modern_broader",
+            "modern_narrower",
+            "partial",
+            "contextual",
+            "related",
+            "not_equivalent",
+            "uncertain"
+          ]
+        },
+        "context": {
+          "type": "object",
+          "required": [
+            "assertion",
+            "subject",
+            "phase",
+            "attributes"
+          ],
+          "properties": {
+            "assertion": {
+              "enum": [
+                "present",
+                "absent",
+                "uncertain",
+                "hypothetical",
+                "resolved",
+                "unrecorded",
+                "unknown"
+              ]
+            },
+            "subject": {
+              "const": "case_patient"
+            },
+            "phase": {
+              "enum": [
+                "pre_intervention",
+                "during_intervention",
+                "post_intervention",
+                "unknown"
+              ]
+            }
+          }
+        },
+        "evidence": {
+          "type": "object",
+          "required": [
+            "case_id",
+            "source_path",
+            "source_blob",
+            "raw_term_spans",
+            "simplified_body_span",
+            "simplified_source_path",
+            "simplified_blob",
+            "source_case_spans",
+            "scan_and_alignment_links"
+          ],
+          "properties": {
+            "raw_term_spans": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/span"
+              }
+            },
+            "simplified_body_span": {
+              "type": "object",
+              "required": [
+                "start",
+                "end_exclusive",
+                "quote"
+              ]
+            },
+            "source_case_spans": {
+              "type": "array",
+              "minItems": 1
+            },
+            "scan_and_alignment_links": {
+              "type": "array",
+              "minItems": 1
+            }
+          }
+        },
+        "default_retrieval": {
+          "const": false
+        },
+        "research_candidate": {
+          "const": false
+        },
+        "clinical_use_eligible": {
+          "const": false
+        },
+        "review_status": {
+          "const": "model_draft_pending_expert"
+        }
+      }
+    }
+  }
+}
