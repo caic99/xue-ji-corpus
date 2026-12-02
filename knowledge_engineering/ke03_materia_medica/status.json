@@ -1,0 +1,62 @@
+{
+  "version": "0.1.0",
+  "base": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "branch": "research/ke03-materia-medica",
+  "counts": {
+    "source_records": 5361,
+    "works": 8,
+    "formula_groups": 1242,
+    "cases": 1532,
+    "lexicon": 282,
+    "positive": 219,
+    "concepts": 27,
+    "identity": 26,
+    "preparation": 12,
+    "theory": 0,
+    "safety": 5,
+    "sources": 13,
+    "tests": 7,
+    "errors": 0
+  },
+  "tests": [
+    {
+      "name": "equivalence",
+      "passed": true
+    },
+    {
+      "name": "theory leakage",
+      "passed": true
+    },
+    {
+      "name": "bad span",
+      "passed": true
+    },
+    {
+      "name": "duplicate",
+      "passed": true
+    },
+    {
+      "name": "dangling",
+      "passed": true
+    },
+    {
+      "name": "safety missing",
+      "passed": true
+    },
+    {
+      "name": "prep equivalence",
+      "passed": true
+    }
+  ],
+  "validation": "executed JS on complete fixed corpus; JSON Schema not independently executed; KE02 integration and clinical review pending",
+  "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "phase": "pilot_candidate_not_first_round_acceptance",
+  "next": [
+    "unknown-name discovery and context classification",
+    "cross-line joins",
+    "case and scan evidence linkage",
+    "monograph and historical editions",
+    "independent safety verification",
+    "KE02 integration"
+  ]
+}

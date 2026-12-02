@@ -1,0 +1,277 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KE03 pilot",
+  "type": "object",
+  "required": [
+    "version",
+    "base",
+    "policy",
+    "sources",
+    "clinical_use",
+    "herb_concept",
+    "herb_identity",
+    "herb_preparation",
+    "materia_medica_claim",
+    "herb_safety",
+    "inventory"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "base": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "clinical_use": {
+      "const": false
+    },
+    "policy": {
+      "type": "object",
+      "required": [
+        "default_reasoning_layers",
+        "safety_role",
+        "unknown_safety"
+      ],
+      "properties": {
+        "default_reasoning_layers": {
+          "const": []
+        },
+        "safety_role": {
+          "const": "independent_veto_only"
+        },
+        "unknown_safety": {
+          "const": "unassessed_not_safe"
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "url",
+          "institution",
+          "title",
+          "rights",
+          "checked",
+          "scope"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      }
+    },
+    "herb_concept": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "raw_name",
+          "evidence",
+          "default_reasoning",
+          "clinical_use"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^KE03-H-[0-9]{4}(-[IPS][0-9]+)?$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1
+          },
+          "default_reasoning": {
+            "const": false
+          },
+          "clinical_use": {
+            "const": false
+          }
+        }
+      }
+    },
+    "herb_identity": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "concept_id",
+          "relation",
+          "sources",
+          "default_reasoning"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^KE03-H-[0-9]{4}(-[IPS][0-9]+)?$"
+          },
+          "concept_id": {
+            "type": "string",
+            "pattern": "^KE03-H-[0-9]{4}(-[IPS][0-9]+)?$"
+          },
+          "relation": {
+            "enum": [
+              "unconfirmed",
+              "multiple_possible",
+              "high_probability",
+              "disputed",
+              "equivalent",
+              "not_equivalent"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "minItems": 1
+          },
+          "default_reasoning": {
+            "const": false
+          }
+        }
+      }
+    },
+    "herb_preparation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "concept_id",
+          "era",
+          "name",
+          "source_ids",
+          "evidence",
+          "equivalent_to_modern",
+          "default_reasoning"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^KE03-H-[0-9]{4}(-[IPS][0-9]+)?$"
+          },
+          "concept_id": {
+            "type": "string",
+            "pattern": "^KE03-H-[0-9]{4}(-[IPS][0-9]+)?$"
+          },
+          "era": {
+            "enum": [
+              "historical",
+              "modern"
+            ]
+          },
+          "equivalent_to_modern": {
+            "const": false
+          },
+          "default_reasoning": {
+            "const": false
+          }
+        }
+      }
+    },
+    "materia_medica_claim": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "concept_id",
+          "claim",
+          "author",
+          "era",
+          "edition",
+          "source_ids",
+          "default_reasoning"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^KE03-H-[0-9]{4}(-[IPS][0-9]+)?$"
+          },
+          "concept_id": {
+            "type": "string",
+            "pattern": "^KE03-H-[0-9]{4}(-[IPS][0-9]+)?$"
+          },
+          "default_reasoning": {
+            "const": false
+          },
+          "source_ids": {
+            "type": "array",
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "herb_safety": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "concept_id",
+          "kind",
+          "summary",
+          "source_ids",
+          "scope",
+          "evidence_type",
+          "checked",
+          "review_due",
+          "clinical_use"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^KE03-H-[0-9]{4}(-[IPS][0-9]+)?$"
+          },
+          "concept_id": {
+            "type": "string",
+            "pattern": "^KE03-H-[0-9]{4}(-[IPS][0-9]+)?$"
+          },
+          "clinical_use": {
+            "const": false
+          },
+          "source_ids": {
+            "type": "array",
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "inventory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "raw_name",
+          "count",
+          "by_book",
+          "examples",
+          "mention_status"
+        ],
+        "properties": {
+          "raw_name": {
+            "type": "string"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "examples": {
+            "type": "array"
+          }
+        }
+      }
+    }
+  }
+}
