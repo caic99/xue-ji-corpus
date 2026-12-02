@@ -2567,22 +2567,193 @@
       "default_retrieval": false,
       "research_candidate": false,
       "clinical_use_eligible": false
-    }
-  ],
-  "unresolved": [
-    {
-      "id": "XJ-KCLY-C-H1-P011-1",
-      "simpl": "咳唾痰涎",
-      "traditional": "欬唾痰涎",
-      "reason": "not uniquely exact in source or missing link",
-      "raw": "一男子內熱作渴，咳唾痰涎，大便乾澀，自喜壯實，問治於余。余曰：此脾腎陰虛陽旺之症，當壯水之主。不信，自服二陳、芩、連之類。次年下唇漸腫，小便赤澀，執守前藥，唇出血水，大便黑塊，小便淋瀝，請余往治。余曰：大便結黑，小便淋瀝，肝腎敗也；唇口腫白，脾氣敗也；辭不赴，竟歿。"
     },
     {
-      "id": "XJ-KCLY-C-H1-P011-1",
-      "simpl": "小便淋沥",
-      "traditional": "小便淋瀝",
-      "reason": "not uniquely exact in source or missing link",
-      "raw": "一男子內熱作渴，咳唾痰涎，大便乾澀，自喜壯實，問治於余。余曰：此脾腎陰虛陽旺之症，當壯水之主。不信，自服二陳、芩、連之類。次年下唇漸腫，小便赤澀，執守前藥，唇出血水，大便黑塊，小便淋瀝，請余往治。余曰：大便結黑，小便淋瀝，肝腎敗也；唇口腫白，脾氣敗也；辭不赴，竟歿。"
+      "id": "KE01-M-0076",
+      "concept_id": "KE01-S-0076",
+      "concept": {
+        "id": "KE01-S-0076",
+        "label": "咳唾痰涎表现",
+        "kind": "symptom_or_sign",
+        "definition_scope": "冻结底本实作咳，不作欬；不机械区分现代分泌物类型",
+        "attributes": {},
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0076",
+        "attested_simplified": "咳唾痰涎",
+        "traditional_attested": "咳唾痰涎",
+        "normalized": "咳唾痰涎"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0076",
+        "concept_id": "KE01-S-0076",
+        "text": "咳出痰和涎液",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "冻结底本实作咳，不作欬；不机械区分现代分泌物类型",
+      "rationale": "原词与具体叙事语境双层精确定位",
+      "counterevidence": "未穷尽反例",
+      "context": {
+        "assertion": "present",
+        "phase": "pre_intervention",
+        "subject": "case_patient",
+        "attributes": {}
+      },
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P011-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P011",
+            "start": 8,
+            "end_exclusive": 12,
+            "quote": "咳唾痰涎"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 8,
+          "end_exclusive": 12,
+          "quote": "咳唾痰涎"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P011-1.md",
+        "simplified_blob": "679ed801cc0086b22823be88f2498811ddf7715a",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P011",
+            "start": 0,
+            "end_exclusive": 133
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P011_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json"
+          }
+        ],
+        "raw_context": "一男子內熱作渴，咳唾痰涎，大便乾澀"
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0077",
+      "concept_id": "KE01-S-0077",
+      "concept": {
+        "id": "KE01-S-0077",
+        "label": "排尿淋沥",
+        "kind": "symptom_or_sign",
+        "definition_scope": "取患者病程首次记载，后一次是医者复述；不推断具体排尿阶段",
+        "attributes": {},
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0077",
+        "attested_simplified": "小便淋沥",
+        "traditional_attested": "小便淋瀝",
+        "normalized": "小便淋沥"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0077",
+        "concept_id": "KE01-S-0077",
+        "text": "尿尿滴滴答答",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "取患者病程首次记载，后一次是医者复述；不推断具体排尿阶段",
+      "rationale": "原词与具体叙事语境双层精确定位",
+      "counterevidence": "未穷尽反例",
+      "context": {
+        "assertion": "present",
+        "phase": "post_intervention",
+        "subject": "case_patient",
+        "attributes": {}
+      },
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P011-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P011",
+            "start": 88,
+            "end_exclusive": 92,
+            "quote": "小便淋瀝"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 88,
+          "end_exclusive": 92,
+          "quote": "小便淋沥"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P011-1.md",
+        "simplified_blob": "679ed801cc0086b22823be88f2498811ddf7715a",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P011",
+            "start": 0,
+            "end_exclusive": 133
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P011_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json"
+          }
+        ],
+        "raw_context": "大便黑塊，小便淋瀝，請余往治"
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    }
+  ],
+  "unresolved": [],
+  "resolved_exceptions": [
+    {
+      "previous": {
+        "id": "XJ-KCLY-C-H1-P011-1",
+        "simpl": "咳唾痰涎",
+        "traditional": "欬唾痰涎",
+        "reason": "not uniquely exact in source or missing link",
+        "raw": "一男子內熱作渴，咳唾痰涎，大便乾澀，自喜壯實，問治於余。余曰：此脾腎陰虛陽旺之症，當壯水之主。不信，自服二陳、芩、連之類。次年下唇漸腫，小便赤澀，執守前藥，唇出血水，大便黑塊，小便淋瀝，請余往治。余曰：大便結黑，小便淋瀝，肝腎敗也；唇口腫白，脾氣敗也；辭不赴，竟歿。"
+      },
+      "resolution": "原字咳，精确核对",
+      "mapping_id": "KE01-M-0076"
+    },
+    {
+      "previous": {
+        "id": "XJ-KCLY-C-H1-P011-1",
+        "simpl": "小便淋沥",
+        "traditional": "小便淋瀝",
+        "reason": "not uniquely exact in source or missing link",
+        "raw": "一男子內熱作渴，咳唾痰涎，大便乾澀，自喜壯實，問治於余。余曰：此脾腎陰虛陽旺之症，當壯水之主。不信，自服二陳、芩、連之類。次年下唇漸腫，小便赤澀，執守前藥，唇出血水，大便黑塊，小便淋瀝，請余往治。余曰：大便結黑，小便淋瀝，肝腎敗也；唇口腫白，脾氣敗也；辭不赴，竟歿。"
+      },
+      "resolution": "保留首次患者病程记载，区别医者复述",
+      "mapping_id": "KE01-M-0077"
     }
   ]
 }
