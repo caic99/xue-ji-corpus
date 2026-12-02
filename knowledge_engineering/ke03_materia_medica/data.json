@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "base": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "corpus_path": "outputs/薛己核心医案_结构化样本.md",
   "clinical_use": false,
@@ -7,8 +7,10 @@
     "default_reasoning_layers": [],
     "safety_role": "independent_veto_only",
     "unknown_safety": "unassessed_not_safe",
-    "license": "CC BY-SA 4.0 for corpus derivatives; external sources index only",
-    "ke02": "candidate references only; no writes to KE02"
+    "license": "Corpus derivatives CC BY-SA 4.0; external facts separately attributed; no third-party copyrighted text relicensing",
+    "ke02": "candidate references only; no writes to KE02",
+    "external_source_rights": "noncommercial_research; commercial reuse requires source-specific review",
+    "source_scope": "independent summaries and indexes only; no original full-text copies"
   },
   "sources": [
     {
@@ -27,13 +29,17 @@
       "id": "S-HK",
       "institution": "香港卫生署",
       "title": "香港中药材标准清单",
-      "url": "https://www.cmro.gov.hk/html/b5/useful_information/hkcmms/cmmlist.html",
+      "url": "https://www.cmro.gov.hk/html/b5/useful_information/pgcmti/innovation_and_standards_setting/hkcmms/cmmlist.html",
       "version": "分册清单",
       "date": null,
-      "rights": "索引与名称级事实；商业复制权未确认",
+      "rights": "独立事实摘要及来源定位；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
       "scope": "香港；非中国药典条文",
       "type": "official_index",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "redistribution": "independent_fact_summary_only",
+      "verification": "web_page_read_2026-12-02"
     },
     {
       "id": "S-HKEN",
@@ -42,10 +48,14 @@
       "url": "https://www.cmro.gov.hk/html/eng/useful_information/pgcmti/innovation_and_standards_setting/hkcmms/cmmlist.html",
       "version": "分册清单",
       "date": null,
-      "rights": "索引与名称级事实；不复制整库",
+      "rights": "独立事实摘要及来源定位；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
       "scope": "香港；拉丁药材名不是植物学双名",
       "type": "official_index",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "redistribution": "independent_fact_summary_only",
+      "verification": "web_page_read_2026-12-02"
     },
     {
       "id": "S-FZ",
@@ -54,10 +64,14 @@
       "url": "https://www.cmro.gov.hk/html/b5/useful_information/public_health/publication/AdverseEvents8.html",
       "version": "网页未标版本",
       "date": null,
-      "rights": "独立摘要及索引；商业使用待许可核查",
+      "rights": "独立事实摘要及来源定位；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
       "scope": "香港；现代生制附子",
       "type": "regulatory_safety_summary",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "redistribution": "independent_fact_summary_only",
+      "verification": "web_page_read_2026-12-02"
     },
     {
       "id": "S-BX",
@@ -66,10 +80,14 @@
       "url": "https://www.cmro.gov.hk/html/b5/useful_information/public_health/publication/AdverseEvents7.html",
       "version": "网页未标版本",
       "date": null,
-      "rights": "独立摘要及索引；商业使用待许可核查",
+      "rights": "独立事实摘要及来源定位；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
       "scope": "香港；现代生制半夏",
       "type": "regulatory_safety_summary",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "redistribution": "independent_fact_summary_only",
+      "verification": "web_page_read_2026-12-02"
     },
     {
       "id": "S-AA",
@@ -78,10 +96,14 @@
       "url": "https://www.cmro.gov.hk/html/b5/useful_information/public_health/publication/AdverseEvents13.html",
       "version": "网页未标版本",
       "date": null,
-      "rights": "独立摘要及索引；商业使用待许可核查",
+      "rights": "独立事实摘要及来源定位；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
       "scope": "香港；含马兜铃酸药材，非所有木通或防己",
       "type": "regulatory_safety_summary",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "redistribution": "independent_fact_summary_only",
+      "verification": "web_page_read_2026-12-02"
     },
     {
       "id": "S-RH",
@@ -126,10 +148,14 @@
       "url": "https://www.cmro.gov.hk/html/b5/useful_information/public_health/pamphlet/Herbal_Medicines_and_Sulphur_Dioxide.html",
       "version": "网页未标版本",
       "date": null,
-      "rights": "该小册子非商业复制须署名；商业须事先书面许可；不外推至其他资源",
+      "rights": "独立事实摘要及来源定位；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
       "scope": "该小册子",
       "type": "rights_notice",
-      "checked": "2026-12-02"
+      "checked": "2026-12-02",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "redistribution": "independent_fact_summary_only",
+      "verification": "web_page_read_2026-12-02"
     },
     {
       "id": "S-HKBU",
@@ -166,6 +192,176 @@
       "scope": "八书；历史本草外部原典尚未核版本",
       "type": "corpus_notice",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "S-HK-NOTICE",
+      "institution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "title": "网站版权告示",
+      "url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "version": "在线版；未标明单页发布日期",
+      "date": null,
+      "rights": "独立事实摘要；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
+      "scope": "网站政府版权内容；不涵盖第三方资料",
+      "type": "rights_notice",
+      "checked": "2026-12-02",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "locator": "版权告示",
+      "verification": "web_page_read_2026-12-02",
+      "redistribution": "independent_fact_summary_only"
+    },
+    {
+      "id": "S-HK-TOX",
+      "institution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "title": "毒性中药常识",
+      "url": "https://www.cmro.gov.hk/html/b5/useful_information/public_health/pamphlet/General_Knowledge_of_Toxic_Chinese_Herbal_Medicines.html",
+      "version": "在线版；未标明单页发布日期",
+      "date": null,
+      "rights": "独立事实摘要；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
+      "scope": "香港第549章附表1",
+      "type": "regulatory_safety_summary",
+      "checked": "2026-12-02",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "locator": "植物类、矿物类、动物类、使用注意事项",
+      "verification": "web_page_read_2026-12-02",
+      "redistribution": "independent_fact_summary_only"
+    },
+    {
+      "id": "S-HK-APP1",
+      "institution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "title": "附录B：中医药条例附表1中药材名单",
+      "url": "https://www.cmro.gov.hk/html/b5/useful_information/public_health/publication/AdverseEvents33.html",
+      "version": "在线版；未标明单页发布日期",
+      "date": null,
+      "rights": "独立事实摘要；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
+      "scope": "香港；附表1药材名称",
+      "type": "official_regulatory_index",
+      "checked": "2026-12-02",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "locator": "附录B",
+      "verification": "web_page_read_2026-12-02",
+      "redistribution": "independent_fact_summary_only"
+    },
+    {
+      "id": "S-HK-APP2",
+      "institution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "title": "附录C：中医药条例附表2中药材名单",
+      "url": "https://www.cmro.gov.hk/html/b5/useful_information/public_health/publication/AdverseEvents34.html",
+      "version": "在线版；未标明单页发布日期",
+      "date": null,
+      "rights": "独立事实摘要；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
+      "scope": "香港；附表2药材名称",
+      "type": "official_regulatory_index",
+      "checked": "2026-12-02",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "locator": "附录C",
+      "verification": "web_page_read_2026-12-02",
+      "redistribution": "independent_fact_summary_only"
+    },
+    {
+      "id": "S-HK-CW",
+      "institution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "title": "生川乌和制川乌",
+      "url": "https://www.cmro.gov.hk/html/b5/useful_information/public_health/publication/AdverseEvents6.html",
+      "version": "在线版；未标明单页发布日期",
+      "date": null,
+      "rights": "独立事实摘要；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
+      "scope": "香港；现代川乌母根及其制品",
+      "type": "regulatory_safety_summary",
+      "checked": "2026-12-02",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "locator": "名称及来源；使用注意；毒性成分；中毒症状",
+      "verification": "web_page_read_2026-12-02",
+      "redistribution": "independent_fact_summary_only"
+    },
+    {
+      "id": "S-HK-CWILD",
+      "institution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "title": "生草乌和制草乌",
+      "url": "https://www.cmro.gov.hk/html/b5/useful_information/public_health/publication/AdverseEvents9.html",
+      "version": "在线版；未标明单页发布日期",
+      "date": null,
+      "rights": "独立事实摘要；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
+      "scope": "香港；现代草乌块根及其制品",
+      "type": "regulatory_safety_summary",
+      "checked": "2026-12-02",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "locator": "名称及来源；使用注意；中毒症状",
+      "verification": "web_page_read_2026-12-02",
+      "redistribution": "independent_fact_summary_only"
+    },
+    {
+      "id": "S-HK-ACON",
+      "institution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "title": "安全使用含乌头类生物碱中药材",
+      "url": "https://www.cmro.gov.hk/html/b5/useful_information/public_health/pamphlet/The_safe_use_of_Chinese_medicines_containing_aconitum_alkaloids.html",
+      "version": "在线版；未标明单页发布日期",
+      "date": null,
+      "rights": "独立事实摘要；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
+      "scope": "香港；乌头类药材及混淆",
+      "type": "regulatory_safety_summary",
+      "checked": "2026-12-02",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "locator": "含乌头类生物碱中药材；中毒原因",
+      "verification": "web_page_read_2026-12-02",
+      "redistribution": "independent_fact_summary_only"
+    },
+    {
+      "id": "S-HK-HM",
+      "institution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "title": "药材与重金属",
+      "url": "https://www.cmro.gov.hk/html/b5/useful_information/public_health/pamphlet/Herbal_Medicines_and_Heavy_Metals.html",
+      "version": "在线版；未标明单页发布日期",
+      "date": null,
+      "rights": "独立事实摘要；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
+      "scope": "矿物药及污染风险；本册有非商业署名许可",
+      "type": "regulatory_safety_summary",
+      "checked": "2026-12-02",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "locator": "来源自矿物的中药；版权声明",
+      "verification": "web_page_read_2026-12-02",
+      "redistribution": "independent_fact_summary_only"
+    },
+    {
+      "id": "S-HK-CIN",
+      "institution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "title": "朱砂",
+      "url": "https://www.cmro.gov.hk/html/b5/useful_information/public_health/publication/AdverseEvents30.html",
+      "version": "在线版；未标明单页发布日期",
+      "date": null,
+      "rights": "独立事实摘要；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
+      "scope": "香港；现代朱砂矿物及毒性",
+      "type": "regulatory_safety_summary",
+      "checked": "2026-12-02",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "locator": "名称及来源；使用注意；中毒症状",
+      "verification": "web_page_read_2026-12-02",
+      "redistribution": "independent_fact_summary_only"
+    },
+    {
+      "id": "S-HK-ADE",
+      "institution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "title": "曾与香港不良事件有关的中药材参考资料",
+      "url": "https://www.cmro.gov.hk/html/b5/useful_information/public_health/publication/AdverseEventsIndex.html",
+      "version": "在线版；未标明单页发布日期",
+      "date": null,
+      "rights": "独立事实摘要；政府版权资料非商业使用须署名；第三方权利另核；商业授权未取得",
+      "scope": "香港；索引而非全书逐条核查",
+      "type": "resource_index",
+      "checked": "2026-12-02",
+      "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）",
+      "locator": "目录",
+      "verification": "web_page_read_2026-12-02",
+      "redistribution": "independent_fact_summary_only"
     }
   ],
   "herb_concept": [
@@ -2245,6 +2441,838 @@
       "review": "model_candidate_pending_expert",
       "default_reasoning": false,
       "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0028",
+      "name": "川乌",
+      "raw_name": "川烏",
+      "alias_candidates": [],
+      "evidence": [
+        {
+          "source_id": "XJ-NKZY-V2-P196",
+          "start": 22,
+          "end": 24,
+          "quote": "川烏",
+          "context": "七兩）　白附子（二兩）　川烏（半兩，各生用）",
+          "source_location": "卷下・十一、各症方藥・正文段落196",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKZY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-NKZY-V2-P357",
+          "start": 10,
+          "end": 12,
+          "quote": "川烏",
+          "context": "南星（一兩，生用）　川烏（去皮，生用）　附子（去",
+          "source_location": "卷下・十一、各症方藥・正文段落357",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKZY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-NKCZ-V1-P198",
+          "start": 22,
+          "end": 24,
+          "quote": "川烏",
+          "context": "七兩）　白附子（二兩）　川烏（半兩。各生用）",
+          "source_location": "卷上・附方並注・正文段落198",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKCZ",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-ZTLY-V2-P091",
+          "start": 23,
+          "end": 25,
+          "quote": "川烏",
+          "context": "）　赤小豆（一兩六錢）　川烏（炮，三錢）　白蘞（一兩",
+          "source_location": "下卷・方藥・正文段落91",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "ZTLY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        }
+      ],
+      "scope_note": "现代川乌母根不同于附子子根；历史样品未定",
+      "review": "model_candidate_pending_expert",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0029",
+      "name": "草乌",
+      "raw_name": "草烏",
+      "alias_candidates": [],
+      "evidence": [
+        {
+          "source_id": "XJ-ZTLY-V1-P083",
+          "start": 9,
+          "end": 11,
+          "quote": "草烏",
+          "context": "張地官墜馬傷腿，服草烏等藥，致衄血咳嗽，臂痛目",
+          "source_location": "上卷・墜跌金傷治驗・正文段落83",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "ZTLY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-ZTLY-V2-P098",
+          "start": 0,
+          "end": 2,
+          "quote": "草烏",
+          "context": "草烏（二錢）　南星（一兩，煨",
+          "source_location": "下卷・方藥・正文段落98",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "ZTLY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-ZTLY-V2-P156",
+          "start": 37,
+          "end": 39,
+          "quote": "草烏",
+          "context": "　白蘞　豬牙皂角　厚朴　草烏　川芎　當歸　木鱉子仁　",
+          "source_location": "下卷・方藥・正文段落156",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "ZTLY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-ZTLY-V2-P163",
+          "start": 65,
+          "end": 67,
+          "quote": "草烏",
+          "context": "段傷損，先整骨，用川烏、草烏等分為末，生薑汁調貼之。",
+          "source_location": "下卷・方藥・正文段落163",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "ZTLY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        }
+      ],
+      "scope_note": "现代北乌头块根；历史样品未定",
+      "review": "model_candidate_pending_expert",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0030",
+      "name": "白附子",
+      "raw_name": "白附子",
+      "alias_candidates": [],
+      "evidence": [
+        {
+          "source_id": "XJ-NKZY-V2-P196",
+          "start": 14,
+          "end": 17,
+          "quote": "白附子",
+          "context": "（三兩）　半夏（七兩）　白附子（二兩）　川烏（半兩，各",
+          "source_location": "卷下・十一、各症方藥・正文段落196",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKZY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-NKCZ-V1-P198",
+          "start": 14,
+          "end": 17,
+          "quote": "白附子",
+          "context": "（三兩）　半夏（七兩）　白附子（二兩）　川烏（半兩。各",
+          "source_location": "卷上・附方並注・正文段落198",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKCZ",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-NKCZ-V2-P327",
+          "start": 0,
+          "end": 3,
+          "quote": "白附子",
+          "context": "白附子　黃耆　羌活　沙苑　蒺藜",
+          "source_location": "卷下・附方並注・正文段落327",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKCZ",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-ZTLY-V2-P067",
+          "start": 0,
+          "end": 3,
+          "quote": "白附子",
+          "context": "白附子　獨活　黃耆　蒺藜（各等",
+          "source_location": "下卷・方藥・正文段落67",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "ZTLY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        }
+      ],
+      "scope_note": "禹白附、关白附为不同候选；不得与附子或白附片合并",
+      "review": "model_candidate_pending_expert",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0031",
+      "name": "巴豆",
+      "raw_name": "巴豆",
+      "alias_candidates": [],
+      "evidence": [
+        {
+          "source_id": "XJ-NKCZ-V1-P249",
+          "start": 42,
+          "end": 44,
+          "quote": "巴豆",
+          "context": "去頭翅）　麝香（五錢）　巴豆（五粒，去殼心膜）　白檳",
+          "source_location": "卷上・附方並注・正文段落249",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKCZ",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-NKCZ-V1-P250",
+          "start": 48,
+          "end": 50,
+          "quote": "巴豆",
+          "context": "元散一服即下。此方斑蝥、巴豆似為峻厲，然用巴豆乃解斑",
+          "source_location": "卷上・附方並注・正文段落250",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKCZ",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-NKCZ-V1-P250",
+          "start": 57,
+          "end": 59,
+          "quote": "巴豆",
+          "context": "斑蝥、巴豆似為峻厲，然用巴豆乃解斑蝥之毒，用者勿畏。",
+          "source_location": "卷上・附方並注・正文段落250",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKCZ",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-ZTLY-V2-P197",
+          "start": 37,
+          "end": 39,
+          "quote": "巴豆",
+          "context": "不已，當用前藥末一半，加巴豆霜半錢，燒飯丸，桐子大。",
+          "source_location": "下卷・方藥・正文段落197",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "ZTLY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        }
+      ],
+      "scope_note": "生巴豆与制巴豆分别登记；古代身份未证实",
+      "review": "model_candidate_pending_expert",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0032",
+      "name": "斑蝥",
+      "raw_name": "斑蝥",
+      "alias_candidates": [],
+      "evidence": [
+        {
+          "source_id": "XJ-NKCZ-V1-P167",
+          "start": 88,
+          "end": 90,
+          "quote": "斑蝥",
+          "context": "同糯米炒黃，去米不用）　斑蝥（十個，糯米炒黃，去米不",
+          "source_location": "卷上・附方並注・正文段落167",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKCZ",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-NKCZ-V1-P249",
+          "start": 17,
+          "end": 19,
+          "quote": "斑蝥",
+          "context": "錢五分）　輕粉（一錢）　斑蝥（四十個，糯米同炒熟，去",
+          "source_location": "卷上・附方並注・正文段落249",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKCZ",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-NKCZ-V1-P250",
+          "start": 45,
+          "end": 47,
+          "quote": "斑蝥",
+          "context": "，進益元散一服即下。此方斑蝥、巴豆似為峻厲，然用巴豆",
+          "source_location": "卷上・附方並注・正文段落250",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKCZ",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-NKCZ-V1-P250",
+          "start": 61,
+          "end": 63,
+          "quote": "斑蝥",
+          "context": "豆似為峻厲，然用巴豆乃解斑蝥之毒，用者勿畏。",
+          "source_location": "卷上・附方並注・正文段落250",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKCZ",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        }
+      ],
+      "scope_note": "现代法定名称，不强定历史昆虫物种",
+      "review": "model_candidate_pending_expert",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0033",
+      "name": "辰砂",
+      "raw_name": "辰砂",
+      "alias_candidates": [
+        "朱砂"
+      ],
+      "evidence": [
+        {
+          "source_id": "XJ-NKCZ-V2-P330",
+          "start": 44,
+          "end": 46,
+          "quote": "辰砂",
+          "context": "去皮）　黃耆（各一兩）　辰砂（三錢，另研）　麝香（一",
+          "source_location": "卷下・附方並注・正文段落330",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKCZ",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-LZWKFH-V8-P078",
+          "start": 101,
+          "end": 103,
+          "quote": "辰砂",
+          "context": "山甲炙、蒲黃炒，各半兩，辰砂一錢、麝香少許為末，每服",
+          "source_location": "卷八・婦人血風瘡（附陰瘡、陰腫、陰挺）・正文段落78",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "LZWKFH",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-LYJY-V3-P173",
+          "start": 45,
+          "end": 47,
+          "quote": "辰砂",
+          "context": "）　茯神　黃耆（各一兩）辰砂（另研，三錢）　麝香（二",
+          "source_location": "下卷・各症方藥・正文段落173",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "LYJY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-LYJY-V3-P213",
+          "start": 3,
+          "end": 5,
+          "quote": "辰砂",
+          "context": "雄黃　辰砂（各二錢）　天竺黃（四錢",
+          "source_location": "下卷・各症方藥・正文段落213",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "LYJY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        }
+      ],
+      "scope_note": "现代朱砂候选；历史别名未独立考证",
+      "review": "model_candidate_pending_expert",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0034",
+      "name": "砒霜",
+      "raw_name": "砒霜",
+      "alias_candidates": [],
+      "evidence": [
+        {
+          "source_id": "XJ-LYJY-V1-P053",
+          "start": 2,
+          "end": 4,
+          "quote": "砒霜",
+          "context": "一敷砒霜，患處作痛，或腐潰，用濕",
+          "source_location": "上卷・癘瘍類症・正文段落53",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "LYJY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-LYJY-V1-P071",
+          "start": 44,
+          "end": 46,
+          "quote": "砒霜",
+          "context": "，恪服蛇酒以攻內毒，更敷砒霜等藥以蝕外毒，頓加嘔吐清",
+          "source_location": "上卷・本症治驗・正文段落71",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "LYJY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        }
+      ],
+      "scope_note": "与砒石保持独立；历史物质未定",
+      "review": "model_candidate_pending_expert",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0035",
+      "name": "砒石",
+      "raw_name": "砒石",
+      "alias_candidates": [],
+      "evidence": [
+        {
+          "source_id": "XJ-LYJY-V1-P040",
+          "start": 299,
+          "end": 301,
+          "quote": "砒石",
+          "context": "烏、川烏之類，或敷巴豆、砒石等味，脫肉腐潰，反成癘症",
+          "source_location": "上卷・變症治法・正文段落40",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "LYJY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        }
+      ],
+      "scope_note": "与砒霜保持独立；历史物质未定",
+      "review": "model_candidate_pending_expert",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0036",
+      "name": "甘遂",
+      "raw_name": "甘遂",
+      "alias_candidates": [],
+      "evidence": [
+        {
+          "source_id": "XJ-NKCZ-V1-P167",
+          "start": 12,
+          "end": 14,
+          "quote": "甘遂",
+          "context": "椒仁　續隨子（去皮研）　甘遂　附子（炮）　郁李仁　黑",
+          "source_location": "卷上・附方並注・正文段落167",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKCZ",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-KCLY-H12-P001",
+          "start": 17,
+          "end": 19,
+          "quote": "甘遂",
+          "context": "更時，用精豬肉二大片，以甘遂末一兩，拌之，挾腋下，至",
+          "source_location": "男女體氣十二・男女體氣十二・正文段落1",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "KCLY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-LZWKFH-V5-P084",
+          "start": 3,
+          "end": 5,
+          "quote": "甘遂",
+          "context": "椒仁　甘遂　續隨子（去皮，研）　附",
+          "source_location": "卷五・瘰癧・正文段落84",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "LZWKFH",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        }
+      ],
+      "scope_note": "现代生甘遂列入附表1；历史制品未定",
+      "review": "model_candidate_pending_expert",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0037",
+      "name": "天南星",
+      "raw_name": "天南星",
+      "alias_candidates": [
+        "南星"
+      ],
+      "evidence": [
+        {
+          "source_id": "XJ-ZTLY-V2-P211",
+          "start": 0,
+          "end": 3,
+          "quote": "天南星",
+          "context": "天南星（湯泡七次）　防風（等分",
+          "source_location": "下卷・方藥・正文段落211",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "ZTLY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-ZTLY-V2-P214",
+          "start": 0,
+          "end": 3,
+          "quote": "天南星",
+          "context": "天南星　半夏　地龍（各等分）",
+          "source_location": "下卷・方藥・正文段落214",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "ZTLY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-LZWKFH-V8-P139",
+          "start": 0,
+          "end": 3,
+          "quote": "天南星",
+          "context": "天南星　防風（各等分）　為末。",
+          "source_location": "卷八・傷損脈法・正文段落139",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "LZWKFH",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        }
+      ],
+      "scope_note": "简称候选；历史制品未定",
+      "review": "model_candidate_pending_expert",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0038",
+      "name": "细辛",
+      "raw_name": "細辛",
+      "alias_candidates": [],
+      "evidence": [
+        {
+          "source_id": "XJ-NKZY-V2-P110",
+          "start": 8,
+          "end": 10,
+          "quote": "細辛",
+          "context": "烏梅（三十個）　細辛　附子　桂枝　人參　黃柏",
+          "source_location": "卷下・十一、各症方藥・正文段落110",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKZY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-NKZY-V2-P118",
+          "start": 4,
+          "end": 6,
+          "quote": "細辛",
+          "context": "麻黃附子細辛湯　治腎臟發咳，咳則腰背",
+          "source_location": "卷下・十一、各症方藥・正文段落118",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKZY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-NKZY-V2-P119",
+          "start": 3,
+          "end": 5,
+          "quote": "細辛",
+          "context": "麻黃　細辛（各二錢）　附子（一錢）",
+          "source_location": "卷下・十一、各症方藥・正文段落119",
+          "scan_status": "sampled_verified",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKZY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-NKCZ-V2-P197",
+          "start": 36,
+          "end": 38,
+          "quote": "細辛",
+          "context": "　甘草（各五錢）　人參　細辛（各一兩）",
+          "source_location": "卷下・附方並注・正文段落197",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "NKCZ",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        }
+      ],
+      "scope_note": "香港指定品种与部位限制；古今对应未确认",
+      "review": "model_candidate_pending_expert",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0039",
+      "name": "蟾酥",
+      "raw_name": "蟾酥",
+      "alias_candidates": [],
+      "evidence": [
+        {
+          "source_id": "XJ-KCLY-H13-P064",
+          "start": 0,
+          "end": 2,
+          "quote": "蟾酥",
+          "context": "蟾酥（乾者酒化）　輕粉（各五",
+          "source_location": "附方並注・附方並注・正文段落64",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "KCLY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-LZWKFH-V2-P078",
+          "start": 21,
+          "end": 23,
+          "quote": "蟾酥",
+          "context": "　沒藥　血竭（各一錢）　蟾酥（三錢）　麝香（五分）　",
+          "source_location": "卷二・發背・正文段落78",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "LZWKFH",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-LZWKFH-V3-P060",
+          "start": 0,
+          "end": 2,
+          "quote": "蟾酥",
+          "context": "蟾酥（乾者酒化）　輕粉（各半",
+          "source_location": "卷三・疔瘡・正文段落60",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "LZWKFH",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        },
+        {
+          "source_id": "XJ-WKSY-V4-P035",
+          "start": 0,
+          "end": 2,
+          "quote": "蟾酥",
+          "context": "蟾酥（乾者酒化）　輕粉（各五",
+          "source_location": "卷四・治瘡瘍各症附方・正文段落35",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "WKSY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        }
+      ],
+      "scope_note": "现代动物类毒性药材；历史物种未定",
+      "review": "model_candidate_pending_expert",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0040",
+      "name": "山豆根",
+      "raw_name": "山豆根",
+      "alias_candidates": [],
+      "evidence": [
+        {
+          "source_id": "XJ-KCLY-H13-P146",
+          "start": 22,
+          "end": 25,
+          "quote": "山豆根",
+          "context": "砂仁　黃連　甘草　茯苓　山豆根　荊芥穗（各五錢）　寒水",
+          "source_location": "附方並注・附方並注・正文段落146",
+          "scan_status": "not_started",
+          "retrieval_status": "source_research_with_caveats",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "case_id": null,
+          "book": "KCLY",
+          "edition": "jicheng 工作转录（含历史校改；非纯承应本）",
+          "human_review": "pending",
+          "scan_locator": null
+        }
+      ],
+      "scope_note": "现代附表1；不自动等同北豆根",
+      "review": "model_candidate_pending_expert",
+      "default_reasoning": false,
+      "clinical_use": false
     }
   ],
   "herb_identity": [
@@ -2627,10 +3655,12 @@
       "relation": "unconfirmed",
       "sources": [
         "S-HK",
-        "S-HKEN"
+        "S-HKEN",
+        "S-HK-HM"
       ],
       "evidence_scope": "official index only; modern monograph and historical identity not established",
-      "default_reasoning": false
+      "default_reasoning": false,
+      "chemical_identity": "硫化砷矿物（卫生署资料以二硫化二砷描述）"
     },
     {
       "id": "KE03-H-0021-I1",
@@ -2660,6 +3690,221 @@
         "S-BX"
       ],
       "evidence_scope": "modern identity only; historical mapping unconfirmed",
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-H-0028-I1",
+      "concept_id": "KE03-H-0028",
+      "modern_name": "川乌",
+      "drug_latin": "Radix Aconiti",
+      "taxon": "Aconitum carmichaelii Debx.",
+      "part": "母根",
+      "chemical_identity": null,
+      "standard": "香港第549章附表1/2",
+      "relation": "unconfirmed",
+      "sources": [
+        "S-HK-CW",
+        "S-HK-APP1"
+      ],
+      "evidence_scope": "现代资料名称/基原/成分；不证明历史样品",
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-H-0029-I1",
+      "concept_id": "KE03-H-0029",
+      "modern_name": "草乌",
+      "drug_latin": "Radix Aconiti Kusnezoffii",
+      "taxon": "Aconitum kusnezoffii Reichb.",
+      "part": "块根",
+      "chemical_identity": null,
+      "standard": "香港第549章附表1/2",
+      "relation": "unconfirmed",
+      "sources": [
+        "S-HK-CWILD",
+        "S-HK-APP1"
+      ],
+      "evidence_scope": "现代资料名称/基原/成分；不证明历史样品",
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-H-0030-I1",
+      "concept_id": "KE03-H-0030",
+      "modern_name": "禹白附",
+      "drug_latin": "Rhizoma Typhonii",
+      "taxon": null,
+      "part": null,
+      "chemical_identity": null,
+      "standard": "香港附表1",
+      "relation": "multiple_possible",
+      "sources": [
+        "S-HK-APP1",
+        "S-HK-ACON"
+      ],
+      "evidence_scope": "现代资料名称/基原/成分；不证明历史样品",
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-H-0030-I2",
+      "concept_id": "KE03-H-0030",
+      "modern_name": "关白附",
+      "drug_latin": "Radix Aconiti Coreani",
+      "taxon": null,
+      "part": null,
+      "chemical_identity": null,
+      "standard": "香港附表1",
+      "relation": "multiple_possible",
+      "sources": [
+        "S-HK-APP1",
+        "S-HK-ACON"
+      ],
+      "evidence_scope": "现代资料名称/基原/成分；不证明历史样品",
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-H-0031-I1",
+      "concept_id": "KE03-H-0031",
+      "modern_name": "巴豆",
+      "drug_latin": "Fructus Crotonis",
+      "taxon": null,
+      "part": null,
+      "chemical_identity": null,
+      "standard": "香港附表1（生品范围依原表）",
+      "relation": "unconfirmed",
+      "sources": [
+        "S-HK-APP1"
+      ],
+      "evidence_scope": "现代资料名称/基原/成分；不证明历史样品",
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-H-0032-I1",
+      "concept_id": "KE03-H-0032",
+      "modern_name": "斑蝥",
+      "drug_latin": "Mylabris",
+      "taxon": null,
+      "part": null,
+      "chemical_identity": null,
+      "standard": "香港附表1（生品范围依原表）",
+      "relation": "unconfirmed",
+      "sources": [
+        "S-HK-APP1"
+      ],
+      "evidence_scope": "现代资料名称/基原/成分；不证明历史样品",
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-H-0036-I1",
+      "concept_id": "KE03-H-0036",
+      "modern_name": "甘遂",
+      "drug_latin": "Radix Kansui",
+      "taxon": null,
+      "part": null,
+      "chemical_identity": null,
+      "standard": "香港附表1（生品范围依原表）",
+      "relation": "unconfirmed",
+      "sources": [
+        "S-HK-APP1"
+      ],
+      "evidence_scope": "现代资料名称/基原/成分；不证明历史样品",
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-H-0037-I1",
+      "concept_id": "KE03-H-0037",
+      "modern_name": "天南星",
+      "drug_latin": "Rhizoma Arisaematis",
+      "taxon": null,
+      "part": null,
+      "chemical_identity": null,
+      "standard": "香港附表1（生品范围依原表）",
+      "relation": "unconfirmed",
+      "sources": [
+        "S-HK-APP1"
+      ],
+      "evidence_scope": "现代资料名称/基原/成分；不证明历史样品",
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-H-0040-I1",
+      "concept_id": "KE03-H-0040",
+      "modern_name": "山豆根",
+      "drug_latin": "Radix Sophorae Tonkinensis",
+      "taxon": null,
+      "part": null,
+      "chemical_identity": null,
+      "standard": "香港附表1（生品范围依原表）",
+      "relation": "unconfirmed",
+      "sources": [
+        "S-HK-APP1"
+      ],
+      "evidence_scope": "现代资料名称/基原/成分；不证明历史样品",
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-H-0033-I1",
+      "concept_id": "KE03-H-0033",
+      "modern_name": "朱砂",
+      "drug_latin": null,
+      "taxon": null,
+      "part": null,
+      "chemical_identity": "HgS（主要成分）",
+      "standard": "香港附表1",
+      "relation": "unconfirmed",
+      "sources": [
+        "S-HK-CIN"
+      ],
+      "evidence_scope": "现代资料名称/基原/成分；不证明历史样品",
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-H-0034-I1",
+      "concept_id": "KE03-H-0034",
+      "modern_name": "砒霜",
+      "drug_latin": null,
+      "taxon": null,
+      "part": null,
+      "chemical_identity": null,
+      "standard": "HKCMMS volume 4",
+      "relation": "unconfirmed",
+      "sources": [
+        "S-HK",
+        "S-HK-TOX"
+      ],
+      "evidence_scope": "现代资料名称/基原/成分；不证明历史样品",
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-H-0035-I1",
+      "concept_id": "KE03-H-0035",
+      "modern_name": "砒石",
+      "drug_latin": null,
+      "taxon": null,
+      "part": null,
+      "chemical_identity": null,
+      "standard": "HKCMMS volume 4",
+      "relation": "unconfirmed",
+      "sources": [
+        "S-HK",
+        "S-HK-TOX"
+      ],
+      "evidence_scope": "现代资料名称/基原/成分；不证明历史样品",
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-H-0039-I1",
+      "concept_id": "KE03-H-0039",
+      "modern_name": "蟾酥",
+      "drug_latin": null,
+      "taxon": null,
+      "part": null,
+      "chemical_identity": null,
+      "standard": "HKCMMS volume 7",
+      "relation": "unconfirmed",
+      "sources": [
+        "S-HK",
+        "S-HK-TOX"
+      ],
+      "evidence_scope": "现代资料名称/基原/成分；不证明历史样品",
       "default_reasoning": false
     }
   ],
@@ -3011,6 +4256,174 @@
       ],
       "equivalent_to_modern": false,
       "default_reasoning": false
+    },
+    {
+      "id": "KE03-H-0028-P1",
+      "concept_id": "KE03-H-0028",
+      "name": "生川乌",
+      "era": "modern",
+      "source_ids": [
+        "S-HK-CW"
+      ],
+      "evidence": [],
+      "equivalent_to_modern": false,
+      "default_reasoning": false,
+      "regulatory_scope": "香港",
+      "schedule": 1
+    },
+    {
+      "id": "KE03-H-0028-P2",
+      "concept_id": "KE03-H-0028",
+      "name": "制川乌",
+      "era": "modern",
+      "source_ids": [
+        "S-HK-CW"
+      ],
+      "evidence": [],
+      "equivalent_to_modern": false,
+      "default_reasoning": false,
+      "regulatory_scope": "香港",
+      "schedule": 2
+    },
+    {
+      "id": "KE03-H-0029-P1",
+      "concept_id": "KE03-H-0029",
+      "name": "生草乌",
+      "era": "modern",
+      "source_ids": [
+        "S-HK-CWILD"
+      ],
+      "evidence": [],
+      "equivalent_to_modern": false,
+      "default_reasoning": false,
+      "regulatory_scope": "香港",
+      "schedule": 1
+    },
+    {
+      "id": "KE03-H-0029-P2",
+      "concept_id": "KE03-H-0029",
+      "name": "制草乌",
+      "era": "modern",
+      "source_ids": [
+        "S-HK-CWILD"
+      ],
+      "evidence": [],
+      "equivalent_to_modern": false,
+      "default_reasoning": false,
+      "regulatory_scope": "香港",
+      "schedule": 2
+    },
+    {
+      "id": "KE03-H-0031-P1",
+      "concept_id": "KE03-H-0031",
+      "name": "生巴豆",
+      "era": "modern",
+      "source_ids": [
+        "S-HK-APP1"
+      ],
+      "evidence": [],
+      "equivalent_to_modern": false,
+      "default_reasoning": false,
+      "regulatory_scope": "香港",
+      "schedule": 1
+    },
+    {
+      "id": "KE03-H-0031-P2",
+      "concept_id": "KE03-H-0031",
+      "name": "制巴豆",
+      "era": "modern",
+      "source_ids": [
+        "S-HK-APP2"
+      ],
+      "evidence": [],
+      "equivalent_to_modern": false,
+      "default_reasoning": false,
+      "regulatory_scope": "香港",
+      "schedule": 2
+    },
+    {
+      "id": "KE03-H-0030-P1",
+      "concept_id": "KE03-H-0030",
+      "name": "生禹白附",
+      "era": "modern",
+      "source_ids": [
+        "S-HK-APP1"
+      ],
+      "evidence": [],
+      "equivalent_to_modern": false,
+      "default_reasoning": false,
+      "regulatory_scope": "香港",
+      "schedule": 1
+    },
+    {
+      "id": "KE03-H-0030-P2",
+      "concept_id": "KE03-H-0030",
+      "name": "制禹白附",
+      "era": "modern",
+      "source_ids": [
+        "S-HK-APP2"
+      ],
+      "evidence": [],
+      "equivalent_to_modern": false,
+      "default_reasoning": false,
+      "regulatory_scope": "香港",
+      "schedule": 2
+    },
+    {
+      "id": "KE03-H-0030-P3",
+      "concept_id": "KE03-H-0030",
+      "name": "生关白附",
+      "era": "modern",
+      "source_ids": [
+        "S-HK-APP1"
+      ],
+      "evidence": [],
+      "equivalent_to_modern": false,
+      "default_reasoning": false,
+      "regulatory_scope": "香港",
+      "schedule": 1
+    },
+    {
+      "id": "KE03-H-0030-P4",
+      "concept_id": "KE03-H-0030",
+      "name": "制关白附",
+      "era": "modern",
+      "source_ids": [
+        "S-HK-APP2"
+      ],
+      "evidence": [],
+      "equivalent_to_modern": false,
+      "default_reasoning": false,
+      "regulatory_scope": "香港",
+      "schedule": 2
+    },
+    {
+      "id": "KE03-H-0036-P1",
+      "concept_id": "KE03-H-0036",
+      "name": "生甘遂",
+      "era": "modern",
+      "source_ids": [
+        "S-HK-APP1"
+      ],
+      "evidence": [],
+      "equivalent_to_modern": false,
+      "default_reasoning": false,
+      "regulatory_scope": "香港",
+      "schedule": 1
+    },
+    {
+      "id": "KE03-H-0037-P1",
+      "concept_id": "KE03-H-0037",
+      "name": "生天南星",
+      "era": "modern",
+      "source_ids": [
+        "S-HK-APP1"
+      ],
+      "evidence": [],
+      "equivalent_to_modern": false,
+      "default_reasoning": false,
+      "regulatory_scope": "香港",
+      "schedule": 1
     }
   ],
   "materia_medica_claim": [],
@@ -3091,6 +4504,497 @@
       "review_due": "2027-03-02",
       "action": "block_automatic_clinical_use_pending_review",
       "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0028-S1",
+      "concept_id": "KE03-H-0028",
+      "kind": "schedule_1_restriction",
+      "summary": "生川乌列入香港毒性中药管理清单，须有注册中医处方方可购买。",
+      "source_ids": [
+        "S-HK-TOX",
+        "S-HK-APP1"
+      ],
+      "scope": "仅对应列明现代制品；不能外推古代身份或其他司法辖区",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0029-S1",
+      "concept_id": "KE03-H-0029",
+      "kind": "schedule_1_restriction",
+      "summary": "生草乌列入香港毒性中药管理清单，须有注册中医处方方可购买。",
+      "source_ids": [
+        "S-HK-TOX",
+        "S-HK-APP1"
+      ],
+      "scope": "仅对应列明现代制品；不能外推古代身份或其他司法辖区",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0030-S1",
+      "concept_id": "KE03-H-0030",
+      "kind": "schedule_1_restriction",
+      "summary": "生白附子（禹白附、关白附）列入香港毒性中药管理清单，须有注册中医处方方可购买。",
+      "source_ids": [
+        "S-HK-TOX",
+        "S-HK-APP1"
+      ],
+      "scope": "仅对应列明现代制品；不能外推古代身份或其他司法辖区",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0031-S1",
+      "concept_id": "KE03-H-0031",
+      "kind": "schedule_1_restriction",
+      "summary": "生巴豆列入香港毒性中药管理清单，须有注册中医处方方可购买。",
+      "source_ids": [
+        "S-HK-TOX",
+        "S-HK-APP1"
+      ],
+      "scope": "仅对应列明现代制品；不能外推古代身份或其他司法辖区",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0032-S1",
+      "concept_id": "KE03-H-0032",
+      "kind": "schedule_1_restriction",
+      "summary": "斑蝥列入香港毒性中药管理清单，须有注册中医处方方可购买。",
+      "source_ids": [
+        "S-HK-TOX",
+        "S-HK-APP1"
+      ],
+      "scope": "仅对应列明现代制品；不能外推古代身份或其他司法辖区",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0033-S1",
+      "concept_id": "KE03-H-0033",
+      "kind": "schedule_1_restriction",
+      "summary": "现代朱砂列入香港毒性中药管理清单，须有注册中医处方方可购买。",
+      "source_ids": [
+        "S-HK-TOX",
+        "S-HK-APP1"
+      ],
+      "scope": "仅对应列明现代制品；不能外推古代身份或其他司法辖区",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0034-S1",
+      "concept_id": "KE03-H-0034",
+      "kind": "schedule_1_restriction",
+      "summary": "砒霜列入香港毒性中药管理清单，须有注册中医处方方可购买。",
+      "source_ids": [
+        "S-HK-TOX",
+        "S-HK-APP1"
+      ],
+      "scope": "仅对应列明现代制品；不能外推古代身份或其他司法辖区",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0035-S1",
+      "concept_id": "KE03-H-0035",
+      "kind": "schedule_1_restriction",
+      "summary": "砒石列入香港毒性中药管理清单，须有注册中医处方方可购买。",
+      "source_ids": [
+        "S-HK-TOX",
+        "S-HK-APP1"
+      ],
+      "scope": "仅对应列明现代制品；不能外推古代身份或其他司法辖区",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0036-S1",
+      "concept_id": "KE03-H-0036",
+      "kind": "schedule_1_restriction",
+      "summary": "生甘遂列入香港毒性中药管理清单，须有注册中医处方方可购买。",
+      "source_ids": [
+        "S-HK-TOX",
+        "S-HK-APP1"
+      ],
+      "scope": "仅对应列明现代制品；不能外推古代身份或其他司法辖区",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0037-S1",
+      "concept_id": "KE03-H-0037",
+      "kind": "schedule_1_restriction",
+      "summary": "生天南星列入香港毒性中药管理清单，须有注册中医处方方可购买。",
+      "source_ids": [
+        "S-HK-TOX",
+        "S-HK-APP1"
+      ],
+      "scope": "仅对应列明现代制品；不能外推古代身份或其他司法辖区",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0039-S1",
+      "concept_id": "KE03-H-0039",
+      "kind": "schedule_1_restriction",
+      "summary": "蟾酥列入香港毒性中药管理清单，须有注册中医处方方可购买。",
+      "source_ids": [
+        "S-HK-TOX",
+        "S-HK-APP1"
+      ],
+      "scope": "仅对应列明现代制品；不能外推古代身份或其他司法辖区",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0040-S1",
+      "concept_id": "KE03-H-0040",
+      "kind": "schedule_1_restriction",
+      "summary": "山豆根列入香港毒性中药管理清单，须有注册中医处方方可购买。",
+      "source_ids": [
+        "S-HK-TOX",
+        "S-HK-APP1"
+      ],
+      "scope": "仅对应列明现代制品；不能外推古代身份或其他司法辖区",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0026-S1",
+      "concept_id": "KE03-H-0026",
+      "kind": "schedule_1_restriction",
+      "summary": "轻粉列入香港毒性中药管理清单，须有注册中医处方方可购买。",
+      "source_ids": [
+        "S-HK-TOX",
+        "S-HK-APP1"
+      ],
+      "scope": "仅对应列明现代制品；不能外推古代身份或其他司法辖区",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0027-S1",
+      "concept_id": "KE03-H-0027",
+      "kind": "schedule_1_restriction",
+      "summary": "雄黄列入香港毒性中药管理清单，须有注册中医处方方可购买。",
+      "source_ids": [
+        "S-HK-TOX",
+        "S-HK-APP1"
+      ],
+      "scope": "仅对应列明现代制品；不能外推古代身份或其他司法辖区",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0021-S2",
+      "concept_id": "KE03-H-0021",
+      "kind": "preparation_and_toxicity",
+      "summary": "乌头类成分可导致严重心律异常等中毒表现；生品、误用或不规范炮制增加风险。",
+      "source_ids": [
+        "S-FZ"
+      ],
+      "scope": "现代制品；监管综述，不给剂量或处理工艺",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0022-S2",
+      "concept_id": "KE03-H-0022",
+      "kind": "preparation_and_toxicity",
+      "summary": "生品或不规范制品存在刺激及中毒风险，严重时可影响呼吸。",
+      "source_ids": [
+        "S-BX"
+      ],
+      "scope": "现代制品；监管综述，不给剂量或处理工艺",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0028-S2",
+      "concept_id": "KE03-H-0028",
+      "kind": "preparation_and_toxicity",
+      "summary": "乌头类成分可导致严重心律异常等中毒表现；生品、误用或不规范炮制增加风险。",
+      "source_ids": [
+        "S-HK-CW"
+      ],
+      "scope": "现代制品；监管综述，不给剂量或处理工艺",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0029-S2",
+      "concept_id": "KE03-H-0029",
+      "kind": "preparation_and_toxicity",
+      "summary": "乌头类成分可导致严重心律异常等中毒表现；生品、误用或不规范炮制增加风险。",
+      "source_ids": [
+        "S-HK-CWILD"
+      ],
+      "scope": "现代制品；监管综述，不给剂量或处理工艺",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0030-S2",
+      "concept_id": "KE03-H-0030",
+      "kind": "name_confusion",
+      "summary": "白附片属于附子制品；白附子为另一个药名，存在禹白附、关白附候选，不可互换。",
+      "source_ids": [
+        "S-HK-ACON",
+        "S-HK-APP1"
+      ],
+      "scope": "现代名称辨析；历史身份未定",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0033-S2",
+      "concept_id": "KE03-H-0033",
+      "kind": "toxicity",
+      "summary": "现代朱砂以硫化汞为主要成分；长期或过量暴露可能造成急慢性中毒，卫生署列明孕妇及肝肾功能不全者禁用。",
+      "source_ids": [
+        "S-HK-CIN"
+      ],
+      "scope": "现代朱砂；古代辰砂为未证实候选",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0027-S2",
+      "concept_id": "KE03-H-0027",
+      "kind": "mineral_toxicity",
+      "summary": "含砷矿物制品，需独立毒理和暴露审查，不能按古籍疗效记载认定安全。",
+      "source_ids": [
+        "S-HK-HM",
+        "S-HK-TOX"
+      ],
+      "scope": "现代雄黄",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0023-S2",
+      "concept_id": "KE03-H-0023",
+      "kind": "jurisdictional_restriction",
+      "summary": "香港自2004-06-01停止进口和销售马兜铃属药材及制剂；关木通属于所列对象。",
+      "source_ids": [
+        "S-AA"
+      ],
+      "scope": "只适用于所列马兜铃属药材；不等同历史木通/防己；法规现行条文本轮未独立核查",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0024-S2",
+      "concept_id": "KE03-H-0024",
+      "kind": "jurisdictional_restriction",
+      "summary": "香港自2004-06-01停止进口和销售马兜铃属药材及制剂；广防己属于所列对象。",
+      "source_ids": [
+        "S-AA"
+      ],
+      "scope": "只适用于所列马兜铃属药材；不等同历史木通/防己；法规现行条文本轮未独立核查",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0038-S1",
+      "concept_id": "KE03-H-0038",
+      "kind": "part_and_identity_restriction",
+      "summary": "卫生署资料限定细辛为指定品种及根部，由中医师指导使用，并要求相关中成药不得检出马兜铃酸。",
+      "source_ids": [
+        "S-AA"
+      ],
+      "scope": "香港卫生署公布的管理口径；现行法定标准另核",
+      "evidence_type": "official_regulatory_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
+    },
+    {
+      "id": "KE03-H-0024-S3",
+      "concept_id": "KE03-H-0024",
+      "kind": "human_adverse_event_summary",
+      "summary": "卫生署记载香港曾发生广防己误作防己使用而导致不良反应的事件。",
+      "source_ids": [
+        "S-AA"
+      ],
+      "scope": "人体不良事件监管摘要；原始病历未核",
+      "evidence_type": "official_human_event_summary",
+      "checked": "2026-12-02",
+      "review_due": "2027-03-02",
+      "action": "block_automatic_clinical_use_pending_review",
+      "clinical_use": false,
+      "default_reasoning": false,
+      "jurisdiction": "HK",
+      "evidence_grade": "regulatory_reference_not_independent_clinical_grading",
+      "attribution": "香港特别行政区政府卫生署（中医药规管办公室）"
     }
   ],
   "inventory": [
@@ -19208,6 +21112,9 @@
     "historical external materia medica not yet verified",
     "all mappings unconfirmed or multiple possible",
     "no pharmacopoeia individual monographs checked",
-    "no legal or clinical authorization"
+    "no legal or clinical authorization",
+    "v0.2.0 adds exact-span occurrence links for selected concept aliases only; standalone literal is not verified medication use",
+    "Hong Kong clinical/legislative sources summarized, current legislation not independently consolidated",
+    "schema verified with implemented schema-keyword checker in tool; independent Python schema validation pending"
   ]
 }

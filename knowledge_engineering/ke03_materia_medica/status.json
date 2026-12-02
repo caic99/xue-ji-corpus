@@ -1,62 +1,97 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "base": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "parent": "f5035c413331113e5030bc1dfb96b517c7cf318c",
   "branch": "research/ke03-materia-medica",
   "counts": {
     "source_records": 5361,
     "works": 8,
-    "formula_groups": 1242,
     "cases": 1532,
+    "formula_groups": 1242,
+    "concepts": 40,
+    "identity": 39,
+    "preparation": 24,
+    "theory": 0,
+    "safety": 30,
+    "sources": 23,
     "lexicon": 282,
     "positive": 219,
-    "concepts": 27,
-    "identity": 26,
-    "preparation": 12,
-    "theory": 0,
-    "safety": 5,
-    "sources": 13,
-    "tests": 7,
-    "errors": 0
+    "linked_mentions": 7451,
+    "distinct_cases": 871,
+    "distinct_formula_groups": 908,
+    "scan_index_cases": 110
+  },
+  "link_summary": {
+    "total": 7451,
+    "within_case": 2131,
+    "within_formula": 4491,
+    "within_noncase": 5316,
+    "unlinked": 4,
+    "case_with_scan_index": 311,
+    "nested_candidate": 552,
+    "top_level_literal": 6899,
+    "unique_cases": 871,
+    "unique_formulas": 908
   },
   "tests": [
     {
-      "name": "equivalence",
+      "name": "bad source span",
       "passed": true
     },
     {
-      "name": "theory leakage",
+      "name": "wrong case",
       "passed": true
     },
     {
-      "name": "bad span",
+      "name": "wrong formula",
       "passed": true
     },
     {
-      "name": "duplicate",
+      "name": "wrong scan",
       "passed": true
     },
     {
-      "name": "dangling",
+      "name": "wrong concept",
       "passed": true
     },
     {
-      "name": "safety missing",
+      "name": "unsafe theory",
       "passed": true
     },
     {
-      "name": "prep equivalence",
+      "name": "missing source",
+      "passed": true
+    },
+    {
+      "name": "wrong data type",
+      "passed": true
+    },
+    {
+      "name": "wrong date",
       "passed": true
     }
   ],
-  "validation": "executed JS on complete fixed corpus; JSON Schema not independently executed; KE02 integration and clinical review pending",
-  "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
-  "phase": "pilot_candidate_not_first_round_acceptance",
-  "next": [
-    "unknown-name discovery and context classification",
-    "cross-line joins",
-    "case and scan evidence linkage",
-    "monograph and historical editions",
-    "independent safety verification",
-    "KE02 integration"
+  "validation": {
+    "upstream_ci_previous": {
+      "run_id": 46886110655,
+      "sha": "f5035c413331113e5030bc1dfb96b517c7cf318c",
+      "conclusion": "success",
+      "url": "https://github.com/caic99/xue-ji-corpus/actions/runs/46886110655"
+    },
+    "local_git": "DNS resolution failed on retry; no local clone",
+    "js_original_validator_errors": 0,
+    "js_link_validator_errors": 0,
+    "schema_keyword_checker_errors": 0,
+    "independent_jsonschema": "not executed",
+    "current_ci": "pending after commit"
+  },
+  "phase": "research_candidate",
+  "remaining": [
+    "unknown names, single character abbreviations and cross-line mentions",
+    "manual disambiguation and formula-title vs ingredient classification",
+    "glyph-level scan alignment",
+    "historical materia medica and 2025 PRC monographs",
+    "KE02 integration",
+    "clinical and commercial clearance"
   ]
 }

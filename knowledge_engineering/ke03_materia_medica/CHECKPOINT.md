@@ -1,9 +1,14 @@
-# KE03 checkpoint 0.1.0 — 2026-12-02
+# KE03 v0.2.0 checkpoint — 2026-12-02
+基线 0b6208d000c0ef2823456a970f60b14782183dfa；前次提交 f5035c413331113e5030bc1dfb96b517c7cf318c；本轮 40 张候选卡，全部禁入默认推理。上游 PR #9 第一次 CI run 46886110655 validate-corpus 成功；本地 git ls-remote 复试仍 DNS 失败。本轮通过 connector 固定版本读写，实际执行 JS 原校验器、链接检查、schema 关键字检查及9项新增负向测试；独立 Python jsonschema 和本地 Node 命令未实际执行。新增 verify_v2.cjs、validate_schema.py 可供后续固定版本工作树复现。未改动上游正文、其他专项及 CI 配置。当前新提交 CI 需远端查询。
 
-基线 0b6208d000c0ef2823456a970f60b14782183dfa；主文件 blob e8459e27e93711c44357fafcf7d106f97ecaca26；仅新增本专项文件。完整主文件通过 GitHub connector 获取（容器无 GitHub DNS）；使用 JavaScript 正则按上游 parser 边界解析，实际 5361 条。节点脚本可在固定 commit 的工作树重跑：
+计数：{"source_records":5361,"works":8,"cases":1532,"formula_groups":1242,"concepts":40,"identity":39,"preparation":24,"theory":0,"safety":30,"sources":23,"lexicon":282,"positive":219,"linked_mentions":7451,"distinct_cases":871,"distinct_formula_groups":908,"scan_index_cases":110}。关联统计：{"total":7451,"within_case":2131,"within_formula":4491,"within_noncase":5316,"unlinked":4,"case_with_scan_index":311,"nested_candidate":552,"top_level_literal":6899,"unique_cases":871,"unique_formulas":908}。来源跨度按 Unicode code point；case/formula 依据上游结构化跨度包含；书影仅案级 manifest 索引，未逐字核图；词面命中不等于用药，不把方名推断为组成；跨行、未知名、单字及完整语义分词仍未完成。
+
+香港卫生署网站版权告示 https://www.cmro.gov.hk/html/gb/notices/notices.html 允许政府版权资料非商业署名使用，第三方资料另核，商业需书面授权。只提交独立事实摘要与索引，不复制出版物/图片，不把受限制内容重新授权 CC BY-SA；各来源保留适用范围。香港监管摘要不代表大陆现行法规或独立临床证据。未收录现代推荐剂量及外部功效推理。历史外部本草与大陆药典逐条考证仍待做。KE02 引用仍未对接。
+
+复现命令：
 
     node knowledge_engineering/ke03_materia_medica/verify.cjs
+    node knowledge_engineering/ke03_materia_medica/verify_v2.cjs
+    python knowledge_engineering/ke03_materia_medica/validate_schema.py
 
-实际本轮工具内执行 validate 与七个负向测试均通过；未运行 Node 命令本身、JSON Schema 独立验证器或上游 CI。详见 status.json。实际完成量：{"source_records":5361,"works":8,"formula_groups":1242,"cases":1532,"lexicon":282,"positive":219,"concepts":27,"identity":26,"preparation":12,"theory":0,"safety":5,"sources":13,"tests":7,"errors":0}。词面候选不等于药物使用频次，不去重嵌套命中，不把方名拆为组成。每种词保留前四条证据，完整复现由脚本支持；无词典未知词识别、跨行识别或全量人工断分。27张候选卡并非27味已考定药材。拉丁药材名来自港标索引，不是学名；仅附子及半夏现代基原与部位有逐项来源。本草理论层空置，禁止进入默认推理；安全知识不证明药效。药典只核实公告，历史本草尚待版本与逐条原文核验。临床、监管、商业许可均待独立审核。KE02 候选引用不写入对方目录。
-
-下一轮：补未覆盖名称与跨行、逐项上下文分类及书影/案号关联、优先核验现代药典与历史异名及炮制，再扩充至100味。当前并非首轮验收完成，不得计算未知药物总体覆盖率。提交自身 SHA 由 GitHub commit 元数据记录，避免自引用哈希。
+以上是可运行命令而非声称本地已跑。当前轮源数据读回及提交 SHA 以 GitHub 记录为准。
