@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "corpus_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
   "scan_manifest_blob": "866b5b6bce1a22e5835a27e14770e5cc7a8276ed",
@@ -60,14 +60,14 @@
     "山豆根"
   ],
   "summary": {
-    "total": 7451,
+    "total": 7447,
     "within_case": 2131,
     "within_formula": 4491,
     "within_noncase": 5316,
-    "unlinked": 4,
+    "unlinked": 0,
     "case_with_scan_index": 311,
     "nested_candidate": 552,
-    "top_level_literal": 6899,
+    "top_level_literal": 6895,
     "unique_cases": 871,
     "unique_formulas": 908
   },
@@ -1373,5 +1373,5 @@
       }
     ]
   },
-  "scope": "literal candidates only; nested candidates flagged not suppressed; case/formula association by containment, not ingredient identification; scan refs at case level only, not verified glyph; no cross-line matching"
+  "scope": "literal candidates only; nested candidates flagged not suppressed; case/formula association by containment, not ingredient identification; scan refs at case level only, not verified glyph; no cross-line matching; v0.2.1 parser splits by book headings before source extraction."
 }

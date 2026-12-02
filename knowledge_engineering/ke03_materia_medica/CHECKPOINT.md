@@ -12,3 +12,6 @@
     python knowledge_engineering/ke03_materia_medica/validate_schema.py
 
 以上是可运行命令而非声称本地已跑。当前轮源数据读回及提交 SHA 以 GitHub 记录为准。
+
+## v0.2.1 解析边界修复
+固定上游源记录不变。独立复查时发现旧全局正则把下一书书级元数据吸入末段；本轮按上游 books() 先分八书再解析，重算全部282词及40概念关联。7条源记录解析边界纠正，2个词频改变，删除4条误入候选关联；实际原文关联7447条，未覆盖结构单元0条。详见 parser_correction.json。原 JS 校验与 schema 关键词检查均0错误，关联按词逐条复核计数一致。上游正文未改。独立 Python jsonschema、本地 Git 仍未执行。最新 CI 随修正提交重新运行。

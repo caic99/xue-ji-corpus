@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "base": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "corpus_path": "outputs/薛己核心医案_结构化样本.md",
   "clinical_use": false,
@@ -5417,14 +5417,14 @@
     },
     {
       "raw_name": "當歸",
-      "count": 538,
+      "count": 536,
       "by_book": {
         "NKZY": 34,
         "NKCZ": 70,
         "ZTLY": 65,
         "KCLY": 25,
         "LZWKFH": 127,
-        "WKSY": 90,
+        "WKSY": 88,
         "LYJY": 69,
         "BYCY": 58
       },
@@ -5498,14 +5498,14 @@
     },
     {
       "raw_name": "川芎",
-      "count": 247,
+      "count": 245,
       "by_book": {
         "NKZY": 7,
         "NKCZ": 48,
         "ZTLY": 23,
         "KCLY": 15,
         "LZWKFH": 42,
-        "WKSY": 48,
+        "WKSY": 46,
         "LYJY": 39,
         "BYCY": 25
       },
@@ -21115,6 +21115,7 @@
     "no legal or clinical authorization",
     "v0.2.0 adds exact-span occurrence links for selected concept aliases only; standalone literal is not verified medication use",
     "Hong Kong clinical/legislative sources summarized, current legislation not independently consolidated",
-    "schema verified with implemented schema-keyword checker in tool; independent Python schema validation pending"
+    "schema verified with implemented schema-keyword checker in tool; independent Python schema validation pending",
+    "v0.2.1 fixes cross-book metadata contamination in earlier global parser: split at upstream book headings before parsing source rows, recalculate all inventory and selected mentions."
   ]
 }
