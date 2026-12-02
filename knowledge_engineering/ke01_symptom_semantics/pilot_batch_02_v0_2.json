@@ -1,0 +1,2588 @@
+{
+  "version": "0.2.0",
+  "baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "description": "append-only new batch; IDs preserve v0.1; evidence not expert-reviewed; phase is relative to recorded intervention, uncertain kept unknown",
+  "cases": [
+    {
+      "case_id": "XJ-BYCY-C-V5-L0061",
+      "source_path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0061.md",
+      "source_blob": "b20f43ba4912c1a7ce6019aa763acb3024980bda",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0061",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0062",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0063",
+          "start": 0,
+          "end_exclusive": 2
+        }
+      ],
+      "source_status": "source_research_with_caveats",
+      "narrator": "薛己",
+      "scan_and_alignment_links": [
+        {
+          "label": "已登记书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0061_2026-11-02.json"
+        },
+        {
+          "label": "逐字对齐与原偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0061_2026-11-02.json"
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-KCLY-C-H1-P011-1",
+      "source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P011-1.md",
+      "source_blob": "679ed801cc0086b22823be88f2498811ddf7715a",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P011",
+          "start": 0,
+          "end_exclusive": 133
+        }
+      ],
+      "section": "",
+      "source_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "scan_and_alignment_links": [
+        {
+          "label": "已登记书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P011_2026-10-28.json"
+        },
+        {
+          "label": "逐字对齐与原偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json"
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P072",
+      "source_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P072.md",
+      "source_blob": "08ff83fed644c296b9d25f8f17f8576f72e08d06",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P072",
+          "start": 0,
+          "end_exclusive": 54
+        }
+      ],
+      "section": "本症治驗",
+      "source_status": "source_research_with_caveats",
+      "narrator": "薛己",
+      "scan_and_alignment_links": [
+        {
+          "label": "书影",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=29"
+        },
+        {
+          "label": "逐列录文与对齐",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P072.json"
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-LZWKFH-C-V2-P006-1",
+      "source_path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V2-P006-1.md",
+      "source_blob": "f86be3d9fc9f674282855fe2ab59b6aebe220b39",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LZWKFH-V2-P006",
+          "start": 0,
+          "end_exclusive": 47
+        }
+      ],
+      "section": "潰瘍發熱（附惡寒）",
+      "source_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "scan_and_alignment_links": [
+        {
+          "label": "书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/iiif_reviews/LZWKFH_V2_P006_1_2026-12-01.json"
+        },
+        {
+          "label": "对齐与偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/iiif_case_lzwkfh_v2_p006_1.json"
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKCZ-C-V1-P022-1",
+      "source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P022-1.md",
+      "source_blob": "830a7275fe9edaa43f57b345cc3cb82f3e6b8c2d",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P022",
+          "start": 0,
+          "end_exclusive": 125
+        }
+      ],
+      "section": "經候不調",
+      "source_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "scan_and_alignment_links": [
+        {
+          "label": "书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P022_1_2026-11-30.json"
+        },
+        {
+          "label": "逐字对齐与原偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p022_1_2026-11-30.json"
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-NKZY-C-V1-P021-1",
+      "source_path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P021-1.md",
+      "source_blob": "7811e2f578ff6c0be2bb46c49c0cd00cbc91e747",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P021",
+          "start": 0,
+          "end_exclusive": 43
+        }
+      ],
+      "section": "一、元氣虧損內傷外感等症",
+      "source_status": "needs_review",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "scan_and_alignment_links": [
+        {
+          "label": "已登记书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKZY_V1_P021_1_2026-11-19.json"
+        },
+        {
+          "label": "逐字对齐与原偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkzy_v1_p021_1_2026-11-19.json"
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-WKSY-C-V1-P082-1",
+      "source_path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V1-P082-1.md",
+      "source_blob": "b20b8ebc35c731d021766b5a649387b887feb818",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-WKSY-V1-P082",
+          "start": 0,
+          "end_exclusive": 93
+        }
+      ],
+      "section": "論瘡瘍大便秘結（十七）",
+      "source_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "scan_and_alignment_links": [
+        {
+          "label": "书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/print_case_reviews/WKSY_V1_P082_1_2026-12-01.json"
+        },
+        {
+          "label": "对齐与偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_wksy_v1_p082_1_2026-12-01.json"
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-ZTLY-C-V1-P034-1",
+      "source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md",
+      "source_blob": "238f898d08f2e9f9e0294d08e48eb8f0c28b5b8f",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P034",
+          "start": 0,
+          "end_exclusive": 160
+        }
+      ],
+      "section": "撲傷之症治驗",
+      "source_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "scan_and_alignment_links": [
+        {
+          "label": "已登记书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/ZTLY_V1_P034_1_2026-11-24.json"
+        },
+        {
+          "label": "逐字对齐与原偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_ztly_v1_p034_1_2026-11-24.json"
+        }
+      ]
+    }
+  ],
+  "mappings": [
+    {
+      "id": "KE01-M-0048",
+      "concept_id": "KE01-S-0048",
+      "concept": {
+        "id": "KE01-S-0048",
+        "label": "颈项部五个结块",
+        "kind": "symptom_or_sign",
+        "definition_scope": "仅记数量与部位，不推断性质",
+        "attributes": {
+          "anatomy": "颈项",
+          "count": 5
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0048",
+        "attested_simplified": "项患五核",
+        "traditional_attested": "項患五核",
+        "normalized": "项患五核"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0048",
+        "concept_id": "KE01-S-0048",
+        "text": "脖子上有五个疙瘩",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "仅记数量与部位，不推断性质",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "pre_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "anatomy": "颈项",
+          "count": 5
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-BYCY-C-V5-L0061",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-BYCY-V5-L0061",
+            "start": 6,
+            "end_exclusive": 10,
+            "quote": "項患五核"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 6,
+          "end_exclusive": 10,
+          "quote": "项患五核"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0061.md",
+        "simplified_blob": "b20f43ba4912c1a7ce6019aa763acb3024980bda",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-BYCY-V5-L0061",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0062",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0063",
+            "start": 0,
+            "end_exclusive": 2
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0061_2026-11-02.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0061_2026-11-02.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0049",
+      "concept_id": "KE01-S-0049",
+      "concept": {
+        "id": "KE01-S-0049",
+        "label": "反复寒热表现",
+        "kind": "symptom_or_sign",
+        "definition_scope": "未明确交替规律",
+        "attributes": {
+          "frequency": "时常"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0049",
+        "attested_simplified": "时常寒热",
+        "traditional_attested": "時常寒熱",
+        "normalized": "时常寒热"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0049",
+        "concept_id": "KE01-S-0049",
+        "text": "经常发冷发热",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "未明确交替规律",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "pre_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "frequency": "时常"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-BYCY-C-V5-L0061",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-BYCY-V5-L0061",
+            "start": 10,
+            "end_exclusive": 14,
+            "quote": "時常寒熱"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 10,
+          "end_exclusive": 14,
+          "quote": "时常寒热"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0061.md",
+        "simplified_blob": "b20f43ba4912c1a7ce6019aa763acb3024980bda",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-BYCY-V5-L0061",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0062",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0063",
+            "start": 0,
+            "end_exclusive": 2
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0061_2026-11-02.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0061_2026-11-02.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0050",
+      "concept_id": "KE01-S-0050",
+      "concept": {
+        "id": "KE01-S-0050",
+        "label": "大便干涩",
+        "kind": "symptom_or_sign",
+        "definition_scope": "无排便频率，不能诊断便秘",
+        "attributes": {
+          "quality": "干涩"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0050",
+        "attested_simplified": "大便干涩",
+        "traditional_attested": "大便乾澀",
+        "normalized": "大便干涩"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0050",
+        "concept_id": "KE01-S-0050",
+        "text": "大便干而难排",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "near",
+      "scope": "无排便频率，不能诊断便秘",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "pre_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "quality": "干涩"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P011-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P011",
+            "start": 13,
+            "end_exclusive": 17,
+            "quote": "大便乾澀"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 13,
+          "end_exclusive": 17,
+          "quote": "大便干涩"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P011-1.md",
+        "simplified_blob": "679ed801cc0086b22823be88f2498811ddf7715a",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P011",
+            "start": 0,
+            "end_exclusive": 133
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P011_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0051",
+      "concept_id": "KE01-S-0051",
+      "concept": {
+        "id": "KE01-S-0051",
+        "label": "下唇逐渐肿胀",
+        "kind": "symptom_or_sign",
+        "definition_scope": "原案次年自服药后记载",
+        "attributes": {
+          "anatomy": "下唇",
+          "course": "渐进"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0051",
+        "attested_simplified": "下唇渐肿",
+        "traditional_attested": "下唇漸腫",
+        "normalized": "下唇渐肿"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0051",
+        "concept_id": "KE01-S-0051",
+        "text": "下嘴唇越来越肿",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "near",
+      "scope": "原案次年自服药后记载",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "post_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "anatomy": "下唇",
+          "course": "渐进"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P011-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P011",
+            "start": 63,
+            "end_exclusive": 67,
+            "quote": "下唇漸腫"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 63,
+          "end_exclusive": 67,
+          "quote": "下唇渐肿"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P011-1.md",
+        "simplified_blob": "679ed801cc0086b22823be88f2498811ddf7715a",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P011",
+            "start": 0,
+            "end_exclusive": 133
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P011_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0052",
+      "concept_id": "KE01-S-0052",
+      "concept": {
+        "id": "KE01-S-0052",
+        "label": "尿色赤且排尿涩滞",
+        "kind": "symptom_or_sign",
+        "definition_scope": "不推断血尿或尿痛",
+        "attributes": {
+          "quality": "赤涩"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0052",
+        "attested_simplified": "小便赤涩",
+        "traditional_attested": "小便赤澀",
+        "normalized": "小便赤涩"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0052",
+        "concept_id": "KE01-S-0052",
+        "text": "尿发红而且排得不顺",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "不推断血尿或尿痛",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "post_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "quality": "赤涩"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P011-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P011",
+            "start": 68,
+            "end_exclusive": 72,
+            "quote": "小便赤澀"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 68,
+          "end_exclusive": 72,
+          "quote": "小便赤涩"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P011-1.md",
+        "simplified_blob": "679ed801cc0086b22823be88f2498811ddf7715a",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P011",
+            "start": 0,
+            "end_exclusive": 133
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P011_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0053",
+      "concept_id": "KE01-S-0053",
+      "concept": {
+        "id": "KE01-S-0053",
+        "label": "唇部流血性液体",
+        "kind": "symptom_or_sign",
+        "definition_scope": "不确定成分",
+        "attributes": {
+          "anatomy": "唇"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0053",
+        "attested_simplified": "唇出血水",
+        "traditional_attested": "唇出血水",
+        "normalized": "唇出血水"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0053",
+        "concept_id": "KE01-S-0053",
+        "text": "嘴唇流出带血的液体",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "不确定成分",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "post_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "anatomy": "唇"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P011-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P011",
+            "start": 78,
+            "end_exclusive": 82,
+            "quote": "唇出血水"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 78,
+          "end_exclusive": 82,
+          "quote": "唇出血水"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P011-1.md",
+        "simplified_blob": "679ed801cc0086b22823be88f2498811ddf7715a",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P011",
+            "start": 0,
+            "end_exclusive": 133
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P011_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0054",
+      "concept_id": "KE01-S-0054",
+      "concept": {
+        "id": "KE01-S-0054",
+        "label": "黑色块状大便",
+        "kind": "symptom_or_sign",
+        "definition_scope": "不直接判定消化道出血",
+        "attributes": {
+          "quality": "黑色块状"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0054",
+        "attested_simplified": "大便黑块",
+        "traditional_attested": "大便黑塊",
+        "normalized": "大便黑块"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0054",
+        "concept_id": "KE01-S-0054",
+        "text": "拉出黑色块状大便",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "near",
+      "scope": "不直接判定消化道出血",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "post_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "quality": "黑色块状"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P011-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P011",
+            "start": 83,
+            "end_exclusive": 87,
+            "quote": "大便黑塊"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 83,
+          "end_exclusive": 87,
+          "quote": "大便黑块"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P011-1.md",
+        "simplified_blob": "679ed801cc0086b22823be88f2498811ddf7715a",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P011",
+            "start": 0,
+            "end_exclusive": 133
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P011_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0055",
+      "concept_id": "KE01-S-0055",
+      "concept": {
+        "id": "KE01-S-0055",
+        "label": "出汗持续不止",
+        "kind": "symptom_or_sign",
+        "definition_scope": "否定词修饰停止而非出汗",
+        "attributes": {
+          "course": "持续"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0055",
+        "attested_simplified": "汗出不止",
+        "traditional_attested": "汗出不止",
+        "normalized": "汗出不止"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0055",
+        "concept_id": "KE01-S-0055",
+        "text": "一直出汗停不下来",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "near",
+      "scope": "否定词修饰停止而非出汗",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "post_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "course": "持续"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-LYJY-C-V1-P072",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P072",
+            "start": 9,
+            "end_exclusive": 13,
+            "quote": "汗出不止"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 9,
+          "end_exclusive": 13,
+          "quote": "汗出不止"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P072.md",
+        "simplified_blob": "08ff83fed644c296b9d25f8f17f8576f72e08d06",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P072",
+            "start": 0,
+            "end_exclusive": 54
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=29"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P072.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0056",
+      "concept_id": "KE01-S-0056",
+      "concept": {
+        "id": "KE01-S-0056",
+        "label": "喘与咳嗽并见",
+        "kind": "symptom_or_sign",
+        "definition_scope": "保留联合表现，不判定喘息音",
+        "attributes": {},
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0056",
+        "attested_simplified": "喘嗽",
+        "traditional_attested": "喘嗽",
+        "normalized": "喘嗽"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0056",
+        "concept_id": "KE01-S-0056",
+        "text": "又喘又咳",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "保留联合表现，不判定喘息音",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "post_intervention",
+        "subject": "case_patient",
+        "attributes": {}
+      },
+      "evidence": {
+        "case_id": "XJ-LYJY-C-V1-P072",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P072",
+            "start": 14,
+            "end_exclusive": 16,
+            "quote": "喘嗽"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 14,
+          "end_exclusive": 16,
+          "quote": "喘嗽"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P072.md",
+        "simplified_blob": "08ff83fed644c296b9d25f8f17f8576f72e08d06",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P072",
+            "start": 0,
+            "end_exclusive": 54
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=29"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P072.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0057",
+      "concept_id": "KE01-S-0057",
+      "concept": {
+        "id": "KE01-S-0057",
+        "label": "腹部鸣响",
+        "kind": "symptom_or_sign",
+        "definition_scope": "不推断腹泻或病因",
+        "attributes": {
+          "anatomy": "腹部"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0057",
+        "attested_simplified": "腹鸣",
+        "traditional_attested": "腹鳴",
+        "normalized": "腹鸣"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0057",
+        "concept_id": "KE01-S-0057",
+        "text": "肚子咕噜咕噜响",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "near",
+      "scope": "不推断腹泻或病因",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "post_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "anatomy": "腹部"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-LYJY-C-V1-P072",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P072",
+            "start": 19,
+            "end_exclusive": 21,
+            "quote": "腹鳴"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 19,
+          "end_exclusive": 21,
+          "quote": "腹鸣"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P072.md",
+        "simplified_blob": "08ff83fed644c296b9d25f8f17f8576f72e08d06",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P072",
+            "start": 0,
+            "end_exclusive": 54
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=29"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P072.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0058",
+      "concept_id": "KE01-S-0058",
+      "concept": {
+        "id": "KE01-S-0058",
+        "label": "足部冷感",
+        "kind": "symptom_or_sign",
+        "definition_scope": "无实测皮温",
+        "attributes": {
+          "anatomy": "足"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0058",
+        "attested_simplified": "足冷",
+        "traditional_attested": "足冷",
+        "normalized": "足冷"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0058",
+        "concept_id": "KE01-S-0058",
+        "text": "脚冷",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "near",
+      "scope": "无实测皮温",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "post_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "anatomy": "足"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-LYJY-C-V1-P072",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P072",
+            "start": 21,
+            "end_exclusive": 23,
+            "quote": "足冷"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 21,
+          "end_exclusive": 23,
+          "quote": "足冷"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P072.md",
+        "simplified_blob": "08ff83fed644c296b9d25f8f17f8576f72e08d06",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P072",
+            "start": 0,
+            "end_exclusive": 54
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=29"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P072.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0059",
+      "concept_id": "KE01-S-0059",
+      "concept": {
+        "id": "KE01-S-0059",
+        "label": "肢体抽搐",
+        "kind": "symptom_or_sign",
+        "definition_scope": "不等同癫痫",
+        "attributes": {
+          "anatomy": "肢体"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0059",
+        "attested_simplified": "肢体抽搐",
+        "traditional_attested": "肢體抽搐",
+        "normalized": "肢体抽搐"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0059",
+        "concept_id": "KE01-S-0059",
+        "text": "手脚抽搐",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "near",
+      "scope": "不等同癫痫",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "post_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "anatomy": "肢体"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-LYJY-C-V1-P072",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P072",
+            "start": 24,
+            "end_exclusive": 28,
+            "quote": "肢體抽搐"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 24,
+          "end_exclusive": 28,
+          "quote": "肢体抽搐"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P072.md",
+        "simplified_blob": "08ff83fed644c296b9d25f8f17f8576f72e08d06",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P072",
+            "start": 0,
+            "end_exclusive": 54
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=29"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P072.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0060",
+      "concept_id": "KE01-S-0060",
+      "concept": {
+        "id": "KE01-S-0060",
+        "label": "溃破后发热",
+        "kind": "symptom_or_sign",
+        "definition_scope": "病程顺序，不推断感染",
+        "attributes": {
+          "trigger": "溃后"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0060",
+        "attested_simplified": "溃后发热",
+        "traditional_attested": "潰後發熱",
+        "normalized": "溃后发热"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0060",
+        "concept_id": "KE01-S-0060",
+        "text": "疮破了以后发热",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "病程顺序，不推断感染",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "unknown",
+        "subject": "case_patient",
+        "attributes": {
+          "trigger": "溃后"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-LZWKFH-C-V2-P006-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-LZWKFH-V2-P006",
+            "start": 3,
+            "end_exclusive": 7,
+            "quote": "潰後發熱"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 3,
+          "end_exclusive": 7,
+          "quote": "溃后发热"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V2-P006-1.md",
+        "simplified_blob": "f86be3d9fc9f674282855fe2ab59b6aebe220b39",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-LZWKFH-V2-P006",
+            "start": 0,
+            "end_exclusive": 47
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/iiif_reviews/LZWKFH_V2_P006_1_2026-12-01.json"
+          },
+          {
+            "label": "对齐与偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/iiif_case_lzwkfh_v2_p006_1.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0061",
+      "concept_id": "KE01-S-0061",
+      "concept": {
+        "id": "KE01-S-0061",
+        "label": "轻度头痛",
+        "kind": "symptom_or_sign",
+        "definition_scope": "原文微痛；日晡尤甚指代需核",
+        "attributes": {
+          "anatomy": "头",
+          "severity": "轻"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0061",
+        "attested_simplified": "头微痛",
+        "traditional_attested": "頭微痛",
+        "normalized": "头微痛"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0061",
+        "concept_id": "KE01-S-0061",
+        "text": "头有一点疼",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "near",
+      "scope": "原文微痛；日晡尤甚指代需核",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "unknown",
+        "subject": "case_patient",
+        "attributes": {
+          "anatomy": "头",
+          "severity": "轻"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-LZWKFH-C-V2-P006-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-LZWKFH-V2-P006",
+            "start": 8,
+            "end_exclusive": 11,
+            "quote": "頭微痛"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 8,
+          "end_exclusive": 11,
+          "quote": "头微痛"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V2-P006-1.md",
+        "simplified_blob": "f86be3d9fc9f674282855fe2ab59b6aebe220b39",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-LZWKFH-V2-P006",
+            "start": 0,
+            "end_exclusive": 47
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/iiif_reviews/LZWKFH_V2_P006_1_2026-12-01.json"
+          },
+          {
+            "label": "对齐与偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/iiif_case_lzwkfh_v2_p006_1.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0062",
+      "concept_id": "KE01-S-0062",
+      "concept": {
+        "id": "KE01-S-0062",
+        "label": "月经相关持续淋沥",
+        "kind": "symptom_or_sign",
+        "definition_scope": "此案月经语境，不能作排尿映射",
+        "attributes": {
+          "course": "无期",
+          "anatomy": "月经相关"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0062",
+        "attested_simplified": "淋沥无期",
+        "traditional_attested": "淋瀝無期",
+        "normalized": "淋沥无期"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0062",
+        "concept_id": "KE01-S-0062",
+        "text": "经血一直滴滴答答没完",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "此案月经语境，不能作排尿映射",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "pre_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "course": "无期",
+          "anatomy": "月经相关"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-NKCZ-C-V1-P022-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P022",
+            "start": 21,
+            "end_exclusive": 25,
+            "quote": "淋瀝無期"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 21,
+          "end_exclusive": 25,
+          "quote": "淋沥无期"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P022-1.md",
+        "simplified_blob": "830a7275fe9edaa43f57b345cc3cb82f3e6b8c2d",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P022",
+            "start": 0,
+            "end_exclusive": 125
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P022_1_2026-11-30.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p022_1_2026-11-30.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0063",
+      "concept_id": "KE01-S-0063",
+      "concept": {
+        "id": "KE01-S-0063",
+        "label": "疲倦与消瘦并见",
+        "kind": "symptom_or_sign",
+        "definition_scope": "不补体重",
+        "attributes": {},
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0063",
+        "attested_simplified": "肌体倦瘦",
+        "traditional_attested": "肌體倦瘦",
+        "normalized": "肌体倦瘦"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0063",
+        "concept_id": "KE01-S-0063",
+        "text": "又累又瘦",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "near",
+      "scope": "不补体重",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "pre_intervention",
+        "subject": "case_patient",
+        "attributes": {}
+      },
+      "evidence": {
+        "case_id": "XJ-NKCZ-C-V1-P022-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P022",
+            "start": 26,
+            "end_exclusive": 30,
+            "quote": "肌體倦瘦"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 26,
+          "end_exclusive": 30,
+          "quote": "肌体倦瘦"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P022-1.md",
+        "simplified_blob": "830a7275fe9edaa43f57b345cc3cb82f3e6b8c2d",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P022",
+            "start": 0,
+            "end_exclusive": 125
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P022_1_2026-11-30.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p022_1_2026-11-30.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0064",
+      "concept_id": "KE01-S-0064",
+      "concept": {
+        "id": "KE01-S-0064",
+        "label": "睡眠相关大量出汗",
+        "kind": "symptom_or_sign",
+        "definition_scope": "保留程度比喻",
+        "attributes": {
+          "severity": "如洗"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0064",
+        "attested_simplified": "盗汗如洗",
+        "traditional_attested": "盜汗如洗",
+        "normalized": "盗汗如洗"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0064",
+        "concept_id": "KE01-S-0064",
+        "text": "睡觉出汗像洗过一样",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "保留程度比喻",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "pre_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "severity": "如洗"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-NKCZ-C-V1-P022-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P022",
+            "start": 36,
+            "end_exclusive": 40,
+            "quote": "盜汗如洗"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 36,
+          "end_exclusive": 40,
+          "quote": "盗汗如洗"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P022-1.md",
+        "simplified_blob": "830a7275fe9edaa43f57b345cc3cb82f3e6b8c2d",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P022",
+            "start": 0,
+            "end_exclusive": 125
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P022_1_2026-11-30.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p022_1_2026-11-30.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0065",
+      "concept_id": "KE01-S-0065",
+      "concept": {
+        "id": "KE01-S-0065",
+        "label": "下午热甚",
+        "kind": "symptom_or_sign",
+        "definition_scope": "日晡时间不精确，无体温",
+        "attributes": {
+          "time": "日晡",
+          "severity": "甚"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0065",
+        "attested_simplified": "日晡热甚",
+        "traditional_attested": "日晡熱甚",
+        "normalized": "日晡热甚"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0065",
+        "concept_id": "KE01-S-0065",
+        "text": "下午发热特别明显",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "日晡时间不精确，无体温",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "pre_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "time": "日晡",
+          "severity": "甚"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-NKCZ-C-V1-P022-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P022",
+            "start": 41,
+            "end_exclusive": 45,
+            "quote": "日晡熱甚"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 41,
+          "end_exclusive": 45,
+          "quote": "日晡热甚"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P022-1.md",
+        "simplified_blob": "830a7275fe9edaa43f57b345cc3cb82f3e6b8c2d",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P022",
+            "start": 0,
+            "end_exclusive": 125
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P022_1_2026-11-30.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p022_1_2026-11-30.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0066",
+      "concept_id": "KE01-S-0036",
+      "concept": null,
+      "ancient_term": {
+        "id": "KE01-A-0066",
+        "attested_simplified": "舌本强",
+        "traditional_attested": "舌本強",
+        "normalized": "舌本强"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0066",
+        "concept_id": "KE01-S-0036",
+        "text": "舌根发硬",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "舌本历史解剖近似",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "pre_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "anatomy": "舌根"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-NKZY-C-V1-P021-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-NKZY-V1-P021",
+            "start": 7,
+            "end_exclusive": 10,
+            "quote": "舌本強"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 7,
+          "end_exclusive": 10,
+          "quote": "舌本强"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P021-1.md",
+        "simplified_blob": "7811e2f578ff6c0be2bb46c49c0cd00cbc91e747",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-NKZY-V1-P021",
+            "start": 0,
+            "end_exclusive": 43
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKZY_V1_P021_1_2026-11-19.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkzy_v1_p021_1_2026-11-19.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0067",
+      "concept_id": "KE01-S-0067",
+      "concept": {
+        "id": "KE01-S-0067",
+        "label": "手臂麻木",
+        "kind": "symptom_or_sign",
+        "definition_scope": "不推断神经病因",
+        "attributes": {
+          "anatomy": "手臂"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0067",
+        "attested_simplified": "手臂麻",
+        "traditional_attested": "手臂麻",
+        "normalized": "手臂麻"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0067",
+        "concept_id": "KE01-S-0067",
+        "text": "胳膊发麻",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "near",
+      "scope": "不推断神经病因",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "pre_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "anatomy": "手臂"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-NKZY-C-V1-P021-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-NKZY-V1-P021",
+            "start": 11,
+            "end_exclusive": 14,
+            "quote": "手臂麻"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 11,
+          "end_exclusive": 14,
+          "quote": "手臂麻"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P021-1.md",
+        "simplified_blob": "7811e2f578ff6c0be2bb46c49c0cd00cbc91e747",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-NKZY-V1-P021",
+            "start": 0,
+            "end_exclusive": 43
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKZY_V1_P021_1_2026-11-19.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkzy_v1_p021_1_2026-11-19.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0068",
+      "concept_id": "KE01-S-0068",
+      "concept": {
+        "id": "KE01-S-0068",
+        "label": "未形成脓",
+        "kind": "symptom_or_sign",
+        "definition_scope": "明确否定成脓，不能索引为有脓",
+        "attributes": {},
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0068",
+        "attested_simplified": "不能成脓",
+        "traditional_attested": "不能成膿",
+        "normalized": "不能成脓"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0068",
+        "concept_id": "KE01-S-0068",
+        "text": "没有形成脓",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "明确否定成脓，不能索引为有脓",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "absent",
+        "phase": "post_intervention",
+        "subject": "case_patient",
+        "attributes": {}
+      },
+      "evidence": {
+        "case_id": "XJ-WKSY-C-V1-P082-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-WKSY-V1-P082",
+            "start": 17,
+            "end_exclusive": 21,
+            "quote": "不能成膿"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 17,
+          "end_exclusive": 21,
+          "quote": "不能成脓"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V1-P082-1.md",
+        "simplified_blob": "b20b8ebc35c731d021766b5a649387b887feb818",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-WKSY-V1-P082",
+            "start": 0,
+            "end_exclusive": 93
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/print_case_reviews/WKSY_V1_P082_1_2026-12-01.json"
+          },
+          {
+            "label": "对齐与偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_wksy_v1_p082_1_2026-12-01.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0069",
+      "concept_id": "KE01-S-0069",
+      "concept": {
+        "id": "KE01-S-0069",
+        "label": "大便干结",
+        "kind": "symptom_or_sign",
+        "definition_scope": "不推定频率",
+        "attributes": {
+          "quality": "干结"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0069",
+        "attested_simplified": "大便结燥",
+        "traditional_attested": "大便結燥",
+        "normalized": "大便结燥"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0069",
+        "concept_id": "KE01-S-0069",
+        "text": "大便干结",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "near",
+      "scope": "不推定频率",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "post_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "quality": "干结"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-WKSY-C-V1-P082-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-WKSY-V1-P082",
+            "start": 35,
+            "end_exclusive": 39,
+            "quote": "大便結燥"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 35,
+          "end_exclusive": 39,
+          "quote": "大便结燥"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V1-P082-1.md",
+        "simplified_blob": "b20b8ebc35c731d021766b5a649387b887feb818",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-WKSY-V1-P082",
+            "start": 0,
+            "end_exclusive": 93
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/print_case_reviews/WKSY_V1_P082_1_2026-12-01.json"
+          },
+          {
+            "label": "对齐与偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_wksy_v1_p082_1_2026-12-01.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0070",
+      "concept_id": "KE01-S-0070",
+      "concept": {
+        "id": "KE01-S-0070",
+        "label": "持续泄泻",
+        "kind": "symptom_or_sign",
+        "definition_scope": "自服药后发生；不补次数",
+        "attributes": {
+          "course": "持续"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0070",
+        "attested_simplified": "泻不止",
+        "traditional_attested": "瀉不止",
+        "normalized": "泻不止"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0070",
+        "concept_id": "KE01-S-0070",
+        "text": "腹泻停不下来",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "near",
+      "scope": "自服药后发生；不补次数",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "post_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "course": "持续"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-WKSY-C-V1-P082-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-WKSY-V1-P082",
+            "start": 72,
+            "end_exclusive": 75,
+            "quote": "瀉不止"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 72,
+          "end_exclusive": 75,
+          "quote": "泻不止"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V1-P082-1.md",
+        "simplified_blob": "b20b8ebc35c731d021766b5a649387b887feb818",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-WKSY-V1-P082",
+            "start": 0,
+            "end_exclusive": 93
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/print_case_reviews/WKSY_V1_P082_1_2026-12-01.json"
+          },
+          {
+            "label": "对齐与偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_wksy_v1_p082_1_2026-12-01.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0071",
+      "concept_id": "KE01-S-0071",
+      "concept": {
+        "id": "KE01-S-0071",
+        "label": "皮肤破损",
+        "kind": "symptom_or_sign",
+        "definition_scope": "外伤语境，不推断深度",
+        "attributes": {
+          "anatomy": "皮肤"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0071",
+        "attested_simplified": "外皮伤破",
+        "traditional_attested": "外皮傷破",
+        "normalized": "外皮伤破"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0071",
+        "concept_id": "KE01-S-0071",
+        "text": "皮肤破了",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "near",
+      "scope": "外伤语境，不推断深度",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "pre_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "anatomy": "皮肤"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-ZTLY-C-V1-P034-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P034",
+            "start": 10,
+            "end_exclusive": 14,
+            "quote": "外皮傷破"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 10,
+          "end_exclusive": 14,
+          "quote": "外皮伤破"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md",
+        "simplified_blob": "238f898d08f2e9f9e0294d08e48eb8f0c28b5b8f",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P034",
+            "start": 0,
+            "end_exclusive": 160
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/ZTLY_V1_P034_1_2026-11-24.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_ztly_v1_p034_1_2026-11-24.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0072",
+      "concept_id": "KE01-S-0072",
+      "concept": {
+        "id": "KE01-S-0072",
+        "label": "大量血液流出样描述",
+        "kind": "symptom_or_sign",
+        "definition_scope": "保留瘀血历史词义与比喻，不作现代出血量",
+        "attributes": {
+          "severity": "如注"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0072",
+        "attested_simplified": "瘀血如注",
+        "traditional_attested": "瘀血如注",
+        "normalized": "瘀血如注"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0072",
+        "concept_id": "KE01-S-0072",
+        "text": "血流得像倒出来一样",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "保留瘀血历史词义与比喻，不作现代出血量",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "pre_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "severity": "如注"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-ZTLY-C-V1-P034-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P034",
+            "start": 15,
+            "end_exclusive": 19,
+            "quote": "瘀血如注"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 15,
+          "end_exclusive": 19,
+          "quote": "瘀血如注"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md",
+        "simplified_blob": "238f898d08f2e9f9e0294d08e48eb8f0c28b5b8f",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P034",
+            "start": 0,
+            "end_exclusive": 160
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/ZTLY_V1_P034_1_2026-11-24.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_ztly_v1_p034_1_2026-11-24.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0073",
+      "concept_id": "KE01-S-0073",
+      "concept": {
+        "id": "KE01-S-0073",
+        "label": "深部肉组织糜烂暗色肿胀",
+        "kind": "symptom_or_sign",
+        "definition_scope": "原文形态观察，不判坏死程度",
+        "attributes": {},
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0073",
+        "attested_simplified": "内肉糜烂黯肿",
+        "traditional_attested": "內肉糜爛黯腫",
+        "normalized": "内肉糜烂黯肿"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0073",
+        "concept_id": "KE01-S-0073",
+        "text": "里面的肉烂了又暗又肿",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "原文形态观察，不判坏死程度",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "pre_intervention",
+        "subject": "case_patient",
+        "attributes": {}
+      },
+      "evidence": {
+        "case_id": "XJ-ZTLY-C-V1-P034-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P034",
+            "start": 20,
+            "end_exclusive": 26,
+            "quote": "內肉糜爛黯腫"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 20,
+          "end_exclusive": 26,
+          "quote": "内肉糜烂黯肿"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md",
+        "simplified_blob": "238f898d08f2e9f9e0294d08e48eb8f0c28b5b8f",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P034",
+            "start": 0,
+            "end_exclusive": 160
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/ZTLY_V1_P034_1_2026-11-24.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_ztly_v1_p034_1_2026-11-24.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0074",
+      "concept_id": "KE01-S-0074",
+      "concept": {
+        "id": "KE01-S-0074",
+        "label": "意识昏昧",
+        "kind": "symptom_or_sign",
+        "definition_scope": "不等同现代昏迷诊断",
+        "attributes": {},
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0074",
+        "attested_simplified": "昏愦",
+        "traditional_attested": "昏憒",
+        "normalized": "昏愦"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0074",
+        "concept_id": "KE01-S-0074",
+        "text": "人昏昏沉沉不清醒",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "不等同现代昏迷诊断",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "pre_intervention",
+        "subject": "case_patient",
+        "attributes": {}
+      },
+      "evidence": {
+        "case_id": "XJ-ZTLY-C-V1-P034-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P034",
+            "start": 37,
+            "end_exclusive": 39,
+            "quote": "昏憒"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 37,
+          "end_exclusive": 39,
+          "quote": "昏愦"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md",
+        "simplified_blob": "238f898d08f2e9f9e0294d08e48eb8f0c28b5b8f",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P034",
+            "start": 0,
+            "end_exclusive": 160
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/ZTLY_V1_P034_1_2026-11-24.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_ztly_v1_p034_1_2026-11-24.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0075",
+      "concept_id": "KE01-S-0075",
+      "concept": {
+        "id": "KE01-S-0075",
+        "label": "全身僵强疼痛",
+        "kind": "symptom_or_sign",
+        "definition_scope": "神思稍苏后才诉说；不反推初诊自诉",
+        "attributes": {
+          "anatomy": "全身"
+        },
+        "status": "model_draft"
+      },
+      "ancient_term": {
+        "id": "KE01-A-0075",
+        "attested_simplified": "遍身强痛",
+        "traditional_attested": "遍身強痛",
+        "normalized": "遍身强痛"
+      },
+      "modern_variant": {
+        "id": "KE01-V-0075",
+        "concept_id": "KE01-S-0075",
+        "text": "全身又僵又疼",
+        "origin": "synthetic_ai_not_patient"
+      },
+      "relation": "contextual",
+      "scope": "神思稍苏后才诉说；不反推初诊自诉",
+      "rationale": "冻结原文与校订简体正文均有明确原词；只映射描述层",
+      "counterevidence": "未穷尽反例，见范围约束",
+      "context": {
+        "assertion": "present",
+        "phase": "post_intervention",
+        "subject": "case_patient",
+        "attributes": {
+          "anatomy": "全身"
+        }
+      },
+      "evidence": {
+        "case_id": "XJ-ZTLY-C-V1-P034-1",
+        "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+        "source_path": "outputs/薛己核心医案_结构化样本.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+        "raw_term_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P034",
+            "start": 81,
+            "end_exclusive": 85,
+            "quote": "遍身強痛"
+          }
+        ],
+        "simplified_body_span": {
+          "start": 81,
+          "end_exclusive": 85,
+          "quote": "遍身强痛"
+        },
+        "simplified_source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P034-1.md",
+        "simplified_blob": "238f898d08f2e9f9e0294d08e48eb8f0c28b5b8f",
+        "source_case_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P034",
+            "start": 0,
+            "end_exclusive": 160
+          }
+        ],
+        "scan_and_alignment_links": [
+          {
+            "label": "已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/ZTLY_V1_P034_1_2026-11-24.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_ztly_v1_p034_1_2026-11-24.json"
+          }
+        ]
+      },
+      "review_status": "model_draft_pending_expert",
+      "source_status": "model_collated_pending_expert",
+      "external_references": [],
+      "license": "CC BY-SA 4.0; upstream NOTICE applies",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "XJ-KCLY-C-H1-P011-1",
+      "simpl": "咳唾痰涎",
+      "traditional": "欬唾痰涎",
+      "reason": "not uniquely exact in source or missing link",
+      "raw": "一男子內熱作渴，咳唾痰涎，大便乾澀，自喜壯實，問治於余。余曰：此脾腎陰虛陽旺之症，當壯水之主。不信，自服二陳、芩、連之類。次年下唇漸腫，小便赤澀，執守前藥，唇出血水，大便黑塊，小便淋瀝，請余往治。余曰：大便結黑，小便淋瀝，肝腎敗也；唇口腫白，脾氣敗也；辭不赴，竟歿。"
+    },
+    {
+      "id": "XJ-KCLY-C-H1-P011-1",
+      "simpl": "小便淋沥",
+      "traditional": "小便淋瀝",
+      "reason": "not uniquely exact in source or missing link",
+      "raw": "一男子內熱作渴，咳唾痰涎，大便乾澀，自喜壯實，問治於余。余曰：此脾腎陰虛陽旺之症，當壯水之主。不信，自服二陳、芩、連之類。次年下唇漸腫，小便赤澀，執守前藥，唇出血水，大便黑塊，小便淋瀝，請余往治。余曰：大便結黑，小便淋瀝，肝腎敗也；唇口腫白，脾氣敗也；辭不赴，竟歿。"
+    }
+  ]
+}
