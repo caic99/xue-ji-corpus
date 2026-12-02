@@ -1,0 +1,2 @@
+# 授权核验（2026-12-02）
+Kanripo 官方组织 https://github.com/kanripo 明示 CC BY SA 4.0。https://github.com/kanripo/KR3e0070 根目录无独立 LICENSE；https://www.kanripo.org/ 未能访问，特定第三方例外未核。https://creativecommons.org/licenses/by-sa/4.0/ 允许复制、改编、商业使用，公开分享改编须署名、链接许可、标明修改及相同方式共享。不得据此认定馆藏书影或模型权重授权；本轮仅提交索引、哈希、短定位及研究成果。国图 NCL-06248-0004 出现在 Commons备份清单 https://commons.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/Rare_Books_%26_Special_Collections,_National_Central_Library/古籍與特藏文獻1 ，个别文件页面访问失败，未核权限及字节。

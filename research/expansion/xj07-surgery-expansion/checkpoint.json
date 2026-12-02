@@ -1,5 +1,5 @@
 {
-  "batch": "XJ07-B01",
+  "batch": "XJ07-B01-R",
   "date": "2026-12-02",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/xj07-surgery-expansion",
@@ -12,17 +12,49 @@
   "other_candidate_units": 3,
   "whole_scan_verified": 0,
   "expert_reviewed": 0,
-  "rights": "no source full text or images committed",
+  "rights": "official organization CC BY-SA 4.0 verified; source exceptions and image rights unconfirmed",
   "checks": {
     "candidate_unique_and_nonoverlapping": true,
     "offsets_generated_from_pinned_text": true,
-    "core_checks": "not run: local network DNS unavailable and connector cannot run shell"
+    "core_checks": "pending GitHub Actions; local DNS unavailable",
+    "source_sha256_verified_from_base64_bytes": [
+      [
+        "KR3e0070_074",
+        "961a97a71d40a7ab5507c87ddf295569e186467a82439143384821d5c7cea62f"
+      ],
+      [
+        "KR3e0070_075",
+        "007c08f0ac3f5f4101433cbe0479ba9604581d313f446985ac90c35d9e725850"
+      ],
+      [
+        "KR3e0070_076",
+        "303594ae8656360008caa95e8e20fca11a10208f31c99fd434499e13489cd464"
+      ]
+    ],
+    "eight_book_parse": {
+      "sources": 5361,
+      "cases": 1532,
+      "works": {
+        "XJ-NKZY": 216,
+        "XJ-NKCZ": 185,
+        "XJ-WKSY": 277,
+        "XJ-LZWKFH": 445,
+        "XJ-KCLY": 81,
+        "XJ-ZTLY": 84,
+        "undefined": 200,
+        "XJ-BYCY": 44
+      }
+    },
+    "query_count": 22,
+    "pairwise_count": 33704,
+    "line_span_count": 122
   },
   "next": [
-    "获取早稻田东溪堂具体书目与影像许可；东京大学子;醫家::9-65—68、9-76核影像",
-    "获取台北国图05933及06248-0004合法可用影像，逐叶对校重点14b-15a、16b-17a、21a-21b",
-    "重核74卷第一批案边界、方后泛指及引案；再提取75/76卷",
-    "完成八书全案文本级检索；本批仅三书姓名检索"
+    "核验现有GitHub Actions结果",
+    "逐叶非案分类及归属复核、完整简体和白话",
+    "取得馆藏书影",
+    "人工裁定跨书候选"
   ],
-  "commit_note": "本文件随成果原子提交；实际提交SHA从分支及远端核验取得，不自引用"
+  "commit_note": "本文件随成果原子提交；实际提交SHA从分支及远端核验取得，不自引用",
+  "previous_commit": "73dbe2cbda473e410b3649c0d759da18fc4f1030"
 }
