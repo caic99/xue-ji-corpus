@@ -84,31 +84,42 @@
       "exact_in_case": 1284,
       "needs_quote_review": 0
     },
-    "raw_verified": 44,
-    "raw_pending": [
-      [
-        "KE01-M-0023",
-        "项结核",
-        "項結核",
-        49,
-        49
-      ],
-      [
-        "KE01-M-0026",
-        "胁乳胀痛",
-        "脅乳脹痛",
-        49,
-        49
-      ],
-      [
-        "KE01-M-0030",
-        "两眉棱痛",
-        "兩眉稜痛",
-        42,
-        42
-      ]
+    "raw_verified": 47,
+    "raw_pending": [],
+    "case_span_corrections": 4,
+    "correction_pass": "3 local glyph pairs added after first pass; 47 exact frozen span readbacks",
+    "registered_witness_literal_matches": 43,
+    "witness_not_literal_or_missing": [
+      {
+        "mapping": "KE01-M-0008",
+        "raw": "兩足熱",
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "status": "variant_or_not_literal",
+        "scan": "一婦人月經不調兩足發熱年餘後而身亦熱勞則足腿酸疼又年餘唇腫痛裂又半年唇裂血出形體瘦倦飲食無味月水不通唇下腫如黑棗余曰此肝脾血虛火症彼不信用通經等藥而死"
+      },
+      {
+        "mapping": "KE01-M-0009",
+        "raw": "勞則足腿痠疼",
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "status": "variant_or_not_literal",
+        "scan": "一婦人月經不調兩足發熱年餘後而身亦熱勞則足腿酸疼又年餘唇腫痛裂又半年唇裂血出形體瘦倦飲食無味月水不通唇下腫如黑棗余曰此肝脾血虛火症彼不信用通經等藥而死"
+      },
+      {
+        "mapping": "KE01-M-0010",
+        "raw": "唇腫裂痛",
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "status": "variant_or_not_literal",
+        "scan": "一婦人月經不調兩足發熱年餘後而身亦熱勞則足腿酸疼又年餘唇腫痛裂又半年唇裂血出形體瘦倦飲食無味月水不通唇下腫如黑棗余曰此肝脾血虛火症彼不信用通經等藥而死"
+      },
+      {
+        "mapping": "KE01-M-0011",
+        "raw": "唇裂出血",
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "status": "variant_or_not_literal",
+        "scan": "一婦人月經不調兩足發熱年餘後而身亦熱勞則足腿酸疼又年餘唇腫痛裂又半年唇裂血出形體瘦倦飲食無味月水不通唇下腫如黑棗余曰此肝脾血虛火症彼不信用通經等藥而死"
+      }
     ],
-    "case_span_corrections": 4
+    "witness_limit": "string presence in registered model reading only; not proof of position, no independent image reread"
   },
   "span_corrections": [
     {
@@ -345,7 +356,16 @@
       "simplified_body_length": 55,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "path": "research/samples/print_case_bycy_v5_l0046_2026-11-02.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0002",
@@ -406,7 +426,16 @@
       "simplified_body_length": 55,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "path": "research/samples/print_case_bycy_v5_l0046_2026-11-02.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0003",
@@ -467,7 +496,16 @@
       "simplified_body_length": 55,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "path": "research/samples/print_case_bycy_v5_l0046_2026-11-02.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0004",
@@ -534,7 +572,16 @@
       "simplified_body_length": 55,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "path": "research/samples/print_case_bycy_v5_l0046_2026-11-02.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0005",
@@ -595,7 +642,16 @@
       "simplified_body_length": 55,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "path": "research/samples/print_case_bycy_v5_l0046_2026-11-02.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0006",
@@ -656,7 +712,16 @@
       "simplified_body_length": 55,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "path": "research/samples/print_case_bycy_v5_l0046_2026-11-02.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0007",
@@ -698,7 +763,16 @@
       "simplified_body_length": 74,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0008",
@@ -740,7 +814,16 @@
       "simplified_body_length": 74,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": false,
+        "scan_transcription_status": "variant_or_not_literal_requires_review"
+      }
     },
     {
       "mapping_id": "KE01-M-0009",
@@ -782,7 +865,16 @@
       "simplified_body_length": 74,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": false,
+        "scan_transcription_status": "variant_or_not_literal_requires_review"
+      }
     },
     {
       "mapping_id": "KE01-M-0010",
@@ -824,7 +916,16 @@
       "simplified_body_length": 74,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": false,
+        "scan_transcription_status": "variant_or_not_literal_requires_review"
+      }
     },
     {
       "mapping_id": "KE01-M-0011",
@@ -866,7 +967,16 @@
       "simplified_body_length": 74,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": false,
+        "scan_transcription_status": "variant_or_not_literal_requires_review"
+      }
     },
     {
       "mapping_id": "KE01-M-0012",
@@ -908,7 +1018,16 @@
       "simplified_body_length": 74,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0013",
@@ -950,7 +1069,16 @@
       "simplified_body_length": 74,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0014",
@@ -992,7 +1120,16 @@
       "simplified_body_length": 74,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0015",
@@ -1034,7 +1171,16 @@
       "simplified_body_length": 150,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6918eb9a7bee951c1c50fa92795019e775eef3a8",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0016",
@@ -1076,7 +1222,16 @@
       "simplified_body_length": 150,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6918eb9a7bee951c1c50fa92795019e775eef3a8",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0017",
@@ -1118,7 +1273,16 @@
       "simplified_body_length": 150,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6918eb9a7bee951c1c50fa92795019e775eef3a8",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0018",
@@ -1160,7 +1324,16 @@
       "simplified_body_length": 150,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6918eb9a7bee951c1c50fa92795019e775eef3a8",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0019",
@@ -1202,7 +1375,16 @@
       "simplified_body_length": 150,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6918eb9a7bee951c1c50fa92795019e775eef3a8",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0020",
@@ -1244,7 +1426,16 @@
       "simplified_body_length": 150,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6918eb9a7bee951c1c50fa92795019e775eef3a8",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0021",
@@ -1286,7 +1477,16 @@
       "simplified_body_length": 36,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LZWKFH-C-V4-P086-1",
+        "path": "research/samples/iiif_case_lzwkfh_v4_p086.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "19d9fbb02b0664ac367b902a9b044f9c9b868ce9",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0022",
@@ -1328,14 +1528,30 @@
       "simplified_body_length": 36,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LZWKFH-C-V4-P086-1",
+        "path": "research/samples/iiif_case_lzwkfh_v4_p086.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "19d9fbb02b0664ac367b902a9b044f9c9b868ce9",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0023",
       "case_id": "XJ-NKCZ-C-V1-P106-1",
       "normalized_quote": "项结核",
-      "raw_term_spans": null,
-      "raw_attested": null,
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 3,
+          "end_exclusive": 6,
+          "quote": "項結核"
+        }
+      ],
+      "raw_attested": "項結核",
       "raw_candidate": "項結核",
       "source_case_spans": [
         {
@@ -1358,12 +1574,21 @@
       ],
       "case_retrieval_status": "source_research_with_caveats",
       "narrator": "薛己（所在自著敘事；親診角色另見原文）",
-      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review; additional reviewed local glyph pairs 項/项、脹/胀、稜/棱",
       "raw_body_length": 49,
       "simplified_body_length": 49,
-      "status": "pending_alignment",
+      "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0024",
@@ -1405,7 +1630,16 @@
       "simplified_body_length": 49,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0025",
@@ -1447,14 +1681,30 @@
       "simplified_body_length": 49,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0026",
       "case_id": "XJ-NKCZ-C-V1-P106-1",
       "normalized_quote": "胁乳胀痛",
-      "raw_term_spans": null,
-      "raw_attested": null,
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 12,
+          "end_exclusive": 16,
+          "quote": "脅乳脹痛"
+        }
+      ],
+      "raw_attested": "脅乳脹痛",
       "raw_candidate": "脅乳脹痛",
       "source_case_spans": [
         {
@@ -1477,12 +1727,21 @@
       ],
       "case_retrieval_status": "source_research_with_caveats",
       "narrator": "薛己（所在自著敘事；親診角色另見原文）",
-      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review; additional reviewed local glyph pairs 項/项、脹/胀、稜/棱",
       "raw_body_length": 49,
       "simplified_body_length": 49,
-      "status": "pending_alignment",
+      "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0027",
@@ -1524,7 +1783,16 @@
       "simplified_body_length": 49,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0028",
@@ -1566,7 +1834,16 @@
       "simplified_body_length": 49,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0029",
@@ -1608,14 +1885,30 @@
       "simplified_body_length": 49,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0030",
       "case_id": "XJ-NKCZ-C-V1-P010-1",
       "normalized_quote": "两眉棱痛",
-      "raw_term_spans": null,
-      "raw_attested": null,
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P010",
+          "start": 3,
+          "end_exclusive": 7,
+          "quote": "兩眉稜痛"
+        }
+      ],
+      "raw_attested": "兩眉稜痛",
       "raw_candidate": "兩眉稜痛",
       "source_case_spans": [
         {
@@ -1638,12 +1931,21 @@
       ],
       "case_retrieval_status": "source_research_with_caveats",
       "narrator": "薛己（所在自著敘事；親診角色另見原文）",
-      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review; additional reviewed local glyph pairs 項/项、脹/胀、稜/棱",
       "raw_body_length": 42,
       "simplified_body_length": 42,
-      "status": "pending_alignment",
+      "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P010-1",
+        "path": "research/samples/print_case_nkcz_v1_p010_1_2026-11-09.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "106a6e7d2df137ed93a6af70e564bd136f74640d",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0031",
@@ -1685,7 +1987,16 @@
       "simplified_body_length": 42,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P010-1",
+        "path": "research/samples/print_case_nkcz_v1_p010_1_2026-11-09.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "106a6e7d2df137ed93a6af70e564bd136f74640d",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0032",
@@ -1727,7 +2038,16 @@
       "simplified_body_length": 78,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKZY-C-V1-P098-1",
+        "path": "research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e4063d04c3dea63a5dc226c2e89768b4155ba482",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0033",
@@ -1769,7 +2089,16 @@
       "simplified_body_length": 78,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKZY-C-V1-P098-1",
+        "path": "research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e4063d04c3dea63a5dc226c2e89768b4155ba482",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0034",
@@ -1811,7 +2140,16 @@
       "simplified_body_length": 78,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKZY-C-V1-P098-1",
+        "path": "research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e4063d04c3dea63a5dc226c2e89768b4155ba482",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0035",
@@ -1853,7 +2191,16 @@
       "simplified_body_length": 78,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKZY-C-V1-P098-1",
+        "path": "research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e4063d04c3dea63a5dc226c2e89768b4155ba482",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0036",
@@ -1895,7 +2242,16 @@
       "simplified_body_length": 37,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKZY-C-V1-P020-1",
+        "path": "research/samples/print_case_nkzy_v1_p020_1_2026-11-19.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "7268a6c0d397b115a8a7a4c0757b850bf91442c1",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0037",
@@ -1937,7 +2293,16 @@
       "simplified_body_length": 37,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKZY-C-V1-P020-1",
+        "path": "research/samples/print_case_nkzy_v1_p020_1_2026-11-19.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "7268a6c0d397b115a8a7a4c0757b850bf91442c1",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0038",
@@ -1979,7 +2344,16 @@
       "simplified_body_length": 80,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-WKSY-C-V2-P122-1",
+        "path": "research/samples/print_case_wksy_v2_p122_1_2026-11-09.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "02a36e08c7a6283f029b80adbba56239bae96799",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0039",
@@ -2021,7 +2395,16 @@
       "simplified_body_length": 80,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-WKSY-C-V2-P122-1",
+        "path": "research/samples/print_case_wksy_v2_p122_1_2026-11-09.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "02a36e08c7a6283f029b80adbba56239bae96799",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0040",
@@ -2063,7 +2446,16 @@
       "simplified_body_length": 125,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P022-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "fbff6cac9cc04ab2d1310e08ef05df41702989e9",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0041",
@@ -2105,7 +2497,16 @@
       "simplified_body_length": 125,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P022-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "fbff6cac9cc04ab2d1310e08ef05df41702989e9",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0042",
@@ -2147,7 +2548,16 @@
       "simplified_body_length": 125,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P022-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "fbff6cac9cc04ab2d1310e08ef05df41702989e9",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0043",
@@ -2189,7 +2599,16 @@
       "simplified_body_length": 125,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P022-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "fbff6cac9cc04ab2d1310e08ef05df41702989e9",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0044",
@@ -2231,7 +2650,16 @@
       "simplified_body_length": 57,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P028-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e1a6c0dca166313713aaa4c19eb016daa596ca98",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0045",
@@ -2273,7 +2701,16 @@
       "simplified_body_length": 57,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P028-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e1a6c0dca166313713aaa4c19eb016daa596ca98",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0046",
@@ -2315,7 +2752,16 @@
       "simplified_body_length": 57,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P028-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e1a6c0dca166313713aaa4c19eb016daa596ca98",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     },
     {
       "mapping_id": "KE01-M-0047",
@@ -2357,7 +2803,16 @@
       "simplified_body_length": 57,
       "status": "frozen_raw_span_verified",
       "default_retrieval": false,
-      "expert_review": "pending"
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P028-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e1a6c0dca166313713aaa4c19eb016daa596ca98",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
     }
   ]
 }
