@@ -1,8 +1,8 @@
 {
-  "version": "0.3.1",
+  "version": "0.3.2",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/ke02-formula-knowledge",
-  "stage": "B04a_text_scope_review",
+  "stage": "B04b_text_scope_and_KE03_candidate_linkage",
   "summary": {
     "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
     "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
@@ -97,9 +97,9 @@
     "coverage_note": "Exact raw group-label mentions within individual source spans, longest match, not all aliases or unnamed prescriptions. Label buckets not identity counts. No clinical default access."
   },
   "remaining": [
-    "B04a sidecar independent Python/schema validation; upstream global workflow final status",
+    "B04a/b Python and Schema acceptance",
     "8 independent witness rechecks",
-    "48 remaining version textual scope reviews",
+    "38 remaining version textual scope reviews",
     "796 unresolved usage roles",
     "external historical source audit",
     "50-label expansion",
@@ -232,5 +232,31 @@
       "issues": 8
     },
     "scope_limit": "This run covers the B03 code/data snapshot plus CI-only workflow, not the new B04a sidecars or upstream validate-corpus."
+  },
+  "round4b": {
+    "batch": "B04b",
+    "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "parent": "971ea42cfb00c0c4b1e10d5031f0b0408eadeee6",
+    "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+    "new_reviewed_versions": 10,
+    "cumulative_reviewed_versions": 20,
+    "remaining_version_text_review": 38,
+    "explicit_versions": 5,
+    "relative_versions": 5,
+    "dose_scope_candidates": 25,
+    "processing_candidates": 10,
+    "relative_operation_tokens": 18,
+    "method_evidence_count": 5,
+    "ke03_commit": "a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f",
+    "ke03_mentions_input": 7447,
+    "ke03_candidate_links": 94,
+    "ke03_link_status": {
+      "exact_span_candidate_only": 73,
+      "no_exact_span_match": 21
+    },
+    "assertions": 505,
+    "open_witness_issues": 8,
+    "new_images_viewed": 0,
+    "clinical_default": false
   }
 }

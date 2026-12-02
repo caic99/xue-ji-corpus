@@ -18,3 +18,6 @@
 
 ### B03 Python 验收补记
 GitHub Actions 独立分支 research/ke02-python-acceptance，CI commit e9cfd32d08b596b0c2f67b8f4d8ceacc7d80e364，run 46920661429 / job 143600857124 已 success。实际固定语料 blob、Python v0.1、v0.2、v0.3/jsonschema 及拒绝未显式研究参数调用测试全部通过。日志与加载计数见 unified/python_acceptance.json。本次不覆盖 B04a 新增旁路数据，也不等于上游 validate-corpus 完成。此前 v0.3 validation.json 为历史检查记录，不覆盖更新。
+
+## B04b v0.3.2
+新增10见证，累计20/58。KE03固定提交 a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f，按同源字符跨度及方剂组号候选关联；无身份确认、无默认检索，原药名及炮制保留。书影8项仍open，未新读图。详见 round4b/。待专项Python验收。
