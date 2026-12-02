@@ -41,13 +41,15 @@
         "XJ-LZWKFH": 445,
         "XJ-KCLY": 81,
         "XJ-ZTLY": 84,
-        "undefined": 200,
-        "XJ-BYCY": 44
+        "XJ-LYJY": 125,
+        "XJ-BYCY": 119
       }
     },
     "query_count": 22,
     "pairwise_count": 33704,
-    "line_span_count": 122
+    "line_span_count": 122,
+    "work_ref_correction": "200 missing metadata work_ref assigned by stable case_id prefix in expansion only",
+    "manual_text_pair_review": 12
   },
   "next": [
     "核验现有GitHub Actions结果",

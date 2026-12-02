@@ -10,8 +10,8 @@
     "XJ-LZWKFH": 445,
     "XJ-KCLY": 81,
     "XJ-ZTLY": 84,
-    "undefined": 200,
-    "XJ-BYCY": 44
+    "XJ-LYJY": 125,
+    "XJ-BYCY": 119
   },
   "results": [
     {
@@ -488,7 +488,8 @@
           "fivegram_containment": 0,
           "length": 4,
           "query_excerpt": "毒散而愈",
-          "status": "candidate_only_not_adjudicated"
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-BYCY"
         },
         {
           "case_id": "XJ-BYCY-C-V5-L0422",
@@ -512,7 +513,8 @@
           "fivegram_containment": 0,
           "length": 4,
           "query_excerpt": "毒散而愈",
-          "status": "candidate_only_not_adjudicated"
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-BYCY"
         },
         {
           "case_id": "XJ-LZWKFH-C-V3-P032-1",
@@ -1191,7 +1193,8 @@
           "fivegram_containment": 0.04651,
           "length": 6,
           "query_excerpt": "用十全大補湯",
-          "status": "candidate_only_not_adjudicated"
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-LYJY"
         },
         {
           "case_id": "XJ-WKSY-C-V2-P108-1",
@@ -2555,7 +2558,8 @@
           "fivegram_containment": 0.02703,
           "length": 5,
           "query_excerpt": "腫痛不可當",
-          "status": "candidate_only_not_adjudicated"
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-BYCY"
         },
         {
           "case_id": "XJ-LZWKFH-C-V5-P160-1",
@@ -2754,7 +2758,8 @@
           "fivegram_containment": 0.04,
           "length": 6,
           "query_excerpt": "用犀角地黃湯",
-          "status": "candidate_only_not_adjudicated"
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-BYCY"
         },
         {
           "case_id": "XJ-WKSY-C-V2-P124-1",
@@ -3568,7 +3573,8 @@
           "fivegram_containment": 0,
           "length": 4,
           "query_excerpt": "遍身生瘡",
-          "status": "candidate_only_not_adjudicated"
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-LYJY"
         },
         {
           "case_id": "XJ-BYCY-C-V5-L0400",
@@ -3597,7 +3603,8 @@
           "fivegram_containment": 0,
           "length": 4,
           "query_excerpt": "遍身生瘡",
-          "status": "candidate_only_not_adjudicated"
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-BYCY"
         },
         {
           "case_id": "XJ-WKSY-C-V3-P090-1",
@@ -3636,7 +3643,8 @@
           "fivegram_containment": 0,
           "length": 4,
           "query_excerpt": "遍身生瘡",
-          "status": "candidate_only_not_adjudicated"
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-LYJY"
         },
         {
           "case_id": "XJ-LYJY-C-V2-P059",
@@ -3655,7 +3663,8 @@
           "fivegram_containment": 0,
           "length": 4,
           "query_excerpt": "遍身生瘡",
-          "status": "candidate_only_not_adjudicated"
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-LYJY"
         },
         {
           "case_id": "XJ-LYJY-C-V2-P060",
@@ -3674,7 +3683,8 @@
           "fivegram_containment": 0,
           "length": 4,
           "query_excerpt": "遍身生瘡",
-          "status": "candidate_only_not_adjudicated"
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-LYJY"
         },
         {
           "case_id": "XJ-LYJY-C-V2-P061",
@@ -3693,7 +3703,8 @@
           "fivegram_containment": 0,
           "length": 4,
           "query_excerpt": "遍身生瘡",
-          "status": "candidate_only_not_adjudicated"
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-LYJY"
         }
       ],
       "retrieval_status": "needs_review"
@@ -3767,7 +3778,8 @@
           "fivegram_containment": 0,
           "length": 3,
           "query_excerpt": "硬如石",
-          "status": "candidate_only_not_adjudicated"
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-BYCY"
         },
         {
           "case_id": "XJ-NKCZ-C-V2-P006-1",
@@ -3811,7 +3823,8 @@
           "fivegram_containment": 0,
           "length": 3,
           "query_excerpt": "水淋漓",
-          "status": "candidate_only_not_adjudicated"
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-BYCY"
         },
         {
           "case_id": "XJ-LZWKFH-C-V1-P007-1",
