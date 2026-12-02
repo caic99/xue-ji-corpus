@@ -1,0 +1,5146 @@
+{
+  "version": "0.1.0",
+  "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "concepts": [
+    {
+      "id": "KE01-S-0001",
+      "label": "稀薄脓性分泌物",
+      "definition_scope": "疮口分泌物；不推断感染类型",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0002",
+      "label": "明显消瘦",
+      "definition_scope": "形态描述；无体重或BMI",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0003",
+      "label": "下午发热",
+      "definition_scope": "日晡时段不固定；无实测温度",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0004",
+      "label": "睡眠相关出汗",
+      "definition_scope": "跨行词；须确认睡眠关联，不默认夜间任何出汗",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0005",
+      "label": "口腔干燥",
+      "definition_scope": "不自动扩展为口渴",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0006",
+      "label": "咳出痰液",
+      "definition_scope": "不推断痰色或疾病",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0007",
+      "label": "月经异常未细分",
+      "definition_scope": "不限定周期、经量或经期哪项异常",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0008",
+      "label": "双足发热感",
+      "definition_scope": "不等同体温升高",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0009",
+      "label": "劳累后足腿酸痛",
+      "definition_scope": "保留诱因、部位、性质",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0010",
+      "label": "唇部肿胀皲裂疼痛",
+      "definition_scope": "三个并列特征；不能凭单一唇痛反推全部",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0011",
+      "label": "唇部裂口出血",
+      "definition_scope": "裂口限定",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0012",
+      "label": "进食无味感",
+      "definition_scope": "可能指食欲或味觉体验；不诊断味觉障碍",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0013",
+      "label": "月经未至",
+      "definition_scope": "不确定持续时间，不等同现代闭经诊断",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0014",
+      "label": "唇下黑枣样肿物",
+      "definition_scope": "形状色泽比喻；不推断病理",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0015",
+      "label": "面部紫色隆起",
+      "definition_scope": "不判定结节类型",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0016",
+      "label": "脓性液体不断外流",
+      "definition_scope": "未量化流量",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0017",
+      "label": "睡眠中抽动",
+      "definition_scope": "不等同癫痫或特定抽搐疾病",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0018",
+      "label": "全身麻木感",
+      "definition_scope": "不推断神经病变",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0019",
+      "label": "劳累或恼怒时瘙痒",
+      "definition_scope": "原文劳怒并列，具体逻辑不明",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0020",
+      "label": "瘙痒",
+      "definition_scope": "此案皮肤语境；单字痒须辨部位",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0021",
+      "label": "下腹肿胀伴疼痛",
+      "definition_scope": "不推断内部病灶",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0022",
+      "label": "排尿异常淋样",
+      "definition_scope": "古代淋样描述不能具体补为尿痛或尿频",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0023",
+      "label": "颈项部结块",
+      "definition_scope": "历史结核指结块；不等同结核病",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0024",
+      "label": "寒热表现",
+      "definition_scope": "不推断交替规律或测量结果",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0025",
+      "label": "头部疼痛",
+      "definition_scope": "不补部位或原因",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0026",
+      "label": "胁部及乳房胀痛",
+      "definition_scope": "联合部位；不得拆成未描述的伴随症状",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0027",
+      "label": "内在热感",
+      "definition_scope": "可能含理论内涵；只作研究候选",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0028",
+      "label": "口中苦味",
+      "definition_scope": "不补病因",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0029",
+      "label": "排尿频繁",
+      "definition_scope": "不等同尿量增多；单有尿意不足",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0030",
+      "label": "双眉棱区域疼痛",
+      "definition_scope": "解剖仅近似，不判定神经痛",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0031",
+      "label": "面部青色改变",
+      "definition_scope": "历史色词；不默认现代发绀",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0032",
+      "label": "腹部疼痛",
+      "definition_scope": "不补腹部具体位置",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0033",
+      "label": "作呕表现",
+      "definition_scope": "原文可能包含干呕或呕吐；不确认有无吐出",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0034",
+      "label": "未进食",
+      "definition_scope": "不推断厌食原因",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0035",
+      "label": "腹痛按压后略缓",
+      "definition_scope": "程度为稍缓；不是彻底消失",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0036",
+      "label": "舌根部僵硬",
+      "definition_scope": "历史舌本解剖近似；不诊断病因",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0037",
+      "label": "言语不清晰",
+      "definition_scope": "不等同失语或特定构音障碍",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0038",
+      "label": "患处红热疼痛",
+      "definition_scope": "焮兼有局部热盛描述；无温度测量",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0039",
+      "label": "舌部疼痛",
+      "definition_scope": "服前药后记载；不可自动用于初诊",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0040",
+      "label": "前额出汗",
+      "definition_scope": "不推断全身出汗",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0041",
+      "label": "呼吸短促感",
+      "definition_scope": "不能等同气虚；不推断低氧",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0042",
+      "label": "烦躁表现",
+      "definition_scope": "不等同精神疾病",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0043",
+      "label": "骨部疼痛感",
+      "definition_scope": "患者或医者的历史部位描述，不确认骨病",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0044",
+      "label": "发热表现",
+      "definition_scope": "古案无体温值",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0045",
+      "label": "口干伴口渴",
+      "definition_scope": "联合表现；口干单独不能推断渴",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0046",
+      "label": "四肢疲倦",
+      "definition_scope": "不等同客观肌力下降",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-S-0047",
+      "label": "进食不甘美",
+      "definition_scope": "不确认为食欲减退或味觉障碍",
+      "kind": "symptom_or_sign",
+      "attributes": {
+        "anatomy": null,
+        "quality": null,
+        "severity": null,
+        "time": null,
+        "frequency": null,
+        "trigger": null,
+        "relief": null
+      },
+      "status": "model_draft"
+    }
+  ],
+  "ancient_terms": [
+    {
+      "id": "KE01-A-0001",
+      "normalized": "脓水清稀",
+      "attested_simplified": "脓水清稀",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "BYCY"
+    },
+    {
+      "id": "KE01-A-0002",
+      "normalized": "肌体骨立",
+      "attested_simplified": "肌体骨立",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "BYCY"
+    },
+    {
+      "id": "KE01-A-0003",
+      "normalized": "晡热",
+      "attested_simplified": "晡热",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "BYCY"
+    },
+    {
+      "id": "KE01-A-0004",
+      "normalized": "盗汗",
+      "attested_simplified": "盗\n\n汗",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "BYCY"
+    },
+    {
+      "id": "KE01-A-0005",
+      "normalized": "口干",
+      "attested_simplified": "口干",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "BYCY"
+    },
+    {
+      "id": "KE01-A-0006",
+      "normalized": "咳痰",
+      "attested_simplified": "咳痰",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "BYCY"
+    },
+    {
+      "id": "KE01-A-0007",
+      "normalized": "月经不调",
+      "attested_simplified": "月经不调",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "KCLY"
+    },
+    {
+      "id": "KE01-A-0008",
+      "normalized": "两足热",
+      "attested_simplified": "两足热",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "KCLY"
+    },
+    {
+      "id": "KE01-A-0009",
+      "normalized": "劳则足腿酸疼",
+      "attested_simplified": "劳则足腿酸疼",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "KCLY"
+    },
+    {
+      "id": "KE01-A-0010",
+      "normalized": "唇肿裂痛",
+      "attested_simplified": "唇肿裂痛",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "KCLY"
+    },
+    {
+      "id": "KE01-A-0011",
+      "normalized": "唇裂出血",
+      "attested_simplified": "唇裂出血",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "KCLY"
+    },
+    {
+      "id": "KE01-A-0012",
+      "normalized": "饮食无味",
+      "attested_simplified": "饮食无味",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "KCLY"
+    },
+    {
+      "id": "KE01-A-0013",
+      "normalized": "月水不通",
+      "attested_simplified": "月水不通",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "KCLY"
+    },
+    {
+      "id": "KE01-A-0014",
+      "normalized": "唇下肿如黑枣",
+      "attested_simplified": "唇下肿如黑枣",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "KCLY"
+    },
+    {
+      "id": "KE01-A-0015",
+      "normalized": "面发紫疙瘩",
+      "attested_simplified": "面发紫疙瘩",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "LYJY"
+    },
+    {
+      "id": "KE01-A-0016",
+      "normalized": "脓水淋漓",
+      "attested_simplified": "脓水淋漓",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "LYJY"
+    },
+    {
+      "id": "KE01-A-0017",
+      "normalized": "睡中搐搦",
+      "attested_simplified": "睡中搐搦",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "LYJY"
+    },
+    {
+      "id": "KE01-A-0018",
+      "normalized": "遍身麻木",
+      "attested_simplified": "遍身麻木",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "LYJY"
+    },
+    {
+      "id": "KE01-A-0019",
+      "normalized": "劳怒则痒",
+      "attested_simplified": "劳怒则痒",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "LYJY"
+    },
+    {
+      "id": "KE01-A-0020",
+      "normalized": "痒",
+      "attested_simplified": "痒",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "LYJY"
+    },
+    {
+      "id": "KE01-A-0021",
+      "normalized": "小腹肿痛",
+      "attested_simplified": "小腹肿痛",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "LZWKFH"
+    },
+    {
+      "id": "KE01-A-0022",
+      "normalized": "小便如淋",
+      "attested_simplified": "小便如淋",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "LZWKFH"
+    },
+    {
+      "id": "KE01-A-0023",
+      "normalized": "项结核",
+      "attested_simplified": "项结核",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKCZ"
+    },
+    {
+      "id": "KE01-A-0024",
+      "normalized": "寒热",
+      "attested_simplified": "寒热",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKCZ"
+    },
+    {
+      "id": "KE01-A-0025",
+      "normalized": "头痛",
+      "attested_simplified": "头痛",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKCZ"
+    },
+    {
+      "id": "KE01-A-0026",
+      "normalized": "胁乳胀痛",
+      "attested_simplified": "胁乳胀痛",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKCZ"
+    },
+    {
+      "id": "KE01-A-0027",
+      "normalized": "内热",
+      "attested_simplified": "内热",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKCZ"
+    },
+    {
+      "id": "KE01-A-0028",
+      "normalized": "口苦",
+      "attested_simplified": "口苦",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKCZ"
+    },
+    {
+      "id": "KE01-A-0029",
+      "normalized": "小便频数",
+      "attested_simplified": "小便频数",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKCZ"
+    },
+    {
+      "id": "KE01-A-0030",
+      "normalized": "两眉棱痛",
+      "attested_simplified": "两眉棱痛",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKCZ"
+    },
+    {
+      "id": "KE01-A-0031",
+      "normalized": "面青",
+      "attested_simplified": "面青",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKCZ"
+    },
+    {
+      "id": "KE01-A-0032",
+      "normalized": "腹痛",
+      "attested_simplified": "腹痛",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKZY"
+    },
+    {
+      "id": "KE01-A-0033",
+      "normalized": "作呕",
+      "attested_simplified": "作呕",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKZY"
+    },
+    {
+      "id": "KE01-A-0034",
+      "normalized": "不食",
+      "attested_simplified": "不食",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKZY"
+    },
+    {
+      "id": "KE01-A-0035",
+      "normalized": "手按腹痛稍止",
+      "attested_simplified": "手按腹痛稍止",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKZY"
+    },
+    {
+      "id": "KE01-A-0036",
+      "normalized": "舌本强硬",
+      "attested_simplified": "舌本强硬",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKZY"
+    },
+    {
+      "id": "KE01-A-0037",
+      "normalized": "语言不清",
+      "attested_simplified": "语言不清",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "NKZY"
+    },
+    {
+      "id": "KE01-A-0038",
+      "normalized": "色焮赤作痛",
+      "attested_simplified": "色焮赤作痛",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "WKSY"
+    },
+    {
+      "id": "KE01-A-0039",
+      "normalized": "舌痛",
+      "attested_simplified": "舌痛",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "WKSY"
+    },
+    {
+      "id": "KE01-A-0040",
+      "normalized": "头额出汗",
+      "attested_simplified": "头额出汗",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "ZTLY"
+    },
+    {
+      "id": "KE01-A-0041",
+      "normalized": "气短",
+      "attested_simplified": "气短",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "ZTLY"
+    },
+    {
+      "id": "KE01-A-0042",
+      "normalized": "烦躁",
+      "attested_simplified": "烦躁",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "ZTLY"
+    },
+    {
+      "id": "KE01-A-0043",
+      "normalized": "骨痛",
+      "attested_simplified": "骨痛",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "ZTLY"
+    },
+    {
+      "id": "KE01-A-0044",
+      "normalized": "发热",
+      "attested_simplified": "发热",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "ZTLY"
+    },
+    {
+      "id": "KE01-A-0045",
+      "normalized": "口干作渴",
+      "attested_simplified": "口干作渴",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "ZTLY"
+    },
+    {
+      "id": "KE01-A-0046",
+      "normalized": "四肢倦怠",
+      "attested_simplified": "四肢倦怠",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "ZTLY"
+    },
+    {
+      "id": "KE01-A-0047",
+      "normalized": "饮食不甘",
+      "attested_simplified": "饮食不甘",
+      "traditional_attested": null,
+      "original_glyph_verification": "pending_alignment",
+      "physician": "薛己语料（具体叙述者待核）",
+      "work_id": "ZTLY"
+    }
+  ],
+  "modern_variants": [
+    {
+      "id": "KE01-V-0001",
+      "concept_id": "KE01-S-0001",
+      "text": "流出来的脓水很稀",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0002",
+      "concept_id": "KE01-S-0002",
+      "text": "瘦得皮包骨头",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0003",
+      "concept_id": "KE01-S-0003",
+      "text": "下午发烧",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0004",
+      "concept_id": "KE01-S-0004",
+      "text": "睡着以后出汗",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0005",
+      "concept_id": "KE01-S-0005",
+      "text": "嘴里干",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0006",
+      "concept_id": "KE01-S-0006",
+      "text": "咳嗽时有痰",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0007",
+      "concept_id": "KE01-S-0007",
+      "text": "月经不太正常",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0008",
+      "concept_id": "KE01-S-0008",
+      "text": "两只脚都觉得热",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0009",
+      "concept_id": "KE01-S-0009",
+      "text": "一累脚和腿就酸疼",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0010",
+      "concept_id": "KE01-S-0010",
+      "text": "嘴唇又肿又裂又疼",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0011",
+      "concept_id": "KE01-S-0011",
+      "text": "嘴唇裂开流血",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0012",
+      "concept_id": "KE01-S-0012",
+      "text": "吃东西没味道",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0013",
+      "concept_id": "KE01-S-0013",
+      "text": "月经没来",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0014",
+      "concept_id": "KE01-S-0014",
+      "text": "嘴唇下面肿起像黑枣一样",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0015",
+      "concept_id": "KE01-S-0015",
+      "text": "脸上起紫色疙瘩",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0016",
+      "concept_id": "KE01-S-0016",
+      "text": "一直流脓水",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0017",
+      "concept_id": "KE01-S-0017",
+      "text": "睡着时身体抽动",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0018",
+      "concept_id": "KE01-S-0018",
+      "text": "浑身发麻",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0019",
+      "concept_id": "KE01-S-0019",
+      "text": "一累或生气就痒",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0020",
+      "concept_id": "KE01-S-0020",
+      "text": "皮肤痒",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0021",
+      "concept_id": "KE01-S-0021",
+      "text": "小肚子肿着疼",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0022",
+      "concept_id": "KE01-S-0022",
+      "text": "小便不顺畅",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0023",
+      "concept_id": "KE01-S-0023",
+      "text": "脖子上摸到疙瘩",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0024",
+      "concept_id": "KE01-S-0024",
+      "text": "发冷又发热",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0025",
+      "concept_id": "KE01-S-0025",
+      "text": "脑袋疼",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0026",
+      "concept_id": "KE01-S-0026",
+      "text": "肋边和乳房胀疼",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0027",
+      "concept_id": "KE01-S-0027",
+      "text": "感觉身体里面热",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0028",
+      "concept_id": "KE01-S-0028",
+      "text": "嘴巴发苦",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0029",
+      "concept_id": "KE01-S-0029",
+      "text": "老是想尿尿且次数多",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0030",
+      "concept_id": "KE01-S-0030",
+      "text": "两边眉骨附近疼",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0031",
+      "concept_id": "KE01-S-0031",
+      "text": "脸色发青",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0032",
+      "concept_id": "KE01-S-0032",
+      "text": "肚子疼",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0033",
+      "concept_id": "KE01-S-0033",
+      "text": "恶心想吐",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0034",
+      "concept_id": "KE01-S-0034",
+      "text": "没有吃东西",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0035",
+      "concept_id": "KE01-S-0035",
+      "text": "按着肚子疼得轻一些",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0036",
+      "concept_id": "KE01-S-0036",
+      "text": "舌根发硬",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0037",
+      "concept_id": "KE01-S-0037",
+      "text": "说话含糊不清",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0038",
+      "concept_id": "KE01-S-0038",
+      "text": "患处又红又热又疼",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0039",
+      "concept_id": "KE01-S-0039",
+      "text": "舌头疼",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0040",
+      "concept_id": "KE01-S-0040",
+      "text": "额头冒汗",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0041",
+      "concept_id": "KE01-S-0041",
+      "text": "觉得气不够用",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0042",
+      "concept_id": "KE01-S-0042",
+      "text": "心里烦躁坐不住",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0043",
+      "concept_id": "KE01-S-0043",
+      "text": "感觉骨头疼",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0044",
+      "concept_id": "KE01-S-0044",
+      "text": "发烧",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0045",
+      "concept_id": "KE01-S-0045",
+      "text": "嘴巴干还口渴",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0046",
+      "concept_id": "KE01-S-0046",
+      "text": "手脚都觉得没劲很累",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    },
+    {
+      "id": "KE01-V-0047",
+      "concept_id": "KE01-S-0047",
+      "text": "吃东西觉得不香",
+      "origin": "synthetic_ai_not_patient",
+      "status": "model_draft"
+    }
+  ],
+  "mappings": [
+    {
+      "id": "KE01-M-0001",
+      "concept_id": "KE01-S-0001",
+      "ancient_id": "KE01-A-0001",
+      "relation": "contextual",
+      "scope": "疮口分泌物；不推断感染类型",
+      "rationale": "案文明确出现「脓水清稀」，仅比较可观察表现；疮口分泌物；不推断感染类型",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "source_ids": [
+          "XJ-BYCY-V5-L0046",
+          "XJ-BYCY-V5-L0047",
+          "XJ-BYCY-V5-L0048",
+          "XJ-BYCY-V5-L0046",
+          "XJ-BYCY-V5-L0048"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-BYCY-V5-L0046",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0047",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0048",
+            "start": 0,
+            "end_exclusive": 13
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0046",
+            "start": 5,
+            "end_exclusive": 6
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0048",
+            "start": 1,
+            "end_exclusive": 2
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "3323cda934b60d9bf5bea8d1b688e4cbf183d57c",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 10,
+        "end_exclusive": 14,
+        "quote": "脓水清稀",
+        "context": "一小儿十四岁患二年矣脓水清稀肌体骨立晡热盗\n\n汗口干",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 21)`。\n- `XJ-BYCY-V5-L0047`，字符偏移 `[0, 21)`。\n- `XJ-BYCY-V5-L0048`，字符偏移 `[0, 13)`。\n- PDF 见证。第7页右半叶自右第4至6列，一小兒十四歲起，止瘡漸愈；第7列周世菊子另案排除。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0046_2026-11-02.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0046_2026-11-02.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0002",
+      "concept_id": "KE01-S-0002",
+      "ancient_id": "KE01-A-0002",
+      "relation": "near",
+      "scope": "形态描述；无体重或BMI",
+      "rationale": "案文明确出现「肌体骨立」，仅比较可观察表现；形态描述；无体重或BMI",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "source_ids": [
+          "XJ-BYCY-V5-L0046",
+          "XJ-BYCY-V5-L0047",
+          "XJ-BYCY-V5-L0048",
+          "XJ-BYCY-V5-L0046",
+          "XJ-BYCY-V5-L0048"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-BYCY-V5-L0046",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0047",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0048",
+            "start": 0,
+            "end_exclusive": 13
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0046",
+            "start": 5,
+            "end_exclusive": 6
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0048",
+            "start": 1,
+            "end_exclusive": 2
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "3323cda934b60d9bf5bea8d1b688e4cbf183d57c",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 14,
+        "end_exclusive": 18,
+        "quote": "肌体骨立",
+        "context": "儿十四岁患二年矣脓水清稀肌体骨立晡热盗\n\n汗口干咳痰此肾",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 21)`。\n- `XJ-BYCY-V5-L0047`，字符偏移 `[0, 21)`。\n- `XJ-BYCY-V5-L0048`，字符偏移 `[0, 13)`。\n- PDF 见证。第7页右半叶自右第4至6列，一小兒十四歲起，止瘡漸愈；第7列周世菊子另案排除。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0046_2026-11-02.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0046_2026-11-02.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0003",
+      "concept_id": "KE01-S-0003",
+      "ancient_id": "KE01-A-0003",
+      "relation": "contextual",
+      "scope": "日晡时段不固定；无实测温度",
+      "rationale": "案文明确出现「晡热」，仅比较可观察表现；日晡时段不固定；无实测温度",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "source_ids": [
+          "XJ-BYCY-V5-L0046",
+          "XJ-BYCY-V5-L0047",
+          "XJ-BYCY-V5-L0048",
+          "XJ-BYCY-V5-L0046",
+          "XJ-BYCY-V5-L0048"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-BYCY-V5-L0046",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0047",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0048",
+            "start": 0,
+            "end_exclusive": 13
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0046",
+            "start": 5,
+            "end_exclusive": 6
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0048",
+            "start": 1,
+            "end_exclusive": 2
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "3323cda934b60d9bf5bea8d1b688e4cbf183d57c",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 18,
+        "end_exclusive": 20,
+        "quote": "晡热",
+        "context": "患二年矣脓水清稀肌体骨立晡热盗\n\n汗口干咳痰此肾水不",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 21)`。\n- `XJ-BYCY-V5-L0047`，字符偏移 `[0, 21)`。\n- `XJ-BYCY-V5-L0048`，字符偏移 `[0, 13)`。\n- PDF 见证。第7页右半叶自右第4至6列，一小兒十四歲起，止瘡漸愈；第7列周世菊子另案排除。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0046_2026-11-02.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0046_2026-11-02.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0004",
+      "concept_id": "KE01-S-0004",
+      "ancient_id": "KE01-A-0004",
+      "relation": "contextual",
+      "scope": "跨行词；须确认睡眠关联，不默认夜间任何出汗",
+      "rationale": "案文明确出现「盗汗」，仅比较可观察表现；跨行词；须确认睡眠关联，不默认夜间任何出汗",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "source_ids": [
+          "XJ-BYCY-V5-L0046",
+          "XJ-BYCY-V5-L0047",
+          "XJ-BYCY-V5-L0048",
+          "XJ-BYCY-V5-L0046",
+          "XJ-BYCY-V5-L0048"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-BYCY-V5-L0046",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0047",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0048",
+            "start": 0,
+            "end_exclusive": 13
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0046",
+            "start": 5,
+            "end_exclusive": 6
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0048",
+            "start": 1,
+            "end_exclusive": 2
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "3323cda934b60d9bf5bea8d1b688e4cbf183d57c",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 20,
+        "end_exclusive": 24,
+        "quote": "盗\n\n汗",
+        "context": "年矣脓水清稀肌体骨立晡热盗\n\n汗口干咳痰此肾水不能生肝木",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 21)`。\n- `XJ-BYCY-V5-L0047`，字符偏移 `[0, 21)`。\n- `XJ-BYCY-V5-L0048`，字符偏移 `[0, 13)`。\n- PDF 见证。第7页右半叶自右第4至6列，一小兒十四歲起，止瘡漸愈；第7列周世菊子另案排除。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0046_2026-11-02.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0046_2026-11-02.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0005",
+      "concept_id": "KE01-S-0005",
+      "ancient_id": "KE01-A-0005",
+      "relation": "near",
+      "scope": "不自动扩展为口渴",
+      "rationale": "案文明确出现「口干」，仅比较可观察表现；不自动扩展为口渴",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "source_ids": [
+          "XJ-BYCY-V5-L0046",
+          "XJ-BYCY-V5-L0047",
+          "XJ-BYCY-V5-L0048",
+          "XJ-BYCY-V5-L0046",
+          "XJ-BYCY-V5-L0048"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-BYCY-V5-L0046",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0047",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0048",
+            "start": 0,
+            "end_exclusive": 13
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0046",
+            "start": 5,
+            "end_exclusive": 6
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0048",
+            "start": 1,
+            "end_exclusive": 2
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "3323cda934b60d9bf5bea8d1b688e4cbf183d57c",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 24,
+        "end_exclusive": 26,
+        "quote": "口干",
+        "context": "清稀肌体骨立晡热盗\n\n汗口干咳痰此肾水不能生肝木用补",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 21)`。\n- `XJ-BYCY-V5-L0047`，字符偏移 `[0, 21)`。\n- `XJ-BYCY-V5-L0048`，字符偏移 `[0, 13)`。\n- PDF 见证。第7页右半叶自右第4至6列，一小兒十四歲起，止瘡漸愈；第7列周世菊子另案排除。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0046_2026-11-02.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0046_2026-11-02.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0006",
+      "concept_id": "KE01-S-0006",
+      "ancient_id": "KE01-A-0006",
+      "relation": "near",
+      "scope": "不推断痰色或疾病",
+      "rationale": "案文明确出现「咳痰」，仅比较可观察表现；不推断痰色或疾病",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "source_ids": [
+          "XJ-BYCY-V5-L0046",
+          "XJ-BYCY-V5-L0047",
+          "XJ-BYCY-V5-L0048",
+          "XJ-BYCY-V5-L0046",
+          "XJ-BYCY-V5-L0048"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-BYCY-V5-L0046",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0047",
+            "start": 0,
+            "end_exclusive": 21
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0048",
+            "start": 0,
+            "end_exclusive": 13
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0046",
+            "start": 5,
+            "end_exclusive": 6
+          },
+          {
+            "source_id": "XJ-BYCY-V5-L0048",
+            "start": 1,
+            "end_exclusive": 2
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "3323cda934b60d9bf5bea8d1b688e4cbf183d57c",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 26,
+        "end_exclusive": 28,
+        "quote": "咳痰",
+        "context": "肌体骨立晡热盗\n\n汗口干咳痰此肾水不能生肝木用补中益",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 21)`。\n- `XJ-BYCY-V5-L0047`，字符偏移 `[0, 21)`。\n- `XJ-BYCY-V5-L0048`，字符偏移 `[0, 13)`。\n- PDF 见证。第7页右半叶自右第4至6列，一小兒十四歲起，止瘡漸愈；第7列周世菊子另案排除。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0046_2026-11-02.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0046_2026-11-02.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0007",
+      "concept_id": "KE01-S-0007",
+      "ancient_id": "KE01-A-0007",
+      "relation": "contextual",
+      "scope": "不限定周期、经量或经期哪项异常",
+      "rationale": "案文明确出现「月经不调」，仅比较可观察表现；不限定周期、经量或经期哪项异常",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "source_ids": [
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 0,
+            "end_exclusive": 90
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 24,
+            "end_exclusive": 25
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 33,
+            "end_exclusive": 35
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 42,
+            "end_exclusive": 44
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "ccc2d00f9318ed6a86a4cf3ecd51e2f87a0770e2",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 3,
+        "end_exclusive": 7,
+        "quote": "月经不调",
+        "context": "一妇人月经不调，两足热，年余后而身亦热",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 90)`。\n- PDF 见证。左半叶自右向左第5至第8列，一妇人月经不调起而死止；下一案一妇人善怒。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P012_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p012_2026-10-28.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0008",
+      "concept_id": "KE01-S-0008",
+      "ancient_id": "KE01-A-0008",
+      "relation": "near",
+      "scope": "不等同体温升高",
+      "rationale": "案文明确出现「两足热」，仅比较可观察表现；不等同体温升高",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "source_ids": [
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 0,
+            "end_exclusive": 90
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 24,
+            "end_exclusive": 25
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 33,
+            "end_exclusive": 35
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 42,
+            "end_exclusive": 44
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "ccc2d00f9318ed6a86a4cf3ecd51e2f87a0770e2",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 8,
+        "end_exclusive": 11,
+        "quote": "两足热",
+        "context": "一妇人月经不调，两足热，年余后而身亦热，劳则足",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 90)`。\n- PDF 见证。左半叶自右向左第5至第8列，一妇人月经不调起而死止；下一案一妇人善怒。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P012_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p012_2026-10-28.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0009",
+      "concept_id": "KE01-S-0009",
+      "ancient_id": "KE01-A-0009",
+      "relation": "near",
+      "scope": "保留诱因、部位、性质",
+      "rationale": "案文明确出现「劳则足腿酸疼」，仅比较可观察表现；保留诱因、部位、性质",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "source_ids": [
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 0,
+            "end_exclusive": 90
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 24,
+            "end_exclusive": 25
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 33,
+            "end_exclusive": 35
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 42,
+            "end_exclusive": 44
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "ccc2d00f9318ed6a86a4cf3ecd51e2f87a0770e2",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 20,
+        "end_exclusive": 26,
+        "quote": "劳则足腿酸疼",
+        "context": "两足热，年余后而身亦热，劳则足腿酸疼。又年余，唇肿裂痛。又半",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 90)`。\n- PDF 见证。左半叶自右向左第5至第8列，一妇人月经不调起而死止；下一案一妇人善怒。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P012_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p012_2026-10-28.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0010",
+      "concept_id": "KE01-S-0010",
+      "ancient_id": "KE01-A-0010",
+      "relation": "near",
+      "scope": "三个并列特征；不能凭单一唇痛反推全部",
+      "rationale": "案文明确出现「唇肿裂痛」，仅比较可观察表现；三个并列特征；不能凭单一唇痛反推全部",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "source_ids": [
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 0,
+            "end_exclusive": 90
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 24,
+            "end_exclusive": 25
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 33,
+            "end_exclusive": 35
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 42,
+            "end_exclusive": 44
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "ccc2d00f9318ed6a86a4cf3ecd51e2f87a0770e2",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 31,
+        "end_exclusive": 35,
+        "quote": "唇肿裂痛",
+        "context": "，劳则足腿酸疼。又年余，唇肿裂痛。又半年，唇裂出血，形体",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 90)`。\n- PDF 见证。左半叶自右向左第5至第8列，一妇人月经不调起而死止；下一案一妇人善怒。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P012_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p012_2026-10-28.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0011",
+      "concept_id": "KE01-S-0011",
+      "ancient_id": "KE01-A-0011",
+      "relation": "near",
+      "scope": "裂口限定",
+      "rationale": "案文明确出现「唇裂出血」，仅比较可观察表现；裂口限定",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "source_ids": [
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 0,
+            "end_exclusive": 90
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 24,
+            "end_exclusive": 25
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 33,
+            "end_exclusive": 35
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 42,
+            "end_exclusive": 44
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "ccc2d00f9318ed6a86a4cf3ecd51e2f87a0770e2",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 40,
+        "end_exclusive": 44,
+        "quote": "唇裂出血",
+        "context": "年余，唇肿裂痛。又半年，唇裂出血，形体瘦倦，饮食无味，月",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 90)`。\n- PDF 见证。左半叶自右向左第5至第8列，一妇人月经不调起而死止；下一案一妇人善怒。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P012_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p012_2026-10-28.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0012",
+      "concept_id": "KE01-S-0012",
+      "ancient_id": "KE01-A-0012",
+      "relation": "contextual",
+      "scope": "可能指食欲或味觉体验；不诊断味觉障碍",
+      "rationale": "案文明确出现「饮食无味」，仅比较可观察表现；可能指食欲或味觉体验；不诊断味觉障碍",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "source_ids": [
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 0,
+            "end_exclusive": 90
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 24,
+            "end_exclusive": 25
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 33,
+            "end_exclusive": 35
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 42,
+            "end_exclusive": 44
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "ccc2d00f9318ed6a86a4cf3ecd51e2f87a0770e2",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 50,
+        "end_exclusive": 54,
+        "quote": "饮食无味",
+        "context": "年，唇裂出血，形体瘦倦，饮食无味，月水不通，唇下肿如黑枣",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 90)`。\n- PDF 见证。左半叶自右向左第5至第8列，一妇人月经不调起而死止；下一案一妇人善怒。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P012_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p012_2026-10-28.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0013",
+      "concept_id": "KE01-S-0013",
+      "ancient_id": "KE01-A-0013",
+      "relation": "contextual",
+      "scope": "不确定持续时间，不等同现代闭经诊断",
+      "rationale": "案文明确出现「月水不通」，仅比较可观察表现；不确定持续时间，不等同现代闭经诊断",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "source_ids": [
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 0,
+            "end_exclusive": 90
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 24,
+            "end_exclusive": 25
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 33,
+            "end_exclusive": 35
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 42,
+            "end_exclusive": 44
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "ccc2d00f9318ed6a86a4cf3ecd51e2f87a0770e2",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 55,
+        "end_exclusive": 59,
+        "quote": "月水不通",
+        "context": "血，形体瘦倦，饮食无味，月水不通，唇下肿如黑枣。余曰：此",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 90)`。\n- PDF 见证。左半叶自右向左第5至第8列，一妇人月经不调起而死止；下一案一妇人善怒。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P012_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p012_2026-10-28.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0014",
+      "concept_id": "KE01-S-0014",
+      "ancient_id": "KE01-A-0014",
+      "relation": "contextual",
+      "scope": "形状色泽比喻；不推断病理",
+      "rationale": "案文明确出现「唇下肿如黑枣」，仅比较可观察表现；形状色泽比喻；不推断病理",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "source_ids": [
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012",
+          "XJ-KCLY-H1-P012"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 0,
+            "end_exclusive": 90
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 24,
+            "end_exclusive": 25
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 33,
+            "end_exclusive": 35
+          },
+          {
+            "source_id": "XJ-KCLY-H1-P012",
+            "start": 42,
+            "end_exclusive": 44
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "ccc2d00f9318ed6a86a4cf3ecd51e2f87a0770e2",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 60,
+        "end_exclusive": 66,
+        "quote": "唇下肿如黑枣",
+        "context": "倦，饮食无味，月水不通，唇下肿如黑枣。余曰：此肝脾血虚火症。",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 90)`。\n- PDF 见证。左半叶自右向左第5至第8列，一妇人月经不调起而死止；下一案一妇人善怒。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P012_2026-10-28.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p012_2026-10-28.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0015",
+      "concept_id": "KE01-S-0015",
+      "ancient_id": "KE01-A-0015",
+      "relation": "near",
+      "scope": "不判定结节类型",
+      "rationale": "案文明确出现「面发紫疙瘩」，仅比较可观察表现；不判定结节类型",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "source_ids": [
+          "XJ-LYJY-V1-P064"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P064",
+            "start": 0,
+            "end_exclusive": 179
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "de39147cd1cea4133fd2d2e62b3ac164c3dc5a4d",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 3,
+        "end_exclusive": 8,
+        "quote": "面发紫疙瘩",
+        "context": "一男子面发紫疙瘩，脓水淋漓，睡中搐搦，遍",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 179)`，案文 SHA-256 `3003bffde6060c0fcb6db96f3147c985c81d64f336cc0d2182bf21e8e336ce58`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010。第26页左4列起，第27页右2列止「而安」，右3列另起「一男子面赤發紫泡」。 [书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=26"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0016",
+      "concept_id": "KE01-S-0016",
+      "ancient_id": "KE01-A-0016",
+      "relation": "near",
+      "scope": "未量化流量",
+      "rationale": "案文明确出现「脓水淋漓」，仅比较可观察表现；未量化流量",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "source_ids": [
+          "XJ-LYJY-V1-P064"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P064",
+            "start": 0,
+            "end_exclusive": 179
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "de39147cd1cea4133fd2d2e62b3ac164c3dc5a4d",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 9,
+        "end_exclusive": 13,
+        "quote": "脓水淋漓",
+        "context": "一男子面发紫疙瘩，脓水淋漓，睡中搐搦，遍身麻木，渐",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 179)`，案文 SHA-256 `3003bffde6060c0fcb6db96f3147c985c81d64f336cc0d2182bf21e8e336ce58`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010。第26页左4列起，第27页右2列止「而安」，右3列另起「一男子面赤發紫泡」。 [书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=26"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0017",
+      "concept_id": "KE01-S-0017",
+      "ancient_id": "KE01-A-0017",
+      "relation": "contextual",
+      "scope": "不等同癫痫或特定抽搐疾病",
+      "rationale": "案文明确出现「睡中搐搦」，仅比较可观察表现；不等同癫痫或特定抽搐疾病",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "source_ids": [
+          "XJ-LYJY-V1-P064"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P064",
+            "start": 0,
+            "end_exclusive": 179
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "de39147cd1cea4133fd2d2e62b3ac164c3dc5a4d",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 14,
+        "end_exclusive": 18,
+        "quote": "睡中搐搦",
+        "context": "子面发紫疙瘩，脓水淋漓，睡中搐搦，遍身麻木，渐发赤块，劳",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 179)`，案文 SHA-256 `3003bffde6060c0fcb6db96f3147c985c81d64f336cc0d2182bf21e8e336ce58`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010。第26页左4列起，第27页右2列止「而安」，右3列另起「一男子面赤發紫泡」。 [书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=26"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0018",
+      "concept_id": "KE01-S-0018",
+      "ancient_id": "KE01-A-0018",
+      "relation": "near",
+      "scope": "不推断神经病变",
+      "rationale": "案文明确出现「遍身麻木」，仅比较可观察表现；不推断神经病变",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "source_ids": [
+          "XJ-LYJY-V1-P064"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P064",
+            "start": 0,
+            "end_exclusive": 179
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "de39147cd1cea4133fd2d2e62b3ac164c3dc5a4d",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 19,
+        "end_exclusive": 23,
+        "quote": "遍身麻木",
+        "context": "瘩，脓水淋漓，睡中搐搦，遍身麻木，渐发赤块，劳怒则痒，肝",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 179)`，案文 SHA-256 `3003bffde6060c0fcb6db96f3147c985c81d64f336cc0d2182bf21e8e336ce58`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010。第26页左4列起，第27页右2列止「而安」，右3列另起「一男子面赤發紫泡」。 [书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=26"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0019",
+      "concept_id": "KE01-S-0019",
+      "ancient_id": "KE01-A-0019",
+      "relation": "contextual",
+      "scope": "原文劳怒并列，具体逻辑不明",
+      "rationale": "案文明确出现「劳怒则痒」，仅比较可观察表现；原文劳怒并列，具体逻辑不明",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "source_ids": [
+          "XJ-LYJY-V1-P064"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P064",
+            "start": 0,
+            "end_exclusive": 179
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "de39147cd1cea4133fd2d2e62b3ac164c3dc5a4d",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 29,
+        "end_exclusive": 33,
+        "quote": "劳怒则痒",
+        "context": "搦，遍身麻木，渐发赤块，劳怒则痒，肝脉洪大，砭刺臂腿腕各",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 179)`，案文 SHA-256 `3003bffde6060c0fcb6db96f3147c985c81d64f336cc0d2182bf21e8e336ce58`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010。第26页左4列起，第27页右2列止「而安」，右3列另起「一男子面赤發紫泡」。 [书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=26"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0020",
+      "concept_id": "KE01-S-0020",
+      "ancient_id": "KE01-A-0020",
+      "relation": "contextual",
+      "scope": "此案皮肤语境；单字痒须辨部位",
+      "rationale": "案文明确出现「痒」，仅比较可观察表现；此案皮肤语境；单字痒须辨部位",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "source_ids": [
+          "XJ-LYJY-V1-P064"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-LYJY-V1-P064",
+            "start": 0,
+            "end_exclusive": 179
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "de39147cd1cea4133fd2d2e62b3ac164c3dc5a4d",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 32,
+        "end_exclusive": 33,
+        "quote": "痒",
+        "context": "身麻木，渐发赤块，劳怒则痒，肝脉洪大，砭刺臂腿腕各",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 179)`，案文 SHA-256 `3003bffde6060c0fcb6db96f3147c985c81d64f336cc0d2182bf21e8e336ce58`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010。第26页左4列起，第27页右2列止「而安」，右3列另起「一男子面赤發紫泡」。 [书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=26"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0021",
+      "concept_id": "KE01-S-0021",
+      "ancient_id": "KE01-A-0021",
+      "relation": "near",
+      "scope": "不推断内部病灶",
+      "rationale": "案文明确出现「小腹肿痛」，仅比较可观察表现；不推断内部病灶",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-LZWKFH-C-V4-P086-1",
+        "source_ids": [
+          "XJ-LZWKFH-V4-P086"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-LZWKFH-V4-P086",
+            "start": 0,
+            "end_exclusive": 43
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V4-P086-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V4-P086-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "0ddd39b0cd0f888e46e8cb37cf8136ed7a3dc5ed",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 3,
+        "end_exclusive": 7,
+        "quote": "小腹肿痛",
+        "context": "一妇人小腹肿痛，小便如淋，尺脉芤而迟。",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 43)。\n- 东京大学藏本 V11:1104。第39幅右半叶第11至13列，止「二劑而痊」；第14列另起脓已成案。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/iiif_reviews/LZWKFH_V4_P086_2026-12-01.json"
+          },
+          {
+            "label": "逐字对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/iiif_case_lzwkfh_v4_p086.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0022",
+      "concept_id": "KE01-S-0022",
+      "ancient_id": "KE01-A-0022",
+      "relation": "partial",
+      "scope": "古代淋样描述不能具体补为尿痛或尿频",
+      "rationale": "案文明确出现「小便如淋」，仅比较可观察表现；古代淋样描述不能具体补为尿痛或尿频",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-LZWKFH-C-V4-P086-1",
+        "source_ids": [
+          "XJ-LZWKFH-V4-P086"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-LZWKFH-V4-P086",
+            "start": 0,
+            "end_exclusive": 43
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V4-P086-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V4-P086-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "0ddd39b0cd0f888e46e8cb37cf8136ed7a3dc5ed",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 8,
+        "end_exclusive": 12,
+        "quote": "小便如淋",
+        "context": "一妇人小腹肿痛，小便如淋，尺脉芤而迟。以神效栝蒌",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 43)。\n- 东京大学藏本 V11:1104。第39幅右半叶第11至13列，止「二劑而痊」；第14列另起脓已成案。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/iiif_reviews/LZWKFH_V4_P086_2026-12-01.json"
+          },
+          {
+            "label": "逐字对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/iiif_case_lzwkfh_v4_p086.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0023",
+      "concept_id": "KE01-S-0023",
+      "ancient_id": "KE01-A-0023",
+      "relation": "contextual",
+      "scope": "历史结核指结块；不等同结核病",
+      "rationale": "案文明确出现「项结核」，仅比较可观察表现；历史结核指结块；不等同结核病",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "source_ids": [
+          "XJ-NKCZ-V1-P106"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P106",
+            "start": 0,
+            "end_exclusive": 59
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "9d2707254ad4d6574ffd6ee4dea26fa6ecc382a4",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 3,
+        "end_exclusive": 6,
+        "quote": "项结核",
+        "context": "一妇人项结核，寒热头痛，胁乳胀痛，内",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 59)`。\n- 第38页左半叶自右第3至5列；起一婦人項結核，止又用加味逍遙散而安；第6列另起一婦人瘰癧後。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P106_2026-10-30.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p106_2026-10-30.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0024",
+      "concept_id": "KE01-S-0024",
+      "ancient_id": "KE01-A-0024",
+      "relation": "contextual",
+      "scope": "不推断交替规律或测量结果",
+      "rationale": "案文明确出现「寒热」，仅比较可观察表现；不推断交替规律或测量结果",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "source_ids": [
+          "XJ-NKCZ-V1-P106"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P106",
+            "start": 0,
+            "end_exclusive": 59
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "9d2707254ad4d6574ffd6ee4dea26fa6ecc382a4",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 7,
+        "end_exclusive": 9,
+        "quote": "寒热",
+        "context": "一妇人项结核，寒热头痛，胁乳胀痛，内热口苦",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 59)`。\n- 第38页左半叶自右第3至5列；起一婦人項結核，止又用加味逍遙散而安；第6列另起一婦人瘰癧後。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P106_2026-10-30.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p106_2026-10-30.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0025",
+      "concept_id": "KE01-S-0025",
+      "ancient_id": "KE01-A-0025",
+      "relation": "near",
+      "scope": "不补部位或原因",
+      "rationale": "案文明确出现「头痛」，仅比较可观察表现；不补部位或原因",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "source_ids": [
+          "XJ-NKCZ-V1-P106"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P106",
+            "start": 0,
+            "end_exclusive": 59
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "9d2707254ad4d6574ffd6ee4dea26fa6ecc382a4",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 9,
+        "end_exclusive": 11,
+        "quote": "头痛",
+        "context": "一妇人项结核，寒热头痛，胁乳胀痛，内热口苦，小",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 59)`。\n- 第38页左半叶自右第3至5列；起一婦人項結核，止又用加味逍遙散而安；第6列另起一婦人瘰癧後。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P106_2026-10-30.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p106_2026-10-30.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0026",
+      "concept_id": "KE01-S-0026",
+      "ancient_id": "KE01-A-0026",
+      "relation": "near",
+      "scope": "联合部位；不得拆成未描述的伴随症状",
+      "rationale": "案文明确出现「胁乳胀痛」，仅比较可观察表现；联合部位；不得拆成未描述的伴随症状",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "source_ids": [
+          "XJ-NKCZ-V1-P106"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P106",
+            "start": 0,
+            "end_exclusive": 59
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "9d2707254ad4d6574ffd6ee4dea26fa6ecc382a4",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 12,
+        "end_exclusive": 16,
+        "quote": "胁乳胀痛",
+        "context": "一妇人项结核，寒热头痛，胁乳胀痛，内热口苦，小便频数，症",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 59)`。\n- 第38页左半叶自右第3至5列；起一婦人項結核，止又用加味逍遙散而安；第6列另起一婦人瘰癧後。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P106_2026-10-30.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p106_2026-10-30.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0027",
+      "concept_id": "KE01-S-0027",
+      "ancient_id": "KE01-A-0027",
+      "relation": "contextual",
+      "scope": "可能含理论内涵；只作研究候选",
+      "rationale": "案文明确出现「内热」，仅比较可观察表现；可能含理论内涵；只作研究候选",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "source_ids": [
+          "XJ-NKCZ-V1-P106"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P106",
+            "start": 0,
+            "end_exclusive": 59
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "9d2707254ad4d6574ffd6ee4dea26fa6ecc382a4",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 17,
+        "end_exclusive": 19,
+        "quote": "内热",
+        "context": "核，寒热头痛，胁乳胀痛，内热口苦，小便频数，症属肝火",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 59)`。\n- 第38页左半叶自右第3至5列；起一婦人項結核，止又用加味逍遙散而安；第6列另起一婦人瘰癧後。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P106_2026-10-30.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p106_2026-10-30.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0028",
+      "concept_id": "KE01-S-0028",
+      "ancient_id": "KE01-A-0028",
+      "relation": "near",
+      "scope": "不补病因",
+      "rationale": "案文明确出现「口苦」，仅比较可观察表现；不补病因",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "source_ids": [
+          "XJ-NKCZ-V1-P106"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P106",
+            "start": 0,
+            "end_exclusive": 59
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "9d2707254ad4d6574ffd6ee4dea26fa6ecc382a4",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 19,
+        "end_exclusive": 21,
+        "quote": "口苦",
+        "context": "寒热头痛，胁乳胀痛，内热口苦，小便频数，症属肝火血虚",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 59)`。\n- 第38页左半叶自右第3至5列；起一婦人項結核，止又用加味逍遙散而安；第6列另起一婦人瘰癧後。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P106_2026-10-30.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p106_2026-10-30.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0029",
+      "concept_id": "KE01-S-0029",
+      "ancient_id": "KE01-A-0029",
+      "relation": "near",
+      "scope": "不等同尿量增多；单有尿意不足",
+      "rationale": "案文明确出现「小便频数」，仅比较可观察表现；不等同尿量增多；单有尿意不足",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "source_ids": [
+          "XJ-NKCZ-V1-P106"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P106",
+            "start": 0,
+            "end_exclusive": 59
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "9d2707254ad4d6574ffd6ee4dea26fa6ecc382a4",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 22,
+        "end_exclusive": 26,
+        "quote": "小便频数",
+        "context": "痛，胁乳胀痛，内热口苦，小便频数，症属肝火血虚，用四物加",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 59)`。\n- 第38页左半叶自右第3至5列；起一婦人項結核，止又用加味逍遙散而安；第6列另起一婦人瘰癧後。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P106_2026-10-30.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p106_2026-10-30.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0030",
+      "concept_id": "KE01-S-0030",
+      "ancient_id": "KE01-A-0030",
+      "relation": "near",
+      "scope": "解剖仅近似，不判定神经痛",
+      "rationale": "案文明确出现「两眉棱痛」，仅比较可观察表现；解剖仅近似，不判定神经痛",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKCZ-C-V1-P010-1",
+        "source_ids": [
+          "XJ-NKCZ-V1-P010"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P010",
+            "start": 0,
+            "end_exclusive": 52
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P010-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P010-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e40de068435ff835d4d062a241a904a0ef1b1162",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 3,
+        "end_exclusive": 7,
+        "quote": "两眉棱痛",
+        "context": "一妇人两眉棱痛，后及太阳，面青善怒，余",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 52)`。\n- 第7页左半叶第9列接第8页右半叶第1至2列，第2列只取前四字，止黃芩而愈。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P010_1_2026-11-09.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p010_1_2026-11-09.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0031",
+      "concept_id": "KE01-S-0031",
+      "ancient_id": "KE01-A-0031",
+      "relation": "contextual",
+      "scope": "历史色词；不默认现代发绀",
+      "rationale": "案文明确出现「面青」，仅比较可观察表现；历史色词；不默认现代发绀",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKCZ-C-V1-P010-1",
+        "source_ids": [
+          "XJ-NKCZ-V1-P010"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKCZ-V1-P010",
+            "start": 0,
+            "end_exclusive": 52
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P010-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P010-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e40de068435ff835d4d062a241a904a0ef1b1162",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 13,
+        "end_exclusive": 15,
+        "quote": "面青",
+        "context": "妇人两眉棱痛，后及太阳，面青善怒，余作胆经风热，用选",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 52)`。\n- 第7页左半叶第9列接第8页右半叶第1至2列，第2列只取前四字，止黃芩而愈。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P010_1_2026-11-09.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p010_1_2026-11-09.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0032",
+      "concept_id": "KE01-S-0032",
+      "ancient_id": "KE01-A-0032",
+      "relation": "near",
+      "scope": "不补腹部具体位置",
+      "rationale": "案文明确出现「腹痛」，仅比较可观察表现；不补腹部具体位置",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKZY-C-V1-P098-1",
+        "source_ids": [
+          "XJ-NKZY-V1-P098"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKZY-V1-P098",
+            "start": 0,
+            "end_exclusive": 97
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P098-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P098-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "5c23be79c1b5baa9fa9d0a49c8ca99079650e8fe",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 11,
+        "end_exclusive": 13,
+        "quote": "腹痛",
+        "context": "先母年八十，仲夏患痢，腹痛，作呕，不食，热渴引汤，",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 97)。\n- 国图 NCL-06248-0008。第37页右半叶第1至5列，第5列录前两字「而安」；同列「此取症」以下为案后评论。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/print_case_reviews/NKZY_V1_P098_1_2026-12-01.json"
+          },
+          {
+            "label": "逐字对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0033",
+      "concept_id": "KE01-S-0033",
+      "ancient_id": "KE01-A-0033",
+      "relation": "partial",
+      "scope": "原文可能包含干呕或呕吐；不确认有无吐出",
+      "rationale": "案文明确出现「作呕」，仅比较可观察表现；原文可能包含干呕或呕吐；不确认有无吐出",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKZY-C-V1-P098-1",
+        "source_ids": [
+          "XJ-NKZY-V1-P098"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKZY-V1-P098",
+            "start": 0,
+            "end_exclusive": 97
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P098-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P098-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "5c23be79c1b5baa9fa9d0a49c8ca99079650e8fe",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 14,
+        "end_exclusive": 16,
+        "quote": "作呕",
+        "context": "年八十，仲夏患痢，腹痛，作呕，不食，热渴引汤，手按腹",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 97)。\n- 国图 NCL-06248-0008。第37页右半叶第1至5列，第5列录前两字「而安」；同列「此取症」以下为案后评论。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/print_case_reviews/NKZY_V1_P098_1_2026-12-01.json"
+          },
+          {
+            "label": "逐字对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0034",
+      "concept_id": "KE01-S-0034",
+      "ancient_id": "KE01-A-0034",
+      "relation": "contextual",
+      "scope": "不推断厌食原因",
+      "rationale": "案文明确出现「不食」，仅比较可观察表现；不推断厌食原因",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKZY-C-V1-P098-1",
+        "source_ids": [
+          "XJ-NKZY-V1-P098"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKZY-V1-P098",
+            "start": 0,
+            "end_exclusive": 97
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P098-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P098-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "5c23be79c1b5baa9fa9d0a49c8ca99079650e8fe",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 17,
+        "end_exclusive": 19,
+        "quote": "不食",
+        "context": "，仲夏患痢，腹痛，作呕，不食，热渴引汤，手按腹痛稍止",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 97)。\n- 国图 NCL-06248-0008。第37页右半叶第1至5列，第5列录前两字「而安」；同列「此取症」以下为案后评论。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/print_case_reviews/NKZY_V1_P098_1_2026-12-01.json"
+          },
+          {
+            "label": "逐字对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0035",
+      "concept_id": "KE01-S-0035",
+      "ancient_id": "KE01-A-0035",
+      "relation": "near",
+      "scope": "程度为稍缓；不是彻底消失",
+      "rationale": "案文明确出现「手按腹痛稍止」，仅比较可观察表现；程度为稍缓；不是彻底消失",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKZY-C-V1-P098-1",
+        "source_ids": [
+          "XJ-NKZY-V1-P098"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKZY-V1-P098",
+            "start": 0,
+            "end_exclusive": 97
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P098-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P098-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "5c23be79c1b5baa9fa9d0a49c8ca99079650e8fe",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 25,
+        "end_exclusive": 31,
+        "quote": "手按腹痛稍止",
+        "context": "，作呕，不食，热渴引汤，手按腹痛稍止，脉鼓指而有力，真气虚而",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 97)。\n- 国图 NCL-06248-0008。第37页右半叶第1至5列，第5列录前两字「而安」；同列「此取症」以下为案后评论。 [书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/print_case_reviews/NKZY_V1_P098_1_2026-12-01.json"
+          },
+          {
+            "label": "逐字对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0036",
+      "concept_id": "KE01-S-0036",
+      "ancient_id": "KE01-A-0036",
+      "relation": "contextual",
+      "scope": "历史舌本解剖近似；不诊断病因",
+      "rationale": "案文明确出现「舌本强硬」，仅比较可观察表现；历史舌本解剖近似；不诊断病因",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKZY-C-V1-P020-1",
+        "source_ids": [
+          "XJ-NKZY-V1-P020"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKZY-V1-P020",
+            "start": 0,
+            "end_exclusive": 47
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P020-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P020-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6c92a1a62854a2693a82aa61c9ba4e143b6ed38b",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 7,
+        "end_exclusive": 11,
+        "quote": "舌本强硬",
+        "context": "一男子，善饮，舌本强硬，语言不清。余曰：此脾虚",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 47)`。\n- PDF 见证。第10页左半叶第5至6列，止治之，第7列为下一案。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKZY_V1_P020_1_2026-11-19.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkzy_v1_p020_1_2026-11-19.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0037",
+      "concept_id": "KE01-S-0037",
+      "ancient_id": "KE01-A-0037",
+      "relation": "near",
+      "scope": "不等同失语或特定构音障碍",
+      "rationale": "案文明确出现「语言不清」，仅比较可观察表现；不等同失语或特定构音障碍",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-NKZY-C-V1-P020-1",
+        "source_ids": [
+          "XJ-NKZY-V1-P020"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-NKZY-V1-P020",
+            "start": 0,
+            "end_exclusive": 47
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P020-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P020-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6c92a1a62854a2693a82aa61c9ba4e143b6ed38b",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 12,
+        "end_exclusive": 16,
+        "quote": "语言不清",
+        "context": "一男子，善饮，舌本强硬，语言不清。余曰：此脾虚湿热，当用",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 47)`。\n- PDF 见证。第10页左半叶第5至6列，止治之，第7列为下一案。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKZY_V1_P020_1_2026-11-19.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkzy_v1_p020_1_2026-11-19.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0038",
+      "concept_id": "KE01-S-0038",
+      "ancient_id": "KE01-A-0038",
+      "relation": "contextual",
+      "scope": "焮兼有局部热盛描述；无温度测量",
+      "rationale": "案文明确出现「色焮赤作痛」，仅比较可观察表现；焮兼有局部热盛描述；无温度测量",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-WKSY-C-V2-P122-1",
+        "source_ids": [
+          "XJ-WKSY-V2-P122",
+          "XJ-WKSY-V2-P122",
+          "XJ-WKSY-V2-P122",
+          "XJ-WKSY-V2-P122"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-WKSY-V2-P122",
+            "start": 0,
+            "end_exclusive": 95
+          },
+          {
+            "source_id": "XJ-WKSY-V2-P122",
+            "start": 33,
+            "end_exclusive": 34
+          },
+          {
+            "source_id": "XJ-WKSY-V2-P122",
+            "start": 62,
+            "end_exclusive": 63
+          },
+          {
+            "source_id": "XJ-WKSY-V2-P122",
+            "start": 91,
+            "end_exclusive": 92
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P122-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P122-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6d467a7e4da900d56a5b31ed7cf4faaa38d1a18e",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 7,
+        "end_exclusive": 12,
+        "quote": "色焮赤作痛",
+        "context": "一儒者患前症，色焮赤作痛，大便秘而不实，服祛风败",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 95)`。\n- PDF 见证。第83页右半叶第3至7列，止歸芪而愈，第8列另起一患者。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/WKSY_V2_P122_1_2026-11-09.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_wksy_v2_p122_1_2026-11-09.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0039",
+      "concept_id": "KE01-S-0039",
+      "ancient_id": "KE01-A-0039",
+      "relation": "near",
+      "scope": "服前药后记载；不可自动用于初诊",
+      "rationale": "案文明确出现「舌痛」，仅比较可观察表现；服前药后记载；不可自动用于初诊",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-WKSY-C-V2-P122-1",
+        "source_ids": [
+          "XJ-WKSY-V2-P122",
+          "XJ-WKSY-V2-P122",
+          "XJ-WKSY-V2-P122",
+          "XJ-WKSY-V2-P122"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-WKSY-V2-P122",
+            "start": 0,
+            "end_exclusive": 95
+          },
+          {
+            "source_id": "XJ-WKSY-V2-P122",
+            "start": 33,
+            "end_exclusive": 34
+          },
+          {
+            "source_id": "XJ-WKSY-V2-P122",
+            "start": 62,
+            "end_exclusive": 63
+          },
+          {
+            "source_id": "XJ-WKSY-V2-P122",
+            "start": 91,
+            "end_exclusive": 92
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P122-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P122-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6d467a7e4da900d56a5b31ed7cf4faaa38d1a18e",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 28,
+        "end_exclusive": 30,
+        "quote": "舌痛",
+        "context": "而不实，服祛风败毒等药。舌痛口干、脉浮而数，此邪气去",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 95)`。\n- PDF 见证。第83页右半叶第3至7列，止歸芪而愈，第8列另起一患者。 [已登记书影录文",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/WKSY_V2_P122_1_2026-11-09.json"
+          },
+          {
+            "label": "逐字对齐与原偏移",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_wksy_v2_p122_1_2026-11-09.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0040",
+      "concept_id": "KE01-S-0040",
+      "ancient_id": "KE01-A-0040",
+      "relation": "near",
+      "scope": "不推断全身出汗",
+      "rationale": "案文明确出现「头额出汗」，仅比较可观察表现；不推断全身出汗",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-ZTLY-C-V1-P022-1",
+        "source_ids": [
+          "XJ-ZTLY-V1-P022"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P022",
+            "start": 0,
+            "end_exclusive": 159
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "92f497cc7b45277631286c571910e3699d1a3976",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 5,
+        "end_exclusive": 9,
+        "quote": "头额出汗",
+        "context": "有一患者，头额出汗，热渴气短，烦躁骨痛，瘀",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 159)`，案文 SHA-256 `2429753ccd4380a1d13f1ab4223c120cc8e234352766f212ef538e24b330ca3f`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011。第12页左7列起，左9列接第13页右1列，右4列止「而歛」，右5列起新标题。 [书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf#page=12"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0041",
+      "concept_id": "KE01-S-0041",
+      "ancient_id": "KE01-A-0041",
+      "relation": "contextual",
+      "scope": "不能等同气虚；不推断低氧",
+      "rationale": "案文明确出现「气短」，仅比较可观察表现；不能等同气虚；不推断低氧",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-ZTLY-C-V1-P022-1",
+        "source_ids": [
+          "XJ-ZTLY-V1-P022"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P022",
+            "start": 0,
+            "end_exclusive": 159
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "92f497cc7b45277631286c571910e3699d1a3976",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 12,
+        "end_exclusive": 14,
+        "quote": "气短",
+        "context": "有一患者，头额出汗，热渴气短，烦躁骨痛，瘀肉不溃，遂",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 159)`，案文 SHA-256 `2429753ccd4380a1d13f1ab4223c120cc8e234352766f212ef538e24b330ca3f`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011。第12页左7列起，左9列接第13页右1列，右4列止「而歛」，右5列起新标题。 [书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf#page=12"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0042",
+      "concept_id": "KE01-S-0042",
+      "ancient_id": "KE01-A-0042",
+      "relation": "contextual",
+      "scope": "不等同精神疾病",
+      "rationale": "案文明确出现「烦躁」，仅比较可观察表现；不等同精神疾病",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-ZTLY-C-V1-P022-1",
+        "source_ids": [
+          "XJ-ZTLY-V1-P022"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P022",
+            "start": 0,
+            "end_exclusive": 159
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "92f497cc7b45277631286c571910e3699d1a3976",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 15,
+        "end_exclusive": 17,
+        "quote": "烦躁",
+        "context": "者，头额出汗，热渴气短，烦躁骨痛，瘀肉不溃，遂割去之",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 159)`，案文 SHA-256 `2429753ccd4380a1d13f1ab4223c120cc8e234352766f212ef538e24b330ca3f`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011。第12页左7列起，左9列接第13页右1列，右4列止「而歛」，右5列起新标题。 [书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf#page=12"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0043",
+      "concept_id": "KE01-S-0043",
+      "ancient_id": "KE01-A-0043",
+      "relation": "contextual",
+      "scope": "患者或医者的历史部位描述，不确认骨病",
+      "rationale": "案文明确出现「骨痛」，仅比较可观察表现；患者或医者的历史部位描述，不确认骨病",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-ZTLY-C-V1-P022-1",
+        "source_ids": [
+          "XJ-ZTLY-V1-P022"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P022",
+            "start": 0,
+            "end_exclusive": 159
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "92f497cc7b45277631286c571910e3699d1a3976",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 17,
+        "end_exclusive": 19,
+        "quote": "骨痛",
+        "context": "头额出汗，热渴气短，烦躁骨痛，瘀肉不溃，遂割去之，出",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 159)`，案文 SHA-256 `2429753ccd4380a1d13f1ab4223c120cc8e234352766f212ef538e24b330ca3f`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011。第12页左7列起，左9列接第13页右1列，右4列止「而歛」，右5列起新标题。 [书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf#page=12"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0044",
+      "concept_id": "KE01-S-0044",
+      "ancient_id": "KE01-A-0044",
+      "relation": "near",
+      "scope": "古案无体温值",
+      "rationale": "案文明确出现「发热」，仅比较可观察表现；古案无体温值",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-ZTLY-C-V1-P028-1",
+        "source_ids": [
+          "XJ-ZTLY-V1-P028"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P028",
+            "start": 0,
+            "end_exclusive": 69
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "1160dabfe6962792614b7aa6796e44246bf2c962",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 12,
+        "end_exclusive": 14,
+        "quote": "发热",
+        "context": "有一患者，瘀血内胀，焮痛发热，口干作渴，饮食不甘，四",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 69)`，案文 SHA-256 `1c8eec74ac8781eb4aa8dc3f1e594173016c9bf9370c6568d77a449c63cd067c`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011。第14页左1列为「肝火作痛」标题，左2列起案，左4列止「而愈」，左5列另起标题。 [书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf#page=14"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0045",
+      "concept_id": "KE01-S-0045",
+      "ancient_id": "KE01-A-0045",
+      "relation": "near",
+      "scope": "联合表现；口干单独不能推断渴",
+      "rationale": "案文明确出现「口干作渴」，仅比较可观察表现；联合表现；口干单独不能推断渴",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-ZTLY-C-V1-P028-1",
+        "source_ids": [
+          "XJ-ZTLY-V1-P028"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P028",
+            "start": 0,
+            "end_exclusive": 69
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "1160dabfe6962792614b7aa6796e44246bf2c962",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 15,
+        "end_exclusive": 19,
+        "quote": "口干作渴",
+        "context": "者，瘀血内胀，焮痛发热，口干作渴，饮食不甘，四肢倦怠。余",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 69)`，案文 SHA-256 `1c8eec74ac8781eb4aa8dc3f1e594173016c9bf9370c6568d77a449c63cd067c`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011。第14页左1列为「肝火作痛」标题，左2列起案，左4列止「而愈」，左5列另起标题。 [书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf#page=14"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0046",
+      "concept_id": "KE01-S-0046",
+      "ancient_id": "KE01-A-0046",
+      "relation": "near",
+      "scope": "不等同客观肌力下降",
+      "rationale": "案文明确出现「四肢倦怠」，仅比较可观察表现；不等同客观肌力下降",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-ZTLY-C-V1-P028-1",
+        "source_ids": [
+          "XJ-ZTLY-V1-P028"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P028",
+            "start": 0,
+            "end_exclusive": 69
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "1160dabfe6962792614b7aa6796e44246bf2c962",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 25,
+        "end_exclusive": 29,
+        "quote": "四肢倦怠",
+        "context": "热，口干作渴，饮食不甘，四肢倦怠。余曰：此肝火炽盛，脾土",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 69)`，案文 SHA-256 `1c8eec74ac8781eb4aa8dc3f1e594173016c9bf9370c6568d77a449c63cd067c`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011。第14页左1列为「肝火作痛」标题，左2列起案，左4列止「而愈」，左5列另起标题。 [书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf#page=14"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    },
+    {
+      "id": "KE01-M-0047",
+      "concept_id": "KE01-S-0047",
+      "ancient_id": "KE01-A-0047",
+      "relation": "contextual",
+      "scope": "不确认为食欲减退或味觉障碍",
+      "rationale": "案文明确出现「饮食不甘」，仅比较可观察表现；不确认为食欲减退或味觉障碍",
+      "counterevidence": "尚未系统检索反例；范围限制不得省略",
+      "evidence": {
+        "case_id": "XJ-ZTLY-C-V1-P028-1",
+        "source_ids": [
+          "XJ-ZTLY-V1-P028"
+        ],
+        "frozen_case_spans": [
+          {
+            "source_id": "XJ-ZTLY-V1-P028",
+            "start": 0,
+            "end_exclusive": 69
+          }
+        ],
+        "source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md",
+        "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "1160dabfe6962792614b7aa6796e44246bf2c962",
+        "coordinate_system": "simplified_body_unicode_codepoint_zero_based_half_open",
+        "start": 20,
+        "end_exclusive": 24,
+        "quote": "饮食不甘",
+        "context": "胀，焮痛发热，口干作渴，饮食不甘，四肢倦怠。余曰：此肝火",
+        "raw_term_spans": null,
+        "scan_and_alignment_links": [
+          {
+            "label": "0, 69)`，案文 SHA-256 `1c8eec74ac8781eb4aa8dc3f1e594173016c9bf9370c6568d77a449c63cd067c`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011。第14页左1列为「肝火作痛」标题，左2列起案，左4列止「而愈」，左5列另起标题。 [书影",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf#page=14"
+          },
+          {
+            "label": "逐列录文与对齐",
+            "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json"
+          }
+        ]
+      },
+      "external_references": [],
+      "source_status": "model_collated_pending_expert",
+      "review_status": "model_draft_pending_expert",
+      "default_retrieval": false,
+      "research_candidate": true,
+      "license": "CC BY-SA 4.0 project data; upstream NOTICE applies",
+      "clinical_use_eligible": false
+    }
+  ],
+  "negative_rules": [
+    {
+      "id": "KE01-N-0001",
+      "input": "甲状腺结节",
+      "blocked_target": "瘿病",
+      "reason": "现代检查病名不自动等同古病名",
+      "relation": "not_equivalent_or_unresolved",
+      "default_retrieval": false,
+      "origin": "model_authored_negative_rule"
+    },
+    {
+      "id": "KE01-N-0002",
+      "input": "结核病",
+      "blocked_target": "项结核",
+      "reason": "本案仅颈项结块描述",
+      "relation": "not_equivalent_or_unresolved",
+      "default_retrieval": false,
+      "origin": "model_authored_negative_rule"
+    },
+    {
+      "id": "KE01-N-0003",
+      "input": "入睡困难",
+      "blocked_target": "不得卧",
+      "reason": "可能不能平卧、睡眠不安等；需语境",
+      "relation": "not_equivalent_or_unresolved",
+      "default_retrieval": false,
+      "origin": "model_authored_negative_rule"
+    },
+    {
+      "id": "KE01-N-0004",
+      "input": "气短",
+      "blocked_target": "气虚",
+      "reason": "症状与证候/解释分层",
+      "relation": "not_equivalent_or_unresolved",
+      "default_retrieval": false,
+      "origin": "model_authored_negative_rule"
+    },
+    {
+      "id": "KE01-N-0005",
+      "input": "口干",
+      "blocked_target": "口渴",
+      "reason": "两个描述不互相补全",
+      "relation": "not_equivalent_or_unresolved",
+      "default_retrieval": false,
+      "origin": "model_authored_negative_rule"
+    },
+    {
+      "id": "KE01-N-0006",
+      "input": "语言不清",
+      "blocked_target": "失语症",
+      "reason": "不确定具体障碍",
+      "relation": "not_equivalent_or_unresolved",
+      "default_retrieval": false,
+      "origin": "model_authored_negative_rule"
+    },
+    {
+      "id": "KE01-N-0007",
+      "input": "小便如淋",
+      "blocked_target": "尿路感染",
+      "reason": "现代疾病不能由历史描述推断",
+      "relation": "not_equivalent_or_unresolved",
+      "default_retrieval": false,
+      "origin": "model_authored_negative_rule"
+    },
+    {
+      "id": "KE01-N-0008",
+      "input": "不作脓",
+      "blocked_target": "有脓",
+      "reason": "明确否定不得正向扩展",
+      "relation": "not_equivalent_or_unresolved",
+      "default_retrieval": false,
+      "origin": "model_authored_negative_rule"
+    },
+    {
+      "id": "KE01-N-0009",
+      "input": "皮热",
+      "blocked_target": "发热",
+      "reason": "LYJY V2 P002 版本异文未决",
+      "relation": "not_equivalent_or_unresolved",
+      "default_retrieval": false,
+      "origin": "model_authored_negative_rule"
+    },
+    {
+      "id": "KE01-N-0010",
+      "input": "寒热",
+      "blocked_target": "寒热往来",
+      "reason": "未明示交替",
+      "relation": "not_equivalent_or_unresolved",
+      "default_retrieval": false,
+      "origin": "model_authored_negative_rule"
+    },
+    {
+      "id": "KE01-N-0011",
+      "input": "面青",
+      "blocked_target": "发绀",
+      "reason": "历史色词不等同现代体征",
+      "relation": "not_equivalent_or_unresolved",
+      "default_retrieval": false,
+      "origin": "model_authored_negative_rule"
+    },
+    {
+      "id": "KE01-N-0012",
+      "input": "骨痛",
+      "blocked_target": "骨折",
+      "reason": "症状不是疾病",
+      "relation": "not_equivalent_or_unresolved",
+      "default_retrieval": false,
+      "origin": "model_authored_negative_rule"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "XJ-BYCY-C-V5-L0046",
+      "work_id": "BYCY",
+      "source_path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0046.md",
+      "blob": "3323cda934b60d9bf5bea8d1b688e4cbf183d57c",
+      "body": "一小儿十四岁患二年矣脓水清稀肌体骨立晡热盗\n\n汗口干咳痰此肾水不能生肝木用补中益气汤六味\n\n地黄丸三月余元气复而疮渐愈",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "start": 0,
+          "end_exclusive": 13
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 5,
+          "end_exclusive": 6
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "start": 1,
+          "end_exclusive": 2
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 21)`。\n- `XJ-BYCY-V5-L0047`，字符偏移 `[0, 21)`。\n- `XJ-BYCY-V5-L0048`，字符偏移 `[0, 13)`。\n- PDF 见证。第7页右半叶自右第4至6列，一小兒十四歲起，止瘡漸愈；第7列周世菊子另案排除。 [已登记书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0046_2026-11-02.json"
+        },
+        {
+          "label": "逐字对齐与原偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0046_2026-11-02.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "development"
+    },
+    {
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "work_id": "KCLY",
+      "source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P012-1.md",
+      "blob": "ccc2d00f9318ed6a86a4cf3ecd51e2f87a0770e2",
+      "body": "一妇人月经不调，两足热，年余后而身亦热，劳则足腿酸疼。又年余，唇肿裂痛。又半年，唇裂出血，形体瘦倦，饮食无味，月水不通，唇下肿如黑枣。余曰：此肝脾血虚火症。彼不信，用通经等药而死。",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 0,
+          "end_exclusive": 90
+        },
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 24,
+          "end_exclusive": 25
+        },
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 33,
+          "end_exclusive": 35
+        },
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 42,
+          "end_exclusive": 44
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 90)`。\n- PDF 见证。左半叶自右向左第5至第8列，一妇人月经不调起而死止；下一案一妇人善怒。 [已登记书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P012_2026-10-28.json"
+        },
+        {
+          "label": "逐字对齐与原偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p012_2026-10-28.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "development"
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P064",
+      "work_id": "LYJY",
+      "source_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V1-P064.md",
+      "blob": "de39147cd1cea4133fd2d2e62b3ac164c3dc5a4d",
+      "body": "一男子面发紫疙瘩，脓水淋漓，睡中搐搦，遍身麻木，渐发赤块，劳怒则痒，肝脉洪大，砭刺臂腿腕各出血，用清胃汤加大黄、角刺四剂，煎下泻青丸，肝木少退；以升麻汤数剂，下前丸，诸症少愈；却用宝鉴换肌散斤许，又用小柴胡合四物汤加参术、天麻、角刺百余剂，及六味地黄丸，半载而愈。后因劳遍身麻痒，脉微而迟，此气血俱虚，不能荣于腠理，用十全大补汤，加五味、麦门，调理年余而安。",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "start": 0,
+          "end_exclusive": 179
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 179)`，案文 SHA-256 `3003bffde6060c0fcb6db96f3147c985c81d64f336cc0d2182bf21e8e336ce58`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010。第26页左4列起，第27页右2列止「而安」，右3列另起「一男子面赤發紫泡」。 [书影",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=26"
+        },
+        {
+          "label": "逐列录文与对齐",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "development"
+    },
+    {
+      "case_id": "XJ-LZWKFH-C-V4-P086-1",
+      "work_id": "LZWKFH",
+      "source_path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V4-P086-1.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V4-P086-1.md",
+      "blob": "0ddd39b0cd0f888e46e8cb37cf8136ed7a3dc5ed",
+      "body": "一妇人小腹肿痛，小便如淋，尺脉芤而迟。以神效栝蒌散，二剂稍愈；更以薏苡仁汤，二剂而痊。",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-LZWKFH-V4-P086",
+          "start": 0,
+          "end_exclusive": 43
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 43)。\n- 东京大学藏本 V11:1104。第39幅右半叶第11至13列，止「二劑而痊」；第14列另起脓已成案。 [书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/iiif_reviews/LZWKFH_V4_P086_2026-12-01.json"
+        },
+        {
+          "label": "逐字对齐",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/iiif_case_lzwkfh_v4_p086.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "development"
+    },
+    {
+      "case_id": "XJ-LZWKFH-C-V1-P016-1",
+      "work_id": "LZWKFH",
+      "source_path": "research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V1-P016-1.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/LZWKFH/XJ-LZWKFH-C-V1-P016-1.md",
+      "blob": "388f85f440aea1e2542226b35d95750a716a37d6",
+      "body": "一男子臂患痈，不作脓。灸以豆豉饼，及饮托里药三十余剂而溃，又月余而瘳。",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-LZWKFH-V1-P016",
+          "start": 0,
+          "end_exclusive": 35
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 35)。\n- 东京大学藏本 V11:1104。册一第9幅左半叶第2–4列。左1列承前案止「潰之而愈」，本案止「餘而瘳」，左5列另起男子脓熟不溃案。 [书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/iiif_reviews/LZWKFH_V1_P016_1_2026-12-01.json"
+        },
+        {
+          "label": "对齐与偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/iiif_case_lzwkfh_v1_p016_1.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "development"
+    },
+    {
+      "case_id": "XJ-NKCZ-C-V1-P106-1",
+      "work_id": "NKCZ",
+      "source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P106-1.md",
+      "blob": "9d2707254ad4d6574ffd6ee4dea26fa6ecc382a4",
+      "body": "一妇人项结核，寒热头痛，胁乳胀痛，内热口苦，小便频数，症属肝火血虚，用四物加柴胡、山栀、胆草而愈，又用加味逍遥散而安。",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 0,
+          "end_exclusive": 59
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 59)`。\n- 第38页左半叶自右第3至5列；起一婦人項結核，止又用加味逍遙散而安；第6列另起一婦人瘰癧後。 [书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P106_2026-10-30.json"
+        },
+        {
+          "label": "逐字对齐与原偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p106_2026-10-30.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "development"
+    },
+    {
+      "case_id": "XJ-NKCZ-C-V1-P010-1",
+      "work_id": "NKCZ",
+      "source_path": "research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P010-1.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKCZ/XJ-NKCZ-C-V1-P010-1.md",
+      "blob": "e40de068435ff835d4d062a241a904a0ef1b1162",
+      "body": "一妇人两眉棱痛，后及太阳，面青善怒，余作胆经风热，用选奇汤合逍遥散，加山栀、天麻、黄芪、半夏、黄芩而愈。",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P010",
+          "start": 0,
+          "end_exclusive": 52
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 52)`。\n- 第7页左半叶第9列接第8页右半叶第1至2列，第2列只取前四字，止黃芩而愈。 [书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKCZ_V1_P010_1_2026-11-09.json"
+        },
+        {
+          "label": "逐字对齐与原偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p010_1_2026-11-09.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "development"
+    },
+    {
+      "case_id": "XJ-NKZY-C-V1-P098-1",
+      "work_id": "NKZY",
+      "source_path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P098-1.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P098-1.md",
+      "blob": "5c23be79c1b5baa9fa9d0a49c8ca99079650e8fe",
+      "body": "先母年八十，仲夏患痢，腹痛，作呕，不食，热渴引汤，手按腹痛稍止，脉鼓指而有力，真气虚而邪气实也。急用人参五钱，白术、茯苓各三钱，陈皮、升麻、附子、炙甘草各一钱，服之睡觉索食，脉症顿退，再剂而安。",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P098",
+          "start": 0,
+          "end_exclusive": 97
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 97)。\n- 国图 NCL-06248-0008。第37页右半叶第1至5列，第5列录前两字「而安」；同列「此取症」以下为案后评论。 [书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/print_case_reviews/NKZY_V1_P098_1_2026-12-01.json"
+        },
+        {
+          "label": "逐字对齐",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "development"
+    },
+    {
+      "case_id": "XJ-NKZY-C-V1-P020-1",
+      "work_id": "NKZY",
+      "source_path": "research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P020-1.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/NKZY/XJ-NKZY-C-V1-P020-1.md",
+      "blob": "6c92a1a62854a2693a82aa61c9ba4e143b6ed38b",
+      "body": "一男子，善饮，舌本强硬，语言不清。余曰：此脾虚湿热，当用补中益气加神曲、麦芽、干葛、泽泻治之。",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P020",
+          "start": 0,
+          "end_exclusive": 47
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 47)`。\n- PDF 见证。第10页左半叶第5至6列，止治之，第7列为下一案。 [已登记书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/NKZY_V1_P020_1_2026-11-19.json"
+        },
+        {
+          "label": "逐字对齐与原偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkzy_v1_p020_1_2026-11-19.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "development"
+    },
+    {
+      "case_id": "XJ-WKSY-C-V2-P122-1",
+      "work_id": "WKSY",
+      "source_path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P122-1.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/WKSY/XJ-WKSY-C-V2-P122-1.md",
+      "blob": "6d467a7e4da900d56a5b31ed7cf4faaa38d1a18e",
+      "body": "一儒者患前症，色焮赤作痛，大便秘而不实，服祛风败毒等药。舌痛口干、脉浮而数，此邪气去而阴虚所致，用六味丸料加山栀、当归，四剂脉症顿退；又用八珍汤加山栀、丹皮，疮色渐白；后用四君加归、芪而愈。",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "start": 0,
+          "end_exclusive": 95
+        },
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "start": 33,
+          "end_exclusive": 34
+        },
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "start": 62,
+          "end_exclusive": 63
+        },
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "start": 91,
+          "end_exclusive": 92
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 95)`。\n- PDF 见证。第83页右半叶第3至7列，止歸芪而愈，第8列另起一患者。 [已登记书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/WKSY_V2_P122_1_2026-11-09.json"
+        },
+        {
+          "label": "逐字对齐与原偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_wksy_v2_p122_1_2026-11-09.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "development"
+    },
+    {
+      "case_id": "XJ-ZTLY-C-V1-P022-1",
+      "work_id": "ZTLY",
+      "source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P022-1.md",
+      "blob": "92f497cc7b45277631286c571910e3699d1a3976",
+      "body": "有一患者，头额出汗，热渴气短，烦躁骨痛，瘀肉不溃，遂割去之，出鲜血，服芩、连之药益甚，其脉洪大而微，此气血俱虚，邪火炽盛所致，以四物加参、芪、术、炙草，少用柴胡、炒芩，二剂头汗顿止；又加麦门、五味、肉桂，二剂诸症悉退。后用参、芪、归、术、炒芍、熟地、麦门、五味，十余剂瘀血溃而脓水稠矣。但新肉不生，以前药倍用白术而敛。",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P022",
+          "start": 0,
+          "end_exclusive": 159
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 159)`，案文 SHA-256 `2429753ccd4380a1d13f1ab4223c120cc8e234352766f212ef538e24b330ca3f`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011。第12页左7列起，左9列接第13页右1列，右4列止「而歛」，右5列起新标题。 [书影",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf#page=12"
+        },
+        {
+          "label": "逐列录文与对齐",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "development"
+    },
+    {
+      "case_id": "XJ-ZTLY-C-V1-P028-1",
+      "work_id": "ZTLY",
+      "source_path": "research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/ZTLY/XJ-ZTLY-C-V1-P028-1.md",
+      "blob": "1160dabfe6962792614b7aa6796e44246bf2c962",
+      "body": "有一患者，瘀血内胀，焮痛发热，口干作渴，饮食不甘，四肢倦怠。余曰：此肝火炽盛，脾土受制，故患前症。喜其禀实年壮，第用降火清肝活血之剂而愈。",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P028",
+          "start": 0,
+          "end_exclusive": 69
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 69)`，案文 SHA-256 `1c8eec74ac8781eb4aa8dc3f1e594173016c9bf9370c6568d77a449c63cd067c`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011。第14页左1列为「肝火作痛」标题，左2列起案，左4列止「而愈」，左5列另起标题。 [书影",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf#page=14"
+        },
+        {
+          "label": "逐列录文与对齐",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "development"
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0028",
+      "work_id": "BYCY",
+      "source_path": "research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0028.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/BYCY/XJ-BYCY-C-V5-L0028.md",
+      "blob": "65c9a44f83f383b557e1077ef01392eadc4a6eec",
+      "body": "其\n\n嗣中书患劳瘵公以火治之虽少愈而晡热未止复嘱\n\n余治其时孟冬脉洪数余谓水亏火旺不宜于夏公愈\n\n忌余寻构谤余由此而归后季夏中书竟不起",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0028",
+          "start": 20,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0029",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0030",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0031",
+          "start": 0,
+          "end_exclusive": 18
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0030",
+          "start": 12,
+          "end_exclusive": 13
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0030",
+          "start": 16,
+          "end_exclusive": 17
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0031",
+          "start": 3,
+          "end_exclusive": 4
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "20, 21)`。\n- `XJ-BYCY-V5-L0029`，字符偏移 `[0, 21)`。\n- `XJ-BYCY-V5-L0030`，字符偏移 `[0, 21)`。\n- `XJ-BYCY-V5-L0031`，字符偏移 `[0, 18)`。\n- PDF 见证。第6页右3列第6字其起，止右6列中書竟不起；同列翁乃服前言不妄接两案合论，不计入患者正文。 [已登记书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/BYCY_V5_L0028_2026-11-04.json"
+        },
+        {
+          "label": "逐字对齐与原偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0028_2026-11-04.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "holdout"
+    },
+    {
+      "case_id": "XJ-KCLY-C-H1-P005-1",
+      "work_id": "KCLY",
+      "source_path": "research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P005-1.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/KCLY/XJ-KCLY-C-H1-P005-1.md",
+      "blob": "81f528675c513c3ffa28f6a84d28009baa145399",
+      "body": "儒者杨国华，因怒，唇口两耳肿痛，寒热。余谓怒生热，热生风，用柴胡山栀散，数剂而愈。",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P005",
+          "start": 0,
+          "end_exclusive": 41
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 41)`。\n- PDF 见证。第4页左半叶自右第1至第2列；起儒者楊國華，止數劑而愈；第3列另起一男子素善怒。 [已登记书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/print_case_reviews/KCLY_H1_P005_2026-10-30.json"
+        },
+        {
+          "label": "逐字对齐与原偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p005_2026-10-30.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "holdout"
+    },
+    {
+      "case_id": "XJ-LYJY-C-V2-P002",
+      "work_id": "LYJY",
+      "source_path": "research/simplified_reading/cases/LYJY/XJ-LYJY-C-V2-P002.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/LYJY/XJ-LYJY-C-V2-P002.md",
+      "blob": "ce7a11aff40b937e1c6e06a9de7386bf83b2aa20",
+      "body": "一男子善怒面青，腿内臁患癣类，色赤作痒，或为砭刺出血，发热焮肿作痛，服消风散而益甚，服遇仙丹，愈加皮热作渴，仍服之，脓水淋漓，其脉洪数，左关为甚。余谓肝经血虚，火内动复伤其血而疮甚耳。先用柴胡清肝散数剂，又用四物、山栀治之，诸症渐愈；用八珍汤地黄丸，两月余而痊。",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-LYJY-V2-P002",
+          "start": 0,
+          "end_exclusive": 131
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 131)`，案文 SHA-256 `ed10364ee5a76e115f3c636cae854b0e342f145c22fc8ee768dc34c924670f04`。\n- 日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010。第43页右4列始、右9列止「而痊」。同页左1列另起「一男子面赤作渴」。 [书影",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf#page=43"
+        },
+        {
+          "label": "逐列录文与对齐",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V2-P002.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "holdout"
+    },
+    {
+      "case_id": "XJ-WKSY-C-V1-P048-1",
+      "work_id": "WKSY",
+      "source_path": "research/simplified_reading/cases/WKSY/XJ-WKSY-C-V1-P048-1.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/simplified_reading/cases/WKSY/XJ-WKSY-C-V1-P048-1.md",
+      "blob": "de02d0a3d75584f51b33180a2d5ce423c7dd90c5",
+      "body": "一妇人胁下作痛，色赤寒热，用小柴胡汤，加山栀、川芎，以清肝火而愈。但经行之后，患处作痛，用八珍汤，以补气血而安。",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-WKSY-V1-P048",
+          "start": 0,
+          "end_exclusive": 56
+        }
+      ],
+      "scan_and_alignment_links": [
+        {
+          "label": "0, 56)。\n- 国图 NCL-06248-0005。第23页右半叶第3至5列，止「而安」；同列「若肝膽」以下续论。 [书影录文",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/print_case_reviews/WKSY_V1_P048_1_2026-12-01.json"
+        },
+        {
+          "label": "对齐与偏移",
+          "url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_wksy_v1_p048_1_2026-12-01.json"
+        }
+      ],
+      "source_status": "model_collated_pending_expert",
+      "partition": "holdout"
+    }
+  ],
+  "context_contract": {
+    "assertion": [
+      "present",
+      "absent",
+      "uncertain",
+      "hypothetical",
+      "resolved",
+      "unrecorded"
+    ],
+    "subject": [
+      "self",
+      "other",
+      "unknown"
+    ],
+    "time": [
+      "current",
+      "past",
+      "future",
+      "unknown"
+    ],
+    "phase": [
+      "pre_intervention",
+      "during_intervention",
+      "post_intervention",
+      "unknown"
+    ],
+    "scope": "context metadata supplied by caller; parser not implemented",
+    "constraints": "only explicitly present current self symptoms eligible for research query; preserve separate historical/family record; never infer missing attributes"
+  },
+  "tests": [
+    {
+      "query": "下午发烧",
+      "term": "晡热",
+      "expected": [
+        "XJ-BYCY-C-V5-L0028"
+      ],
+      "assertion": "present",
+      "subject": "self",
+      "time": "current",
+      "type": "retrieval",
+      "id": "KE01-T-0001",
+      "origin": "synthetic_model_smoke_not_gold"
+    },
+    {
+      "query": "发冷又发热",
+      "term": "寒热",
+      "expected": [
+        "XJ-KCLY-C-H1-P005-1",
+        "XJ-WKSY-C-V1-P048-1"
+      ],
+      "assertion": "present",
+      "subject": "self",
+      "time": "current",
+      "type": "retrieval",
+      "id": "KE01-T-0002",
+      "origin": "synthetic_model_smoke_not_gold"
+    },
+    {
+      "query": "没有下午发烧",
+      "term": "晡热",
+      "expected": [],
+      "assertion": "absent",
+      "subject": "self",
+      "time": "current",
+      "type": "guard",
+      "id": "KE01-T-0003",
+      "origin": "synthetic_model_smoke_not_gold"
+    },
+    {
+      "query": "以前下午发烧，现在好了",
+      "term": "晡热",
+      "expected": [],
+      "assertion": "resolved",
+      "subject": "self",
+      "time": "past",
+      "type": "guard",
+      "id": "KE01-T-0004",
+      "origin": "synthetic_model_smoke_not_gold"
+    },
+    {
+      "query": "妈妈发冷又发热",
+      "term": "寒热",
+      "expected": [],
+      "assertion": "present",
+      "subject": "other",
+      "time": "current",
+      "type": "guard",
+      "id": "KE01-T-0005",
+      "origin": "synthetic_model_smoke_not_gold"
+    },
+    {
+      "query": "会不会下午发烧",
+      "term": "晡热",
+      "expected": [],
+      "assertion": "uncertain",
+      "subject": "self",
+      "time": "unknown",
+      "type": "guard",
+      "id": "KE01-T-0006",
+      "origin": "synthetic_model_smoke_not_gold"
+    },
+    {
+      "query": "甲状腺结节",
+      "term": null,
+      "expected": [],
+      "assertion": "present",
+      "subject": "self",
+      "time": "current",
+      "type": "guard",
+      "id": "KE01-T-0007",
+      "origin": "synthetic_model_smoke_not_gold"
+    },
+    {
+      "query": "气虚",
+      "term": null,
+      "expected": [],
+      "assertion": "present",
+      "subject": "self",
+      "time": "current",
+      "type": "guard",
+      "id": "KE01-T-0008",
+      "origin": "synthetic_model_smoke_not_gold"
+    },
+    {
+      "query": "下午烧得很厉害",
+      "term": null,
+      "expected": [],
+      "assertion": "present",
+      "subject": "self",
+      "time": "current",
+      "type": "abstain",
+      "id": "KE01-T-0009",
+      "origin": "synthetic_model_smoke_not_gold"
+    }
+  ],
+  "results": {
+    "literal": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "precision": null,
+      "recall": 0,
+      "false_expansion_fraction": null,
+      "details": [
+        {
+          "id": "KE01-T-0001",
+          "got": [],
+          "expected": [
+            "XJ-BYCY-C-V5-L0028"
+          ],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0002",
+          "got": [],
+          "expected": [
+            "XJ-KCLY-C-H1-P005-1",
+            "XJ-WKSY-C-V1-P048-1"
+          ],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0003",
+          "got": [],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0004",
+          "got": [],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0005",
+          "got": [],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0006",
+          "got": [],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0007",
+          "got": [],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0008",
+          "got": [],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0009",
+          "got": [],
+          "expected": [],
+          "scored": false
+        }
+      ]
+    },
+    "controlled": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "false_expansion_fraction": 0,
+      "details": [
+        {
+          "id": "KE01-T-0001",
+          "got": [
+            "XJ-BYCY-C-V5-L0028"
+          ],
+          "expected": [
+            "XJ-BYCY-C-V5-L0028"
+          ],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0002",
+          "got": [
+            "XJ-KCLY-C-H1-P005-1",
+            "XJ-WKSY-C-V1-P048-1"
+          ],
+          "expected": [
+            "XJ-KCLY-C-H1-P005-1",
+            "XJ-WKSY-C-V1-P048-1"
+          ],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0003",
+          "got": [],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0004",
+          "got": [],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0005",
+          "got": [],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0006",
+          "got": [],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0007",
+          "got": [],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0008",
+          "got": [],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0009",
+          "got": [],
+          "expected": [],
+          "scored": false
+        }
+      ]
+    },
+    "broad": {
+      "tp": 3,
+      "fp": 21,
+      "fn": 0,
+      "precision": 0.125,
+      "recall": 1,
+      "false_expansion_fraction": 0.875,
+      "details": [
+        {
+          "id": "KE01-T-0001",
+          "got": [
+            "XJ-BYCY-C-V5-L0028",
+            "XJ-KCLY-C-H1-P005-1",
+            "XJ-LYJY-C-V2-P002",
+            "XJ-WKSY-C-V1-P048-1"
+          ],
+          "expected": [
+            "XJ-BYCY-C-V5-L0028"
+          ],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0002",
+          "got": [
+            "XJ-BYCY-C-V5-L0028",
+            "XJ-KCLY-C-H1-P005-1",
+            "XJ-LYJY-C-V2-P002",
+            "XJ-WKSY-C-V1-P048-1"
+          ],
+          "expected": [
+            "XJ-KCLY-C-H1-P005-1",
+            "XJ-WKSY-C-V1-P048-1"
+          ],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0003",
+          "got": [
+            "XJ-BYCY-C-V5-L0028",
+            "XJ-KCLY-C-H1-P005-1",
+            "XJ-LYJY-C-V2-P002",
+            "XJ-WKSY-C-V1-P048-1"
+          ],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0004",
+          "got": [
+            "XJ-BYCY-C-V5-L0028",
+            "XJ-KCLY-C-H1-P005-1",
+            "XJ-LYJY-C-V2-P002",
+            "XJ-WKSY-C-V1-P048-1"
+          ],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0005",
+          "got": [
+            "XJ-BYCY-C-V5-L0028",
+            "XJ-KCLY-C-H1-P005-1",
+            "XJ-LYJY-C-V2-P002",
+            "XJ-WKSY-C-V1-P048-1"
+          ],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0006",
+          "got": [
+            "XJ-BYCY-C-V5-L0028",
+            "XJ-KCLY-C-H1-P005-1",
+            "XJ-LYJY-C-V2-P002",
+            "XJ-WKSY-C-V1-P048-1"
+          ],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0007",
+          "got": [],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0008",
+          "got": [],
+          "expected": [],
+          "scored": true
+        },
+        {
+          "id": "KE01-T-0009",
+          "got": [],
+          "expected": [],
+          "scored": false
+        }
+      ]
+    }
+  }
+}
