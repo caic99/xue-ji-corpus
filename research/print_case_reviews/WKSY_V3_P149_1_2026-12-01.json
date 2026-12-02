@@ -1,0 +1,71 @@
+{
+  "case_id": "XJ-WKSY-C-V3-P149-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/WKSY_target_spots_2026-10-28.json",
+  "pdf_page": 137,
+  "render_sha256": "c7324e94cc08c71745c697be02291f5118b574aa46d3a22afd5936ca7ab8c85a",
+  "render_command": "gs -q -dSAFER -dBATCH -dNOPAUSE -sDEVICE=png16m -r215 -dFirstPage=137 -dLastPage=137 -sOutputFile=OUTPUT.png INPUT.pdf",
+  "page_half": "right",
+  "location": "第137页右3列止前案「地天麻而愈」，本案自右4列「一儒者善怒」起，至右9列「而安」止。左1列另起「一癧婦因怒仆地」案。",
+  "scan_columns": [
+    "一儒者善怒患瘰癧復因大怒跳躍忽仆地兩臂",
+    "抽搐唇口喎斜左目緊小此肝火血虛內熱生風",
+    "用八珍散加牡丹皮鈎藤山梔而愈次年春前病",
+    "復作兼小便自遺左關弦洪而數余以為肝火血",
+    "燥用六味丸加鈎藤五味麥門芎歸治之漸愈又",
+    "用補中益氣加山梔鈎藤牡丹皮而安"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 137,
+      "page_half": "right",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 137,
+      "page_half": "right",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 137,
+      "page_half": "right",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 137,
+      "page_half": "right",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 137,
+      "page_half": "right",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 137,
+      "page_half": "right",
+      "column_from_right": 9
+    }
+  ],
+  "transcription_policy": "逐列录正文大字；原字按可编码字形保留，训点与现代标点不入录文。",
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "expected_substitutions": [
+    {
+      "working": "鉤",
+      "scan": "鈎"
+    },
+    {
+      "working": "鉤",
+      "scan": "鈎"
+    },
+    {
+      "working": "鉤",
+      "scan": "鈎"
+    }
+  ]
+}

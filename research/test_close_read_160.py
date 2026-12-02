@@ -798,9 +798,9 @@ class MultiCasePrintTests(unittest.TestCase):
 
     def test_actual_roster_and_unresolved_differences_retained(self):
         summary=self.p.summarize(self.rows)
-        self.assertEqual(summary['cases'],123)
-        self.assertEqual(summary['compared_body_characters'],9647)
-        self.assertEqual(summary['different_character_positions'],261)
+        self.assertEqual(summary['cases'],128)
+        self.assertEqual(summary['compared_body_characters'],10248)
+        self.assertEqual(summary['different_character_positions'],276)
         self.assertEqual(len(next(r for r in self.rows if r['case_id']=='XJ-KCLY-C-H3-P014-1')['differences']),0)
 
     def test_duplicate_case_cannot_inflate_full_case_count(self):
@@ -1208,9 +1208,9 @@ class DjvuCaseTests(unittest.TestCase):
         self.assertEqual(sum(r['compared_body_characters'] for r in rows), 640)
         self.assertEqual(sum(len(r['expected_differences']) for r in rows), 21)
         summary = iiif.summarize(iiif.build())
-        self.assertEqual(summary['cases'], 150)
+        self.assertEqual(summary['cases'], 155)
         self.assertEqual(summary['iiif_cases'], 20)
-        self.assertEqual(summary['compared_body_characters'], 11305)
+        self.assertEqual(summary['compared_body_characters'], 11906)
         self.assertEqual(summary['reviewed_block_difference_events'], 33)
         self.assertEqual(summary['cases_by_work']['NKCZ'], 20)
         self.assertEqual(summary['cases_by_work']['NKZY'], 20)
@@ -1219,7 +1219,7 @@ class DjvuCaseTests(unittest.TestCase):
         self.assertEqual(summary['cases_by_work']['LYJY'], 20)
         self.assertEqual(summary['cases_by_work']['ZTLY'], 20)
         self.assertEqual(summary['cases_by_work']['KCLY'], 15)
-        self.assertEqual(summary['cases_by_work']['WKSY'], 15)
+        self.assertEqual(summary['cases_by_work']['WKSY'], 20)
 
     def test_iiif_unequal_case_preserves_source_and_image_coordinates(self):
         import json

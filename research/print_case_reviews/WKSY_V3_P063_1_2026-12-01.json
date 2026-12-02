@@ -1,0 +1,63 @@
+{
+  "case_id": "XJ-WKSY-C-V3-P063-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/WKSY_target_spots_2026-10-28.json",
+  "pdf_page": 113,
+  "render_sha256": "5ea01e4fd695b7a3ceae16908a3e5e5a872be953b93b7381e41459bd1f79fed3",
+  "render_command": "pdftoppm -f 113 -l 113 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第113页左6列止「不能全愈」，本案左7–9列接第114页右1列，止「諸症悉愈」。右2列另起「儒者楊舉元」。",
+  "scan_columns": [
+    "一儒者膿血淋漓口乾作渴晡熱便血自汗盜汗",
+    "余謂此腎肝陰虛也不信仍服四物栢知連之類",
+    "食少瀉嘔余先用補中益氣湯加茯苓半夏炮姜",
+    "脾胃漸醒後用六味丸朝夕服兩月餘諸症悉愈"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 113,
+      "page_half": "left",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 113,
+      "page_half": "left",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 113,
+      "page_half": "left",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 114,
+      "page_half": "right",
+      "column_from_right": 1
+    }
+  ],
+  "transcription_policy": "逐列录正文大字；原字按可编码字形保留，训点与现代标点不入录文。",
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "page_renders": [
+    {
+      "pdf_page": 113,
+      "render_sha256": "5ea01e4fd695b7a3ceae16908a3e5e5a872be953b93b7381e41459bd1f79fed3",
+      "render_command": "pdftoppm -f 113 -l 113 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    },
+    {
+      "pdf_page": 114,
+      "render_sha256": "2ab497fca3c9928a14da4754d45cfb976a82966609d878d579cc5f4ee765308a",
+      "render_command": "pdftoppm -f 114 -l 114 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    }
+  ],
+  "expected_substitutions": [
+    {
+      "working": "柏",
+      "scan": "栢"
+    }
+  ]
+}
