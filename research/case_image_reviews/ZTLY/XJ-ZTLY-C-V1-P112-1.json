@@ -1,0 +1,105 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P112-1",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "f13f80bc04828d6f0941c4c5aefa21e46bbfe804c42eec25e0d861b535be0903",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P112",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 86,
+      "raw_quote": "一婦人湯傷胸大潰，兩月不斂，脈洪大而無力，口乾發熱，日晡益甚，此陰血虛火，毒乘之而為患耳。用四物湯加柴胡、丹皮，熱退身涼。更用逍遙散加陳皮以養陰血、壯脾胃，腐肉去而新肉生。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 7,
+      "reading": "一婦人湯傷胸大潰兩月不歛脉洪大而無力口"
+    },
+    {
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 8,
+      "reading": "乾發熱日晡益甚此陰血虛火毒乘之而為患耳"
+    },
+    {
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 9,
+      "reading": "用四物湯加柴胡丹皮熱退身凉更用逍遙散加"
+    },
+    {
+      "pdf_page": 40,
+      "page_half": "left",
+      "column_from_right": 1,
+      "reading": "陳皮以養陰血壯脾胃腐肉去而新肉生矣"
+    }
+  ],
+  "case_boundary": "第40页右7列起，右9列接左1列，书影止「新肉生矣」，随后为卷末题记。",
+  "compared_body_characters": 73,
+  "witness_body_characters": 74,
+  "differences": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P112",
+      "source_start_char": 12,
+      "source_end_char_exclusive": 13,
+      "working": "斂",
+      "scan": "歛",
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 7,
+      "column_character_index_in_excerpt": 12
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P112",
+      "source_start_char": 14,
+      "source_end_char_exclusive": 15,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 7,
+      "column_character_index_in_excerpt": 13
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P112",
+      "source_start_char": 59,
+      "source_end_char_exclusive": 60,
+      "working": "涼",
+      "scan": "凉",
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 9,
+      "column_character_index_in_excerpt": 13
+    }
+  ],
+  "block_differences": [
+    {
+      "kind": "insertion_in_print",
+      "working": "",
+      "source_ref": "XJ-ZTLY-V1-P112",
+      "source_start_char": 85,
+      "source_end_char_exclusive": 85,
+      "basis": "冻结底本句号前的零宽位置",
+      "scan": "矣",
+      "pdf_page": 40,
+      "page_half": "left",
+      "column_from_right": 1,
+      "column_character_index_in_excerpt": 17
+    }
+  ],
+  "editorial_decision": "保留两月、日晡和两次用方，冻结底本末为「新肉生」，本书影多句末语气字「矣」。",
+  "pending": []
+}

@@ -1,5 +1,6 @@
 """Negative regression checks for provenance, boundary and verification claims."""
 import copy
+import json
 import unittest
 import build_close_read_160 as review
 
@@ -798,9 +799,9 @@ class MultiCasePrintTests(unittest.TestCase):
 
     def test_actual_roster_and_unresolved_differences_retained(self):
         summary=self.p.summarize(self.rows)
-        self.assertEqual(summary['cases'],97)
-        self.assertEqual(summary['compared_body_characters'],7650)
-        self.assertEqual(summary['different_character_positions'],185)
+        self.assertEqual(summary['cases'],129)
+        self.assertEqual(summary['compared_body_characters'],10285)
+        self.assertEqual(summary['different_character_positions'],278)
         self.assertEqual(len(next(r for r in self.rows if r['case_id']=='XJ-KCLY-C-H3-P014-1')['differences']),0)
 
     def test_duplicate_case_cannot_inflate_full_case_count(self):
@@ -969,9 +970,11 @@ class PrintLipBatchTests(unittest.TestCase):
         self.assertEqual((r['alignment'][cut-1]['scan_column_index'],r['alignment'][cut]['scan_column_index']),(1,2))
 
 class PendingPrintReadingTests(unittest.TestCase):
-    def record(self):
+    @staticmethod
+    def record():
         import check_print_case as p
-        return p,p.pending_readings()[0]
+        path = p.ROOT / 'research/print_case_pending/resolved/KCLY_H2_P012_2026-10-30.json'
+        return p,p.pending_readings(json.loads(path.read_text()))[0]
 
     def test_pending_reading_cannot_claim_complete(self):
         p,r=self.record();r['full_case_model_image_comparisons']=1
@@ -985,9 +988,8 @@ class PendingPrintReadingTests(unittest.TestCase):
     def test_pending_case_cannot_double_count_as_complete(self):
         p,r=self.record()
         rows=[p.build(path=f) for f in sorted((p.ROOT/'research/print_case_reviews').glob('*.json'))]
-        summary=p.summarize(rows,[r])
-        self.assertEqual((summary['cases'],summary['pending_model_image_readings']),(len(rows),1))
-        r['case_id']=rows[0]['case_id']
+        self.assertNotIn(r['case_id'], {row['case_id'] for row in p.pending_readings()})
+        self.assertIn(r['case_id'], {row['case_id'] for row in rows})
         with self.assertRaisesRegex(ValueError,'cannot also be completed'):p.summarize(rows,[r])
 
 class NkczPrintWitnessTests(unittest.TestCase):
@@ -1001,7 +1003,7 @@ class NkczPrintWitnessTests(unittest.TestCase):
     def test_completed_and_pending_cannot_borrow_other_book_pdf(self):
         r=copy.deepcopy(self.rows['P096']);r['pdf_record']='research/scan_reviews/KCLY_target_spots_2026-10-27.json'
         with self.assertRaisesRegex(ValueError,'work mismatch'):self.p.build(r)
-        pending=self.p.pending_readings()[0];pending['pdf_record']='research/scan_reviews/NKCZ_target_spots_2026-10-27.json'
+        _,pending=PendingPrintReadingTests.record();pending['pdf_record']='research/scan_reviews/NKCZ_target_spots_2026-10-27.json'
         with self.assertRaisesRegex(ValueError,'work mismatch'):self.p.pending_readings(pending)
 
     def test_nkcz_does_not_inherit_kcly_catalog_support(self):
@@ -1208,15 +1210,18 @@ class DjvuCaseTests(unittest.TestCase):
         self.assertEqual(sum(r['compared_body_characters'] for r in rows), 640)
         self.assertEqual(sum(len(r['expected_differences']) for r in rows), 21)
         summary = iiif.summarize(iiif.build())
-        self.assertEqual(summary['cases'], 124)
+        self.assertEqual(summary['cases'], 156)
         self.assertEqual(summary['iiif_cases'], 20)
-        self.assertEqual(summary['compared_body_characters'], 9308)
-        self.assertEqual(summary['reviewed_block_difference_events'], 29)
+        self.assertEqual(summary['compared_body_characters'], 11943)
+        self.assertEqual(summary['reviewed_block_difference_events'], 33)
         self.assertEqual(summary['cases_by_work']['NKCZ'], 20)
         self.assertEqual(summary['cases_by_work']['NKZY'], 20)
         self.assertEqual(summary['cases_by_work']['BYCY'], 20)
         self.assertEqual(summary['cases_by_work']['LZWKFH'], 20)
-        self.assertEqual(summary['cases_by_work']['WKSY'], 15)
+        self.assertEqual(summary['cases_by_work']['LYJY'], 20)
+        self.assertEqual(summary['cases_by_work']['ZTLY'], 20)
+        self.assertEqual(summary['cases_by_work']['KCLY'], 16)
+        self.assertEqual(summary['cases_by_work']['WKSY'], 20)
 
     def test_iiif_unequal_case_preserves_source_and_image_coordinates(self):
         import json

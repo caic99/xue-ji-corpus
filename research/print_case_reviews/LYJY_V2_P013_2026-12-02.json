@@ -1,0 +1,74 @@
+{
+  "case_id": "XJ-LYJY-C-V2-P013",
+  "review_date": "2026-12-02",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "expert_collated_cases": 0,
+  "full_case_model_image_comparisons": 1,
+  "pdf_record": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "pdf_page": 47,
+  "render_sha256": "6b82ae96b1b709a7c1352da4bbfce232909298a23bbbb389380b87e44d9680af",
+  "render_command": "pdftoppm -f 47 -l 47 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第47页右5列起，右8列止「而瘡愈」，右9列另起「一儒者素食膏粱」。",
+  "scan_columns": [
+    "一男子患搔癢破而成瘡如大麻風服遇仙丹發",
+    "熱作渴大便秘結脉沉實右關為甚此熱蓄於内",
+    "也先用黄連内疏湯而大便通利又用防風通聖",
+    "散去硝黄而熱渴止郤用八珍湯而瘡愈"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 47,
+      "page_half": "right",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 47,
+      "page_half": "right",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 47,
+      "page_half": "right",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 47,
+      "page_half": "right",
+      "column_from_right": 8
+    }
+  ],
+  "transcription_policy": "正文大字逐列，原字照录；现代标点、训点及旁注另记。",
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "delivered_review": "research/case_image_reviews/LYJY/XJ-LYJY-C-V2-P013.json",
+  "delivery_revision": "006361bf7fb4a447a3cf04d7844fb9aa14492a01",
+  "scan_column_char_index_basis": "one_based_within_transcribed_column_excerpt",
+  "expected_substitutions": [
+    {
+      "working": "脈",
+      "scan": "脉"
+    },
+    {
+      "working": "內",
+      "scan": "内"
+    },
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "內",
+      "scan": "内"
+    },
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "卻",
+      "scan": "郤"
+    }
+  ]
+}

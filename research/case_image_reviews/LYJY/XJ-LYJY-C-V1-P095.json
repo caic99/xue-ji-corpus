@@ -1,0 +1,72 @@
+{
+  "case_id": "XJ-LYJY-C-V1-P095",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "502c42114adb869d3a68f21955edaee4fa464ef4d26b24fd5e1055b514c43360",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-LYJY-V1-P095",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 58,
+      "raw_quote": "一男子素膏粱醇酒，患腎臟風，延及遍身，服癘藥益甚，又用捻藥於被中熏之，嘔吐腹脹，遍身浮腫潰爛，膿水淋漓，如無皮而死。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 35,
+      "page_half": "left",
+      "column_from_right": 9,
+      "reading": "一男子素膏粱醇酒患腎臟風延及遍身服癘藥"
+    },
+    {
+      "pdf_page": 36,
+      "page_half": "right",
+      "column_from_right": 1,
+      "reading": "益甚又用撚藥於被中薰之嘔吐腹脹遍身浮腫"
+    },
+    {
+      "pdf_page": 36,
+      "page_half": "right",
+      "column_from_right": 2,
+      "reading": "潰爛膿水淋漓如無皮而死"
+    }
+  ],
+  "case_boundary": "第35页左9列末「服癘藥」接第36页右1列「益甚」，右2列止「而死」，右3列起下一男子案。",
+  "compared_body_characters": 49,
+  "differences": [
+    {
+      "source_ref": "XJ-LYJY-V1-P095",
+      "source_start_char": 27,
+      "source_end_char_exclusive": 28,
+      "working": "捻",
+      "scan": "撚",
+      "pdf_page": 36,
+      "page_half": "right",
+      "column_from_right": 1,
+      "column_character_index_in_excerpt": 5
+    },
+    {
+      "source_ref": "XJ-LYJY-V1-P095",
+      "source_start_char": 32,
+      "source_end_char_exclusive": 33,
+      "working": "熏",
+      "scan": "薰",
+      "pdf_page": 36,
+      "page_half": "right",
+      "column_from_right": 1,
+      "column_character_index_in_excerpt": 10
+    }
+  ],
+  "editorial_decision": "「捻／撚」「熏／薰」在药物熏治叙事中写「捻」「熏」。保留此前服药益甚、随后熏药、最终案情的顺序。",
+  "pending": []
+}

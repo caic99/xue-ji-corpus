@@ -1,0 +1,83 @@
+{
+  "case_id": "XJ-LYJY-C-V1-P087",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "58c99ee6bf96b890113b6ec775f6cbd51b48c4adf978b0c01ebe5f273505eac0",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-LYJY-V1-P087",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 74,
+      "raw_quote": "一男子遍身生瘡，膿水淋漓，晡熱口乾，兩足發熱，形體消瘦，雜服風瘡藥，六年未愈。尺脈洪數而無力，此腎經瘡也，如小兒腎疳之症，用加減八味丸，不半載而痊。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 34,
+      "page_half": "right",
+      "column_from_right": 1,
+      "reading": "一男子遍身生瘡膿水淋漓晡熱口乾兩足發熱"
+    },
+    {
+      "pdf_page": 34,
+      "page_half": "right",
+      "column_from_right": 2,
+      "reading": "形體消瘦雜服風瘡藥六年未愈尺脉洪數而無"
+    },
+    {
+      "pdf_page": 34,
+      "page_half": "right",
+      "column_from_right": 3,
+      "reading": "力此腎經瘡也如小兒腎疳之症用加減八味丸"
+    },
+    {
+      "pdf_page": 34,
+      "page_half": "right",
+      "column_from_right": 4,
+      "reading": "不半載而瘥"
+    }
+  ],
+  "case_boundary": "第34页右1列起，右4列止「而瘥」，右5列另起「一男子遍身生瘡似疥非疥」。",
+  "compared_body_characters": 62,
+  "differences": [
+    {
+      "source_ref": "XJ-LYJY-V1-P087",
+      "source_start_char": 40,
+      "source_end_char_exclusive": 41,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 34,
+      "page_half": "right",
+      "column_from_right": 2,
+      "column_character_index_in_excerpt": 15
+    },
+    {
+      "source_ref": "XJ-LYJY-V1-P087",
+      "source_start_char": 72,
+      "source_end_char_exclusive": 73,
+      "working": "痊",
+      "scan": "瘥",
+      "pdf_page": 34,
+      "page_half": "right",
+      "column_from_right": 4,
+      "column_character_index_in_excerpt": 5
+    }
+  ],
+  "editorial_decision": "保留「六年」「不半载」以及「加减八味丸」。末字按底本正文用「痊」，书影读「瘥」。",
+  "pending": [
+    {
+      "term": "痊／瘥",
+      "reason": "见证末字从疒，内形倾向差。两者均为病愈用语，确字待核。"
+    }
+  ]
+}

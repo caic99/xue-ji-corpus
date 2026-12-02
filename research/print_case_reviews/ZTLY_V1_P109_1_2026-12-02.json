@@ -1,0 +1,72 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P109-1",
+  "review_date": "2026-12-02",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "expert_collated_cases": 0,
+  "full_case_model_image_comparisons": 1,
+  "pdf_record": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "pdf_page": 38,
+  "render_sha256": "9019e60c4b14dcba6628c642467cb437a17c911266f8a477b6d9ad77283a314a",
+  "render_command": "pdftoppm -f 38 -l 38 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第38页左9列起，第39页右4列「而愈」止，同列「若初起」转入通论。",
+  "scan_columns": [
+    "一男子孟冬火傷臂作痛喘嗽發熱此火毒刑肺",
+    "金之症用人參平肺散治之喘嗽乃止因勞又惡",
+    "寒發熱此氣血虛也以八珍湯加桔梗白芷治之",
+    "而退再加薄桂三分以助藥勢温氣血壞肉潰之",
+    "而愈"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 38,
+      "page_half": "left",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 39,
+      "page_half": "right",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 39,
+      "page_half": "right",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 39,
+      "page_half": "right",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 39,
+      "page_half": "right",
+      "column_from_right": 4
+    }
+  ],
+  "transcription_policy": "正文大字逐列，原字照录；现代标点、训点及旁注另记。",
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "page_renders": [
+    {
+      "pdf_page": 38,
+      "render_sha256": "9019e60c4b14dcba6628c642467cb437a17c911266f8a477b6d9ad77283a314a",
+      "render_command": "pdftoppm -f 38 -l 38 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    },
+    {
+      "pdf_page": 39,
+      "render_sha256": "7f371a5d77b6c084969b632009c3342aa787d07592a4f8ce9931b9ee608f6767",
+      "render_command": "pdftoppm -f 39 -l 39 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    }
+  ],
+  "delivered_review": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P109-1.json",
+  "delivery_revision": "006361bf7fb4a447a3cf04d7844fb9aa14492a01",
+  "scan_column_char_index_basis": "one_based_within_transcribed_column_excerpt",
+  "expected_substitutions": [
+    {
+      "working": "溫",
+      "scan": "温"
+    }
+  ]
+}

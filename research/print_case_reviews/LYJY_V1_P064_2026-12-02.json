@@ -1,0 +1,110 @@
+{
+  "case_id": "XJ-LYJY-C-V1-P064",
+  "review_date": "2026-12-02",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "expert_collated_cases": 0,
+  "full_case_model_image_comparisons": 1,
+  "pdf_record": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "pdf_page": 26,
+  "render_sha256": "87899b1dcc9edc352dcd4d80183a877fe6e25927c8afb1ab7a26e1bfe76839de",
+  "render_command": "pdftoppm -f 26 -l 26 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第26页左4列起，第27页右2列止「而安」，右3列另起「一男子面赤發紫泡」。",
+  "scan_columns": [
+    "一男子面發紫疙瘩膿水淋漓睡中搐搦遍身麻",
+    "木漸發赤塊勞怒則癢肝脉洪大砭刺臂腿腕各",
+    "出血用清胃湯加大黄角刺四劑煎下瀉青丸肝",
+    "木少退以升麻湯數劑下前丸諸症少愈郤用寶",
+    "鑑換肌散斤許又用小柴胡合四物湯加參术天",
+    "麻角刺百餘劑及六味地黄丸半載而愈後因勞",
+    "遍身麻癢脉微而遲此氣血俱虛不能榮於腠理",
+    "用十全大補湯加五味麥門調理年餘而安"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 27,
+      "page_half": "right",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 27,
+      "page_half": "right",
+      "column_from_right": 2
+    }
+  ],
+  "transcription_policy": "正文大字逐列，原字照录；现代标点、训点及旁注另记。",
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "page_renders": [
+    {
+      "pdf_page": 26,
+      "render_sha256": "87899b1dcc9edc352dcd4d80183a877fe6e25927c8afb1ab7a26e1bfe76839de",
+      "render_command": "pdftoppm -f 26 -l 26 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    },
+    {
+      "pdf_page": 27,
+      "render_sha256": "282c9d09dce5b4d55842553fa36122019648aa15af2cb8bffa6d7d2b3ab0125b",
+      "render_command": "pdftoppm -f 27 -l 27 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    }
+  ],
+  "delivered_review": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json",
+  "delivery_revision": "006361bf7fb4a447a3cf04d7844fb9aa14492a01",
+  "scan_column_char_index_basis": "one_based_within_transcribed_column_excerpt",
+  "expected_substitutions": [
+    {
+      "working": "脈",
+      "scan": "脉"
+    },
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "卻",
+      "scan": "郤"
+    },
+    {
+      "working": "朮",
+      "scan": "术"
+    },
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "脈",
+      "scan": "脉"
+    }
+  ]
+}

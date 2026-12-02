@@ -1,0 +1,106 @@
+{
+  "case_id": "XJ-LYJY-C-V1-P086",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "fbd0712f4bdc5b22a120b2ec3a14fc65f8422d70c8928a13e012edf3b74b3757",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-LYJY-V1-P086",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 135,
+      "raw_quote": "一儒者懷抱久郁，先四肢如癘，恪祛風消毒，氣血愈虛，延及遍身，寒熱作渴，肢體倦怠，脈洪大而虛，謂余何也？余曰：始因脾鬱血虛，陰火妄動，後因藥傷脾胃，元氣下陷。遂用補中益氣湯，培補脾胃，升舉元氣；用歸脾湯解散鬱火，生髮脾血；更以六味丸益腎肝精血，引虛火歸源，不兩月諸病悉愈。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 4,
+      "reading": "一儒者懷抱久鬱先四肢如癘恪祛風消毒氣血"
+    },
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 5,
+      "reading": "愈虛延及遍身寒熱作渴肢體倦怠脉洪大而虛"
+    },
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 6,
+      "reading": "謂余何也余曰始因脾鬱血虛陰火妄動後因藥"
+    },
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 7,
+      "reading": "傷脾胃元氣下陷遂用補中益氣湯培補脾胃升"
+    },
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 8,
+      "reading": "舉元氣用歸脾湯解散鬱火生發脾血更以六味"
+    },
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 9,
+      "reading": "丸益腎肝精血引虛火歸源不兩月諸病悉愈"
+    }
+  ],
+  "case_boundary": "第33页左4列「一儒者」起，左9列止「諸病悉愈」，第34页右1列另起「一男子遍身生瘡」。",
+  "compared_body_characters": 113,
+  "differences": [
+    {
+      "source_ref": "XJ-LYJY-V1-P086",
+      "source_start_char": 6,
+      "source_end_char_exclusive": 7,
+      "working": "郁",
+      "scan": "鬱",
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 4,
+      "column_character_index_in_excerpt": 7
+    },
+    {
+      "source_ref": "XJ-LYJY-V1-P086",
+      "source_start_char": 40,
+      "source_end_char_exclusive": 41,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 5,
+      "column_character_index_in_excerpt": 15
+    },
+    {
+      "source_ref": "XJ-LYJY-V1-P086",
+      "source_start_char": 106,
+      "source_end_char_exclusive": 107,
+      "working": "髮",
+      "scan": "發",
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 8,
+      "column_character_index_in_excerpt": 13
+    }
+  ],
+  "editorial_decision": "保留问答、先后两层病因、三次用方及「不两月」。在「生髮／生發脾血」中按语境读「生发」。",
+  "pending": [
+    {
+      "term": "恪祛风消毒",
+      "reason": "冻结底本作「恪祛風消毒」，书影本轮同读。保留「恪」，其语义及有无异本待核。"
+    }
+  ]
+}

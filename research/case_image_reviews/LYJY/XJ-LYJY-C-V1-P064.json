@@ -1,0 +1,148 @@
+{
+  "case_id": "XJ-LYJY-C-V1-P064",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "3003bffde6060c0fcb6db96f3147c985c81d64f336cc0d2182bf21e8e336ce58",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-LYJY-V1-P064",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 179,
+      "raw_quote": "一男子面發紫疙瘩，膿水淋漓，睡中搐搦，遍身麻木，漸發赤塊，勞怒則癢，肝脈洪大，砭刺臂腿腕各出血，用清胃湯加大黃、角刺四劑，煎下瀉青丸，肝木少退；以升麻湯數劑，下前丸，諸症少愈；卻用寶鑑換肌散斤許，又用小柴胡合四物湯加參朮、天麻、角刺百餘劑，及六味地黃丸，半載而愈。後因勞遍身麻癢，脈微而遲，此氣血俱虛，不能榮於腠理，用十全大補湯，加五味、麥門，調理年餘而安。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 4,
+      "reading": "一男子面發紫疙瘩膿水淋漓睡中搐搦遍身麻"
+    },
+    {
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 5,
+      "reading": "木漸發赤塊勞怒則癢肝脉洪大砭刺臂腿腕各"
+    },
+    {
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 6,
+      "reading": "出血用清胃湯加大黄角刺四劑煎下瀉青丸肝"
+    },
+    {
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 7,
+      "reading": "木少退以升麻湯數劑下前丸諸症少愈郤用寶"
+    },
+    {
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 8,
+      "reading": "鑑換肌散斤許又用小柴胡合四物湯加參术天"
+    },
+    {
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 9,
+      "reading": "麻角刺百餘劑及六味地黄丸半載而愈後因勞"
+    },
+    {
+      "pdf_page": 27,
+      "page_half": "right",
+      "column_from_right": 1,
+      "reading": "遍身麻癢脉微而遲此氣血俱虛不能榮於腠理"
+    },
+    {
+      "pdf_page": 27,
+      "page_half": "right",
+      "column_from_right": 2,
+      "reading": "用十全大補湯加五味麥門調理年餘而安"
+    }
+  ],
+  "case_boundary": "第26页左4列起，第27页右2列止「而安」，右3列另起「一男子面赤發紫泡」。",
+  "compared_body_characters": 150,
+  "witness_body_characters": 150,
+  "differences": [
+    {
+      "source_ref": "XJ-LYJY-V1-P064",
+      "source_start_char": 35,
+      "source_end_char_exclusive": 36,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 5,
+      "column_character_index_in_excerpt": 11
+    },
+    {
+      "source_ref": "XJ-LYJY-V1-P064",
+      "source_start_char": 54,
+      "source_end_char_exclusive": 55,
+      "working": "黃",
+      "scan": "黄",
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 6,
+      "column_character_index_in_excerpt": 9
+    },
+    {
+      "source_ref": "XJ-LYJY-V1-P064",
+      "source_start_char": 88,
+      "source_end_char_exclusive": 89,
+      "working": "卻",
+      "scan": "郤",
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 7,
+      "column_character_index_in_excerpt": 17
+    },
+    {
+      "source_ref": "XJ-LYJY-V1-P064",
+      "source_start_char": 109,
+      "source_end_char_exclusive": 110,
+      "working": "朮",
+      "scan": "术",
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 8,
+      "column_character_index_in_excerpt": 18
+    },
+    {
+      "source_ref": "XJ-LYJY-V1-P064",
+      "source_start_char": 124,
+      "source_end_char_exclusive": 125,
+      "working": "黃",
+      "scan": "黄",
+      "pdf_page": 26,
+      "page_half": "left",
+      "column_from_right": 9,
+      "column_character_index_in_excerpt": 11
+    },
+    {
+      "source_ref": "XJ-LYJY-V1-P064",
+      "source_start_char": 140,
+      "source_end_char_exclusive": 141,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 27,
+      "page_half": "right",
+      "column_from_right": 1,
+      "column_character_index_in_excerpt": 5
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "保留「角刺」「宝鉴换肌散」「斤许」「百余剂」「半载」「年余」和「后因劳」分段转折。",
+  "pending": []
+}

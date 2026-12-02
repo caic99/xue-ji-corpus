@@ -1,0 +1,63 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P028-1",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "1c8eec74ac8781eb4aa8dc3f1e594173016c9bf9370c6568d77a449c63cd067c",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P028",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 69,
+      "raw_quote": "有一患者，瘀血內脹，焮痛發熱，口乾作渴，飲食不甘，四肢倦怠。余曰：此肝火熾盛，脾土受制，故患前症。喜其稟實年壯，第用降火清肝活血之劑而愈。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 14,
+      "page_half": "left",
+      "column_from_right": 2,
+      "reading": "有一患者瘀血内脹焮痛發熱口乾作渴飲食不"
+    },
+    {
+      "pdf_page": 14,
+      "page_half": "left",
+      "column_from_right": 3,
+      "reading": "甘四肢倦怠余曰此肝火熾盛脾土受制故患前"
+    },
+    {
+      "pdf_page": 14,
+      "page_half": "left",
+      "column_from_right": 4,
+      "reading": "症喜其稟實年壯第用降火清肝活血之劑而愈"
+    }
+  ],
+  "case_boundary": "第14页左1列为「肝火作痛」标题，左2列起案，左4列止「而愈」，左5列另起标题。",
+  "compared_body_characters": 57,
+  "witness_body_characters": 57,
+  "differences": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P028",
+      "source_start_char": 7,
+      "source_end_char_exclusive": 8,
+      "working": "內",
+      "scan": "内",
+      "pdf_page": 14,
+      "page_half": "left",
+      "column_from_right": 2,
+      "column_character_index_in_excerpt": 7
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "口乾依口渴语境写「口干」。保留焮、前症、禀实年壮及「第用」。",
+  "pending": []
+}

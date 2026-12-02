@@ -1,0 +1,90 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P112-1",
+  "review_date": "2026-12-02",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "expert_collated_cases": 0,
+  "full_case_model_image_comparisons": 1,
+  "pdf_record": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "pdf_page": 40,
+  "render_sha256": "0fd308bb886e9ac6bd12ff76cf42d99f3e7d833b9b616b66b95d96a4202ccc20",
+  "render_command": "pdftoppm -f 40 -l 40 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第40页右7列起，右9列接左1列，书影止「新肉生矣」，随后为卷末题记。",
+  "scan_columns": [
+    "一婦人湯傷胸大潰兩月不歛脉洪大而無力口",
+    "乾發熱日晡益甚此陰血虛火毒乘之而為患耳",
+    "用四物湯加柴胡丹皮熱退身凉更用逍遙散加",
+    "陳皮以養陰血壯脾胃腐肉去而新肉生矣"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 40,
+      "page_half": "right",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 40,
+      "page_half": "left",
+      "column_from_right": 1
+    }
+  ],
+  "transcription_policy": "正文大字逐列，原字照录；现代标点、训点及旁注另记。",
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "delivered_review": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P112-1.json",
+  "delivery_revision": "006361bf7fb4a447a3cf04d7844fb9aa14492a01",
+  "scan_column_char_index_basis": "one_based_within_transcribed_column_excerpt",
+  "alignment_blocks": [
+    {
+      "working": "一婦人湯傷胸大潰兩月不",
+      "scan": "一婦人湯傷胸大潰兩月不",
+      "kind": "equal"
+    },
+    {
+      "working": "斂",
+      "scan": "歛",
+      "kind": "substitution"
+    },
+    {
+      "working": "脈",
+      "scan": "脉",
+      "kind": "substitution"
+    },
+    {
+      "working": "洪大而無力口乾發熱日晡益甚此陰血虛火毒乘之而為患耳用四物湯加柴胡丹皮熱退身",
+      "scan": "洪大而無力口乾發熱日晡益甚此陰血虛火毒乘之而為患耳用四物湯加柴胡丹皮熱退身",
+      "kind": "equal"
+    },
+    {
+      "working": "涼",
+      "scan": "凉",
+      "kind": "substitution"
+    },
+    {
+      "working": "更用逍遙散加陳皮以養陰血壯脾胃腐肉去而新肉生",
+      "scan": "更用逍遙散加陳皮以養陰血壯脾胃腐肉去而新肉生",
+      "kind": "equal"
+    },
+    {
+      "kind": "insertion_in_print",
+      "working": "",
+      "scan": "矣"
+    }
+  ],
+  "delivered_insertion_anchor": {
+    "source_ref": "XJ-ZTLY-V1-P112",
+    "source_start_char": 85,
+    "source_end_char_exclusive": 85
+  }
+}

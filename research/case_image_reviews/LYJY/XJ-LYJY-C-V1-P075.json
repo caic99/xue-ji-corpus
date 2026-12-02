@@ -1,0 +1,81 @@
+{
+  "case_id": "XJ-LYJY-C-V1-P075",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "c7029a517a89c133a0589eef4dbd4cbb31dc755468e49b0cfcb5fd8d6caa487e",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-LYJY-V1-P075",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 134,
+      "raw_quote": "松江掌教翟立之素善飲，遍身疙瘩，搔起白屑，上體為甚，面目焮腫，成瘡結痂，承漿潰膿，眼赤出淚，左關脈洪數有力，或作癘風治之，膿潰淋漓。余謂肝火濕毒，以四物湯加乾葛、連翹、山梔、柴胡、芩、連一劑，諸症悉退，四劑全退。兩睛各顯青白翳一片，亦屬肝火，再劑翳去，乃用六味丸而愈。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 30,
+      "page_half": "left",
+      "column_from_right": 1,
+      "reading": "松江掌教翟立之素善飲遍身疙瘩搔起白屑上"
+    },
+    {
+      "pdf_page": 30,
+      "page_half": "left",
+      "column_from_right": 2,
+      "reading": "體為甚面目焮腫成瘡結痂承漿潰膿眼赤出淚"
+    },
+    {
+      "pdf_page": 30,
+      "page_half": "left",
+      "column_from_right": 3,
+      "reading": "左關脉洪數有力或作癘風治之膿潰淋漓余謂"
+    },
+    {
+      "pdf_page": 30,
+      "page_half": "left",
+      "column_from_right": 4,
+      "reading": "肝火濕毒以四物湯加乾葛連翹山梔柴胡芩連"
+    },
+    {
+      "pdf_page": 30,
+      "page_half": "left",
+      "column_from_right": 5,
+      "reading": "一劑諸症悉退四劑全退兩睛各顯青白翳一片"
+    },
+    {
+      "pdf_page": 30,
+      "page_half": "left",
+      "column_from_right": 6,
+      "reading": "亦屬肝火再劑翳去乃用六味丸而愈"
+    }
+  ],
+  "case_boundary": "第30页左1列起「松江掌教翟立之」，左6列止「而愈」，左7列另起儒者案。",
+  "compared_body_characters": 110,
+  "witness_body_characters": 110,
+  "differences": [
+    {
+      "source_ref": "XJ-LYJY-V1-P075",
+      "source_start_char": 48,
+      "source_end_char_exclusive": 49,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 30,
+      "page_half": "left",
+      "column_from_right": 3,
+      "column_character_index_in_excerpt": 3
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "保留地名、职衔和姓名「松江掌教翟立之」。药名「乾葛」写「干葛」。依原文保留一剂、四剂、再剂，及翳去后用六味丸。",
+  "pending": []
+}

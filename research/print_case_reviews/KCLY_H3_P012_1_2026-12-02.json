@@ -1,0 +1,55 @@
+{
+  "case_id": "XJ-KCLY-C-H3-P012-1",
+  "review_date": "2026-12-02",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "expert_collated_cases": 0,
+  "full_case_model_image_comparisons": 1,
+  "pdf_record": "research/scan_reviews/KCLY_target_spots_2026-10-27.json",
+  "pdf_page": 12,
+  "render_sha256": "ca066ab63bca13b64a5d3b4dc8aa64dc4eefe2c530ffaf2eaf463d82904b5b3f",
+  "render_command": "pdftoppm -f 12 -l 12 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第12页右半叶第5至8列，止「一鍾即愈」，右第9列另起太尹案。",
+  "scan_columns": [
+    "表兄顔僉憲牙痛右寸後半指脉洪而有力余曰",
+    "此大腸積熱當用寒涼之劑自泥年高服補陰之",
+    "藥呻吟徹夜余與同舟赴京煎涼膈散加荊防石",
+    "膏與服一鍾即愈"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 8
+    }
+  ],
+  "transcription_policy": "正文大字逐列，原字照录；现代标点、训点及旁注另记。",
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "expected_substitutions": [
+    {
+      "working": "顏",
+      "scan": "顔"
+    },
+    {
+      "working": "脈",
+      "scan": "脉"
+    }
+  ]
+}

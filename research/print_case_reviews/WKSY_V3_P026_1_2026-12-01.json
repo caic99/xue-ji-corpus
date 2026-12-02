@@ -1,0 +1,129 @@
+{
+  "case_id": "XJ-WKSY-C-V3-P026-1",
+  "review_date": "2026-12-01",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "pdf_record": "research/scan_reviews/WKSY_target_spots_2026-10-28.json",
+  "pdf_page": 103,
+  "render_sha256": "51de4775af000607a4e6eaacc3164f57bcd4f27aa65a775bbb4d4f0f08eefdfc",
+  "render_command": "pdftoppm -f 103 -l 103 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第103页左3列止前案「而愈」，本案从左4列「通府張敬之」起，接第104页右1–5列，止「不可用也」。右6列另起儒者案。",
+  "scan_columns": [
+    "通府張敬之患前症久不愈日晡熱甚作渴煩喘",
+    "或用四物湯黄栢知母之類前症益甚更體倦少",
+    "食大便不實小便頻數謂余曰何也余曰此脾虛",
+    "之症前藥復傷而然也遂用補中益氣加茯苓半",
+    "夏數劑飲食漸進諸症漸愈更加麥門五味調理",
+    "乃痊經云脾屬至陰為陰土而主生血故東垣先",
+    "生云脾虛元氣下陷發熱煩渴肢體倦怠等症用",
+    "補中益氣湯以升補陽氣而生陰血若誤認為腎",
+    "虛輒用四物黄栢知母之類反傷脾胃生氣是虛",
+    "其虛矣况黄栢知母乃瀉陽損陰之劑若非膀胱",
+    "陽火盛而不能生陰水以致發熱者不可用也"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 103,
+      "page_half": "left",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 103,
+      "page_half": "left",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 103,
+      "page_half": "left",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 103,
+      "page_half": "left",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 103,
+      "page_half": "left",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 103,
+      "page_half": "left",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 104,
+      "page_half": "right",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 104,
+      "page_half": "right",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 104,
+      "page_half": "right",
+      "column_from_right": 3
+    },
+    {
+      "pdf_page": 104,
+      "page_half": "right",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 104,
+      "page_half": "right",
+      "column_from_right": 5
+    }
+  ],
+  "transcription_policy": "逐列录正文大字；原字按可编码字形保留，训点与现代标点不入录文。",
+  "full_case_model_image_comparisons": 1,
+  "expert_collated_cases": 0,
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "page_renders": [
+    {
+      "pdf_page": 103,
+      "render_sha256": "51de4775af000607a4e6eaacc3164f57bcd4f27aa65a775bbb4d4f0f08eefdfc",
+      "render_command": "pdftoppm -f 103 -l 103 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    },
+    {
+      "pdf_page": 104,
+      "render_sha256": "be6a60c6cafd63fc305b7ae3438e50c1fcaa4907896f2dfc825e7019ab1b4a7d",
+      "render_command": "pdftoppm -f 104 -l 104 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    }
+  ],
+  "expected_substitutions": [
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "柏",
+      "scan": "栢"
+    },
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "柏",
+      "scan": "栢"
+    },
+    {
+      "working": "況",
+      "scan": "况"
+    },
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "柏",
+      "scan": "栢"
+    }
+  ]
+}

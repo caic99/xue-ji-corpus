@@ -1,0 +1,61 @@
+{
+  "case_id": "XJ-LYJY-C-V1-P080",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "3c86236689eebc39fc98b185e14d88984be3f279ae6ca605735d249277aaf1ef",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-LYJY-V1-P080",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 50,
+      "raw_quote": "一男子愈後，惡寒頭暈，食少體倦，屬中氣虛弱，用補中益氣湯加蔓荊子，並十全大補湯加五味子，血氣充而愈。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 5,
+      "reading": "一男子愈後惡寒頭暈食少體倦屬中氣虛弱用"
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 6,
+      "reading": "補中益氣湯加蔓荊子并十全大補湯加五味子"
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 7,
+      "reading": "血氣充而愈"
+    }
+  ],
+  "case_boundary": "第32页右7列止「而愈」，右8列起「一男子面起赤暈」。",
+  "compared_body_characters": 43,
+  "differences": [
+    {
+      "source_ref": "XJ-LYJY-V1-P080",
+      "source_start_char": 33,
+      "source_end_char_exclusive": 34,
+      "working": "並",
+      "scan": "并",
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 6,
+      "column_character_index_in_excerpt": 10
+    }
+  ],
+  "editorial_decision": "保留「愈后」及补中益气汤、十全大补汤两方的并列关系。",
+  "pending": []
+}

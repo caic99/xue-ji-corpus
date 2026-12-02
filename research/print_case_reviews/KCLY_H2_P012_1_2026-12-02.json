@@ -1,0 +1,45 @@
+{
+  "case_id": "XJ-KCLY-C-H2-P012-1",
+  "review_date": "2026-12-02",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "expert_collated_cases": 0,
+  "full_case_model_image_comparisons": 1,
+  "pdf_record": "research/scan_reviews/KCLY_target_spots_2026-10-27.json",
+  "pdf_page": 9,
+  "page_half": "right",
+  "render_sha256": "ac6615b58ea8e6c1db21e33d7fe1c518f2fba65a20540c95b9292183c3ff5a2d",
+  "render_command": "pdftoppm -f 9 -l 9 -scale-to 4000 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "location": "第9页右半叶第9列起「一男子口臭」，接左半叶第1列止「六味丸悉瘥」；左第2列另起妇人案。",
+  "scan_columns": [
+    "一男子口臭牙齦赤爛腿膝痿軟或用黃栢等藥",
+    "益甚時或口醎此腎經虛熱余用六味丸悉瘥"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 9,
+      "page_half": "right",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 9,
+      "page_half": "left",
+      "column_from_right": 1
+    }
+  ],
+  "transcription_policy": "逐列保留正文大字，训点及现代标点不入录文。",
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "resolved_pending_ref": "research/print_case_pending/resolved/KCLY_H2_P012_2026-10-30.json",
+  "corroborating_witness_ref": "research/witness_reviews/KCLY_H2_P012_NAJ_2026-12-02.json",
+  "expected_substitutions": [
+    {
+      "working": "柏",
+      "scan": "栢"
+    },
+    {
+      "working": "咸",
+      "scan": "醎"
+    }
+  ]
+}

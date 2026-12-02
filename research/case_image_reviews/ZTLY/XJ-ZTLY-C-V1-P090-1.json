@@ -1,0 +1,102 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P090-1",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "adfacf8b3f0dd6d551f352f34033a2959b67900d610bb67b92e9b8148055d623",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P090",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 85,
+      "raw_quote": "楊進士傷手指，焮痛發熱，服寒涼之藥，致飲食頓減，患處不潰。余用托裡養血之藥，食進瘡潰，後因勞每日晡發熱，此陰虛而內熱也。以四物、軟柴胡、地骨皮乃退、更用養血氣之藥而瘡斂。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 5,
+      "reading": "楊進士傷手指焮痛發熱服寒凉之藥致飲食頓"
+    },
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 6,
+      "reading": "減患處不潰余用托裏養血之藥食進瘡潰後因"
+    },
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 7,
+      "reading": "勞每日晡發熱此陰虛而内熱也以四物軟柴胡"
+    },
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 8,
+      "reading": "地骨皮乃退更用養血氣之藥而瘡歛"
+    }
+  ],
+  "case_boundary": "第33页左5列起「楊進士」，左8列至「瘡歛」，左9列起下一标题。",
+  "compared_body_characters": 72,
+  "witness_body_characters": 72,
+  "differences": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P090",
+      "source_start_char": 14,
+      "source_end_char_exclusive": 15,
+      "working": "涼",
+      "scan": "凉",
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 5,
+      "column_character_index_in_excerpt": 13
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P090",
+      "source_start_char": 32,
+      "source_end_char_exclusive": 33,
+      "working": "裡",
+      "scan": "裏",
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 6,
+      "column_character_index_in_excerpt": 9
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P090",
+      "source_start_char": 56,
+      "source_end_char_exclusive": 57,
+      "working": "內",
+      "scan": "内",
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 7,
+      "column_character_index_in_excerpt": 11
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P090",
+      "source_start_char": 83,
+      "source_end_char_exclusive": 84,
+      "working": "斂",
+      "scan": "歛",
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 8,
+      "column_character_index_in_excerpt": 15
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "保留杨进士、后因劳、每日晡、软柴胡及地骨皮的原称与前后治疗。",
+  "pending": []
+}

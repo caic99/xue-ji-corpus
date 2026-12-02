@@ -1,0 +1,49 @@
+{
+  "case_id": "XJ-LYJY-C-V1-P083",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "d8cb71806cdff6a73b31ad6fe47e75d35deb20884169281f06b6607e3d78bc68",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-LYJY-V1-P083",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 61,
+      "raw_quote": "一男子愈後，寒熱往來，體瘦倦怠，飲食不甘，此因元氣虛而變症也。午前用補中益氣湯加麥門、五味，午後用四物湯加麥門，五味而愈。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 7,
+      "reading": "一男子愈後寒熱往來體瘦倦怠飲食不甘此因"
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 8,
+      "reading": "元氣虛而變症也午前用補中益氣湯加麥門五"
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 9,
+      "reading": "味午後用四物湯加麥門五味而愈"
+    }
+  ],
+  "case_boundary": "第32页左7列起，左9列止「而愈」，第33页右1列另起「一男子遍身搔癢」。",
+  "compared_body_characters": 52,
+  "differences": [],
+  "editorial_decision": "保留午前、午后用方及「麦门」「五味」原简称。",
+  "pending": []
+}

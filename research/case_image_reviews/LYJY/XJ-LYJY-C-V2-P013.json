@@ -1,0 +1,124 @@
+{
+  "case_id": "XJ-LYJY-C-V2-P013",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "8b27c8ba7463618524909c6d4e50ae36ba4a8bb4e9e3a1114320377daf8edd51",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-LYJY-V2-P013",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 84,
+      "raw_quote": "一男子患搔癢破而成瘡，如大麻風。服遇仙丹，發熱作渴，大便秘結，脈沉實，右關為甚，此熱蓄於內也。先用黃連內疏湯而大便通利，又用防風通聖散去硝黃而熱渴止，卻用八珍湯而瘡愈。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 47,
+      "page_half": "right",
+      "column_from_right": 5,
+      "reading": "一男子患搔癢破而成瘡如大麻風服遇仙丹發"
+    },
+    {
+      "pdf_page": 47,
+      "page_half": "right",
+      "column_from_right": 6,
+      "reading": "熱作渴大便秘結脉沉實右關為甚此熱蓄於内"
+    },
+    {
+      "pdf_page": 47,
+      "page_half": "right",
+      "column_from_right": 7,
+      "reading": "也先用黄連内疏湯而大便通利又用防風通聖"
+    },
+    {
+      "pdf_page": 47,
+      "page_half": "right",
+      "column_from_right": 8,
+      "reading": "散去硝黄而熱渴止郤用八珍湯而瘡愈"
+    }
+  ],
+  "case_boundary": "第47页右5列起，右8列止「而瘡愈」，右9列另起「一儒者素食膏粱」。",
+  "compared_body_characters": 73,
+  "witness_body_characters": 73,
+  "differences": [
+    {
+      "source_ref": "XJ-LYJY-V2-P013",
+      "source_start_char": 31,
+      "source_end_char_exclusive": 32,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 47,
+      "page_half": "right",
+      "column_from_right": 6,
+      "column_character_index_in_excerpt": 8
+    },
+    {
+      "source_ref": "XJ-LYJY-V2-P013",
+      "source_start_char": 44,
+      "source_end_char_exclusive": 45,
+      "working": "內",
+      "scan": "内",
+      "pdf_page": 47,
+      "page_half": "right",
+      "column_from_right": 6,
+      "column_character_index_in_excerpt": 19
+    },
+    {
+      "source_ref": "XJ-LYJY-V2-P013",
+      "source_start_char": 49,
+      "source_end_char_exclusive": 50,
+      "working": "黃",
+      "scan": "黄",
+      "pdf_page": 47,
+      "page_half": "right",
+      "column_from_right": 7,
+      "column_character_index_in_excerpt": 4
+    },
+    {
+      "source_ref": "XJ-LYJY-V2-P013",
+      "source_start_char": 51,
+      "source_end_char_exclusive": 52,
+      "working": "內",
+      "scan": "内",
+      "pdf_page": 47,
+      "page_half": "right",
+      "column_from_right": 7,
+      "column_character_index_in_excerpt": 6
+    },
+    {
+      "source_ref": "XJ-LYJY-V2-P013",
+      "source_start_char": 69,
+      "source_end_char_exclusive": 70,
+      "working": "黃",
+      "scan": "黄",
+      "pdf_page": 47,
+      "page_half": "right",
+      "column_from_right": 8,
+      "column_character_index_in_excerpt": 4
+    },
+    {
+      "source_ref": "XJ-LYJY-V2-P013",
+      "source_start_char": 75,
+      "source_end_char_exclusive": 76,
+      "working": "卻",
+      "scan": "郤",
+      "pdf_page": 47,
+      "page_half": "right",
+      "column_from_right": 8,
+      "column_character_index_in_excerpt": 9
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "保留「如大麻风」的原文比拟、遇仙丹后的时间关系和「去硝黄」原简称。",
+  "pending": []
+}
