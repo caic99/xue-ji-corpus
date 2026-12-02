@@ -1,5 +1,5 @@
 {
-  "description": "hand-authored synthetic exact-alias context fixtures; not a clinical NLP benchmark; one known cross-clause resolution failure; no syndrome or formula output",
+  "description": "synthetic exact-alias context smoke test; no clinical NLP benchmark; default temporal assumption flagged; no syndrome or formula output; not connected to production retrieval",
   "dictionary_size": 77,
   "results": [
     {
@@ -11,7 +11,6 @@
         "time": "current",
         "eligible": true
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -19,6 +18,7 @@
             "concept_id": "KE01-S-0003",
             "subject": "self",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "present",
             "research_query_eligible": true,
             "start": 1,
@@ -40,7 +40,6 @@
         "time": "current",
         "eligible": false
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -48,6 +47,7 @@
             "concept_id": "KE01-S-0003",
             "subject": "self",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "absent",
             "research_query_eligible": false,
             "start": 3,
@@ -69,7 +69,6 @@
         "time": "past",
         "eligible": false
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -77,6 +76,7 @@
             "concept_id": "KE01-S-0003",
             "subject": "self",
             "time": "past",
+            "time_basis": "explicit_marker",
             "assertion": "present",
             "research_query_eligible": false,
             "start": 3,
@@ -93,12 +93,11 @@
       "id": "KE01-CX-004",
       "query": "我下午发烧，现在好了",
       "expected": {
-        "assertion": "present",
+        "assertion": "resolved",
         "subject": "self",
         "time": "current",
-        "eligible": true
+        "eligible": false
       },
-      "known_gap": "known_cross_clause_resolution_gap",
       "got": {
         "mentions": [
           {
@@ -106,19 +105,21 @@
             "concept_id": "KE01-S-0003",
             "subject": "self",
             "time": "current",
-            "assertion": "present",
-            "research_query_eligible": true,
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "resolved",
+            "research_query_eligible": false,
             "start": 1,
             "end": 5,
-            "clause": "我下午发烧"
+            "clause": "我下午发烧",
+            "guard_reason": "cross_clause_resolution_or_ambiguous_scope"
           }
         ],
         "unmatched": [
           "现在好了"
         ]
       },
-      "passed": false,
-      "status": "known_failure"
+      "passed": true,
+      "status": "pass"
     },
     {
       "id": "KE01-CX-005",
@@ -129,7 +130,6 @@
         "time": "current",
         "eligible": false
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -137,6 +137,7 @@
             "concept_id": "KE01-S-0003",
             "subject": "other",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "present",
             "research_query_eligible": false,
             "start": 2,
@@ -158,7 +159,6 @@
         "time": "current",
         "eligible": false
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -166,6 +166,7 @@
             "concept_id": "KE01-S-0003",
             "subject": "self",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "uncertain",
             "research_query_eligible": false,
             "start": 4,
@@ -187,7 +188,6 @@
         "time": "current",
         "eligible": true
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -195,6 +195,7 @@
             "concept_id": "KE01-S-0028",
             "subject": "self",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "present",
             "research_query_eligible": true,
             "start": 1,
@@ -206,6 +207,7 @@
             "concept_id": "KE01-S-0025",
             "subject": "self",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "absent",
             "research_query_eligible": false,
             "start": 2,
@@ -227,7 +229,6 @@
         "time": "current",
         "eligible": true
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -235,6 +236,7 @@
             "concept_id": "KE01-S-0055",
             "subject": "self",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "present",
             "research_query_eligible": true,
             "start": 1,
@@ -256,7 +258,6 @@
         "time": "current",
         "eligible": true
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -264,6 +265,7 @@
             "concept_id": "KE01-S-0070",
             "subject": "self",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "present",
             "research_query_eligible": true,
             "start": 1,
@@ -285,7 +287,6 @@
         "time": "current",
         "eligible": false
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -293,6 +294,7 @@
             "concept_id": "KE01-S-0068",
             "subject": "patient",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "absent",
             "research_query_eligible": false,
             "start": 2,
@@ -314,7 +316,6 @@
         "time": "current",
         "eligible": true
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -322,6 +323,7 @@
             "concept_id": "KE01-S-0041",
             "subject": "self",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "present",
             "research_query_eligible": true,
             "start": 1,
@@ -343,7 +345,6 @@
         "time": "current",
         "eligible": false
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -351,6 +352,7 @@
             "concept_id": "KE01-S-0024",
             "subject": "unknown",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "present",
             "research_query_eligible": false,
             "start": 0,
@@ -372,7 +374,6 @@
         "time": "current",
         "eligible": false
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -380,6 +381,7 @@
             "concept_id": "KE01-S-0018",
             "subject": "self",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "resolved",
             "research_query_eligible": false,
             "start": 1,
@@ -401,7 +403,6 @@
         "time": "current",
         "eligible": false
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -409,6 +410,7 @@
             "concept_id": "KE01-S-0025",
             "subject": "other",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "present",
             "research_query_eligible": false,
             "start": 2,
@@ -420,6 +422,7 @@
             "concept_id": "KE01-S-0028",
             "subject": "self",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "present",
             "research_query_eligible": true,
             "start": 1,
@@ -441,7 +444,6 @@
         "time": null,
         "eligible": false
       },
-      "known_gap": null,
       "got": {
         "mentions": [],
         "unmatched": [
@@ -460,7 +462,6 @@
         "time": null,
         "eligible": false
       },
-      "known_gap": null,
       "got": {
         "mentions": [],
         "unmatched": [
@@ -479,7 +480,6 @@
         "time": null,
         "eligible": false
       },
-      "known_gap": null,
       "got": {
         "mentions": [],
         "unmatched": [
@@ -498,7 +498,6 @@
         "time": "past",
         "eligible": false
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -506,6 +505,7 @@
             "concept_id": "KE01-S-0025",
             "subject": "self",
             "time": "past",
+            "time_basis": "explicit_marker",
             "assertion": "present",
             "research_query_eligible": false,
             "start": 3,
@@ -517,6 +517,7 @@
             "concept_id": "KE01-S-0028",
             "subject": "self",
             "time": "current",
+            "time_basis": "explicit_marker",
             "assertion": "present",
             "research_query_eligible": true,
             "start": 3,
@@ -538,7 +539,6 @@
         "time": "current",
         "eligible": false
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -546,6 +546,7 @@
             "concept_id": "KE01-S-0003",
             "subject": "self",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "uncertain",
             "research_query_eligible": false,
             "start": 3,
@@ -567,7 +568,6 @@
         "time": "current",
         "eligible": true
       },
-      "known_gap": null,
       "got": {
         "mentions": [
           {
@@ -575,6 +575,7 @@
             "concept_id": "KE01-S-0077",
             "subject": "self",
             "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
             "assertion": "present",
             "research_query_eligible": true,
             "start": 1,
@@ -586,9 +587,104 @@
       },
       "passed": true,
       "status": "pass"
+    },
+    {
+      "id": "KE01-CX-021",
+      "query": "我没有下午发烧和脑袋疼",
+      "expected": {
+        "assertion": "absent",
+        "subject": "self",
+        "time": "current",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "下午发烧",
+            "concept_id": "KE01-S-0003",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "absent",
+            "research_query_eligible": false,
+            "start": 3,
+            "end": 7,
+            "clause": "我没有下午发烧和脑袋疼"
+          },
+          {
+            "text": "脑袋疼",
+            "concept_id": "KE01-S-0025",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "uncertain",
+            "research_query_eligible": false,
+            "start": 8,
+            "end": 11,
+            "guard_reason": "multi_mention_scope_ambiguous",
+            "clause": "我没有下午发烧和脑袋疼"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-022",
+      "query": "我下午发烧，脑袋疼，现在都好了",
+      "expected": {
+        "assertion": "uncertain",
+        "subject": "self",
+        "time": "current",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "下午发烧",
+            "concept_id": "KE01-S-0003",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "uncertain",
+            "research_query_eligible": false,
+            "start": 1,
+            "end": 5,
+            "clause": "我下午发烧",
+            "guard_reason": "cross_clause_resolution_or_ambiguous_scope"
+          },
+          {
+            "text": "脑袋疼",
+            "concept_id": "KE01-S-0025",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "uncertain",
+            "research_query_eligible": false,
+            "start": 0,
+            "end": 3,
+            "clause": "脑袋疼",
+            "guard_reason": "cross_clause_resolution_or_ambiguous_scope"
+          }
+        ],
+        "unmatched": [
+          "现在都好了"
+        ]
+      },
+      "passed": true,
+      "status": "pass"
     }
   ],
-  "passed": 19,
-  "known_failures": 1,
-  "failures": 0
+  "passed": 22,
+  "failures": 0,
+  "previous_failure_fixed": "KE01-CX-004 cross-clause resolution; ambiguous multi-mention scope conservatively withheld",
+  "limitations": [
+    "exact alias matching only",
+    "limited clause and subject patterns",
+    "unrecognized expressions abstain",
+    "default presenting time is an assumption, not a sourced fact",
+    "no independent test set or clinical validation",
+    "cannot guarantee all negation and cross-clause scope patterns"
+  ]
 }
