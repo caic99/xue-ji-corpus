@@ -1,0 +1,74 @@
+{
+  "case_id": "XJ-LYJY-C-V1-P086",
+  "review_date": "2026-12-02",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "expert_collated_cases": 0,
+  "full_case_model_image_comparisons": 1,
+  "pdf_record": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "pdf_page": 33,
+  "render_sha256": "ad0c378943dfadcde2506ee34ee137ba8d45d053840cb2056afe6e5aee6aa586",
+  "render_command": "pdftoppm -f 33 -l 33 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第33页左4列「一儒者」起，左9列止「諸病悉愈」，第34页右1列另起「一男子遍身生瘡」。",
+  "scan_columns": [
+    "一儒者懷抱久鬱先四肢如癘恪祛風消毒氣血",
+    "愈虛延及遍身寒熱作渴肢體倦怠脉洪大而虛",
+    "謂余何也余曰始因脾鬱血虛陰火妄動後因藥",
+    "傷脾胃元氣下陷遂用補中益氣湯培補脾胃升",
+    "舉元氣用歸脾湯解散鬱火生發脾血更以六味",
+    "丸益腎肝精血引虛火歸源不兩月諸病悉愈"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 4
+    },
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 33,
+      "page_half": "left",
+      "column_from_right": 9
+    }
+  ],
+  "transcription_policy": "正文大字逐列，原字照录；现代标点、训点及旁注另记。",
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "delivered_review": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P086.json",
+  "delivery_revision": "006361bf7fb4a447a3cf04d7844fb9aa14492a01",
+  "scan_column_char_index_basis": "one_based_within_transcribed_column_excerpt",
+  "expected_substitutions": [
+    {
+      "working": "郁",
+      "scan": "鬱"
+    },
+    {
+      "working": "脈",
+      "scan": "脉"
+    },
+    {
+      "working": "髮",
+      "scan": "發"
+    }
+  ]
+}

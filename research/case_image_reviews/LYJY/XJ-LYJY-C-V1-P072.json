@@ -1,0 +1,63 @@
+{
+  "case_id": "XJ-LYJY-C-V1-P072",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "456ff74c8af7fce201765d5640d31d5a45f471b993d0939b47488fc719973a58",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-LYJY-V1-P072",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 54,
+      "raw_quote": "一男子用藥湯熏洗，汗出不止，喘嗽不食，腹鳴足冷，肢體抽搐。余謂此因熱傷元氣，腠理不密，汗出亡陽耳，是日果卒。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 29,
+      "page_half": "left",
+      "column_from_right": 5,
+      "reading": "一男子用藥湯薰洗汗出不止喘嗽不食腹鳴足"
+    },
+    {
+      "pdf_page": 29,
+      "page_half": "left",
+      "column_from_right": 6,
+      "reading": "冷肢體抽搐余謂此因熱傷元氣腠理不密汗出"
+    },
+    {
+      "pdf_page": 29,
+      "page_half": "left",
+      "column_from_right": 7,
+      "reading": "亡陽耳是日果卒"
+    }
+  ],
+  "case_boundary": "第29页左5列起，左7列止「是日果卒」，左8列起「類症治驗」标题。",
+  "compared_body_characters": 45,
+  "witness_body_characters": 45,
+  "differences": [
+    {
+      "source_ref": "XJ-LYJY-V1-P072",
+      "source_start_char": 6,
+      "source_end_char_exclusive": 7,
+      "working": "熏",
+      "scan": "薰",
+      "pdf_page": 29,
+      "page_half": "left",
+      "column_from_right": 5,
+      "column_character_index_in_excerpt": 7
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "「熏／薰」在本案药汤熏洗语境写「熏」。保留「是日」及医者发言。",
+  "pending": []
+}

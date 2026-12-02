@@ -1,0 +1,74 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P057-1",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "17c07e1dd2714ad83884dea15e8f28ad16caf8951088ecc1739e0b32c9da7b6f",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P057",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 67,
+      "raw_quote": "一男子孟秋墜梯，腹停瘀血。用大黃等藥，其血不下，反加胸膈脹痛，喘促短氣。余用肉桂、木香末各三錢，熱酒調服，即下黑血，及前所服之藥而蘇。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 25,
+      "page_half": "right",
+      "column_from_right": 3,
+      "reading": "一男子孟秋墜梯腹停瘀血用大黄等藥其血不"
+    },
+    {
+      "pdf_page": 25,
+      "page_half": "right",
+      "column_from_right": 4,
+      "reading": "下反加胸膈脹痛喘促短氣余用肉桂木香末各"
+    },
+    {
+      "pdf_page": 25,
+      "page_half": "right",
+      "column_from_right": 5,
+      "reading": "三錢熱酒調服即下黒血及前所服之藥而蘇"
+    }
+  ],
+  "case_boundary": "第25页右3列起，右5列至「而蘇」。其后「此因」为案后论说。",
+  "compared_body_characters": 56,
+  "witness_body_characters": 56,
+  "differences": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P057",
+      "source_start_char": 15,
+      "source_end_char_exclusive": 16,
+      "working": "黃",
+      "scan": "黄",
+      "pdf_page": 25,
+      "page_half": "right",
+      "column_from_right": 3,
+      "column_character_index_in_excerpt": 14
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P057",
+      "source_start_char": 55,
+      "source_end_char_exclusive": 56,
+      "working": "黑",
+      "scan": "黒",
+      "pdf_page": 25,
+      "page_half": "right",
+      "column_from_right": 5,
+      "column_character_index_in_excerpt": 9
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "保留「孟秋」「各三钱」及「热酒调服」。书影黒按通行字写黑。",
+  "pending": []
+}

@@ -1,0 +1,104 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P068-1",
+  "review_date": "2026-12-02",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "expert_collated_cases": 0,
+  "full_case_model_image_comparisons": 1,
+  "pdf_record": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "pdf_page": 27,
+  "render_sha256": "569f6b34b24afee35b0a0bfca6a25b5ae4ae740b61d0dffc15f6945813da610d",
+  "render_command": "pdftoppm -f 27 -l 27 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第27页左6列起，左9列末「桔」接第28页右1列「梗」，同列止「遂痊」，右2列起后续标题。",
+  "scan_columns": [
+    "鄭吏部素有濕痰孟冬墜馬服辛熱破血之藥遍",
+    "身作痛發熱口乾脉大而滑此熱劑激動痰火為",
+    "患耳治以清燥湯去人參當歸黄芪加黄芩山梔",
+    "半夏黄栢熱痛頓去患處少愈更用二陳羌活桔",
+    "梗蒼术黄栢薑製生地當歸遂痊"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 27,
+      "page_half": "left",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 27,
+      "page_half": "left",
+      "column_from_right": 7
+    },
+    {
+      "pdf_page": 27,
+      "page_half": "left",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 27,
+      "page_half": "left",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 28,
+      "page_half": "right",
+      "column_from_right": 1
+    }
+  ],
+  "transcription_policy": "正文大字逐列，原字照录；现代标点、训点及旁注另记。",
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "page_renders": [
+    {
+      "pdf_page": 27,
+      "render_sha256": "569f6b34b24afee35b0a0bfca6a25b5ae4ae740b61d0dffc15f6945813da610d",
+      "render_command": "pdftoppm -f 27 -l 27 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    },
+    {
+      "pdf_page": 28,
+      "render_sha256": "7469730380ce893646780b607159bd4abba0f41fa83854e20801e0659ccc2d0c",
+      "render_command": "pdftoppm -f 28 -l 28 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX"
+    }
+  ],
+  "delivered_review": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P068-1.json",
+  "delivery_revision": "006361bf7fb4a447a3cf04d7844fb9aa14492a01",
+  "scan_column_char_index_basis": "one_based_within_transcribed_column_excerpt",
+  "expected_substitutions": [
+    {
+      "working": "脈",
+      "scan": "脉"
+    },
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "耆",
+      "scan": "芪"
+    },
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "柏",
+      "scan": "栢"
+    },
+    {
+      "working": "朮",
+      "scan": "术"
+    },
+    {
+      "working": "黃",
+      "scan": "黄"
+    },
+    {
+      "working": "柏",
+      "scan": "栢"
+    }
+  ]
+}

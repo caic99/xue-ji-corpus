@@ -1,0 +1,48 @@
+{
+  "case_id": "XJ-LYJY-C-V1-P072",
+  "review_date": "2026-12-02",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "expert_collated_cases": 0,
+  "full_case_model_image_comparisons": 1,
+  "pdf_record": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "pdf_page": 29,
+  "render_sha256": "88868e5575e3e4d80ce26a2e9c32f5ecb1115c0f5949e8b9f899176e53dc43fa",
+  "render_command": "pdftoppm -f 29 -l 29 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "left",
+  "location": "第29页左5列起，左7列止「是日果卒」，左8列起「類症治驗」标题。",
+  "scan_columns": [
+    "一男子用藥湯薰洗汗出不止喘嗽不食腹鳴足",
+    "冷肢體抽搐余謂此因熱傷元氣腠理不密汗出",
+    "亡陽耳是日果卒"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 29,
+      "page_half": "left",
+      "column_from_right": 5
+    },
+    {
+      "pdf_page": 29,
+      "page_half": "left",
+      "column_from_right": 6
+    },
+    {
+      "pdf_page": 29,
+      "page_half": "left",
+      "column_from_right": 7
+    }
+  ],
+  "transcription_policy": "正文大字逐列，原字照录；现代标点、训点及旁注另记。",
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "delivered_review": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P072.json",
+  "delivery_revision": "006361bf7fb4a447a3cf04d7844fb9aa14492a01",
+  "scan_column_char_index_basis": "one_based_within_transcribed_column_excerpt",
+  "expected_substitutions": [
+    {
+      "working": "熏",
+      "scan": "薰"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P091-1",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "e6b9f29000b51f26e8b39a1901f759b775d3ec0f12cf6a1a4af61a0756e49c7f",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P091",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 90,
+      "raw_quote": "一男子墜馬，腹有瘀血。服藥下之，致發熱盜汗、自汗，脈浮澀。余以為重劑過傷氣血所致，投以十全大補湯益甚，時或譫語，此藥力未及而然也。以前藥加炮附子五分，服之即睡，覺來頓安，再劑而痊。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 34,
+      "page_half": "right",
+      "column_from_right": 1,
+      "reading": "一男子墜馬腹有瘀血服藥下之致發熱盜汗自"
+    },
+    {
+      "pdf_page": 34,
+      "page_half": "right",
+      "column_from_right": 2,
+      "reading": "汗脉浮濇余以為重劑過傷氣血所致投以十全"
+    },
+    {
+      "pdf_page": 34,
+      "page_half": "right",
+      "column_from_right": 3,
+      "reading": "大補湯益甚時或譫語此藥力未及而然也以前"
+    },
+    {
+      "pdf_page": 34,
+      "page_half": "right",
+      "column_from_right": 4,
+      "reading": "藥加炮附子五分服之即睡覺來頓安再劑而痊"
+    }
+  ],
+  "case_boundary": "第34页右1列起，右4列止「而痊」，右5列起「血不歸經」标题。",
+  "compared_body_characters": 76,
+  "witness_body_characters": 76,
+  "differences": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P091",
+      "source_start_char": 25,
+      "source_end_char_exclusive": 26,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 34,
+      "page_half": "right",
+      "column_from_right": 2,
+      "column_character_index_in_excerpt": 2
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P091",
+      "source_start_char": 27,
+      "source_end_char_exclusive": 28,
+      "working": "澀",
+      "scan": "濇",
+      "pdf_page": 34,
+      "page_half": "right",
+      "column_from_right": 2,
+      "column_character_index_in_excerpt": 4
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "「澀／濇」均显示为「涩」。保留「益甚」和随后以炮附子五分加前药、再剂而痊。",
+  "pending": []
+}

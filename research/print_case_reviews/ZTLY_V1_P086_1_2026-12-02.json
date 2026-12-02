@@ -1,0 +1,80 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P086-1",
+  "review_date": "2026-12-02",
+  "method": "model_visual_full_case_read_and_comparison_not_expert_collation",
+  "human_adjudication": "pending",
+  "initial_query_eligible": false,
+  "expert_collated_cases": 0,
+  "full_case_model_image_comparisons": 1,
+  "pdf_record": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "pdf_page": 32,
+  "render_sha256": "2a1ebbacbcfe43a69aafb7bbfccedeac93b383af7f25aae523cc2d9eb41cf2d1",
+  "render_command": "pdftoppm -f 32 -l 32 -scale-to 3400 -png -singlefile INPUT.pdf OUTPUT_PREFIX",
+  "page_half": "right",
+  "location": "第32页右8列起，右9列接左1列，左3列止「仲春之月」，左4列另起妇人案。",
+  "scan_columns": [
+    "田宗伯姪仲秋因怒跌仆遍身作痛發熱衄血肝",
+    "脉弦洪余曰久衄脉弦洪乃肝火盛而制金也至",
+    "春則肝木茂盛而自焚或戕賊脾土非易治之症",
+    "當滋腎水以生肝木益脾土以生肺金乃雜用瀉",
+    "肝火等藥歿於仲春之月"
+  ],
+  "column_locations": [
+    {
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 8
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 9
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 1
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 2
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 3
+    }
+  ],
+  "transcription_policy": "正文大字逐列，原字照录；现代标点、训点及旁注另记。",
+  "scope": "one_full_case_one_print_witness_not_source_correction",
+  "delivered_review": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P086-1.json",
+  "delivery_revision": "006361bf7fb4a447a3cf04d7844fb9aa14492a01",
+  "scan_column_char_index_basis": "one_based_within_transcribed_column_excerpt",
+  "expected_substitutions": [
+    {
+      "working": "侄",
+      "scan": "姪"
+    },
+    {
+      "working": "僕",
+      "scan": "仆"
+    },
+    {
+      "working": "脈",
+      "scan": "脉"
+    },
+    {
+      "working": "洪",
+      "scan": "弦"
+    },
+    {
+      "working": "弦",
+      "scan": "洪"
+    },
+    {
+      "working": "脈",
+      "scan": "脉"
+    }
+  ]
+}

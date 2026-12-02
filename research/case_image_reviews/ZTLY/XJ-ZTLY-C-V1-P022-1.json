@@ -1,0 +1,158 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P022-1",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "2429753ccd4380a1d13f1ab4223c120cc8e234352766f212ef538e24b330ca3f",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P022",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 159,
+      "raw_quote": "有一患者，頭額出汗，熱渴氣短，煩躁骨痛，瘀肉不潰，遂割去之，出鮮血，服芩、連之藥益甚，其脈洪大而微，此氣血俱虛，邪火熾盛所致，以四物加參、耆、朮、炙草，少用柴胡、炒芩，二劑頭汗頓止；又加麥門、五味、肉桂，二劑諸症悉退。後用參、耆、歸、朮、炒芍、熟地、麥門、五味，十餘劑瘀血潰而膿水稠矣。但新肉不生，以前藥倍用白朮而斂。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 12,
+      "page_half": "left",
+      "column_from_right": 7,
+      "reading": "有一患者頭額出汗熱渴氣短煩躁骨痛瘀肉不"
+    },
+    {
+      "pdf_page": 12,
+      "page_half": "left",
+      "column_from_right": 8,
+      "reading": "潰遂割去之出鮮血服芩連之藥益甚其脉洪大"
+    },
+    {
+      "pdf_page": 12,
+      "page_half": "left",
+      "column_from_right": 9,
+      "reading": "而微此氣血俱虛邪火熾盛所致以四物加參芪"
+    },
+    {
+      "pdf_page": 13,
+      "page_half": "right",
+      "column_from_right": 1,
+      "reading": "术炙草少用柴胡炒芩二劑頭汗頓止又加麥門"
+    },
+    {
+      "pdf_page": 13,
+      "page_half": "right",
+      "column_from_right": 2,
+      "reading": "五味肉桂二劑諸症悉退後用參芪歸术炒芍熟"
+    },
+    {
+      "pdf_page": 13,
+      "page_half": "right",
+      "column_from_right": 3,
+      "reading": "地麥門五味十餘劑瘀血潰而膿水稠矣但新肉"
+    },
+    {
+      "pdf_page": 13,
+      "page_half": "right",
+      "column_from_right": 4,
+      "reading": "不生以前藥倍用白术而歛"
+    }
+  ],
+  "case_boundary": "第12页左7列起，左9列接第13页右1列，右4列止「而歛」，右5列起新标题。",
+  "compared_body_characters": 125,
+  "witness_body_characters": 125,
+  "differences": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P022",
+      "source_start_char": 44,
+      "source_end_char_exclusive": 45,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 12,
+      "page_half": "left",
+      "column_from_right": 8,
+      "column_character_index_in_excerpt": 17
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P022",
+      "source_start_char": 69,
+      "source_end_char_exclusive": 70,
+      "working": "耆",
+      "scan": "芪",
+      "pdf_page": 12,
+      "page_half": "left",
+      "column_from_right": 9,
+      "column_character_index_in_excerpt": 19
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P022",
+      "source_start_char": 71,
+      "source_end_char_exclusive": 72,
+      "working": "朮",
+      "scan": "术",
+      "pdf_page": 13,
+      "page_half": "right",
+      "column_from_right": 1,
+      "column_character_index_in_excerpt": 1
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P022",
+      "source_start_char": 113,
+      "source_end_char_exclusive": 114,
+      "working": "耆",
+      "scan": "芪",
+      "pdf_page": 13,
+      "page_half": "right",
+      "column_from_right": 2,
+      "column_character_index_in_excerpt": 14
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P022",
+      "source_start_char": 117,
+      "source_end_char_exclusive": 118,
+      "working": "朮",
+      "scan": "术",
+      "pdf_page": 13,
+      "page_half": "right",
+      "column_from_right": 2,
+      "column_character_index_in_excerpt": 16
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P022",
+      "source_start_char": 155,
+      "source_end_char_exclusive": 156,
+      "working": "朮",
+      "scan": "术",
+      "pdf_page": 13,
+      "page_half": "right",
+      "column_from_right": 4,
+      "column_character_index_in_excerpt": 9
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P022",
+      "source_start_char": 157,
+      "source_end_char_exclusive": 158,
+      "working": "斂",
+      "scan": "歛",
+      "pdf_page": 13,
+      "page_half": "right",
+      "column_from_right": 4,
+      "column_character_index_in_excerpt": 11
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "药列「耆」作「芪」；「朮／术」作「术」。保留两次二剂、十余剂和末段「倍用白术」，保留首两处「术」简称。",
+  "pending": [
+    {
+      "term": "术",
+      "reason": "前两处仅列简称，末处明列白术。前两处品种待与同书条目互证。"
+    }
+  ]
+}

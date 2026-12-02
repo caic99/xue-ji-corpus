@@ -1,0 +1,75 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P109-1",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "1c5dc438cecccd424eee9e7a7b1701ce0f9ce58f357b59dae6a77466d56140aa",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P109",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 91,
+      "raw_quote": "一男子孟冬火傷臂作痛，喘嗽發熱，此火毒刑肺金之症。用人參平肺散治之，喘嗽乃止。因勞又惡寒發熱，此氣血虛也，以八珍湯加桔梗、白芷，治之而退。再加薄桂三分以助藥勢、溫氣血，壞肉潰之而愈。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 38,
+      "page_half": "left",
+      "column_from_right": 9,
+      "reading": "一男子孟冬火傷臂作痛喘嗽發熱此火毒刑肺"
+    },
+    {
+      "pdf_page": 39,
+      "page_half": "right",
+      "column_from_right": 1,
+      "reading": "金之症用人參平肺散治之喘嗽乃止因勞又惡"
+    },
+    {
+      "pdf_page": 39,
+      "page_half": "right",
+      "column_from_right": 2,
+      "reading": "寒發熱此氣血虛也以八珍湯加桔梗白芷治之"
+    },
+    {
+      "pdf_page": 39,
+      "page_half": "right",
+      "column_from_right": 3,
+      "reading": "而退再加薄桂三分以助藥勢温氣血壞肉潰之"
+    },
+    {
+      "pdf_page": 39,
+      "page_half": "right",
+      "column_from_right": 4,
+      "reading": "而愈"
+    }
+  ],
+  "case_boundary": "第38页左9列起，第39页右4列「而愈」止，同列「若初起」转入通论。",
+  "compared_body_characters": 78,
+  "witness_body_characters": 78,
+  "differences": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P109",
+      "source_start_char": 80,
+      "source_end_char_exclusive": 81,
+      "working": "溫",
+      "scan": "温",
+      "pdf_page": 39,
+      "page_half": "right",
+      "column_from_right": 3,
+      "column_character_index_in_excerpt": 13
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "保留「孟冬」「人参平肺散」「薄桂三分」及因劳后再发的处置顺序。",
+  "pending": []
+}

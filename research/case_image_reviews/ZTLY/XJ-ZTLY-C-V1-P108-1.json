@@ -1,0 +1,92 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P108-1",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "1c0b8302dd4796f6a5b3a0b30625e97f2313c056eadafd17df5960973d84fe89",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P108",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 130,
+      "raw_quote": "州守王廷用傷指，即用帛裹之，瘀血內潰，焮腫至手。余謂：宜解患處，以出瘀血，更用推陳致新之劑。不信。乃敷涼藥，痛雖少止，次日復作，又敷之，數日後手心背俱潰出瘀穢膿水，尚服敗毒之劑，氣血益虛，色黯膿清，飲食少思。仍請余治，投以壯脾胃、生氣血之劑，由是膿水漸稠而愈。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 38,
+      "page_half": "left",
+      "column_from_right": 1,
+      "reading": "州守王廷用傷指即用帛裹之瘀血内潰焮腫至"
+    },
+    {
+      "pdf_page": 38,
+      "page_half": "left",
+      "column_from_right": 2,
+      "reading": "手余謂宜解患處以出瘀血更用推陳致新之劑"
+    },
+    {
+      "pdf_page": 38,
+      "page_half": "left",
+      "column_from_right": 3,
+      "reading": "不信乃敷凉藥痛雖少止次日復作又敷之數日"
+    },
+    {
+      "pdf_page": 38,
+      "page_half": "left",
+      "column_from_right": 4,
+      "reading": "後手心背俱潰出瘀穢膿水尚服敗毒之劑氣血"
+    },
+    {
+      "pdf_page": 38,
+      "page_half": "left",
+      "column_from_right": 5,
+      "reading": "益虛色黯膿清飲食少思仍請余治投以壯脾胃"
+    },
+    {
+      "pdf_page": 38,
+      "page_half": "left",
+      "column_from_right": 6,
+      "reading": "生氣血之劑由是膿水漸稠而愈"
+    }
+  ],
+  "case_boundary": "第38页左1列起，左6列止「而愈」，左7列另起汤火伤门标题。",
+  "compared_body_characters": 108,
+  "witness_body_characters": 108,
+  "differences": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P108",
+      "source_start_char": 16,
+      "source_end_char_exclusive": 17,
+      "working": "內",
+      "scan": "内",
+      "pdf_page": 38,
+      "page_half": "left",
+      "column_from_right": 1,
+      "column_character_index_in_excerpt": 15
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P108",
+      "source_start_char": 51,
+      "source_end_char_exclusive": 52,
+      "working": "涼",
+      "scan": "凉",
+      "pdf_page": 38,
+      "page_half": "left",
+      "column_from_right": 3,
+      "column_character_index_in_excerpt": 5
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "保留「州守王廷用」「推陈致新」「次日」「数日后」，并按底本保留医者建议与本人实际处置的次序。",
+  "pending": []
+}

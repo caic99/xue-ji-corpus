@@ -1,0 +1,100 @@
+{
+  "case_id": "XJ-LYJY-C-V1-P082",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "ece71ed3fcf1ad94ce05e91bb533596439f8b8856fb57ed04e9bd4f133eb9d53",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-LYJY-V1-P082",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 113,
+      "raw_quote": "一男子兩目俱赤，遍身癢痛，搔起白皮，此肝肺陰虛。誤服祛風燥劑，鼻赤面紫，身發疙瘩，搔出血水，用升麻湯下瀉青丸數服，又用加味逍遙散數劑。身鼻漸白，疙瘩漸消，又用四物湯加參、耆、柴胡、山梔，並換肌散，各百餘服，喜其年少謹疾，痊愈。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 2,
+      "reading": "一男子兩目俱赤遍身癢痛搔起白皮此肝肺陰"
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 3,
+      "reading": "虛誤服祛風燥劑鼻赤面紫身發疙瘩搔出血水"
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 4,
+      "reading": "用升麻湯下瀉青丸數服又用加味逍遙散數劑"
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 5,
+      "reading": "身鼻漸白疙瘩漸消又用四物湯加參芪柴胡山"
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 6,
+      "reading": "梔并換肌散各百餘服喜其年少謹疾全愈"
+    }
+  ],
+  "case_boundary": "第32页左2列起，左6列止「全愈」，左7列起「一男子愈後寒熱往來」。",
+  "compared_body_characters": 93,
+  "differences": [
+    {
+      "source_ref": "XJ-LYJY-V1-P082",
+      "source_start_char": 85,
+      "source_end_char_exclusive": 86,
+      "working": "耆",
+      "scan": "芪",
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 5,
+      "column_character_index_in_excerpt": 16
+    },
+    {
+      "source_ref": "XJ-LYJY-V1-P082",
+      "source_start_char": 93,
+      "source_end_char_exclusive": 94,
+      "working": "並",
+      "scan": "并",
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 6,
+      "column_character_index_in_excerpt": 2
+    },
+    {
+      "source_ref": "XJ-LYJY-V1-P082",
+      "source_start_char": 110,
+      "source_end_char_exclusive": 111,
+      "working": "痊",
+      "scan": "全",
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 6,
+      "column_character_index_in_excerpt": 16
+    }
+  ],
+  "editorial_decision": "药列「耆」转写「芪」，书影同位作「芪」。保留「数服」「数剂」「各百余服」及原用药顺序。底本「痊愈」，书影「全愈」，正文按底本。",
+  "pending": [
+    {
+      "term": "痊愈／全愈",
+      "reason": "两读均记最终痊愈，出版字词仍待独立见证复核。"
+    }
+  ]
+}

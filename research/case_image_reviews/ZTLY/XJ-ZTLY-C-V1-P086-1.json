@@ -1,0 +1,135 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P086-1",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "bc8d5f56b7cf029226fd72738744b050c34af9ae353db3cc567898cfd3814d43",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P086",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 101,
+      "raw_quote": "田宗伯侄仲秋因怒跌僕，遍身作痛，發熱衄血，肝脈洪弦。余曰：久衄脈弦洪，乃肝火盛而制金也。至春則肝木茂盛而自焚，或戕賊脾土，非易治之症，當滋腎水，以生肝木益脾土，以生肺金。乃雜用瀉肝火等藥，歿於仲春之月。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 8,
+      "reading": "田宗伯姪仲秋因怒跌仆遍身作痛發熱衄血肝"
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 9,
+      "reading": "脉弦洪余曰久衄脉弦洪乃肝火盛而制金也至"
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 1,
+      "reading": "春則肝木茂盛而自焚或戕賊脾土非易治之症"
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 2,
+      "reading": "當滋腎水以生肝木益脾土以生肺金乃雜用瀉"
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 3,
+      "reading": "肝火等藥歿於仲春之月"
+    }
+  ],
+  "case_boundary": "第32页右8列起，右9列接左1列，左3列止「仲春之月」，左4列另起妇人案。",
+  "compared_body_characters": 86,
+  "witness_body_characters": 86,
+  "differences": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P086",
+      "source_start_char": 3,
+      "source_end_char_exclusive": 4,
+      "working": "侄",
+      "scan": "姪",
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 8,
+      "column_character_index_in_excerpt": 4
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P086",
+      "source_start_char": 9,
+      "source_end_char_exclusive": 10,
+      "working": "僕",
+      "scan": "仆",
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 8,
+      "column_character_index_in_excerpt": 10
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P086",
+      "source_start_char": 22,
+      "source_end_char_exclusive": 23,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 9,
+      "column_character_index_in_excerpt": 1
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P086",
+      "source_start_char": 23,
+      "source_end_char_exclusive": 24,
+      "working": "洪",
+      "scan": "弦",
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 9,
+      "column_character_index_in_excerpt": 2
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P086",
+      "source_start_char": 24,
+      "source_end_char_exclusive": 25,
+      "working": "弦",
+      "scan": "洪",
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 9,
+      "column_character_index_in_excerpt": 3
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P086",
+      "source_start_char": 31,
+      "source_end_char_exclusive": 32,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 9,
+      "column_character_index_in_excerpt": 8
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "「侄／姪」写侄，保留田宗伯亲属称谓与仲秋、至春、仲春三处时间。",
+  "pending": [
+    {
+      "term": "肝脉洪弦／肝脉弦洪",
+      "reason": "底本首处「洪弦」、复述「弦洪」，书影两处均为「弦洪」。正文依底本保留次序异文，待其他见证复核。"
+    }
+  ]
+}

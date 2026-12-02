@@ -1,0 +1,168 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P068-1",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "75e73fb4dafef74e91af1a68f3374036fcdb55fcc731b2b3bc98a734101ed508",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P068",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 112,
+      "raw_quote": "鄭吏部素有濕痰，孟冬墜馬，服辛熱破血之藥，遍身作痛，發熱口乾，脈大而滑，此熱劑激動痰火為患耳。治以清燥湯去人參、當歸、黃耆，加黃芩、山梔、半夏、黃柏，熱痛頓去，患處少愈更；用二陳、羌活、桔梗、蒼朮、黃柏、薑製生地、當歸遂痊。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 27,
+      "page_half": "left",
+      "column_from_right": 6,
+      "reading": "鄭吏部素有濕痰孟冬墜馬服辛熱破血之藥遍"
+    },
+    {
+      "pdf_page": 27,
+      "page_half": "left",
+      "column_from_right": 7,
+      "reading": "身作痛發熱口乾脉大而滑此熱劑激動痰火為"
+    },
+    {
+      "pdf_page": 27,
+      "page_half": "left",
+      "column_from_right": 8,
+      "reading": "患耳治以清燥湯去人參當歸黄芪加黄芩山梔"
+    },
+    {
+      "pdf_page": 27,
+      "page_half": "left",
+      "column_from_right": 9,
+      "reading": "半夏黄栢熱痛頓去患處少愈更用二陳羌活桔"
+    },
+    {
+      "pdf_page": 28,
+      "page_half": "right",
+      "column_from_right": 1,
+      "reading": "梗蒼术黄栢薑製生地當歸遂痊"
+    }
+  ],
+  "case_boundary": "第27页左6列起，左9列末「桔」接第28页右1列「梗」，同列止「遂痊」，右2列起后续标题。",
+  "compared_body_characters": 89,
+  "witness_body_characters": 89,
+  "differences": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P068",
+      "source_start_char": 31,
+      "source_end_char_exclusive": 32,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 27,
+      "page_half": "left",
+      "column_from_right": 7,
+      "column_character_index_in_excerpt": 8
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P068",
+      "source_start_char": 59,
+      "source_end_char_exclusive": 60,
+      "working": "黃",
+      "scan": "黄",
+      "pdf_page": 27,
+      "page_half": "left",
+      "column_from_right": 8,
+      "column_character_index_in_excerpt": 13
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P068",
+      "source_start_char": 60,
+      "source_end_char_exclusive": 61,
+      "working": "耆",
+      "scan": "芪",
+      "pdf_page": 27,
+      "page_half": "left",
+      "column_from_right": 8,
+      "column_character_index_in_excerpt": 14
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P068",
+      "source_start_char": 63,
+      "source_end_char_exclusive": 64,
+      "working": "黃",
+      "scan": "黄",
+      "pdf_page": 27,
+      "page_half": "left",
+      "column_from_right": 8,
+      "column_character_index_in_excerpt": 16
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P068",
+      "source_start_char": 72,
+      "source_end_char_exclusive": 73,
+      "working": "黃",
+      "scan": "黄",
+      "pdf_page": 27,
+      "page_half": "left",
+      "column_from_right": 9,
+      "column_character_index_in_excerpt": 3
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P068",
+      "source_start_char": 73,
+      "source_end_char_exclusive": 74,
+      "working": "柏",
+      "scan": "栢",
+      "pdf_page": 27,
+      "page_half": "left",
+      "column_from_right": 9,
+      "column_character_index_in_excerpt": 4
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P068",
+      "source_start_char": 97,
+      "source_end_char_exclusive": 98,
+      "working": "朮",
+      "scan": "术",
+      "pdf_page": 28,
+      "page_half": "right",
+      "column_from_right": 1,
+      "column_character_index_in_excerpt": 3
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P068",
+      "source_start_char": 99,
+      "source_end_char_exclusive": 100,
+      "working": "黃",
+      "scan": "黄",
+      "pdf_page": 28,
+      "page_half": "right",
+      "column_from_right": 1,
+      "column_character_index_in_excerpt": 4
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P068",
+      "source_start_char": 100,
+      "source_end_char_exclusive": 101,
+      "working": "柏",
+      "scan": "栢",
+      "pdf_page": 28,
+      "page_half": "right",
+      "column_from_right": 1,
+      "column_character_index_in_excerpt": 5
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "保留「郑吏部」「孟冬」、清燥汤去药与加药的顺序。「黃耆／黄芪」写黄芪。",
+  "pending": [
+    {
+      "term": "少愈更；用",
+      "reason": "冻结底本在「更」后断，书影连续为「少愈更用」，待复核标点，暂保留冻结正文原标点。"
+    }
+  ]
+}

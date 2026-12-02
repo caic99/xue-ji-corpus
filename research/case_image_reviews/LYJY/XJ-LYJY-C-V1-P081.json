@@ -1,0 +1,99 @@
+{
+  "case_id": "XJ-LYJY-C-V1-P081",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "be9f519c7fa7b63dd4349dc153c57f3814e0e5962308d1d3d251e8b02290e8cb",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-LYJY-V1-P081",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 65,
+      "raw_quote": "一男子面起赤暈，時或發腫，擘手亦然，搔起白屑，服癘風藥，內熱體倦，脈大而虛，此因元氣虛而陰血復傷。用六味地黃丸、補中益氣湯而尋愈。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 8,
+      "reading": "一男子面起赤暈時或發腫臂手亦然搔起白屑"
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 9,
+      "reading": "服癘風藥内熱體倦脉大而虛此因元氣虛而陰"
+    },
+    {
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 1,
+      "reading": "血復傷用六味地黄丸補中益氣湯而尋愈"
+    }
+  ],
+  "case_boundary": "第32页右8列起，右9列末「陰」接左1列首「血」，左2列起「一男子兩目俱赤」。",
+  "compared_body_characters": 55,
+  "differences": [
+    {
+      "source_ref": "XJ-LYJY-V1-P081",
+      "source_start_char": 13,
+      "source_end_char_exclusive": 14,
+      "working": "擘",
+      "scan": "臂",
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 8,
+      "column_character_index_in_excerpt": 12
+    },
+    {
+      "source_ref": "XJ-LYJY-V1-P081",
+      "source_start_char": 28,
+      "source_end_char_exclusive": 29,
+      "working": "內",
+      "scan": "内",
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 9,
+      "column_character_index_in_excerpt": 5
+    },
+    {
+      "source_ref": "XJ-LYJY-V1-P081",
+      "source_start_char": 33,
+      "source_end_char_exclusive": 34,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 32,
+      "page_half": "right",
+      "column_from_right": 9,
+      "column_character_index_in_excerpt": 9
+    },
+    {
+      "source_ref": "XJ-LYJY-V1-P081",
+      "source_start_char": 53,
+      "source_end_char_exclusive": 54,
+      "working": "黃",
+      "scan": "黄",
+      "pdf_page": 32,
+      "page_half": "left",
+      "column_from_right": 1,
+      "column_character_index_in_excerpt": 8
+    }
+  ],
+  "editorial_decision": "正文依冻结底本保留「擘手」。底本「擘手」，书影复读作「臂手」，两读可能涉及不同部位。",
+  "pending": [
+    {
+      "term": "擘手／臂手",
+      "reason": "第32页右8列该字上部为辟，肉旁部件形态倾向臂。按冻结底本暂写擘手，待独立见证复核。"
+    }
+  ]
+}

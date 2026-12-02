@@ -1,0 +1,102 @@
+{
+  "case_id": "XJ-ZTLY-C-V1-P021-1",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "6d03831530cdd1e9c1917231580b9db8fe38274898211ac101682258029ac29c",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0011",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/NCL-06248-0011_%E6%AD%A3%E9%AB%94%E9%A1%9E%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P021",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 80,
+      "raw_quote": "有一患者，煩躁面赤，口乾作渴，脈洪大，按之如無。余曰：此血虛發躁也，遂以當歸補血湯二劑即止。後日晡發熱，更以四物加柴胡、牡丹、地骨、黃柏、知母治之，熱退而瘡斂。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 7,
+      "reading": "有一患者煩躁面赤口乾作渴脉洪大按之如無"
+    },
+    {
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 8,
+      "reading": "余曰此血虛發躁也遂以當歸補血湯二劑即止"
+    },
+    {
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 9,
+      "reading": "後日晡發熱更以四物加柴胡牡丹地骨黄栢知"
+    },
+    {
+      "pdf_page": 12,
+      "page_half": "left",
+      "column_from_right": 1,
+      "reading": "母治之熱退而瘡歛"
+    }
+  ],
+  "case_boundary": "第12页右7列起，右9列「知」与左1列「母」接读，左1列「而瘡歛」后为东垣引文。",
+  "compared_body_characters": 65,
+  "witness_body_characters": 65,
+  "differences": [
+    {
+      "source_ref": "XJ-ZTLY-V1-P021",
+      "source_start_char": 15,
+      "source_end_char_exclusive": 16,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 7,
+      "column_character_index_in_excerpt": 13
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P021",
+      "source_start_char": 66,
+      "source_end_char_exclusive": 67,
+      "working": "黃",
+      "scan": "黄",
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 9,
+      "column_character_index_in_excerpt": 17
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P021",
+      "source_start_char": 67,
+      "source_end_char_exclusive": 68,
+      "working": "柏",
+      "scan": "栢",
+      "pdf_page": 12,
+      "page_half": "right",
+      "column_from_right": 9,
+      "column_character_index_in_excerpt": 18
+    },
+    {
+      "source_ref": "XJ-ZTLY-V1-P021",
+      "source_start_char": 78,
+      "source_end_char_exclusive": 79,
+      "working": "斂",
+      "scan": "歛",
+      "pdf_page": 12,
+      "page_half": "left",
+      "column_from_right": 1,
+      "column_character_index_in_excerpt": 8
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "保留当归补血汤二剂、随后日晡发热再用四物的原次序。牡丹、地骨依原药名简称，案后东垣引语另段。",
+  "pending": []
+}

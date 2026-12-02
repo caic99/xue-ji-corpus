@@ -1,0 +1,130 @@
+{
+  "case_id": "XJ-LYJY-C-V2-P002",
+  "evidence_baseline_commit": "59f1e55f8742d80a2c005cd73821385b9fb78777",
+  "source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "case_text_sha256": "ed10364ee5a76e115f3c636cae854b0e342f145c22fc8ee768dc34c924670f04",
+  "method": "model_visual_full_case_comparison_from_browser_pdf_viewer",
+  "human_adjudication": "pending",
+  "expert_collated_cases": 0,
+  "specified_glyph_spot_checks_counted_as_full_cases": false,
+  "initial_query_eligible": false,
+  "witness_edition": "日本承應三年（1654）刊本，國家圖書館藏本，NCL-06248-0010",
+  "witness_pdf_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/NCL-06248-0010_%E7%99%98%E7%98%8D%E6%A9%9F%E8%A6%81.pdf",
+  "witness_register": "research/scan_reviews/LYJY_target_spots_2026-10-28.json",
+  "page_numbering": "one-based PDF pages; columns from right within each half",
+  "transcription_policy": "正文大字，异体依书影录写，小字训点与旁注不入正文。",
+  "working_case_evidence": [
+    {
+      "source_ref": "XJ-LYJY-V2-P002",
+      "source_start_char": 0,
+      "source_end_char_exclusive": 131,
+      "raw_quote": "一男子善怒面青，腿內臁患癬類，色赤作癢，或為砭刺出血，發熱焮腫作痛，服消風散而益甚，服遇仙丹，愈加皮熱作渴，仍服之，膿水淋漓，其脈洪數，左關為甚。余謂肝經血虛，火內動復傷其血而瘡甚耳。先用柴胡清肝散數劑，又用四物、山梔治之，諸症漸愈；用八珍湯地黃丸，兩月餘而痊。"
+    }
+  ],
+  "scan_columns": [
+    {
+      "pdf_page": 43,
+      "page_half": "right",
+      "column_from_right": 4,
+      "reading": "一男子善怒面青腿内臁患癬類色赤作癢或為"
+    },
+    {
+      "pdf_page": 43,
+      "page_half": "right",
+      "column_from_right": 5,
+      "reading": "砭刺出血發熱焮腫作痛服消風散而益甚服遇"
+    },
+    {
+      "pdf_page": 43,
+      "page_half": "right",
+      "column_from_right": 6,
+      "reading": "仙丹愈加發熱作渴仍服之膿水淋漓其脉洪數"
+    },
+    {
+      "pdf_page": 43,
+      "page_half": "right",
+      "column_from_right": 7,
+      "reading": "左關為甚余謂肝經血虛火内動復傷其血而瘡"
+    },
+    {
+      "pdf_page": 43,
+      "page_half": "right",
+      "column_from_right": 8,
+      "reading": "甚耳先用柴胡清肝散數劑又用四物山梔治之"
+    },
+    {
+      "pdf_page": 43,
+      "page_half": "right",
+      "column_from_right": 9,
+      "reading": "諸症漸愈用八珍湯地黄丸兩月餘而痊"
+    }
+  ],
+  "case_boundary": "第43页右4列始、右9列止「而痊」。同页左1列另起「一男子面赤作渴」。",
+  "compared_body_characters": 111,
+  "witness_body_characters": 111,
+  "differences": [
+    {
+      "source_ref": "XJ-LYJY-V2-P002",
+      "source_start_char": 9,
+      "source_end_char_exclusive": 10,
+      "working": "內",
+      "scan": "内",
+      "pdf_page": 43,
+      "page_half": "right",
+      "column_from_right": 4,
+      "column_character_index_in_excerpt": 9
+    },
+    {
+      "source_ref": "XJ-LYJY-V2-P002",
+      "source_start_char": 49,
+      "source_end_char_exclusive": 50,
+      "working": "皮",
+      "scan": "發",
+      "pdf_page": 43,
+      "page_half": "right",
+      "column_from_right": 6,
+      "column_character_index_in_excerpt": 5
+    },
+    {
+      "source_ref": "XJ-LYJY-V2-P002",
+      "source_start_char": 64,
+      "source_end_char_exclusive": 65,
+      "working": "脈",
+      "scan": "脉",
+      "pdf_page": 43,
+      "page_half": "right",
+      "column_from_right": 6,
+      "column_character_index_in_excerpt": 17
+    },
+    {
+      "source_ref": "XJ-LYJY-V2-P002",
+      "source_start_char": 81,
+      "source_end_char_exclusive": 82,
+      "working": "內",
+      "scan": "内",
+      "pdf_page": 43,
+      "page_half": "right",
+      "column_from_right": 7,
+      "column_character_index_in_excerpt": 12
+    },
+    {
+      "source_ref": "XJ-LYJY-V2-P002",
+      "source_start_char": 122,
+      "source_end_char_exclusive": 123,
+      "working": "黃",
+      "scan": "黄",
+      "pdf_page": 43,
+      "page_half": "right",
+      "column_from_right": 9,
+      "column_character_index_in_excerpt": 10
+    }
+  ],
+  "block_differences": [],
+  "editorial_decision": "保留「腿内臁」「四物、山栀」「八珍汤地黄丸」及原先后。症候异文暂依底本。",
+  "pending": [
+    {
+      "term": "皮热／发热",
+      "reason": "冻结底本「愈加皮熱」，书影「愈加發熱」，同位确见發字形。正文依底本保留皮热，待异本互证。"
+    }
+  ]
+}
