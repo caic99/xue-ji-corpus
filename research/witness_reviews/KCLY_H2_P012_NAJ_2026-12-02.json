@@ -1,0 +1,26 @@
+{
+  "case_id": "XJ-KCLY-C-H2-P012-1",
+  "review_date": "2026-12-02",
+  "human_adjudication": "pending",
+  "scope": "corroborating_witness_not_separate_case_count",
+  "holding_institution": "日本国立公文书馆内阁文库",
+  "title": "薛氏医按 · 口歯類要巻１",
+  "shelfmark": "302-0001-0038",
+  "catalogue_url": "https://www.digital.archives.go.jp/item/578380",
+  "manifest_url": "https://www.digital.archives.go.jp/api/iiif/578380/manifest.json",
+  "manifest_sha256": "04985f15eaa8af02bfabcd6626ec6063650b1590677ba73c156da3350133cbd4",
+  "canvas_ordinal": 8,
+  "canvas_uri": "https://www.digital.archives.go.jp/api/iiif/578380/canvas/C103127630000",
+  "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127630000/iiif/M1000000000000091687_0008.jp2/full/max/0/native.jpg",
+  "image_sha256": "fc5dc3b4cba66b0a098787ff5545ae28bb8d8fac6586acbac71ba9290eaf0a3a",
+  "page_half": "left",
+  "column_locations": [
+    7,
+    8
+  ],
+  "scan_columns": [
+    "一男子口臭牙齦赤爛腿膝痿軟或用黃栢等藥益",
+    "甚時或口醎此腎經虛熱余用六味丸悉瘥"
+  ],
+  "finding": "左第8列「時或口」后字左作酉，读「醎」。左第7列可见「黃栢」。与国图藏本同读；两份馆藏的刻印关系未核定。"
+}

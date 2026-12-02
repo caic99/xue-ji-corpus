@@ -151,7 +151,7 @@ def summarize(row, extra_rows=None):
             'equal_length_different_positions':pdf['different_character_positions']+sum(len(case['differences']) for case in iiif),
             'reviewed_block_difference_events':pdf['reviewed_block_difference_events']+
                 sum(len(case.get('block_differences', [])) for case in iiif),
-            'pending_model_image_readings':pdf['pending_model_image_readings'],
+            'pending_model_image_readings':pdf.get('pending_model_image_readings', 0),
             'viewed_iiif_canvases':len({canvas['canvas_uri'] for case in iiif for canvas in case['viewed_canvases']}),
             'page_counting_note':'IIIF canvases are not PDF pages; manifest identifiers retained separately',
             'expert_collated_cases':0,'initial_query_exported':0}

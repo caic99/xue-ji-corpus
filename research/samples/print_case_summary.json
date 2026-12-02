@@ -1,6 +1,6 @@
 {
   "scope": "full_case_model_image_comparisons_not_expert_collation",
-  "cases": 128,
+  "cases": 129,
   "case_ids": [
     "XJ-BYCY-C-V5-L0021",
     "XJ-BYCY-C-V5-L0026",
@@ -24,6 +24,7 @@
     "XJ-KCLY-C-H2-P004-1",
     "XJ-KCLY-C-H2-P005-1",
     "XJ-KCLY-C-H2-P008-1",
+    "XJ-KCLY-C-H2-P012-1",
     "XJ-KCLY-C-H3-P005-1",
     "XJ-KCLY-C-H3-P012-1",
     "XJ-KCLY-C-H3-P014-1",
@@ -131,23 +132,19 @@
     "XJ-ZTLY-C-V1-P109-1",
     "XJ-ZTLY-C-V1-P112-1"
   ],
-  "compared_body_characters": 10248,
-  "different_character_positions": 276,
-  "unique_pdf_pages": 112,
+  "compared_body_characters": 10285,
+  "different_character_positions": 278,
+  "unique_pdf_pages": 113,
   "expert_collated_cases": 0,
   "initial_query_exported": 0,
   "reviewed_block_cases": 4,
   "reviewed_block_difference_events": 25,
   "counting_note": "different_character_positions covers equal-length cases only; block events reported separately",
   "boundary_only_pdf_pages": 1,
-  "unique_pdf_pages_including_boundary_checks": 113,
-  "pending_model_image_readings": 1,
-  "pending_case_ids": [
-    "XJ-KCLY-C-H2-P012-1"
-  ],
+  "unique_pdf_pages_including_boundary_checks": 114,
   "cases_by_work": {
     "BYCY": 13,
-    "KCLY": 15,
+    "KCLY": 16,
     "LYJY": 20,
     "NKCZ": 20,
     "NKZY": 20,
@@ -156,7 +153,7 @@
   },
   "compared_body_characters_by_work": {
     "BYCY": 874,
-    "KCLY": 1111,
+    "KCLY": 1148,
     "LYJY": 1524,
     "NKCZ": 1216,
     "NKZY": 1791,
