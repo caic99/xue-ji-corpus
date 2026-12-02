@@ -1,0 +1,33 @@
+{
+  "version": "0.1.0",
+  "round": 1,
+  "baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "data_commit": "decca026a32727180b110e4855bc45f3931c82ee",
+  "branch": "research/ke01-symptom-semantics",
+  "books_read": 8,
+  "cases_read": 16,
+  "sample_total": 160,
+  "corpus_cases": 1532,
+  "development_cases": 12,
+  "holdout_cases": 4,
+  "mappings": 47,
+  "negative_rules": 12,
+  "smoke_tests": 9,
+  "expert_accepted": 0,
+  "default_admitted": 0,
+  "raw_term_spans_verified": 0,
+  "full_inventory_complete": false,
+  "validation": {
+    "js_exact_span_and_smoke": "passed",
+    "python": "not_run",
+    "upstream_validators": "not_run",
+    "blocked_by": "container DNS resolution failure for github.com"
+  },
+  "next": [
+    "full corpus inventory",
+    "verify raw glyph spans and original source eligibility",
+    "context parser and independent held-out test",
+    "expand 100 then 300+ mappings"
+  ],
+  "pr_status": "not yet created when state written"
+}
