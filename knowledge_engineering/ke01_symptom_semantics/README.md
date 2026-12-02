@@ -33,3 +33,11 @@ pilot_v0_1.json：A modern_variants（全部 AI 合成）；B concepts（本地�
 |[HPO](https://hpo.jax.org/)|现代医学表型本体|固定版本、中文词汇许可及具体下载待核；仅症状描述|
 |[Symptoms in Chinese](https://lod-cloud.net/dataset/symptoms-in-chinese/)|LOD目录登记 CC BY，结构化中文症状|原始网站与病历衍生权利待核，不导入疾病边|
 |[2026 症状归一化研究](https://medinform.jmir.org/2026/1/e85825/)|论文；数据因隐私不公开|仅方法参考|
+
+## Round 02 — authoritative overlay (v0.2)
+
+Do not treat v0.1 source_case_spans as authoritative: `raw_evidence_v0_2.json` replaces them for the first 47 mappings, including four case-span extraction corrections. `pilot_batch_02_v0_2.json` adds 30 mappings (IDs 0048–0077), 29 new concepts and one reused concept; all 77 raw term spans verified against fixed source blob e8459e27e93711c44357fafcf7d106f97ecaca26. Evidence records are not independent expert image collation. For the first 47, 43 literals are found in the registered witness transcription, four differ. The second batch inherits registered review links; witness literals not separately compared yet. No default or clinical admissions. A negative assertion is an observation of absence, not a positive symptom. New batch records phase; initial 47 still require phase/subject reconciliation before retrieval use.
+
+`inventory_case_quotes_v0_2.jsonl`: full corpus case-level candidate inventory, 1532 cases from 5361 source records, 1284 exact nonempty legacy quotes, 244 missing fields (all LYJY/BYCY), four empty. Not an exhaustive symptom vocabulary or expert annotation. `context_parser_v0_2.cjs` and `context_smoke_v0_2.json`: exact-alias experimental parser and 22 synthetic smoke fixtures; all passed after fixing cross-clause resolution, not independent evaluation. Default presenting time explicitly marked as assumed, not sourced; ambiguous scope withheld. No automatic diagnosis or retrieval production integration.
+
+Read-only checks in a checkout: `python3 knowledge_engineering/ke01_symptom_semantics/validate_v0_2.py`, then original repository validators. Round 02 JS remote readback actually validated 77 raw spans, 30 new simplified spans and 1284 legacy quotes; Python/CI unverified. Round 01 JSON schema describes historical v0.1 only; v0.2 overlay schema consolidation pending.
