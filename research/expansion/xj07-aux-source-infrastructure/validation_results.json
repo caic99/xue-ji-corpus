@@ -1,0 +1,72 @@
+{
+  "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "research_commit": "3fce0e9c5fb75a5ca87a48e3e0fe7ce3c25c67b8",
+  "local_environment": {
+    "python": "3.15.0",
+    "node": "24.22.3",
+    "ghostscript": "10.08.0"
+  },
+  "local_runs": [
+    {
+      "command": "python3 validate.py KR3e0070_074.txt",
+      "exit_code": 0,
+      "output": "22 candidate spans verified; source SHA-256: 961a97a71d40a7ab5507c87ddf295569e186467a82439143384821d5c7cea62f"
+    },
+    {
+      "command": "python3 validate_readings_b02a.py KR3e0070_074.txt",
+      "exit_code": 0,
+      "output": "22 normalized readings, exact source line hashes and statuses passed"
+    },
+    {
+      "command": "node repeat_search.cjs CORE.md KR3e0070_074.txt case_candidates.jsonl",
+      "exit_code": 0,
+      "core_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "result": {
+        "sources": 5361,
+        "core_cases": 1532,
+        "queries": 22,
+        "returned_matches": 180
+      }
+    },
+    {
+      "command": "python3 research/check_publication.py",
+      "scope": "固定 main 程序及固定 head 的 19 个主研究文件，临时 Git 索引",
+      "exit_code": 1,
+      "result": "readings_b02a.jsonl:19，candidate XJ07-WKJY-074-019，reading_note 命中两个汉字的词项规则"
+    },
+    {
+      "command": "python3 research/check_publication.py and validate_readings_b02a.py",
+      "scope": "temporary copy only, single reading_note edit as proposed in HANDOFF.md",
+      "exit_code": 0,
+      "result": "36 staged consolidated UTF-8 files checked with zero findings; all 22 readings still pass"
+    }
+  ],
+  "exact_full_local_workflow": {
+    "status": "not_run",
+    "reason": "git clone DNS failure; OpenCC package unavailable; accessible corpus blob is exact but local checkout lacks full baseline tree"
+  },
+  "remote_runs": [
+    {
+      "type": "upstream_push",
+      "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "url": "https://github.com/caic99/xue-ji-corpus/actions/runs/46865525303",
+      "result": "success"
+    },
+    {
+      "type": "upstream_pull_request",
+      "commit": "3fce0e9c5fb75a5ca87a48e3e0fe7ce3c25c67b8",
+      "url": "https://github.com/caic99/xue-ji-corpus/actions/runs/46922217410",
+      "result": "failure",
+      "failed_step": "Publication metadata boundary",
+      "file": "readings_b02a.jsonl",
+      "line": 19,
+      "next_step": "simplified reading tests skipped"
+    },
+    {
+      "type": "fork_push",
+      "commit": "3fce0e9c5fb75a5ca87a48e3e0fe7ce3c25c67b8",
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46921901353",
+      "result": "same failure"
+    }
+  ]
+}

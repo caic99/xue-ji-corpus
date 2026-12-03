@@ -1,0 +1,19 @@
+{
+  "batch": "XJ07-AUX-B01",
+  "date": "2026-12-03",
+  "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "main_research_commit": "3fce0e9c5fb75a5ca87a48e3e0fe7ce3c25c67b8",
+  "aux_branch": "research/xj07-aux-source-infrastructure",
+  "jicheng_commit": "4e95fff6c57bad2401bff023b64c1d59caa41503",
+  "kanripo_commit": "051f31b57f1d75235813ede19ab715293d124598",
+  "verified_electronic_blobs": 7,
+  "pdf_downloads": 1,
+  "pdf_rendered_pages": 124,
+  "physically_located_candidates": 22,
+  "distinct_mapped_pages": 13,
+  "pending": [
+    "嘉靖 05933 定位及授权",
+    "外科心法与外科经验方其他见证的实际影像",
+    "全流程本地复现"
+  ]
+}
