@@ -1,8 +1,8 @@
 {
-  "version": "0.3.2",
+  "version": "0.3.3",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/ke02-formula-knowledge",
-  "stage": "B04b_text_scope_and_KE03_candidate_linkage",
+  "stage": "B04c_text_scope_and_KE03_candidate_linkage",
   "summary": {
     "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
     "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
@@ -97,9 +97,9 @@
     "coverage_note": "Exact raw group-label mentions within individual source spans, longest match, not all aliases or unnamed prescriptions. Label buckets not identity counts. No clinical default access."
   },
   "remaining": [
-    "B04a/b Python and Schema acceptance",
-    "8 independent witness rechecks",
-    "38 remaining version textual scope reviews",
+    "B04c Python and Schema acceptance",
+    "8 existing independent witness rechecks plus B04c abbreviated dose text caveat",
+    "28 remaining version textual scope reviews",
     "796 unresolved usage roles",
     "external historical source audit",
     "50-label expansion",
@@ -258,5 +258,50 @@
     "open_witness_issues": 8,
     "new_images_viewed": 0,
     "clinical_default": false
+  },
+  "round4c": {
+    "batch": "B04c",
+    "parent": "8edeb6281ed7a56b89f73798a1f9b364c0876e73",
+    "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+    "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+    "ke03_commit": "a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f",
+    "scope_rows": 10,
+    "cumulative_reviewed_versions": 30,
+    "remaining_version_text_review": 28,
+    "dose_scope_candidates": 31,
+    "processing_candidates": 20,
+    "method_evidence_count": 9,
+    "ke03_candidate_links": 82,
+    "ke03_link_status": {
+      "exact_span_candidate_only": 65,
+      "no_exact_span_match": 17
+    },
+    "open_witness_issues": 8,
+    "new_images_viewed": 0,
+    "clinical_default": false,
+    "validation_method": "JavaScript exact fixed-corpus source spans, existing B04 schema keywords, fixed KE03 exact joins; independent Python not run",
+    "assertions": 10359,
+    "version_ids": [
+      "KE02-V-XJ-LZWKFH-F-V5-P080",
+      "KE02-V-XJ-NKZY-F-V1-P166",
+      "KE02-V-XJ-NKCZ-F-V2-P100",
+      "KE02-V-XJ-LZWKFH-F-V2-P028",
+      "KE02-V-XJ-KCLY-F-H13-P017",
+      "KE02-V-XJ-ZTLY-F-V2-P063",
+      "KE02-V-XJ-LYJY-F-V3-P058",
+      "KE02-V-XJ-NKZY-F-V1-P177",
+      "KE02-V-XJ-KCLY-F-H13-P109",
+      "KE02-V-XJ-ZTLY-F-V2-P008"
+    ]
+  },
+  "b04ab_python_acceptance": {
+    "status": "success",
+    "source_commit": "15aac3f5be3d6bf8423bda5102d8d7c7797492c6",
+    "ci_commit": "0a0098b0331027e1ccbca3375be23132a31fdd36",
+    "run_id": 46924361899,
+    "job_id": 143614789874,
+    "scope_rows": 20,
+    "evidence_checks": 490,
+    "negative_schema_tests": 4
   }
 }
