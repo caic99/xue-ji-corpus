@@ -21,3 +21,11 @@ GitHub Actions 独立分支 research/ke02-python-acceptance，CI commit e9cfd32d
 
 ## B04b v0.3.2
 新增10见证，累计20/58。KE03固定提交 a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f，按同源字符跨度及方剂组号候选关联；无身份确认、无默认检索，原药名及炮制保留。书影8项仍open，未新读图。详见 round4b/。待专项Python验收。
+
+## 2026-12-03 / 续02 接续核验（不新增方剂数据）
+固定接续提交 15aac3f5be3d6bf8423bda5102d8d7c7797492c6。上游 PR #8 仍 open/draft、未合并，GitHub 报告 mergeable=true；上游 main 尚无本专项 state.json（404）。专项 CI 分支 research/ke02-b04b-acceptance 固定头 0a0098b0331027e1ccbca3375be23132a31fdd36，比研究头仅新增 CI workflow 与 CI_SCOPE.md。实际核查 run 46924361899 / job 143614789874 为 success，B03 loader 与 B04 sidecars and KE03 bridge 均成功；固定 KE03 a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f。原始日志输出 PASS：scope_rows=20, witness_open=8, exact_span_candidate_only=73, no_exact_span_match=21, evidence_checks=490, negative_schema_tests=4。链接 https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46924361899/job/143614789874 。原研究头 fork push validate-corpus run 46924222648 和上游 PR validate-corpus run 46925031388 均 success（仅覆盖此前研究头，非本补记提交）。state.json 中待验收字段为历史快照，以本补记为新增验收证据。无新增书影、方剂或身份判断；本轮不合并 PR，不开放临床默认检索。旧对话未提交本地文件无法确认。
+
+完成：恢复 B04b 断点并复核专项 Python 及上游 CI 结果；20/58 文本标注和 94 条 KE03 候选跨度关联保持原样。
+保存：原研究分支 CHECKPOINT.md 本补记；实际数据仍为固定研究提交 15aac3f5。
+验证：回读固定提交与 run 46924361899/job 143614789874，确认原始 PASS 日志；PR #8 未合并。
+接续：B04c 剩余38个版本按未审 version_id 去重，每批10个；优先8项独立书影疑点（实际图像未取得则保持 open），再处理796个未确认用方角色、外部历史文献及50方名扩展；不重跑已验收批次。
