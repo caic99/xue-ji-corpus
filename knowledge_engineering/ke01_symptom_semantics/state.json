@@ -19,8 +19,8 @@
   "full_inventory_complete": false,
   "validation": {
     "js_exact_span_and_smoke": "passed",
-    "python": "not_run_locally",
-    "upstream_validators": "round02 CI success",
+    "python": "not_run_locally; v0.1-v0.3 scripts passed pinned remote CI",
+    "upstream_validators": "round03 pinned isolated CI success; upstream PR head validate-corpus success",
     "blocked_by": "sandbox DNS unavailable; remote CI execution alternative established; direct Git not repaired",
     "remote_readback_exact_spans": 109,
     "diff_only_new_ke01_files": true,
@@ -33,12 +33,17 @@
     "isolated_ci_branch": "research/ke01-validation-v03",
     "isolated_ci_target": "80b8322aaeb993b3e1613b7d824ada09aac6e627",
     "isolated_ci_run": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46919784684",
-    "isolated_ci_status": "queued",
-    "isolated_ci_conclusion": null,
-    "schema_validation": "not executed with JSON Schema implementation"
+    "isolated_ci_status": "completed",
+    "isolated_ci_conclusion": "success",
+    "schema_validation": "not executed with JSON Schema implementation",
+    "latest_verified_upstream_head": "965a3d1201ce91ea522140e74d33f4692b496235",
+    "latest_verified_upstream_workflow": "validate-corpus: completed/success",
+    "pinned_to_head_delta": "CHECKPOINT.md, README.md, state.json, registered_witness_check_v0_3.json only; consolidated data and validators unchanged; witness JSON not covered by pinned CI",
+    "checked_on": "2026-12-03",
+    "last_data_validator_commit": "80b8322aaeb993b3e1613b7d824ada09aac6e627"
   },
   "next": [
-    "inspect isolated CI and repair actual failures",
+    "run actual JSON Schema validation on consolidated v0.3; independently validate witness check records",
     "manual adjudication of 565 literal occurrences and 54 no-hit cases",
     "independent evaluation and updated context parser test",
     "expand mapping inventory to 300+ and expert review"
