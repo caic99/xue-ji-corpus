@@ -1,0 +1,348 @@
+{
+  "version": "0.4.2-historical-visual-evidence",
+  "date": "2026-12-04",
+  "source_run": 47295230636,
+  "source_job": 144913025607,
+  "artifact": {
+    "id": 15822380359,
+    "zip_sha256": "ffb91adb4d22c9c76feb4be038ed336c429bb5d44494957a0740b59c45fd7293",
+    "expires": "2027-03-04T08:10:27Z",
+    "bytes": 39523488
+  },
+  "actual_readback": {
+    "archive_sha256_matched": true,
+    "kyushu_jpegs_verified": 13,
+    "nlc_pdf_sha256_matched": true,
+    "nlc_pdf_pages": 33
+  },
+  "retrieval_report": {
+    "kyushu": [
+      {
+        "page": 4,
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861682.tiff/full/max/0/default.jpg",
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p4",
+        "status": "image_bytes_verified",
+        "file": "kyushu-page-004.jpg",
+        "sha256": "d8ab591fa93839b1ec813aa310ab06d28a5a8c641fb90c6c19c235690c61e0b2",
+        "bytes": 2400303,
+        "size": [
+          7360,
+          4912
+        ]
+      },
+      {
+        "page": 5,
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861683.tiff/full/max/0/default.jpg",
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p5",
+        "status": "image_bytes_verified",
+        "file": "kyushu-page-005.jpg",
+        "sha256": "112d74d5362fbb300f53708911f21be7941e33da42a3470a9cfc19e8a23c8e85",
+        "bytes": 2512221,
+        "size": [
+          7360,
+          4912
+        ]
+      },
+      {
+        "page": 6,
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861684.tiff/full/max/0/default.jpg",
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p6",
+        "status": "image_bytes_verified",
+        "file": "kyushu-page-006.jpg",
+        "sha256": "dcea2f96fdb0d169d3c4a97c9a7970d9eb04967d43c570c62d89c0afdb8344fd",
+        "bytes": 2533044,
+        "size": [
+          7360,
+          4912
+        ]
+      },
+      {
+        "page": 7,
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861685.tiff/full/max/0/default.jpg",
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p7",
+        "status": "image_bytes_verified",
+        "file": "kyushu-page-007.jpg",
+        "sha256": "41ddc5790a697c16ffdf3060f8cbed5175b64748704432039607eff04b9b408c",
+        "bytes": 2546303,
+        "size": [
+          7360,
+          4912
+        ]
+      },
+      {
+        "page": 8,
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861686.tiff/full/max/0/default.jpg",
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p8",
+        "status": "image_bytes_verified",
+        "file": "kyushu-page-008.jpg",
+        "sha256": "f54885016bedb4d08f1f44b064e50741ac110b11553e9c7594adcc12b2f2fa2c",
+        "bytes": 2569237,
+        "size": [
+          7360,
+          4912
+        ]
+      },
+      {
+        "page": 9,
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861687.tiff/full/max/0/default.jpg",
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p9",
+        "status": "image_bytes_verified",
+        "file": "kyushu-page-009.jpg",
+        "sha256": "41b8105445918aedc34dae73ba92716c508c2834a212403b859e5f0c651d9146",
+        "bytes": 2560254,
+        "size": [
+          7360,
+          4912
+        ]
+      },
+      {
+        "page": 10,
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861688.tiff/full/max/0/default.jpg",
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p10",
+        "status": "image_bytes_verified",
+        "file": "kyushu-page-010.jpg",
+        "sha256": "0733045b4f75e8ab59218a8e9520605d7aa04fcb3fb6fb0fc4d5fa5a4a15188d",
+        "bytes": 2621209,
+        "size": [
+          7360,
+          4912
+        ]
+      },
+      {
+        "page": 11,
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861689.tiff/full/max/0/default.jpg",
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p11",
+        "status": "image_bytes_verified",
+        "file": "kyushu-page-011.jpg",
+        "sha256": "7f04707d0a5f1ef15b828ecfa822ae5d0dcb1fe9fc481a09480eedfe6aaf289f",
+        "bytes": 2572367,
+        "size": [
+          7360,
+          4912
+        ]
+      },
+      {
+        "page": 12,
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861690.tiff/full/max/0/default.jpg",
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p12",
+        "status": "image_bytes_verified",
+        "file": "kyushu-page-012.jpg",
+        "sha256": "c4d9a779d2725386c559685634affad0c16e409f1bfe1901e1ae5f8c33f7c2eb",
+        "bytes": 2576582,
+        "size": [
+          7360,
+          4912
+        ]
+      },
+      {
+        "page": 13,
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861691.tiff/full/max/0/default.jpg",
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p13",
+        "status": "image_bytes_verified",
+        "file": "kyushu-page-013.jpg",
+        "sha256": "58ea25100bd85d01cec278232d75e8c5460efe5c67f8ede4ad00e8d0d2b3e0ec",
+        "bytes": 2502536,
+        "size": [
+          7360,
+          4912
+        ]
+      },
+      {
+        "page": 14,
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861692.tiff/full/max/0/default.jpg",
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p14",
+        "status": "image_bytes_verified",
+        "file": "kyushu-page-014.jpg",
+        "sha256": "929d28c2fc3182952c340d52bae0f95ea1f5e7e9e8a98e89ca915b3b47fd9d8c",
+        "bytes": 2604897,
+        "size": [
+          7360,
+          4912
+        ]
+      },
+      {
+        "page": 15,
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861693.tiff/full/max/0/default.jpg",
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p15",
+        "status": "image_bytes_verified",
+        "file": "kyushu-page-015.jpg",
+        "sha256": "312829f91196f041681fa53ef2e7368a46f817d72f6955364f7d8bf6c7cc6c07",
+        "bytes": 2595664,
+        "size": [
+          7360,
+          4912
+        ]
+      },
+      {
+        "page": 16,
+        "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861694.tiff/full/max/0/default.jpg",
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p16",
+        "status": "image_bytes_verified",
+        "file": "kyushu-page-016.jpg",
+        "sha256": "08a6447e691e08786a60f73810cad61f3d3dafb9b253afe6865ceed9236151cb",
+        "bytes": 2643090,
+        "size": [
+          7360,
+          4912
+        ]
+      }
+    ],
+    "nlc12210": {
+      "status": "public_domain_scan_bytes_verified",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/NLC892-412004000784-402251_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E4%B8%89%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%AE%97%E6%96%87%E6%9B%B8%E9%99%A2%E5%85%83%E5%A4%A7%E5%BE%B7%E5%85%AD%E5%B9%B4%E5%88%BB%E6%9C%AC_%E7%AC%AC2%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
+      "pages": 33,
+      "bytes": 12598608,
+      "rights_source": "https://commons.wikimedia.org/wiki/File:NLC892-412004000784-402251_經史證類大觀本草_三十一卷_宗文書院元大德六年刻本_第2冊.pdf",
+      "rights": "Commons PD-scan/PDM; original institution conditions remain recorded separately",
+      "file": "nlc12210-volume01.pdf"
+    },
+    "visual_review": false,
+    "kyushu_rights": "public domain per Kyushu University Library item 4491619, source attribution retained"
+  },
+  "visual_review": {
+    "nlc_title_pdf_page": 1,
+    "body_anchor_pages": [
+      25,
+      27
+    ],
+    "kyushu_pages_screened": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "kyushu_observation": "卷34木部开头及柏、松、杉诸条；未定位桂条正文，不宣称桂心正文已核",
+    "target_scope": "四处短原文锚点，非整卷逐字校勘"
+  },
+  "records": [
+    {
+      "id": "KE03-HIST-NLC12210-001",
+      "concept_refs": [
+        "KE03-H-0047",
+        "KE03-H-0043"
+      ],
+      "form_refs": [],
+      "page": 25,
+      "half": "right",
+      "columns_from_right": [
+        6,
+        7
+      ],
+      "anchor": "凡用桂心厚朴杜仲秦皮木蘭之輩皆削去上虛軟甲錯處取裏有味者",
+      "finding": "原文在一般药材处理规则中单列桂心，说明去外层粗软部分并取内层的历史加工描述；不证明桂心与现代肉桂身份相同。",
+      "witness_id": "KE03-W-NLC12210-V1",
+      "volume": "卷之一",
+      "page_number_system": "PDF 1-based",
+      "column_counting": "half leaf from right, excluding margins",
+      "source_sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/NLC892-412004000784-402251_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E4%B8%89%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%AE%97%E6%96%87%E6%9B%B8%E9%99%A2%E5%85%83%E5%A4%A7%E5%BE%B7%E5%85%AD%E5%B9%B4%E5%88%BB%E6%9C%AC_%E7%AC%AC2%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "review": "model_visual_checked_original_pdf_render_pending_human_expert",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-HIST-NLC12210-002",
+      "concept_refs": [
+        "KE03-H-0041"
+      ],
+      "form_refs": [],
+      "page": 25,
+      "half": "right_then_left",
+      "columns_from_right": [
+        12
+      ],
+      "continuation": {
+        "page": 25,
+        "half": "left",
+        "columns_from_right": [
+          1
+        ]
+      },
+      "anchor": "橘皮半夏麻黃吳茱萸皆欲得陳久者良",
+      "finding": "橘皮列入文献所载陈久品名清单；支持陈皮历史名称比较，不认定橘皮与薛己原文陈皮完全等价或现代标准身份。",
+      "witness_id": "KE03-W-NLC12210-V1",
+      "volume": "卷之一",
+      "page_number_system": "PDF 1-based",
+      "column_counting": "half leaf from right, excluding margins",
+      "source_sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/NLC892-412004000784-402251_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E4%B8%89%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%AE%97%E6%96%87%E6%9B%B8%E9%99%A2%E5%85%83%E5%A4%A7%E5%BE%B7%E5%85%AD%E5%B9%B4%E5%88%BB%E6%9C%AC_%E7%AC%AC2%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "review": "model_visual_checked_original_pdf_render_pending_human_expert",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-HIST-NLC12210-003",
+      "concept_refs": [
+        "KE03-H-0006"
+      ],
+      "form_refs": [
+        "KE03-V03-F03"
+      ],
+      "page": 25,
+      "half": "right",
+      "columns_from_right": [
+        7
+      ],
+      "anchor": "茯苓豬苓削除黑皮",
+      "finding": "历史文本明确记录茯苓、猪苓去黑皮，不能将此直接等同现代白茯苓炮制标准。",
+      "witness_id": "KE03-W-NLC12210-V1",
+      "volume": "卷之一",
+      "page_number_system": "PDF 1-based",
+      "column_counting": "half leaf from right, excluding margins",
+      "source_sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/NLC892-412004000784-402251_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E4%B8%89%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%AE%97%E6%96%87%E6%9B%B8%E9%99%A2%E5%85%83%E5%A4%A7%E5%BE%B7%E5%85%AD%E5%B9%B4%E5%88%BB%E6%9C%AC_%E7%AC%AC2%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "review": "model_visual_checked_original_pdf_render_pending_human_expert",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-HIST-NLC12210-004",
+      "concept_refs": [
+        "KE03-H-0006",
+        "KE03-H-0007"
+      ],
+      "form_refs": [
+        "KE03-V03-F03",
+        "KE03-V03-F04"
+      ],
+      "page": 27,
+      "half": "right",
+      "columns_from_right": [
+        12
+      ],
+      "anchor": "凡茯苓芍藥補藥須白者瀉藥惟赤者",
+      "finding": "明确区分茯苓及芍药的白、赤色形态；本记录只保留历史分类证据，不纳入补泻理论或现代身份判断。",
+      "witness_id": "KE03-W-NLC12210-V1",
+      "volume": "卷之一",
+      "page_number_system": "PDF 1-based",
+      "column_counting": "half leaf from right, excluding margins",
+      "source_sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/NLC892-412004000784-402251_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E4%B8%89%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%AE%97%E6%96%87%E6%9B%B8%E9%99%A2%E5%85%83%E5%A4%A7%E5%BE%B7%E5%85%AD%E5%B9%B4%E5%88%BB%E6%9C%AC_%E7%AC%AC2%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "review": "model_visual_checked_original_pdf_render_pending_human_expert",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    }
+  ],
+  "policy": {
+    "clinical_use": false,
+    "default_reasoning": false,
+    "identity_resolved": false,
+    "external_theory_admission": false,
+    "human_review_pending": true
+  },
+  "rights": "NLC public-domain mirror scan; item-specific institution conditions retained; no PDF bytes copied into repository; workflow artifact temporary, preserve attribution."
+}
