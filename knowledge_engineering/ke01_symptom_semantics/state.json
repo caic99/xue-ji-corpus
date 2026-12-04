@@ -43,7 +43,7 @@
     "last_data_validator_commit": "80b8322aaeb993b3e1613b7d824ada09aac6e627"
   },
   "next": [
-    "identify isolated workflow run for e635cf8156b29f48a435deabca214a48a0c936eb; verify result and repair actual failures",
+    "Continuation 08 isolated CI passed; synchronize CHECKPOINT.md from state if available; resume remaining queue",
     "resume 152 cases and 426 literal mentions at XJ-LYJY-C-V1-P101",
     "normalize remaining 135 of 177 raw strings; expand index across all overlays with evidence, then independently check simplified and witness sources before formal mapping expansion",
     "independent image review, context/retrieval evaluation and expert approval before admission"
@@ -312,9 +312,11 @@
     "validation_script": "validate_context_batch03.py",
     "data_validation_target": "96d8088736971f5182796bdef879731d91026bf1",
     "validation_workflow_commit": "e635cf8156b29f48a435deabca214a48a0c936eb",
-    "validation_run_status": "workflow pushed; run status not yet checked",
-    "validation_run_conclusion": null,
+    "validation_run_status": "completed",
+    "validation_run_conclusion": "success",
     "remote_readback": "5361 frozen source records; 16 disjoint ordered cases, 64 original candidate indexes/spans/IDs, all bases present, nine nested containment checks, 41 distinct new expression spans, zero admissions",
-    "scope": "Selected model context review, not exhaustive annotation or expert gold. No independent new image or simplified review. All 64 original mentions present in narrative, not necessarily concurrent or current; nine nested duplicates excluded from independent count."
+    "scope": "Selected model context review, not exhaustive annotation or expert gold. No independent new image or simplified review. All 64 original mentions present in narrative, not necessarily concurrent or current; nine nested duplicates excluded from independent count.",
+    "validation_run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47332516211",
+    "checkpoint_note": "State is authoritative for continuation 08; CHECKPOINT.md append was not completed."
   }
 }
