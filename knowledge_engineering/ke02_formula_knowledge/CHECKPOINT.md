@@ -35,3 +35,6 @@ GitHub Actions 独立分支 research/ke02-python-acceptance，CI commit e9cfd32d
 
 ## B04c acceptance / 2026-12-04
 固定研究提交 4d579693e221e0bbe026471e63bd762992f4e02d；独立验收提交 c372ce3cc9c240daf0ccaaceb9bed3f620333460。专项 run 47075491260 / job 144145518123 success，原始日志 PASS：scope_rows=30, witness_open=8, exact_span_candidate_only=138, no_exact_span_match=38, evidence_checks=857, negative_schema_tests=4。全库 run 47075491240 在 publication metadata boundary 失败，定位为本文件第26行非研究元数据；已改为中性版本库状态描述，未更改检查规则或研究数据。全库复验待运行结果。
+
+## B04d / v0.3.4 (2026-12-04)
+新增10个单跨度明示组成版本，累计40/58，剩18；33剂量辖域、28炮制、10制服法证据，71条KE03候选跨度关联（63精确候选、8未匹配），累计247条（201/46）。固定原文和KE03提交不变。新增两处文本疑点：XJ-ZTLY-F-V2-P042共享剂量被单味剂量插断，保留非连续候选及 unresolved_punctuation_scope；XJ-KCLY-F-H13-P053原文黃連不改為黃芩，后续加减条件不并入基本组成及服法。既有8项书影疑点及B04c疑点不关闭。新增 round4d/validate.py 扩展固定证据、累计关联及疑点校验，生成JS检查与远端回读通过，实际Python验收待结果。修复后全库复验 run 47291520883，当前结论 pending。原始研究层仍关闭默认检索。下一批 B04e 先完成剩余9个单跨度明示版本；后续9个相对组成或多跨度版本应采用明确证据数组和相对操作，不得强制填入单跨度Schema。详见 state.json 与 round4d/validation.json。
