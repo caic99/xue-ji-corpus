@@ -43,10 +43,10 @@
     "last_data_validator_commit": "80b8322aaeb993b3e1613b7d824ada09aac6e627"
   },
   "next": [
-    "check run 47309998998 for repaired overlay validation; prior schema validation itself passed; repair any remaining failures",
-    "continue full-case semantic review from XJ-LYJY-C-V1-P072 or next unreviewed row in candidate file; preserve existing overlay IDs and exact source spans",
-    "review remaining 52 no-hit cases and extract independent candidate expressions; adjudicate 11 witness variants from actual images",
-    "independent context evaluation and lexicon expansion toward 300+, expert review before admissions"
+    "check both isolated runs 47309998998 and 47311061779; repair any actual failures and record exact revision",
+    "continue from XJ-LYJY-C-V1-P084; full case review and selected new expression candidates; 220 cases, 490 literal mentions, 52 no-hit cases remain",
+    "prioritize no-hit cases and independent original images for 11 witness variants; retain all previous overlays",
+    "extend authoritative mapping inventory only after evidence scope and source checks; independent retrieval evaluation and expert review before admissions"
   ],
   "pr_status": "open_draft",
   "pr_url": "https://github.com/caic99/xue-ji-corpus/pull/7",
@@ -75,7 +75,7 @@
   "authoritative_data": "consolidated_v0_3.json",
   "research_auto_admitted": 0,
   "clinical_admitted": 0,
-  "continuation": 2,
+  "continuation": 3,
   "continuation02": {
     "context_review": "context_review_batch01_v0_3.json",
     "witness_variant_review": "witness_variant_review_v0_3.json",
@@ -124,5 +124,41 @@
         "3408a93011086a0853c7b99552f0dfce69302070"
       ]
     }
+  },
+  "continuation03": {
+    "context_review": "context_review_batch02_v0_3.json",
+    "batch_cases": 12,
+    "batch_existing_literal_mentions": 44,
+    "batch_new_unmapped_symptom_expressions": 11,
+    "batch_assertions": {
+      "present": 43,
+      "resolved": 1
+    },
+    "batch_dispositions": {
+      "independent": 36,
+      "nested_duplicate": 4,
+      "outcome_followup": 1,
+      "exclude_positive": 1,
+      "explanatory_restatement": 2
+    },
+    "cumulative_context_review_cases": 24,
+    "cumulative_reviewed_mentions": 75,
+    "cumulative_reviewed_no_hit_cases": 2,
+    "cumulative_unmapped_symptom_expressions": 18,
+    "cumulative_temporal_attribute_only": 1,
+    "remaining_cases": 220,
+    "remaining_original_literal_mentions": 490,
+    "remaining_no_hit_cases": 52,
+    "next_case_id": "XJ-LYJY-C-V1-P084",
+    "mapping_count_unchanged": 109,
+    "validation_script": "validate_context_batch02.py",
+    "data_validation_target": "02dd031d309c99bdec30431bb714f4f1e20de91a",
+    "workflow_commit": "490b98c64822cc1d218f5efb3bd558f887240206",
+    "validation_run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47311061779",
+    "validation_run_status": "queued",
+    "validation_run_conclusion": null,
+    "prior_repair_run_status": "queued at last observation",
+    "remote_readback": "verified 24 disjoint case IDs, all 44 batch02 mention indexes and original spans/mapping references; creation-time exact raw source quotes and context bases verified",
+    "scope": "Model context labels, not exhaustive annotation, not independent expert review. Selected new expressions pending mapping. No admission."
   }
 }
