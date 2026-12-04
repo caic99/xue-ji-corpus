@@ -7,7 +7,7 @@
     "document_bytes_archived": false,
     "rights_scope": "metadata, links and independent summaries; no bulk redistribution without source-specific review",
     "temporary_artifacts_contain_originals": true,
-    "document_bytes_archived_scope": "永久仓库未保存原始字节；临时GitHub Actions artifacts保存九州大学17张原图和NLC12210卷一"
+    "document_bytes_archived_scope": "九州大学卷34 70张官方IIIF JPEG已通过fork独立Release长期保存；其余馆藏仍以来源链接或临时artifact保存，权利需逐项核实。"
   },
   "pharmacopoeia": {
     "edition": "2025 一部",
@@ -130,7 +130,18 @@
       "远志",
       "茯神",
       "橘红"
-    ]
+    ],
+    "context_review": {
+      "file": "unified/archive_and_context_b06.json",
+      "blob": "ce4bed13c1adc9d12b3810ec6a648686e1e4f06a",
+      "run_id": 47314806823,
+      "manual_field_review_pending": true,
+      "not_independent_fushen_monograph": true
+    },
+    "errata_review": {
+      "file": "round3/chp_edition_review_b05.json",
+      "scope": "one 2025-09-30 errata table, no direct B05 name matches; subsequent changes not exhaustively checked"
+    }
   },
   "historical_witnesses": [
     {
@@ -188,7 +199,7 @@
       "asset_url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/4491619.json",
       "local_sha256": null,
       "rights": "NDL书目登记 public domain；馆方具体引用条件另核",
-      "status": "manifest_and_17_public_domain_images_archived_in_two_temporary_artifacts",
+      "status": "full_volume_70_public_domain_iiif_jpegs_durably_archived",
       "page_locator": null,
       "scope": "桂、桂心；后出比较见证",
       "remote_retrieval": {
@@ -513,12 +524,41 @@
       "durable_archive_task": {
         "run_id": 47314333915,
         "workflow_commit": "9144fae224056f2631b6c86c482bd7b72c008fc9",
-        "status": "queued_at_checkpoint",
+        "status": "completed_release_readback_byte_equal",
         "target_tag": "ke03-source-kyushu-4491619-v1",
         "reuse_terms_url": "https://www.lib.kyushu-u.ac.jp/ja/reuse",
         "rights_metadata_url": "https://ndlsearch.ndl.go.jp/books/R100000092-I2324_4491619",
-        "notes": "Only official public-domain Kyushu unchanged JPEG images; no other institutions' scans or CHP text; not full asset archive until release byte readback passes."
-      }
+        "notes": "Only official public-domain Kyushu unchanged JPEG images; no other institutions' scans or CHP text; not full asset archive until release byte readback passes.",
+        "report": "unified/archive_and_context_b06.json",
+        "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-source-kyushu-4491619-v1",
+        "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-source-kyushu-4491619-v1/kyushu-4491619-vol34-original-jpeg.zip",
+        "sha256": "c98520f9a860dbc589cc0eb24874e47a1a47cb4bb33f4cb17491ae8e9c4c4029",
+        "bytes": 182716754,
+        "pages": 70,
+        "reused": 17,
+        "new": 53,
+        "screening_artifact_id": 15830132326
+      },
+      "derived_thumbnail_body_locator": [
+        {
+          "page_1based": 17,
+          "half": "right",
+          "observed": "桂 条起首",
+          "review": "derived_thumbnail_visual_locator_only"
+        },
+        {
+          "page_1based": 20,
+          "half": "left",
+          "observed": "桂心 小条",
+          "review": "derived_thumbnail_visual_locator_only"
+        },
+        {
+          "page_1based": 21,
+          "half": "right",
+          "observed": "牡桂 小条",
+          "review": "derived_thumbnail_visual_locator_only"
+        }
+      ]
     },
     {
       "id": "KE03-W-CADAL06048808",
@@ -685,8 +725,17 @@
     {
       "run_id": 47314333915,
       "workflow_commit": "9144fae224056f2631b6c86c482bd7b72c008fc9",
-      "status": "queued_at_checkpoint",
-      "scope": "PD Kyushu 4491619: reuse 17 verified JPEGs, acquire 53, durable release and readback"
+      "status": "completed_success_durable_release_readback_verified",
+      "scope": "PD Kyushu 4491619: reuse 17 verified JPEGs, acquire 53, durable release and readback",
+      "report": "unified/archive_and_context_b06.json",
+      "pages": 70,
+      "asset_sha256": "c98520f9a860dbc589cc0eb24874e47a1a47cb4bb33f4cb17491ae8e9c4c4029"
+    },
+    {
+      "run_id": 47314806823,
+      "status": "completed_success_context_tokens",
+      "report": "unified/archive_and_context_b06.json",
+      "scope": "six ambiguous definition contexts; Fushen entry-type conflict remains"
     }
   ],
   "verified_scan_scope": "四处短锚点；模型原始影像目视核对，非人工专家审定、非整卷校勘",
