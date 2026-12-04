@@ -75,6 +75,11 @@
       "bytes": 1086,
       "sha256": "f052cbaafe593aa46a7090de34ccbfc4f70fc6d8e7c9987334c1b8ad5372303e",
       "status": "homepage_only"
+    },
+    "browser_probe": {
+      "run_id": 47294145771,
+      "status": "runner_browser_install_failure_before_page_access",
+      "error": "Playwright does not support chromium on ubuntu26.04-x64"
     }
   },
   "historical_witnesses": [
@@ -85,20 +90,21 @@
       "edition": "元大德六年（1302）宗文書院刊本，31卷22冊，館方定年；楊守敬南宋本說有異議",
       "catalog": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=757dad5420194f9d94966bdab2e8e017fDcyNDA10.eZgo19IJ2aDrJgLGxgJ_TkHIqB2buBrd3FDtWYzl40k_&page=",
       "mirror": "https://commons.wikimedia.org/wiki/File:NCL-06212_1_經史證類大觀本草.pdf",
-      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/NCL-06212_1_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%89%89.pdf",
+      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/NCL-06212_1_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "reported_pages": 1000,
       "reported_sha1": "0ac7999bce376c03d5777951b7d16dcba7db849c",
       "local_sha256": null,
       "rights": "Commons PD-scan/PDM; original institution terms separately review",
-      "status": "catalogue_and_mirror_metadata_read_remote_http_404",
+      "status": "pdf_bytes_verified_not_visually_reviewed",
       "page_locator": null,
       "scope": "優先卷一合藥分劑等及各藥條；不可將冊數等同該PDF所含卷數",
       "remote_retrieval": {
-        "run_id": 47292283489,
-        "status": "not_retrieved",
-        "sha256": null,
-        "bytes": 0,
-        "error": "HTTP Error 404: Not Found"
+        "run_id": 47294145771,
+        "status": "pdf_bytes_verified_not_visually_reviewed",
+        "sha256": "f1f6fcafee7e040a3614fbf1a45419f68f76ef12a02c37c661bf7b9e1562a6f7",
+        "bytes": 127098513,
+        "pdf_pages": 1000,
+        "api_sha1": "0ac7999bce376c03d5777951b7d16dcba7db849c"
       }
     },
     {
@@ -107,19 +113,20 @@
       "holder": "中国国家图书馆",
       "edition": "元大德六年宗文书院刊本；善本18358，存17卷（2、13–24、28–31）",
       "mirror": "https://commons.wikimedia.org/wiki/File:NLC892-412004000777-148987_經史證類大觀本草_第1冊.pdf",
-      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/NLC892-412004000777-148987_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%89%89_%E7%AC%AC1%E5%86%8A.pdf",
+      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/NLC892-412004000777-148987_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E7%AC%AC1%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "reported_pages": 53,
       "local_sha256": null,
       "rights": "Commons PD-scan, 水印保留；馆方条件待核",
-      "status": "catalogue_and_mirror_metadata_read_remote_http_404",
+      "status": "pdf_bytes_verified_not_visually_reviewed",
       "page_locator": null,
       "scope": "第一冊为卷二，不能作卷一证据",
       "remote_retrieval": {
-        "run_id": 47292283489,
-        "status": "not_retrieved",
-        "sha256": null,
-        "bytes": 0,
-        "error": "HTTP Error 404: Not Found"
+        "run_id": 47294145771,
+        "status": "pdf_bytes_verified_not_visually_reviewed",
+        "sha256": "aeca74739e8d604fb3fed0ef771502fad99555da3adfb1095c2da0800860e281",
+        "bytes": 17063759,
+        "pdf_pages": 53,
+        "api_sha1": "0af2f2091212476073d2a6f2482e0b9b859c21a4"
       }
     },
     {
@@ -131,15 +138,85 @@
       "asset_url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/4491619.json",
       "local_sha256": null,
       "rights": "NDL书目登记 public domain；馆方具体引用条件另核",
-      "status": "iiif_manifest_bytes_verified_no_image_review",
+      "status": "manifest_and_four_public_domain_images_archived",
       "page_locator": null,
       "scope": "桂、桂心；后出比较见证",
       "remote_retrieval": {
-        "run_id": 47292283489,
-        "status": "iiif_manifest_bytes_verified_no_image_review",
-        "sha256": "a71a553eac197fdd55fb47624a9ac292108284182505113d0278afdc6de85115",
-        "bytes": 70160,
-        "canvases": 70
+        "run_id": 47294145771,
+        "manifest_sha256": "a71a553eac197fdd55fb47624a9ac292108284182505113d0278afdc6de85115",
+        "canvases": 70,
+        "artifact_id": 15821132058,
+        "samples": [
+          {
+            "page_1based": 1,
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p1",
+            "label": {
+              "none": [
+                "1"
+              ]
+            },
+            "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861679.tiff/full/max/0/default.jpg",
+            "status": "image_bytes_verified",
+            "file": "page-001.jpg",
+            "sha256": "8793a679a0d2b46f41cfaa456a2fdbe650f18f3b689864e71a5e5618270f892f",
+            "bytes": 2456661,
+            "width": 7360,
+            "height": 4912,
+            "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861679.tiff/full/max/0/default.jpg"
+          },
+          {
+            "page_1based": 2,
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p2",
+            "label": {
+              "none": [
+                "2"
+              ]
+            },
+            "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861680.tiff/full/max/0/default.jpg",
+            "status": "image_bytes_verified",
+            "file": "page-002.jpg",
+            "sha256": "5f9848969a7d6e2da06876757568155ad81a586b3797e4e38a0b7fa36a8aea81",
+            "bytes": 2386815,
+            "width": 7360,
+            "height": 4912,
+            "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861680.tiff/full/max/0/default.jpg"
+          },
+          {
+            "page_1based": 3,
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p3",
+            "label": {
+              "none": [
+                "3"
+              ]
+            },
+            "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861681.tiff/full/max/0/default.jpg",
+            "status": "image_bytes_verified",
+            "file": "page-003.jpg",
+            "sha256": "f4c796dd52e12c7c225edef168128bc48cc2eba24733cfcc8859225306ed67af",
+            "bytes": 2316540,
+            "width": 7360,
+            "height": 4912,
+            "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861681.tiff/full/max/0/default.jpg"
+          },
+          {
+            "page_1based": 70,
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p70",
+            "label": {
+              "none": [
+                "70"
+              ]
+            },
+            "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861748.tiff/full/max/0/default.jpg",
+            "status": "image_bytes_verified",
+            "file": "page-070.jpg",
+            "sha256": "b18f948ae7d5778e823b99215f759c61ee85dc8a3dee933c888465a75ab557c5",
+            "bytes": 2566745,
+            "width": 7360,
+            "height": 4912,
+            "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861748.tiff/full/max/0/default.jpg"
+          }
+        ],
+        "artifact_expires": "2027-03-04T08:02:50Z"
       }
     },
     {
@@ -153,7 +230,7 @@
       "reported_pages": 152,
       "local_sha256": null,
       "rights": "影印来源明确，具体再分发条款待核",
-      "status": "pdf_bytes_verified_not_visually_reviewed",
+      "status": "pdf_retrieved_hash_reproduced_no_text_layer_hits",
       "page_locator": null,
       "scope": "桂、桂心；后出比较见证；OCR不能代替书影",
       "remote_retrieval": {
@@ -188,8 +265,17 @@
       "local_sha256": null,
       "page_locator": null,
       "rights": "Commons PD-scan/PDM; item-specific original institution terms pending",
-      "status": "metadata_read_alternative_witness_fetch_pending",
-      "scope": "卷之一；与残本18358不同，不互换页码"
+      "status": "pdf_bytes_verified_not_visually_reviewed",
+      "scope": "卷之一；与残本18358不同，不互换页码",
+      "remote_retrieval": {
+        "run_id": 47294145771,
+        "status": "pdf_bytes_verified_not_visually_reviewed",
+        "sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
+        "bytes": 12598608,
+        "pdf_pages": 33,
+        "api_sha1": "fde1775dfb9977cf8e3154bdd11b238dc67d6344"
+      },
+      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/NLC892-412004000784-402251_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E4%B8%89%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%AE%97%E6%96%87%E6%9B%B8%E9%99%A2%E5%85%83%E5%A4%A7%E5%BE%B7%E5%85%AD%E5%B9%B4%E5%88%BB%E6%9C%AC_%E7%AC%AC2%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     }
   ],
   "historical_tasks": [
@@ -235,9 +321,13 @@
     },
     {
       "run_id": 47294145771,
-      "workflow_commit": "2709709f140ae58f23caac68bbfdf9a6a81de0d1",
-      "status": "in_progress_at_checkpoint",
-      "scope": "Commons public imageinfo and alternative NLC12210 vol1, Kyushu samples, CADAL text layer candidate pages, CHP public reader UI"
+      "report": "unified/acquisition_run_47294145771.json",
+      "status": "completed_mixed",
+      "pdf_verified": 3,
+      "iiif_images_archived": 4,
+      "monograph_verified": 0,
+      "visual_review": 0,
+      "artifact_id": 15821132058
     }
   ]
 }
