@@ -27,6 +27,7 @@ Draft202012Validator.check_schema(schema)
 Draft202012Validator(schema).validate(data)
 print("Draft 2020-12 schema and consolidated data valid", flush=True)
 maps = {r["id"]: r for r in data["mappings"]}
+terms = {r["id"]: r for r in data["ancient_terms"]}
 assert len(maps) == 109
 assert blob_bytes(CORPUS.read_bytes()) == data["source_blob"]
 src = {r["meta"]["source_id"]: r["body"] for b in books(CORPUS.read_text(encoding="utf-8")) for r in b["rows"]}
@@ -84,7 +85,7 @@ assert len({r["mapping_id"] for r in w["rows"]}) == 11
 for row in w["rows"]:
     m = maps[row["mapping_id"]]
     assert row["case_id"] == m["evidence"]["case_id"]
-    assert row["frozen_term"] == m["evidence"]["raw_attested"]
+    assert row["frozen_term"] == terms[m["ancient_id"]]["traditional_attested"]
     assert row["frozen_spans"] == m["evidence"]["raw_term_spans"]
     assert verify(row["frozen_spans"]) == row["frozen_term"]
     assert all(row[k] is False for k in ("default_retrieval", "research_candidate", "clinical_use_eligible"))
