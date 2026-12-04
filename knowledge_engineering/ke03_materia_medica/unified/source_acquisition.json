@@ -1,0 +1,179 @@
+{
+  "version": "0.4.0-acquisition-register",
+  "checked": "2026-12-04",
+  "policy": {
+    "clinical_use": false,
+    "default_reasoning": false,
+    "document_bytes_archived": false,
+    "rights_scope": "metadata, links and independent summaries; no bulk redistribution without source-specific review"
+  },
+  "pharmacopoeia": {
+    "edition": "2025 一部",
+    "entry": "https://2025.chp.org.cn/",
+    "launch_notice": "https://www.cpi.ac.cn/zx/xyzl/202607/t20260728_430340.html",
+    "effective_date": "2025-10-01",
+    "announcement": "https://app.www.gov.cn/govdata/gov/202503/26/525844/article.html",
+    "status": "official_free_query_confirmed_text_not_retrieved",
+    "access_test": "web reader returns zero readable lines; search index confirms 陈皮 title only; free consultation does not imply bulk reuse",
+    "queue": [
+      {
+        "concept_id": "KE03-H-0041",
+        "name": "陈皮",
+        "entry_verified": false,
+        "monograph_url": null,
+        "source_excerpt": null,
+        "rights_verified": false
+      },
+      {
+        "concept_id": "KE03-H-0042",
+        "name": "五味子",
+        "entry_verified": false,
+        "monograph_url": null,
+        "source_excerpt": null,
+        "rights_verified": false
+      },
+      {
+        "concept_id": "KE03-H-0043",
+        "name": "肉桂",
+        "entry_verified": false,
+        "monograph_url": null,
+        "source_excerpt": null,
+        "rights_verified": false
+      },
+      {
+        "concept_id": "KE03-H-0044",
+        "name": "泽泻",
+        "entry_verified": false,
+        "monograph_url": null,
+        "source_excerpt": null,
+        "rights_verified": false
+      },
+      {
+        "concept_id": "KE03-H-0045",
+        "name": "山药",
+        "entry_verified": false,
+        "monograph_url": null,
+        "source_excerpt": null,
+        "rights_verified": false
+      },
+      {
+        "concept_id": "KE03-H-0046",
+        "name": "山茱萸",
+        "entry_verified": false,
+        "monograph_url": null,
+        "source_excerpt": null,
+        "rights_verified": false
+      }
+    ],
+    "comparators": [
+      "南五味子",
+      "广陈皮（核对品名及分项，不预设为独立条目）"
+    ],
+    "next_action": "通过官方网页正常检索或正版纸本/机构馆藏核对正文与勘误；记录版次、条目定位、独立事实摘要、权利范围；不得绕过访问控制"
+  },
+  "historical_witnesses": [
+    {
+      "id": "KE03-W-NCL06212",
+      "title": "經史證類大觀本草",
+      "holder": "國家圖書館（臺灣）",
+      "edition": "元大德六年（1302）宗文書院刊本，31卷22冊，館方定年；楊守敬南宋本說有異議",
+      "catalog": "https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?HasImage=&SourceID=1&item=757dad5420194f9d94966bdab2e8e017fDcyNDA10.eZgo19IJ2aDrJgLGxgJ_TkHIqB2buBrd3FDtWYzl40k_&page=",
+      "mirror": "https://commons.wikimedia.org/wiki/File:NCL-06212_1_經史證類大觀本草.pdf",
+      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/NCL-06212_1_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%89%89.pdf",
+      "reported_pages": 1000,
+      "reported_sha1": "0ac7999bce376c03d5777951b7d16dcba7db849c",
+      "local_sha256": null,
+      "rights": "Commons PD-scan/PDM; original institution terms separately review",
+      "status": "catalogue_and_mirror_metadata_read_asset_fetch_failed",
+      "page_locator": null,
+      "scope": "優先卷一合藥分劑等及各藥條；不可將冊數等同該PDF所含卷數"
+    },
+    {
+      "id": "KE03-W-NLC18358",
+      "title": "經史證類大觀本草",
+      "holder": "中国国家图书馆",
+      "edition": "元大德六年宗文书院刊本；善本18358，存17卷（2、13–24、28–31）",
+      "mirror": "https://commons.wikimedia.org/wiki/File:NLC892-412004000777-148987_經史證類大觀本草_第1冊.pdf",
+      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/NLC892-412004000777-148987_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%89%89_%E7%AC%AC1%E5%86%8A.pdf",
+      "reported_pages": 53,
+      "local_sha256": null,
+      "rights": "Commons PD-scan, 水印保留；馆方条件待核",
+      "status": "mirror_metadata_read_asset_fetch_failed",
+      "page_locator": null,
+      "scope": "第一冊为卷二，不能作卷一证据"
+    },
+    {
+      "id": "KE03-W-KYU4491619",
+      "title": "本草綱目 第34卷",
+      "holder": "九州大学附属図書館",
+      "edition": "萬曆三十一年重訂刊本翻刻；實際刊年未明",
+      "catalog": "https://ndlsearch.ndl.go.jp/books/R100000092-I2324_4491619",
+      "asset_url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/4491619.json",
+      "local_sha256": null,
+      "rights": "NDL书目登记 public domain；馆方具体引用条件另核",
+      "status": "catalogue_read_iiif_manifest_fetch_failed",
+      "page_locator": null,
+      "scope": "桂、桂心；后出比较见证"
+    },
+    {
+      "id": "KE03-W-CADAL06048808",
+      "title": "本草綱目 卷三十四",
+      "holder": "浙江大学图书馆（CADAL影印）",
+      "edition": "四库全书本影印，非明代原刻",
+      "catalog": "https://cadal.edu.cn/cardpage/bookCardPage?ssno=06048808",
+      "mirror": "https://archive.org/details/06048808.cn",
+      "asset_url": "https://archive.org/download/06048808.cn/06048808.cn.pdf",
+      "reported_pages": 152,
+      "local_sha256": null,
+      "rights": "影印来源明确，具体再分发条款待核",
+      "status": "metadata_and_low_quality_ocr_read_pdf_fetch_failed",
+      "page_locator": null,
+      "scope": "桂、桂心；后出比较见证；OCR不能代替书影"
+    },
+    {
+      "id": "KE03-W-NDL2556201",
+      "title": "本草綱目卷34,45,46",
+      "holder": "日本国立国会図書館",
+      "edition": "明刊；Commons年代字段异常，不采用其数值",
+      "catalog": "https://doi.org/10.11501/2556201",
+      "mirror": "https://commons.wikimedia.org/wiki/File:NDL2556201_本草綱目卷34,45,46.(1).pdf",
+      "reported_pages": 71,
+      "local_sha256": null,
+      "rights": "Commons PD-Japan/PD-scan；具体馆方条件待核",
+      "status": "mirror_metadata_read_asset_not_retrieved",
+      "page_locator": null,
+      "scope": "桂、桂心；核查卷34边界，后出比较见证"
+    }
+  ],
+  "historical_tasks": [
+    {
+      "terms": [
+        "桂心",
+        "肉桂"
+      ],
+      "refs": [
+        "KE03-W-NCL06212",
+        "KE03-W-KYU4491619",
+        "KE03-W-CADAL06048808",
+        "KE03-W-NDL2556201"
+      ],
+      "target": "卷一及卷34相应原文，记录叶码、半叶列数和字形"
+    },
+    {
+      "terms": [
+        "陳皮",
+        "白茯苓",
+        "白芍藥",
+        "山茱萸肉",
+        "乾山藥",
+        "五味子",
+        "澤瀉"
+      ],
+      "refs": [
+        "KE03-W-NCL06212"
+      ],
+      "target": "卷一相关条及各味本草条；确认卷页并逐字核验"
+    }
+  ],
+  "verified_scan_spans": 0
+}
