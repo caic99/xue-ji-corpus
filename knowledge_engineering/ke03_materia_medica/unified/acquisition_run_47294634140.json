@@ -1,0 +1,42 @@
+{
+  "version": "0.4.1-chp-ui-access",
+  "date": "2026-12-04",
+  "run_id": 47294634140,
+  "job_id": 144911050562,
+  "workflow_commit": "5534af93478ad506ac3d73ebcb63cab3804c7711",
+  "runner": "ubuntu-24.04",
+  "url": "https://2025.chp.org.cn/",
+  "status": "entry_ui_opened",
+  "monograph_verified": false,
+  "rights_verified": false,
+  "entries": [
+    {
+      "name": "陈皮",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=293",
+      "title": "中华人民共和国药典",
+      "visible_chars": 2949,
+      "section_markers": {
+        "陈皮": true,
+        "来源": false,
+        "性状": true,
+        "鉴别": true,
+        "检查": true,
+        "含量测定": true,
+        "饮片": true
+      },
+      "status": "entry_ui_opened_content_review_pending"
+    }
+  ],
+  "http_status": 200,
+  "title": "中华人民共和国药典",
+  "home_visible_chars": 447,
+  "input_labels": [
+    {
+      "placeholder": "请输入关键字",
+      "aria-label": null,
+      "type": "text"
+    }
+  ],
+  "chenpi_title_matches": 1,
+  "limits": "Visible entry UI and section markers verified. No specific source field yet reviewed, no complete monograph copied or redistributed."
+}
