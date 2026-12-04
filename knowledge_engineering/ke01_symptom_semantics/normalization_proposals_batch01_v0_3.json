@@ -1,0 +1,1416 @@
+{
+  "version": "0.3.1-normalization-draft",
+  "batch": 1,
+  "baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "consolidated_blob": "c2b1e8d7742dc1ff1f9acf4075ee84b6ef839d8c",
+  "input_files": [
+    {
+      "name": "context_review_batch01_v0_3.json",
+      "blob": "f9b28d05e8980b94488d12a0e2cf2c7b3c5bf67a"
+    },
+    {
+      "name": "context_review_batch02_v0_3.json",
+      "blob": "456f4c9bd700919b7c27a625beaaa8be41585c90"
+    },
+    {
+      "name": "nohit_review_batch01_v0_3.json",
+      "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3"
+    },
+    {
+      "name": "nohit_review_batch02_v0_3.json",
+      "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad"
+    }
+  ],
+  "relation_direction": "new historical expression relative to existing concept scope; near is not exact; narrower/broader/partial/related do not allow automatic equivalence; new is provisional only",
+  "method": "Selected 30 distinct raw strings from 93; explicit scope comparisons, synthetic modern variants, source occurrence references. No formal mappings or concept merges; independent simplified/witness evidence and expert review pending.",
+  "summary": {
+    "inventory_distinct_quotes": 93,
+    "reviewed_quotes": 30,
+    "existing_concept_comparison": 20,
+    "provisional_new_concept_candidates": 10,
+    "relation_counts": {
+      "narrower": 10,
+      "partial": 2,
+      "near": 4,
+      "related": 3,
+      "broader": 1,
+      "new": 10
+    },
+    "evidence_occurrences": 31,
+    "remaining_quotes": 63,
+    "formal_mapping_additions": 0
+  },
+  "rows": [
+    {
+      "proposal_id": "KE01-NORM01-001",
+      "raw_quote": "肛門作痒",
+      "proposed_label": "肛门瘙痒",
+      "relation_to_existing_concept": "narrower",
+      "target": {
+        "mapping_id": "KE01-M-0020",
+        "concept_id": "KE01-S-0020",
+        "ancient_id": "KE01-A-0020",
+        "existing_label": "瘙痒",
+        "existing_scope": "此案皮肤语境；单字痒须辨部位",
+        "existing_raw": "癢"
+      },
+      "provisional_concept": null,
+      "scope": "肛门部位限定；保留痒字原形，不能作为所有语境通配。",
+      "modern_query_variants": [
+        {
+          "text": "肛门痒",
+          "origin": "synthetic_ai_not_patient"
+        },
+        {
+          "text": "肛门发痒",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-BYCY-C-V5-L0509-1",
+          "candidate_index": 0,
+          "candidate_id": "KE01-NH01-12-01",
+          "quote": "肛門作痒",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0509",
+              "start": 3,
+              "end_exclusive": 7,
+              "quote": "肛門作痒"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-002",
+      "raw_quote": "連肛門連隂囊痒",
+      "proposed_label": "肛门及阴囊瘙痒",
+      "relation_to_existing_concept": "narrower",
+      "target": {
+        "mapping_id": "KE01-M-0020",
+        "concept_id": "KE01-S-0020",
+        "ancient_id": "KE01-A-0020",
+        "existing_label": "瘙痒",
+        "existing_scope": "此案皮肤语境；单字痒须辨部位",
+        "existing_raw": "癢"
+      },
+      "provisional_concept": null,
+      "scope": "两处并列部位，原文连字保留，不推断同时发生。",
+      "modern_query_variants": [
+        {
+          "text": "肛门和阴囊都痒",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-BYCY-C-V5-L0509-2",
+          "candidate_index": 0,
+          "candidate_id": "KE01-NH01-13-01",
+          "quote": "連肛門連隂囊痒",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0510",
+              "start": 2,
+              "end_exclusive": 9,
+              "quote": "連肛門連隂囊痒"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-003",
+      "raw_quote": "濕痒",
+      "proposed_label": "潮湿伴瘙痒",
+      "relation_to_existing_concept": "partial",
+      "target": {
+        "mapping_id": "KE01-M-0020",
+        "concept_id": "KE01-S-0020",
+        "ancient_id": "KE01-A-0020",
+        "existing_label": "瘙痒",
+        "existing_scope": "此案皮肤语境；单字痒须辨部位",
+        "existing_raw": "癢"
+      },
+      "provisional_concept": null,
+      "scope": "包含潮湿与瘙痒，部位承接案文，不从单一痒反推潮湿。",
+      "modern_query_variants": [
+        {
+          "text": "又湿又痒",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-BYCY-C-V5-L0555",
+          "candidate_index": 1,
+          "candidate_id": "KE01-NH01-14-02",
+          "quote": "濕痒",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0555",
+              "start": 10,
+              "end_exclusive": 12,
+              "quote": "濕痒"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-004",
+      "raw_quote": "或作痒",
+      "proposed_label": "间歇性瘙痒",
+      "relation_to_existing_concept": "narrower",
+      "target": {
+        "mapping_id": "KE01-M-0020",
+        "concept_id": "KE01-S-0020",
+        "ancient_id": "KE01-A-0020",
+        "existing_label": "瘙痒",
+        "existing_scope": "此案皮肤语境；单字痒须辨部位",
+        "existing_raw": "癢"
+      },
+      "provisional_concept": null,
+      "scope": "本案承接双眼语境；不可将任何痒扩展为眼痒。",
+      "modern_query_variants": [
+        {
+          "text": "有时眼睛痒",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0565",
+          "candidate_index": 1,
+          "candidate_id": "KE01-NH02-01-02",
+          "quote": "或作痒",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0565",
+              "start": 11,
+              "end_exclusive": 14,
+              "quote": "或作痒"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-005",
+      "raw_quote": "莖中作痒",
+      "proposed_label": "阴茎内瘙痒感",
+      "relation_to_existing_concept": "narrower",
+      "target": {
+        "mapping_id": "KE01-M-0020",
+        "concept_id": "KE01-S-0020",
+        "ancient_id": "KE01-A-0020",
+        "existing_label": "瘙痒",
+        "existing_scope": "此案皮肤语境；单字痒须辨部位",
+        "existing_raw": "癢"
+      },
+      "provisional_concept": null,
+      "scope": "解剖细分待核，不推断尿道感染。",
+      "modern_query_variants": [
+        {
+          "text": "阴茎里面发痒",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0570-2",
+          "candidate_index": 0,
+          "candidate_id": "KE01-NH02-02-01",
+          "quote": "莖中作痒",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0570",
+              "start": 15,
+              "end_exclusive": 19,
+              "quote": "莖中作痒"
+            }
+          ],
+          "phase": "unknown",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-006",
+      "raw_quote": "目痒出水",
+      "proposed_label": "眼痒伴液体流出",
+      "relation_to_existing_concept": "partial",
+      "target": {
+        "mapping_id": "KE01-M-0020",
+        "concept_id": "KE01-S-0020",
+        "ancient_id": "KE01-A-0020",
+        "existing_label": "瘙痒",
+        "existing_scope": "此案皮肤语境；单字痒须辨部位",
+        "existing_raw": "癢"
+      },
+      "provisional_concept": null,
+      "scope": "复合表现；水不必然是泪液，不能等同眼赤出淚。",
+      "modern_query_variants": [
+        {
+          "text": "眼睛痒而且有液体流出",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0571-2",
+          "candidate_index": 0,
+          "candidate_id": "KE01-NH02-04-01",
+          "quote": "目痒出水",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0572",
+              "start": 2,
+              "end_exclusive": 6,
+              "quote": "目痒出水"
+            }
+          ],
+          "phase": "unknown",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-007",
+      "raw_quote": "隂囊搔痒",
+      "proposed_label": "阴囊瘙痒伴搔抓样描述",
+      "relation_to_existing_concept": "narrower",
+      "target": {
+        "mapping_id": "KE01-M-0020",
+        "concept_id": "KE01-S-0020",
+        "ancient_id": "KE01-A-0020",
+        "existing_label": "瘙痒",
+        "existing_scope": "此案皮肤语境；单字痒须辨部位",
+        "existing_raw": "癢"
+      },
+      "provisional_concept": null,
+      "scope": "搔字是否行为或修饰待核；保留阴囊部位。",
+      "modern_query_variants": [
+        {
+          "text": "阴囊发痒",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0571-2",
+          "candidate_index": 3,
+          "candidate_id": "KE01-NH02-04-04",
+          "quote": "隂囊搔痒",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0572",
+              "start": 17,
+              "end_exclusive": 21,
+              "quote": "隂囊搔痒"
+            }
+          ],
+          "phase": "unknown",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-008",
+      "raw_quote": "遍身作痒",
+      "proposed_label": "全身瘙痒",
+      "relation_to_existing_concept": "narrower",
+      "target": {
+        "mapping_id": "KE01-M-0020",
+        "concept_id": "KE01-S-0020",
+        "ancient_id": "KE01-A-0020",
+        "existing_label": "瘙痒",
+        "existing_scope": "此案皮肤语境；单字痒须辨部位",
+        "existing_raw": "癢"
+      },
+      "provisional_concept": null,
+      "scope": "全身范围限定，不将局部瘙痒扩展为全身。",
+      "modern_query_variants": [
+        {
+          "text": "浑身痒",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0216",
+          "candidate_index": 2,
+          "candidate_id": "KE01-NH02-11-03",
+          "quote": "遍身作痒",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0216",
+              "start": 12,
+              "end_exclusive": 16,
+              "quote": "遍身作痒"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-009",
+      "raw_quote": "睡中抽搐",
+      "proposed_label": "睡眠中抽搐",
+      "relation_to_existing_concept": "near",
+      "target": {
+        "mapping_id": "KE01-M-0017",
+        "concept_id": "KE01-S-0017",
+        "ancient_id": "KE01-A-0017",
+        "existing_label": "睡眠中抽动",
+        "existing_scope": "不等同癫痫或特定抽搐疾病",
+        "existing_raw": "睡中搐搦"
+      },
+      "provisional_concept": null,
+      "scope": "两案睡中抽动描述相近，不等同癫痫；强度及运动类型未定。",
+      "modern_query_variants": [
+        {
+          "text": "睡觉时抽搐",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0216",
+          "candidate_index": 1,
+          "candidate_id": "KE01-NH02-11-02",
+          "quote": "睡中抽搐",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0216",
+              "start": 8,
+              "end_exclusive": 12,
+              "quote": "睡中抽搐"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-010",
+      "raw_quote": "項間結核",
+      "proposed_label": "颈项部结块",
+      "relation_to_existing_concept": "near",
+      "target": {
+        "mapping_id": "KE01-M-0023",
+        "concept_id": "KE01-S-0023",
+        "ancient_id": "KE01-A-0023",
+        "existing_label": "颈项部结块",
+        "existing_scope": "历史结核指结块；不等同结核病",
+        "existing_raw": "項結核"
+      },
+      "provisional_concept": null,
+      "scope": "结核是古代形态描述，不自动映射结核病或肿瘤。",
+      "modern_query_variants": [
+        {
+          "text": "脖子上有个结块",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0571-2",
+          "candidate_index": 1,
+          "candidate_id": "KE01-NH02-04-02",
+          "quote": "項間結核",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0572",
+              "start": 7,
+              "end_exclusive": 11,
+              "quote": "項間結核"
+            }
+          ],
+          "phase": "unknown",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-011",
+      "raw_quote": "寒熱往來",
+      "proposed_label": "寒热往来",
+      "relation_to_existing_concept": "narrower",
+      "target": {
+        "mapping_id": "KE01-M-0024",
+        "concept_id": "KE01-S-0024",
+        "ancient_id": "KE01-A-0024",
+        "existing_label": "寒热表现",
+        "existing_scope": "不推断交替规律或测量结果",
+        "existing_raw": "寒熱"
+      },
+      "provisional_concept": null,
+      "scope": "原文明确往来；不得由一般寒热反推交替。",
+      "modern_query_variants": [
+        {
+          "text": "一阵冷一阵热",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "context_review_batch02_v0_3.json",
+          "blob": "456f4c9bd700919b7c27a625beaaa8be41585c90",
+          "case_id": "XJ-LYJY-C-V1-P083",
+          "candidate_index": 0,
+          "candidate_id": null,
+          "quote": "寒熱往來",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P083",
+              "start": 6,
+              "end_exclusive": 10,
+              "quote": "寒熱往來"
+            }
+          ],
+          "phase": "post_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-012",
+      "raw_quote": "揺頭",
+      "proposed_label": "头部摇动",
+      "relation_to_existing_concept": "near",
+      "target": {
+        "mapping_id": "KE01-M-0084",
+        "concept_id": "KE01-S-0084",
+        "ancient_id": "KE01-A-0084",
+        "existing_label": "头部摇动",
+        "existing_scope": "不确定自主或不自主；别名中的不停仅候选，不保证持续",
+        "existing_raw": "頭揺"
+      },
+      "provisional_concept": null,
+      "scope": "语序相异；不判断自主性、频率或持续性。",
+      "modern_query_variants": [
+        {
+          "text": "摇头",
+          "origin": "synthetic_ai_not_patient"
+        },
+        {
+          "text": "头在摇",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0227",
+          "candidate_index": 1,
+          "candidate_id": "KE01-NH02-12-02",
+          "quote": "揺頭",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0228",
+              "start": 1,
+              "end_exclusive": 3,
+              "quote": "揺頭"
+            }
+          ],
+          "phase": "post_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-013",
+      "raw_quote": "腹膨脹",
+      "proposed_label": "腹部膨胀",
+      "relation_to_existing_concept": "near",
+      "target": {
+        "mapping_id": "KE01-M-0079",
+        "concept_id": "KE01-S-0079",
+        "ancient_id": "KE01-A-0079",
+        "existing_label": "腹部胀满",
+        "existing_scope": "不推断气体或液体原因",
+        "existing_raw": "腹脹"
+      },
+      "provisional_concept": null,
+      "scope": "腹部胀与膨胀相近，不判断客观膨隆或腹水。",
+      "modern_query_variants": [
+        {
+          "text": "肚子胀起来",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0203",
+          "candidate_index": 4,
+          "candidate_id": "KE01-NH02-09-05",
+          "quote": "腹膨脹",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0207",
+              "start": 5,
+              "end_exclusive": 8,
+              "quote": "腹膨脹"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-014",
+      "raw_quote": "腹乃膨脹",
+      "proposed_label": "随后出现腹部膨胀",
+      "relation_to_existing_concept": "narrower",
+      "target": {
+        "mapping_id": "KE01-M-0079",
+        "concept_id": "KE01-S-0079",
+        "ancient_id": "KE01-A-0079",
+        "existing_label": "腹部胀满",
+        "existing_scope": "不推断气体或液体原因",
+        "existing_raw": "腹脹"
+      },
+      "provisional_concept": null,
+      "scope": "乃是叙事时序，不能丢弃治疗后语境。",
+      "modern_query_variants": [
+        {
+          "text": "后来肚子胀起来",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0209",
+          "candidate_index": 2,
+          "candidate_id": "KE01-NH02-10-03",
+          "quote": "腹乃膨脹",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0211",
+              "start": 4,
+              "end_exclusive": 8,
+              "quote": "腹乃膨脹"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-015",
+      "raw_quote": "手足抽搐",
+      "proposed_label": "手足抽搐",
+      "relation_to_existing_concept": "narrower",
+      "target": {
+        "mapping_id": "KE01-M-0059",
+        "concept_id": "KE01-S-0059",
+        "ancient_id": "KE01-A-0059",
+        "existing_label": "肢体抽搐",
+        "existing_scope": "不等同癫痫",
+        "existing_raw": "肢體抽搐"
+      },
+      "provisional_concept": null,
+      "scope": "仅手足部位，不反推全身抽搐。",
+      "modern_query_variants": [
+        {
+          "text": "手脚抽动",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0237",
+          "candidate_index": 0,
+          "candidate_id": "KE01-NH02-14-01",
+          "quote": "手足抽搐",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0237",
+              "start": 13,
+              "end_exclusive": 17,
+              "quote": "手足抽搐"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-016",
+      "raw_quote": "乳食不進",
+      "proposed_label": "乳食摄入不进",
+      "relation_to_existing_concept": "narrower",
+      "target": {
+        "mapping_id": "KE01-M-0034",
+        "concept_id": "KE01-S-0034",
+        "ancient_id": "KE01-A-0034",
+        "existing_label": "未进食",
+        "existing_scope": "不推断厌食原因",
+        "existing_raw": "不食"
+      },
+      "provisional_concept": null,
+      "scope": "儿童乳食语境；不是一概成人厌食，也不能判断完全未摄入。",
+      "modern_query_variants": [
+        {
+          "text": "孩子奶和食物都吃不进去",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0203",
+          "candidate_index": 3,
+          "candidate_id": "KE01-NH02-09-04",
+          "quote": "乳食不進",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0207",
+              "start": 0,
+              "end_exclusive": 4,
+              "quote": "乳食不進"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        },
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0209",
+          "candidate_index": 3,
+          "candidate_id": "KE01-NH02-10-04",
+          "quote": "乳食不進",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0211",
+              "start": 8,
+              "end_exclusive": 12,
+              "quote": "乳食不進"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-017",
+      "raw_quote": "氣喘",
+      "proposed_label": "喘促表现",
+      "relation_to_existing_concept": "related",
+      "target": {
+        "mapping_id": "KE01-M-0041",
+        "concept_id": "KE01-S-0041",
+        "ancient_id": "KE01-A-0041",
+        "existing_label": "呼吸短促感",
+        "existing_scope": "不能等同气虚；不推断低氧",
+        "existing_raw": "氣短"
+      },
+      "provisional_concept": null,
+      "scope": "气喘与气短可能相关，但不保证同义；不推断哮喘。",
+      "modern_query_variants": [
+        {
+          "text": "喘得厉害",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0237",
+          "candidate_index": 2,
+          "candidate_id": "KE01-NH02-14-03",
+          "quote": "氣喘",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0238",
+              "start": 2,
+              "end_exclusive": 4,
+              "quote": "氣喘"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-018",
+      "raw_quote": "目瞤",
+      "proposed_label": "眼部瞤动",
+      "relation_to_existing_concept": "related",
+      "target": {
+        "mapping_id": "KE01-M-0087",
+        "concept_id": "KE01-S-0087",
+        "ancient_id": "KE01-A-0087",
+        "existing_label": "双眼瞤动表现",
+        "existing_scope": "具体眼球或眼睑范围不明",
+        "existing_raw": "兩眼瞤動"
+      },
+      "provisional_concept": null,
+      "scope": "单双眼、眼睑或眼球范围不明，不强制归并。",
+      "modern_query_variants": [
+        {
+          "text": "眼部跳动",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0237",
+          "candidate_index": 1,
+          "candidate_id": "KE01-NH02-14-02",
+          "quote": "目瞤",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0238",
+              "start": 0,
+              "end_exclusive": 2,
+              "quote": "目瞤"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "uncertain_semantic_scope"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-019",
+      "raw_quote": "起疙瘩",
+      "proposed_label": "出现皮肤疙瘩",
+      "relation_to_existing_concept": "broader",
+      "target": {
+        "mapping_id": "KE01-M-0094",
+        "concept_id": "KE01-S-0094",
+        "ancient_id": "KE01-A-0094",
+        "existing_label": "全身疙瘩样隆起",
+        "existing_scope": "不推断病理",
+        "existing_raw": "遍身疙瘩"
+      },
+      "provisional_concept": null,
+      "scope": "未限定全身，不由本词推断遍身。",
+      "modern_query_variants": [
+        {
+          "text": "皮肤起疙瘩",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-LYJY-C-V2-P069",
+          "candidate_index": 0,
+          "candidate_id": "KE01-NH01-06-01",
+          "quote": "起疙瘩",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P069",
+              "start": 33,
+              "end_exclusive": 36,
+              "quote": "起疙瘩"
+            }
+          ],
+          "phase": "post_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-020",
+      "raw_quote": "身起白屑",
+      "proposed_label": "体表出现白色皮屑",
+      "relation_to_existing_concept": "related",
+      "target": {
+        "mapping_id": "KE01-M-0095",
+        "concept_id": "KE01-S-0095",
+        "ancient_id": "KE01-A-0095",
+        "existing_label": "搔抓后白色皮屑",
+        "existing_scope": "保留诱因",
+        "existing_raw": "搔起白屑"
+      },
+      "provisional_concept": null,
+      "scope": "未说明搔抓，不自动继承搔抓诱因。",
+      "modern_query_variants": [
+        {
+          "text": "身上起白皮屑",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-LYJY-C-V2-P036",
+          "candidate_index": 3,
+          "candidate_id": "KE01-NH01-03-04",
+          "quote": "身起白屑",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P036",
+              "start": 66,
+              "end_exclusive": 70,
+              "quote": "身起白屑"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-021",
+      "raw_quote": "兩足赤腫",
+      "proposed_label": "双足红肿",
+      "relation_to_existing_concept": "new",
+      "target": null,
+      "provisional_concept": "KE01-PROV01-021",
+      "scope": "不与两足热、阴囊红肿合并；部位与颜色肿胀均保留。",
+      "modern_query_variants": [
+        {
+          "text": "两只脚又红又肿",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0203",
+          "candidate_index": 1,
+          "candidate_id": "KE01-NH02-09-02",
+          "quote": "兩足赤腫",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0205",
+              "start": 16,
+              "end_exclusive": 20,
+              "quote": "兩足赤腫"
+            }
+          ],
+          "phase": "post_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-022",
+      "raw_quote": "咽乾",
+      "proposed_label": "咽部干燥",
+      "relation_to_existing_concept": "new",
+      "target": null,
+      "provisional_concept": "KE01-PROV01-022",
+      "scope": "不与口干或口渴自动等义。",
+      "modern_query_variants": [
+        {
+          "text": "嗓子干",
+          "origin": "synthetic_ai_not_patient"
+        },
+        {
+          "text": "咽喉干",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "context_review_batch02_v0_3.json",
+          "blob": "456f4c9bd700919b7c27a625beaaa8be41585c90",
+          "case_id": "XJ-LYJY-C-V1-P074",
+          "candidate_index": 1,
+          "candidate_id": null,
+          "quote": "咽乾",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P074",
+              "start": 30,
+              "end_exclusive": 32,
+              "quote": "咽乾"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-023",
+      "raw_quote": "小便白濁",
+      "proposed_label": "尿液白浊",
+      "relation_to_existing_concept": "new",
+      "target": null,
+      "provisional_concept": "KE01-PROV01-023",
+      "scope": "不推断感染、蛋白尿或乳糜尿。",
+      "modern_query_variants": [
+        {
+          "text": "尿液发白浑浊",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "context_review_batch02_v0_3.json",
+          "blob": "456f4c9bd700919b7c27a625beaaa8be41585c90",
+          "case_id": "XJ-LYJY-C-V1-P076",
+          "candidate_index": 1,
+          "candidate_id": null,
+          "quote": "小便白濁",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P076",
+              "start": 232,
+              "end_exclusive": 236,
+              "quote": "小便白濁"
+            }
+          ],
+          "phase": "post_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-024",
+      "raw_quote": "兩目赤腫",
+      "proposed_label": "双眼红肿",
+      "relation_to_existing_concept": "new",
+      "target": null,
+      "provisional_concept": "KE01-PROV01-024",
+      "scope": "与眼赤出泪不同，不推断具体眼病。",
+      "modern_query_variants": [
+        {
+          "text": "两个眼睛都红肿",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0565",
+          "candidate_index": 0,
+          "candidate_id": "KE01-NH02-01-01",
+          "quote": "兩目赤腫",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0565",
+              "start": 7,
+              "end_exclusive": 11,
+              "quote": "兩目赤腫"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-025",
+      "raw_quote": "口噤",
+      "proposed_label": "口闭难开",
+      "relation_to_existing_concept": "new",
+      "target": null,
+      "provisional_concept": "KE01-PROV01-025",
+      "scope": "程度、原因及具体运动障碍未明确。",
+      "modern_query_variants": [
+        {
+          "text": "嘴巴张不开",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "context_review_batch02_v0_3.json",
+          "blob": "456f4c9bd700919b7c27a625beaaa8be41585c90",
+          "case_id": "XJ-LYJY-C-V1-P078",
+          "candidate_index": 0,
+          "candidate_id": null,
+          "quote": "口噤",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P078",
+              "start": 63,
+              "end_exclusive": 65,
+              "quote": "口噤"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-026",
+      "raw_quote": "吐血",
+      "proposed_label": "吐出血液",
+      "relation_to_existing_concept": "new",
+      "target": null,
+      "provisional_concept": "KE01-PROV01-026",
+      "scope": "不据古文确定消化道来源，也不等同咯血。",
+      "modern_query_variants": [
+        {
+          "text": "吐出血来",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-BYCY-C-V5-L0495",
+          "candidate_index": 1,
+          "candidate_id": "KE01-NH01-11-02",
+          "quote": "吐血",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0495",
+              "start": 15,
+              "end_exclusive": 17,
+              "quote": "吐血"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-027",
+      "raw_quote": "便血",
+      "proposed_label": "排便时出血",
+      "relation_to_existing_concept": "new",
+      "target": null,
+      "provisional_concept": "KE01-PROV01-027",
+      "scope": "血液来源和性状另行记录，不推断痔疮等病因。",
+      "modern_query_variants": [
+        {
+          "text": "大便带血",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-BYCY-C-V5-L0495",
+          "candidate_index": 2,
+          "candidate_id": "KE01-NH01-11-03",
+          "quote": "便血",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0495",
+              "start": 17,
+              "end_exclusive": 19,
+              "quote": "便血"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-028",
+      "raw_quote": "睾丸腫硬",
+      "proposed_label": "睾丸部位肿胀发硬",
+      "relation_to_existing_concept": "new",
+      "target": null,
+      "provisional_concept": "KE01-PROV01-028",
+      "scope": "部位按原文，不推断肿瘤或睾丸扭转。",
+      "modern_query_variants": [
+        {
+          "text": "睾丸又肿又硬",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-BYCY-C-V5-L0560",
+          "candidate_index": 0,
+          "candidate_id": "KE01-NH01-15-01",
+          "quote": "睾丸腫硬",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0560",
+              "start": 3,
+              "end_exclusive": 7,
+              "quote": "睾丸腫硬"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-029",
+      "raw_quote": "咬牙",
+      "proposed_label": "咬牙",
+      "relation_to_existing_concept": "new",
+      "target": null,
+      "provisional_concept": "KE01-PROV01-029",
+      "scope": "不判断睡眠磨牙或持续性。",
+      "modern_query_variants": [
+        {
+          "text": "咬紧牙关",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0227",
+          "candidate_index": 2,
+          "candidate_id": "KE01-NH02-12-03",
+          "quote": "咬牙",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0228",
+              "start": 3,
+              "end_exclusive": 5,
+              "quote": "咬牙"
+            }
+          ],
+          "phase": "post_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM01-030",
+      "raw_quote": "大便不通",
+      "proposed_label": "排便不通",
+      "relation_to_existing_concept": "new",
+      "target": null,
+      "provisional_concept": "KE01-PROV01-030",
+      "scope": "不等同大便干涩；不推断肠梗阻。",
+      "modern_query_variants": [
+        {
+          "text": "大便排不出来",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0231",
+          "candidate_index": 0,
+          "candidate_id": "KE01-NH02-13-01",
+          "quote": "大便不通",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0231",
+              "start": 7,
+              "end_exclusive": 11,
+              "quote": "大便不通"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    }
+  ]
+}
