@@ -35,7 +35,7 @@
     "isolated_ci_run": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46919784684",
     "isolated_ci_status": "completed",
     "isolated_ci_conclusion": "success",
-    "schema_validation": "not executed with JSON Schema implementation",
+    "schema_validation": "custom keyword checks passed; independent Draft202012Validator CI queued",
     "latest_verified_upstream_head": "965a3d1201ce91ea522140e74d33f4692b496235",
     "latest_verified_upstream_workflow": "validate-corpus: completed/success",
     "pinned_to_head_delta": "CHECKPOINT.md, README.md, state.json, registered_witness_check_v0_3.json only; consolidated data and validators unchanged; witness JSON not covered by pinned CI",
@@ -43,10 +43,10 @@
     "last_data_validator_commit": "80b8322aaeb993b3e1613b7d824ada09aac6e627"
   },
   "next": [
-    "run actual JSON Schema validation on consolidated v0.3; independently validate witness check records",
-    "manual adjudication of 565 literal occurrences and 54 no-hit cases",
-    "independent evaluation and updated context parser test",
-    "expand mapping inventory to 300+ and expert review"
+    "check run 47309733286 for actual schema and overlay validation; repair failures before marking pass",
+    "continue full-case semantic review from XJ-LYJY-C-V1-P072 or next unreviewed row in candidate file; preserve existing overlay IDs and exact source spans",
+    "review remaining 52 no-hit cases and extract independent candidate expressions; adjudicate 11 witness variants from actual images",
+    "independent context evaluation and lexicon expansion toward 300+, expert review before admissions"
   ],
   "pr_status": "open_draft",
   "pr_url": "https://github.com/caic99/xue-ji-corpus/pull/7",
@@ -74,5 +74,44 @@
   "unified_schema": "schema_v0_3.json",
   "authoritative_data": "consolidated_v0_3.json",
   "research_auto_admitted": 0,
-  "clinical_admitted": 0
+  "clinical_admitted": 0,
+  "continuation": 2,
+  "continuation02": {
+    "context_review": "context_review_batch01_v0_3.json",
+    "witness_variant_review": "witness_variant_review_v0_3.json",
+    "reviewed_missing_field_cases": 12,
+    "reviewed_existing_literal_mentions": 31,
+    "reviewed_no_hit_cases": 2,
+    "remaining_missing_field_cases": 232,
+    "remaining_literal_mentions": 534,
+    "remaining_no_hit_cases": 52,
+    "new_unmapped_symptom_expressions": 7,
+    "new_temporal_attribute_only": 1,
+    "assertions": {
+      "present": 29,
+      "absent": 1,
+      "uncertain": 1
+    },
+    "dispositions": {
+      "independent": 28,
+      "nested_duplicate": 1,
+      "exclude_positive": 2
+    },
+    "registered_witness_variants_located": 11,
+    "independent_image_adjudicated": 0,
+    "expert_accepted": 0,
+    "mapping_count_unchanged": 109,
+    "validation_script": "validate_continuation02.py",
+    "data_validation_target": "06669a701325a6af51a24791f3c5cd7b10f6a06c",
+    "validation_workflow_commit": "77531d479c3d68ff5c70500e5f179bf294ff3dd6",
+    "validation_run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47309733286",
+    "validation_run_status": "queued",
+    "validation_run_conclusion": null,
+    "remote_readback_schema_keyword_subset": {
+      "checks": 3167,
+      "errors": 0,
+      "implementation": "custom JS subset only; not independent JSON Schema validator"
+    },
+    "scope": "Model full-case review, not independent expert gold; new candidates not mappings; no automatic admission"
+  }
 }
