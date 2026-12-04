@@ -19,7 +19,9 @@
       "independent": 28,
       "nested_duplicate": 1,
       "exclude_positive": 2
-    }
+    },
+    "new_unmapped_symptom_expressions": 7,
+    "new_temporal_attribute_only": 1
   },
   "rows": [
     {
@@ -97,7 +99,8 @@
           "subject": "case_patient",
           "disposition": "exclude_positive",
           "basis": "不知痛癢",
-          "default_retrieval": false
+          "default_retrieval": false,
+          "assertion_scope": "reported perception of pain/itch absent; not proof of no underlying symptoms"
         },
         {
           "mention_index": 3,
@@ -425,7 +428,8 @@
           "subject": "case_patient",
           "disposition": "nested_duplicate",
           "basis": "勞怒則癢",
-          "default_retrieval": false
+          "default_retrieval": false,
+          "parent_mention_index": 4
         },
         {
           "mention_index": 6,
@@ -565,7 +569,8 @@
           "phase": "pre_intervention",
           "subject": "case_patient",
           "status": "model_draft_unmapped",
-          "default_retrieval": false
+          "default_retrieval": false,
+          "candidate_kind": "symptom_or_sign_expression"
         },
         {
           "quote": "肌如癬",
@@ -582,7 +587,8 @@
           "phase": "pre_intervention",
           "subject": "case_patient",
           "status": "model_draft_unmapped",
-          "default_retrieval": false
+          "default_retrieval": false,
+          "candidate_kind": "symptom_or_sign_expression"
         },
         {
           "quote": "後變疙瘩",
@@ -599,7 +605,8 @@
           "phase": "pre_intervention",
           "subject": "case_patient",
           "status": "model_draft_unmapped",
-          "default_retrieval": false
+          "default_retrieval": false,
+          "candidate_kind": "symptom_or_sign_expression"
         },
         {
           "quote": "色紫",
@@ -616,7 +623,8 @@
           "phase": "pre_intervention",
           "subject": "case_patient",
           "status": "model_draft_unmapped",
-          "default_retrieval": false
+          "default_retrieval": false,
+          "candidate_kind": "symptom_or_sign_expression"
         },
         {
           "quote": "搔之出水",
@@ -633,7 +641,8 @@
           "phase": "pre_intervention",
           "subject": "case_patient",
           "status": "model_draft_unmapped",
-          "default_retrieval": false
+          "default_retrieval": false,
+          "candidate_kind": "symptom_or_sign_expression"
         },
         {
           "quote": "遂發赤暈",
@@ -650,7 +659,8 @@
           "phase": "post_intervention",
           "subject": "case_patient",
           "status": "model_draft_unmapped",
-          "default_retrieval": false
+          "default_retrieval": false,
+          "candidate_kind": "symptom_or_sign_expression"
         },
         {
           "quote": "日晡尤甚",
@@ -667,7 +677,8 @@
           "phase": "post_intervention",
           "subject": "case_patient",
           "status": "model_draft_unmapped",
-          "default_retrieval": false
+          "default_retrieval": false,
+          "candidate_kind": "temporal_attribute_only"
         }
       ],
       "notes": "无既有词命中不表示无症状。",
@@ -830,7 +841,8 @@
           "subject": "case_patient",
           "disposition": "exclude_positive",
           "basis": "漸知痛癢",
-          "default_retrieval": false
+          "default_retrieval": false,
+          "assertion_scope": "recovery of pain/itch perception; independent positive itch not established"
         },
         {
           "mention_index": 3,
@@ -888,7 +900,8 @@
           "phase": "pre_intervention",
           "subject": "case_patient",
           "status": "model_draft_unmapped",
-          "default_retrieval": false
+          "default_retrieval": false,
+          "candidate_kind": "symptom_or_sign_expression"
         }
       ],
       "notes": "眉尽落为明确体征；无兼变之症不等于否认所有症状。",
