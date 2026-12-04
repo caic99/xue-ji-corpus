@@ -1,2 +1,2 @@
-# XJ-07 B02a
-读取 REPORT_B02a.md、readings_b02a.jsonl、electronic_variants_b02a.jsonl、role_subunits_b02a.jsonl、textual_relations_b02a.jsonl。上批B01-R已完成八书召回，首批22单元本批补电子简体及白话，字符映射检查通过。先查PR #10 CI，逐叶分类、卷中卷下、图像核验；不可把电子对勘视为书影校订。
+# XJ-07 B02b
+本轮接收 AUX 固定提交 527f6b492505453674222c76a3d3e2f800e34a98；实际打开13张承应本图，22条候选全范围目读及重点字词核对记录见 scan_collation_b02b.jsonl；七份电子文件见 aux_source_receipt_b02b.jsonl。未生成独立逐列外交式转录，未核嘉靖影像或四库原刻。四库冻结稿不改（仅修正第19条研究备注表述）。下一轮先查 PR #10 CI，再细校字形、版本裁定及译稿，继续卷上穷尽分类。全案正式书影复核与专家审核仍0，不能提升检索状态。

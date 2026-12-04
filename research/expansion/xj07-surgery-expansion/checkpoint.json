@@ -1,6 +1,6 @@
 {
-  "batch": "XJ07-B02a",
-  "date": "2026-12-02",
+  "batch": "XJ07-B02b",
+  "date": "2026-12-04",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/xj07-surgery-expansion",
   "base_tree": "dc43c1df8fd319ca0263e31f266216915f7a0461",
@@ -57,14 +57,26 @@
       "expert_reviewed": 0
     },
     "electronic_variant_observations": 10,
-    "role_subunit_count": 8
+    "role_subunit_count": 8,
+    "parallel_witness_visual_read": {
+      "count": 22,
+      "images": 13,
+      "independent_diplomatic_transcriptions": 0,
+      "expert": 0
+    },
+    "publication_metadata": "one offending research note reworded; original checker unchanged; new CI pending"
   },
   "next": [
-    "全卷逐叶覆盖分类及其余两卷",
-    "补读底本图像并核定缺字、标点及作者归属",
-    "获取中医笈成固定GitLab快照、SHA256；三书书影下载仍受容器DNS限制",
-    "检查本次PR新head的CI"
+    "承应本各案逐列独立转录与字形细校，和嘉靖本对勘；保留四库冻结原文",
+    "核对新提交CI及发布元数据结果",
+    "按固定七份快照补全卷上非案分类、卷中卷下提取"
   ],
   "commit_note": "本文件随成果原子提交；实际提交SHA从分支及远端核验取得，不自引用",
-  "previous_commit": "883a8c39c6354b9b535f72a0fed3826e02830196"
+  "previous_commit": "3fce0e9c5fb75a5ca87a48e3e0fe7ce3c25c67b8",
+  "aux_receipt": {
+    "commit": "527f6b492505453674222c76a3d3e2f800e34a98",
+    "images_opened": 13,
+    "candidate_ranges_model_read": 22,
+    "electronic_blobs_read": 7
+  }
 }
