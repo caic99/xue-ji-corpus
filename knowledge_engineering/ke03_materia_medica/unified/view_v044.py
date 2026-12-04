@@ -31,6 +31,14 @@ class ResearchViewV044:
         self.by_key={key(x):x for x in self.rows}
         if len(self.by_key)!=len(self.rows):raise ValueError("duplicate source span")
         self.overrides={x["ke02_id"]:x for x in self.overlay["crosswalk_overrides"]}
+        source=ROOT/"unified/archive_and_context_b06.json"
+        errata=ROOT/"round3/chp_edition_review_b05.json"
+        if git_blob(source)!="ce4bed13c1adc9d12b3810ec6a648686e1e4f06a" or git_blob(errata)!="9bfcdb0b247dae23df442dc6731a80df9ece3217":
+            raise ValueError("source evidence digest mismatch")
+        self.context=read_json(source)
+        self.errata=read_json(errata)
+        if self.context["policy"]["clinical_use"] is not False or self.context["policy"]["default_reasoning"] is not False:
+            raise ValueError("invalid context policy")
 
     def exact_name(self,raw):
         out=self.base.exact_name(raw)
@@ -50,6 +58,11 @@ class ResearchViewV044:
         r["current_ke02_crosswalk_candidates"]=[x for x in self.ke02_candidates() if cid in x["concept_candidates"] or fids.intersection(x["form_candidates"])]
         r["current_literal_candidate_count"]=sum(cid in x["concept_candidates"] or bool(fids.intersection(x["form_candidates"])) for x in self.rows)
         r["current_literal_scope"]="78 literal terms; 52 concept cards, eight separate qualified forms; no normalization or identity resolution"
+        names={x["name"] for x in r["chp2025_scientific_token_candidates"]}
+        r["chp2025_context_candidates"]=[copy.deepcopy(x) for x in self.context["chp"]["report"]["records"] if x["query"] in names]
+        if names:r["chp2025_errata_scope"]=copy.deepcopy(self.errata["errata"])
+        if cid in ("KE03-H-0043","KE03-H-0047"):
+            r["kyushu_durable_comparison_witness"]=copy.deepcopy(self.context["archive"])
         return r
 
     def acquisition_status(self):return self.base.acquisition_status()
@@ -112,6 +125,19 @@ def validate(ke02_previous,ke02_current):
                 seen.add(f["id"])
                 assert f["id"] in {z["id"] for z in v.exact_name(f["raw_name"])}
     assert seen==set(forms)
+    assert v.context["archive"]["pages"]==70 and v.context["archive"]["release_readback_byte_equal"] is True
+    assert v.context["archive"]["original_body_anchor_verified"] is False
+    assert v.context["archive"]["screening_zip_local_hash_matches"] is True
+    assert v.errata["errata"]["pages_visual_checked"]==[1,2] and v.errata["errata"]["direct_named_matches"]==[]
+    chp={x["query"]:x for x in v.context["chp"]["report"]["records"]}
+    assert len(chp)==6
+    assert chp["泽泻"]["between_taxa_connectives"]==["或"] and chp["远志"]["between_taxa_connectives"]==["或"]
+    assert chp["山药"]["first_sentence_part_tokens"]==["干燥根茎"]
+    assert chp["茯神"]["section_markers"]["处方"] is True and chp["茯神"]["first_sentence_latin_tokens"]==[]
+    assert chp["陈皮"]["first_sentence_latin_tokens"]==chp["橘红"]["first_sentence_latin_tokens"]
+    assert chp["陈皮"]["first_sentence_part_tokens"]!=chp["橘红"]["first_sentence_part_tokens"]
+    assert all(x["clinical_use"] is False and x["historical_identity"]=="unconfirmed" for x in chp.values())
+    assert sum(len(v.get(cid)["chp2025_context_candidates"]) for cid in v.ids)==6
     try:ResearchViewV044()
     except PermissionError:pass
     else:raise AssertionError("default access admitted")
