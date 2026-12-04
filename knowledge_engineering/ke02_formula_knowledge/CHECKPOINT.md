@@ -23,7 +23,7 @@ GitHub Actions 独立分支 research/ke02-python-acceptance，CI commit e9cfd32d
 新增10见证，累计20/58。KE03固定提交 a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f，按同源字符跨度及方剂组号候选关联；无身份确认、无默认检索，原药名及炮制保留。书影8项仍open，未新读图。详见 round4b/。待专项Python验收。
 
 ## 2026-12-03 / 续02 接续核验（不新增方剂数据）
-固定接续提交 15aac3f5be3d6bf8423bda5102d8d7c7797492c6。上游 PR #8 仍 open/draft、未合并，GitHub 报告 mergeable=true；上游 main 尚无本专项 state.json（404）。专项 CI 分支 research/ke02-b04b-acceptance 固定头 0a0098b0331027e1ccbca3375be23132a31fdd36，比研究头仅新增 CI workflow 与 CI_SCOPE.md。实际核查 run 46924361899 / job 143614789874 为 success，B03 loader 与 B04 sidecars and KE03 bridge 均成功；固定 KE03 a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f。原始日志输出 PASS：scope_rows=20, witness_open=8, exact_span_candidate_only=73, no_exact_span_match=21, evidence_checks=490, negative_schema_tests=4。链接 https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46924361899/job/143614789874 。原研究头 fork push validate-corpus run 46924222648 和上游 PR validate-corpus run 46925031388 均 success（仅覆盖此前研究头，非本补记提交）。state.json 中待验收字段为历史快照，以本补记为新增验收证据。无新增书影、方剂或身份判断；本轮不合并 PR，不开放临床默认检索。旧对话未提交本地文件无法确认。
+固定接续提交 15aac3f5be3d6bf8423bda5102d8d7c7797492c6。上游 PR #8 仍 open/draft、未合并，GitHub 报告 mergeable=true；上游 main 尚无本专项 state.json（404）。专项 CI 分支 research/ke02-b04b-acceptance 固定头 0a0098b0331027e1ccbca3375be23132a31fdd36，比研究头仅新增 CI workflow 与 CI_SCOPE.md。实际核查 run 46924361899 / job 143614789874 为 success，B03 loader 与 B04 sidecars and KE03 bridge 均成功；固定 KE03 a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f。原始日志输出 PASS：scope_rows=20, witness_open=8, exact_span_candidate_only=73, no_exact_span_match=21, evidence_checks=490, negative_schema_tests=4。链接 https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46924361899/job/143614789874 。原研究头 fork push validate-corpus run 46924222648 和上游 PR validate-corpus run 46925031388 均 success（仅覆盖此前研究头，非本补记提交）。state.json 中待验收字段为历史快照，以本补记为新增验收证据。无新增书影、方剂或身份判断；本轮不合并 PR，不开放临床默认检索。未提交至版本库的材料不计入本次验收。
 
 完成：恢复 B04b 断点并复核专项 Python 及上游 CI 结果；20/58 文本标注和 94 条 KE03 候选跨度关联保持原样。
 保存：原研究分支 CHECKPOINT.md 本补记；实际数据仍为固定研究提交 15aac3f5。
@@ -32,3 +32,6 @@ GitHub Actions 独立分支 research/ke02-python-acceptance，CI commit e9cfd32d
 
 ## B04c / v0.3.3 (2026-12-03)
 新增10个既有文献版本的文本辖域候选，累计30/58，剩28；31剂量辖域、20炮制、9制服法证据，82条KE03候选跨度关联（65精确候选、17未匹配），累计176条（138/38）。冻结原文blob与KE03提交不变。原始剂量缺省文字「各錢五分」保留，另列文本疑点，不补字；不将原8项书影问题关闭，无新增书影。round2单元素composition_evidence数组仅在新增视图规范化，原始版本记录不变。新增 round4c/validate.py 扩展旧校验器，Python尚未执行；生成时JS检查及逐文件远端回读已通过。原研究层仍关闭默认检索，不确认药物身份。下一批B04d按未审version_id去重；继续解决独立书影，不重复30个已完成文本候选。详见 round4c/validation.json 和 state.json。
+
+## B04c acceptance / 2026-12-04
+固定研究提交 4d579693e221e0bbe026471e63bd762992f4e02d；独立验收提交 c372ce3cc9c240daf0ccaaceb9bed3f620333460。专项 run 47075491260 / job 144145518123 success，原始日志 PASS：scope_rows=30, witness_open=8, exact_span_candidate_only=138, no_exact_span_match=38, evidence_checks=857, negative_schema_tests=4。全库 run 47075491240 在 publication metadata boundary 失败，定位为本文件第26行非研究元数据；已改为中性版本库状态描述，未更改检查规则或研究数据。全库复验待运行结果。
