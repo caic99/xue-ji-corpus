@@ -1,0 +1,2570 @@
+{
+  "version": "0.3.1-context-review",
+  "batch": 3,
+  "baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "candidate_blob": "93ae800c29ff683ac5f6d8365ae8fc81f6d5dace",
+  "source_revision": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "method": "Read next 16 complete frozen LYJY cases; preserve every original candidate index and source span. Select additional unmapped descriptive occurrences (not exhaustive); mark previous overlay matches. No admissions. Phase relative to narrative intervention, not proof of causation.",
+  "summary": {
+    "cases": 16,
+    "original_mentions": 64,
+    "dispositions": {
+      "independent": 55,
+      "nested_duplicate": 9
+    },
+    "assertions": {
+      "present": 64
+    },
+    "phases": {
+      "pre_intervention": 35,
+      "post_intervention": 16,
+      "during_intervention": 13
+    },
+    "selected_unmapped_occurrences": 41,
+    "new_distinct_descriptive_quotes": 41,
+    "previously_seen_occurrences": 0,
+    "cumulative_distinct_descriptive_quotes": 177,
+    "cumulative_reviewed_cases": 92,
+    "cumulative_reviewed_original_mentions": 139,
+    "remaining_cases": 152,
+    "remaining_original_mentions": 426,
+    "next_case_id": "XJ-LYJY-C-V1-P101"
+  },
+  "rows": [
+    {
+      "case_id": "XJ-LYJY-C-V1-P084",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P084",
+          "start": 0,
+          "end_exclusive": 158,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "癢",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P084",
+              "start": 6,
+              "end_exclusive": 7,
+              "quote": "癢"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0020"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "遍身搔癢",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 1,
+          "term": "惡寒",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P084",
+              "start": 16,
+              "end_exclusive": 18,
+              "quote": "惡寒"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0082"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "灑淅惡寒",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 2,
+          "term": "倦怠",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P084",
+              "start": 61,
+              "end_exclusive": 63,
+              "quote": "倦怠"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0081"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "但倦怠惡寒",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 3,
+          "term": "惡寒",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P084",
+              "start": 63,
+              "end_exclusive": 65,
+              "quote": "惡寒"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0082"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "但倦怠惡寒",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 4,
+          "term": "小便頻數",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P084",
+              "start": 111,
+              "end_exclusive": 115,
+              "quote": "小便頻數"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0029"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "小便頻數，體倦食少",
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "皮膚皺起",
+          "label": "皮肤皱起",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P084",
+              "start": 19,
+              "end_exclusive": 23,
+              "quote": "皮膚皺起"
+            }
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "眉毛漸落",
+          "label": "眉毛逐渐脱落",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P084",
+              "start": 24,
+              "end_exclusive": 28,
+              "quote": "眉毛漸落"
+            }
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "大便秘結",
+          "label": "排便秘结",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P084",
+              "start": 29,
+              "end_exclusive": 33,
+              "quote": "大便秘結"
+            }
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "小便赤少",
+          "label": "尿色赤、尿量少的描述",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P084",
+              "start": 34,
+              "end_exclusive": 38,
+              "quote": "小便赤少"
+            }
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "小便清少",
+          "label": "尿色清、尿量少的描述",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P084",
+              "start": 66,
+              "end_exclusive": 70,
+              "quote": "小便清少"
+            }
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "大便不實",
+          "label": "大便不成实样，性质待核",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P084",
+              "start": 106,
+              "end_exclusive": 110,
+              "quote": "大便不實"
+            }
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "灑淅體重",
+          "label": "洒淅伴身体沉重，洒淅义待核",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P084",
+              "start": 121,
+              "end_exclusive": 125,
+              "quote": "灑淅體重"
+            }
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "初诊、四剂后残留症状、仲秋再发分开；不将不同时点的赤少、清少、频数合并。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P085",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P085",
+          "start": 0,
+          "end_exclusive": 79,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "癢",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P085",
+              "start": 6,
+              "end_exclusive": 7,
+              "quote": "癢"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0020"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "遍身作癢",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 1,
+          "term": "膿水淋漓",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P085",
+              "start": 10,
+              "end_exclusive": 14,
+              "quote": "膿水淋漓"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0016"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "搔破膿水淋漓",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 2,
+          "term": "日晡熱甚",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P085",
+              "start": 56,
+              "end_exclusive": 60,
+              "quote": "日晡熱甚"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0065"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "後失調理，日晡熱甚",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 3,
+          "term": "晡熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P085",
+              "start": 57,
+              "end_exclusive": 59,
+              "quote": "晡熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0003"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "nested_duplicate",
+          "basis": "日晡熱甚",
+          "related_mention_index": 2,
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "眉毛脫落",
+          "label": "眉毛脱落",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P085",
+              "start": 15,
+              "end_exclusive": 19,
+              "quote": "眉毛脫落"
+            }
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "晡热包含在日晡热甚中，避免重复计数。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P086",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P086",
+          "start": 0,
+          "end_exclusive": 135,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "懷抱久郁",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P086",
+              "start": 3,
+              "end_exclusive": 7,
+              "quote": "懷抱久郁"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0107"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "懷抱久郁",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 1,
+          "term": "寒熱作渴",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P086",
+              "start": 30,
+              "end_exclusive": 34,
+              "quote": "寒熱作渴"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0108"
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "延及遍身，寒熱作渴",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 2,
+          "term": "寒熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P086",
+              "start": 30,
+              "end_exclusive": 32,
+              "quote": "寒熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0024"
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "disposition": "nested_duplicate",
+          "basis": "寒熱作渴",
+          "related_mention_index": 1,
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 3,
+          "term": "肢體倦怠",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P086",
+              "start": 35,
+              "end_exclusive": 39,
+              "quote": "肢體倦怠"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0109"
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "肢體倦怠",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 4,
+          "term": "倦怠",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P086",
+              "start": 37,
+              "end_exclusive": 39,
+              "quote": "倦怠"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0081"
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "disposition": "nested_duplicate",
+          "basis": "肢體倦怠",
+          "related_mention_index": 3,
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "四肢如癘",
+          "label": "四肢外观如古称癘，形态未定",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P086",
+              "start": 9,
+              "end_exclusive": 13,
+              "quote": "四肢如癘"
+            }
+          ],
+          "assertion": "uncertain_semantic_scope",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "脈洪大而虛",
+          "label": "历史脉象洪大而虚",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P086",
+              "start": 40,
+              "end_exclusive": 45,
+              "quote": "脈洪大而虛"
+            }
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "原文称先有四肢表现、用药后延及遍身；保留阶段，郁不等同现代精神诊断。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P087",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P087",
+          "start": 0,
+          "end_exclusive": 74,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "遍身生瘡",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P087",
+              "start": 3,
+              "end_exclusive": 7,
+              "quote": "遍身生瘡"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0104"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "遍身生瘡",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 1,
+          "term": "膿水淋漓",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P087",
+              "start": 8,
+              "end_exclusive": 12,
+              "quote": "膿水淋漓"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0016"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "膿水淋漓",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 2,
+          "term": "晡熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P087",
+              "start": 13,
+              "end_exclusive": 15,
+              "quote": "晡熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0003"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "晡熱口乾",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 3,
+          "term": "口乾",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P087",
+              "start": 15,
+              "end_exclusive": 17,
+              "quote": "口乾"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0005"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "晡熱口乾",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 4,
+          "term": "兩足發熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P087",
+              "start": 18,
+              "end_exclusive": 22,
+              "quote": "兩足發熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0105"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "兩足發熱",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 5,
+          "term": "發熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P087",
+              "start": 20,
+              "end_exclusive": 22,
+              "quote": "發熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0044"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "nested_duplicate",
+          "basis": "兩足發熱",
+          "related_mention_index": 4,
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 6,
+          "term": "形體消瘦",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P087",
+              "start": 23,
+              "end_exclusive": 27,
+              "quote": "形體消瘦"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0106"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "形體消瘦",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 7,
+          "term": "消瘦",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P087",
+              "start": 25,
+              "end_exclusive": 27,
+              "quote": "消瘦"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0085"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "nested_duplicate",
+          "basis": "形體消瘦",
+          "related_mention_index": 6,
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "尺脈洪數而無力",
+          "label": "尺脉洪数而无力，历史脉象",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P087",
+              "start": 39,
+              "end_exclusive": 46,
+              "quote": "尺脈洪數而無力"
+            }
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "足部发热非全身发热；未区分具体症状在六年间的持续时间。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P088",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P088",
+          "start": 0,
+          "end_exclusive": 55,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "遍身生瘡",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P088",
+              "start": 3,
+              "end_exclusive": 7,
+              "quote": "遍身生瘡"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0104"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "遍身生瘡",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 1,
+          "term": "膿水淋漓",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P088",
+              "start": 13,
+              "end_exclusive": 17,
+              "quote": "膿水淋漓"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0016"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "膿水淋漓",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 2,
+          "term": "癢",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P088",
+              "start": 24,
+              "end_exclusive": 25,
+              "quote": "癢"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0020"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "作癢煩熱",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 3,
+          "term": "肢體倦怠",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P088",
+              "start": 28,
+              "end_exclusive": 32,
+              "quote": "肢體倦怠"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0109"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "肢體倦怠",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 4,
+          "term": "倦怠",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P088",
+              "start": 30,
+              "end_exclusive": 32,
+              "quote": "倦怠"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0081"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "nested_duplicate",
+          "basis": "肢體倦怠",
+          "related_mention_index": 3,
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "煩熱",
+          "label": "烦热的历史描述，不等同体温升高",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P088",
+              "start": 25,
+              "end_exclusive": 27,
+              "quote": "煩熱"
+            }
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "似疥非疥为比况和排除性病名叙述，不作现代疥疮诊断。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P089",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P089",
+          "start": 0,
+          "end_exclusive": 93,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "盜汗",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P089",
+              "start": 63,
+              "end_exclusive": 65,
+              "quote": "盜汗"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0004"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "後不慎房欲復作，盜汗晡熱",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 1,
+          "term": "晡熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P089",
+              "start": 65,
+              "end_exclusive": 67,
+              "quote": "晡熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0003"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "盜汗晡熱",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 2,
+          "term": "口乾",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P089",
+              "start": 68,
+              "end_exclusive": 70,
+              "quote": "口乾"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0005"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "口乾吐痰",
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "漸高有赤暈",
+          "label": "病变逐渐隆起并有红晕",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P089",
+              "start": 12,
+              "end_exclusive": 17,
+              "quote": "漸高有赤暈"
+            }
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "出黑血",
+          "label": "流出黑色血样物",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P089",
+              "start": 20,
+              "end_exclusive": 23,
+              "quote": "出黑血"
+            }
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "體倦懶言",
+          "label": "疲倦、少言意愿",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P089",
+              "start": 73,
+              "end_exclusive": 77,
+              "quote": "體倦懶言"
+            }
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "初次皮损与后续复作阶段分开。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P090",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P090",
+          "start": 0,
+          "end_exclusive": 100,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "內熱體倦",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P090",
+              "start": 16,
+              "end_exclusive": 20,
+              "quote": "內熱體倦"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0103"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "內熱體倦",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 1,
+          "term": "內熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P090",
+              "start": 16,
+              "end_exclusive": 18,
+              "quote": "內熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0027"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "nested_duplicate",
+          "basis": "內熱體倦",
+          "related_mention_index": 0,
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "兩掌每至秋皮厚皺裂起白屑",
+          "label": "双掌每至秋季皮肤增厚皱裂、起白屑",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P090",
+              "start": 3,
+              "end_exclusive": 15,
+              "quote": "兩掌每至秋皮厚皺裂起白屑"
+            }
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "皮厚色白",
+          "label": "皮肤增厚、色白",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P090",
+              "start": 83,
+              "end_exclusive": 87,
+              "quote": "皮厚色白"
+            }
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "搔之則木",
+          "label": "搔抓时麻木样感受，木义待核",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P090",
+              "start": 88,
+              "end_exclusive": 92,
+              "quote": "搔之則木"
+            }
+          ],
+          "assertion": "uncertain_semantic_scope",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "两次皮损分属初诊和服药半载后；内热不可自动换算体温。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P091",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P091",
+          "start": 0,
+          "end_exclusive": 72,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "發熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P091",
+              "start": 6,
+              "end_exclusive": 8,
+              "quote": "發熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0044"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "因大怒發熱",
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "眉發頓落",
+          "label": "眉毛与头发突然脱落",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P091",
+              "start": 9,
+              "end_exclusive": 13,
+              "quote": "眉發頓落"
+            }
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "怒为叙事触发关联，不证实因果。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P092",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P092",
+          "start": 0,
+          "end_exclusive": 78,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "癢",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P092",
+              "start": 6,
+              "end_exclusive": 7,
+              "quote": "癢"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0020"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "遍身搔癢",
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "眉發脫落",
+          "label": "眉毛及头发脱落",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P092",
+              "start": 16,
+              "end_exclusive": 20,
+              "quote": "眉發脫落"
+            }
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "眉发脱落在既往用药后，不作现代病因判断。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P093",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P093",
+          "start": 0,
+          "end_exclusive": 97,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "癢",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P093",
+              "start": 22,
+              "end_exclusive": 23,
+              "quote": "癢"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0020"
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "遍身作癢",
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "眉毛頓落",
+          "label": "眉毛突然脱落",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P093",
+              "start": 14,
+              "end_exclusive": 18,
+              "quote": "眉毛頓落"
+            }
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "或時赤暈",
+          "label": "有时出现红晕",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P093",
+              "start": 24,
+              "end_exclusive": 28,
+              "quote": "或時赤暈"
+            }
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "或时为间歇性叙述，不是一般假设。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P094",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P094",
+          "start": 0,
+          "end_exclusive": 94,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "發熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P094",
+              "start": 15,
+              "end_exclusive": 17,
+              "quote": "發熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0044"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "或發熱惡寒",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 1,
+          "term": "惡寒",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P094",
+              "start": 17,
+              "end_exclusive": 19,
+              "quote": "惡寒"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0082"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "或發熱惡寒",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 2,
+          "term": "口乾作渴",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P094",
+              "start": 27,
+              "end_exclusive": 31,
+              "quote": "口乾作渴"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0045"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "或口乾作渴",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 3,
+          "term": "口乾",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P094",
+              "start": 27,
+              "end_exclusive": 29,
+              "quote": "口乾"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0005"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "nested_duplicate",
+          "basis": "口乾作渴",
+          "related_mention_index": 2,
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 4,
+          "term": "小便如淋",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P094",
+              "start": 33,
+              "end_exclusive": 37,
+              "quote": "小便如淋"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0022"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "或小便如淋",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 5,
+          "term": "兩足發熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P094",
+              "start": 38,
+              "end_exclusive": 42,
+              "quote": "兩足發熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0105"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "兩足發熱",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 6,
+          "term": "發熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P094",
+              "start": 40,
+              "end_exclusive": 42,
+              "quote": "發熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0044"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "nested_duplicate",
+          "basis": "兩足發熱",
+          "related_mention_index": 5,
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "其發忽落",
+          "label": "头发突然脱落",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P094",
+              "start": 9,
+              "end_exclusive": 13,
+              "quote": "其發忽落"
+            }
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "冷至脛",
+          "label": "冷感延至胫部",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P094",
+              "start": 44,
+              "end_exclusive": 47,
+              "quote": "冷至脛"
+            }
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "或为本案不同出现情形，不能推定同一时间并存；局部足热独立于泛称发热。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P095",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P095",
+          "start": 0,
+          "end_exclusive": 58,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "腹脹",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P095",
+              "start": 37,
+              "end_exclusive": 39,
+              "quote": "腹脹"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0079"
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "嘔吐腹脹",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 1,
+          "term": "膿水淋漓",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P095",
+              "start": 47,
+              "end_exclusive": 51,
+              "quote": "膿水淋漓"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0016"
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "膿水淋漓",
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "嘔吐",
+          "label": "呕吐",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P095",
+              "start": 35,
+              "end_exclusive": 37,
+              "quote": "嘔吐"
+            }
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "遍身浮腫潰爛",
+          "label": "全身浮肿并溃烂",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P095",
+              "start": 40,
+              "end_exclusive": 46,
+              "quote": "遍身浮腫潰爛"
+            }
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "如無皮",
+          "label": "外观如无皮，历史比况",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P095",
+              "start": 52,
+              "end_exclusive": 55,
+              "quote": "如無皮"
+            }
+          ],
+          "assertion": "uncertain_semantic_scope",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "熏药之后的病程叙述；死亡不是初诊症状，不推断因果。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P096",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P096",
+          "start": 0,
+          "end_exclusive": 74,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "足冷",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P096",
+              "start": 45,
+              "end_exclusive": 47,
+              "quote": "足冷"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0058"
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "或泄瀉足冷",
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "肌肉潰爛",
+          "label": "肌肉或肉组织溃烂样表现",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P096",
+              "start": 32,
+              "end_exclusive": 36,
+              "quote": "肌肉潰爛"
+            }
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "嘔吐腹膨",
+          "label": "呕吐伴腹部膨胀",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P096",
+              "start": 37,
+              "end_exclusive": 41,
+              "quote": "嘔吐腹膨"
+            }
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "煩熱作渴",
+          "label": "烦热伴口渴",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P096",
+              "start": 49,
+              "end_exclusive": 53,
+              "quote": "煩熱作渴"
+            }
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "既往内外用药后，或为本案不同表现，未证实同时。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P097",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P097",
+          "start": 0,
+          "end_exclusive": 68,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "膿水淋漓",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P097",
+              "start": 3,
+              "end_exclusive": 7,
+              "quote": "膿水淋漓"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0016"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "膿水淋漓",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 1,
+          "term": "發熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P097",
+              "start": 8,
+              "end_exclusive": 10,
+              "quote": "發熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0044"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "發熱作渴",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 2,
+          "term": "惡寒",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P097",
+              "start": 15,
+              "end_exclusive": 17,
+              "quote": "惡寒"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0082"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "體倦惡寒",
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "經水不調",
+          "label": "月经不调的历史描述",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P097",
+              "start": 18,
+              "end_exclusive": 22,
+              "quote": "經水不調"
+            }
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "不把发热与口渴合并为某证候。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P098",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P098",
+          "start": 0,
+          "end_exclusive": 204,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "月經不調",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 8,
+              "end_exclusive": 12,
+              "quote": "月經不調"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0007"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "月經不調",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 1,
+          "term": "內熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 13,
+              "end_exclusive": 15,
+              "quote": "內熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0027"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "內熱口苦",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 2,
+          "term": "口苦",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 15,
+              "end_exclusive": 17,
+              "quote": "口苦"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0028"
+          ],
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "內熱口苦",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 3,
+          "term": "膿水淋漓",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 28,
+              "end_exclusive": 32,
+              "quote": "膿水淋漓"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0016"
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "服敗毒之藥，膿水淋漓",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 4,
+          "term": "眼赤出淚",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 64,
+              "end_exclusive": 68,
+              "quote": "眼赤出淚"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0098"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "月經如湧，眼赤出淚",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 5,
+          "term": "搔起白屑",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 100,
+              "end_exclusive": 104,
+              "quote": "搔起白屑"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0095"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "搔起白屑",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 6,
+          "term": "內熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 105,
+              "end_exclusive": 107,
+              "quote": "內熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0027"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "內熱盜汗",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 7,
+          "term": "盜汗",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 107,
+              "end_exclusive": 109,
+              "quote": "盜汗"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0004"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "內熱盜汗",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 8,
+          "term": "惡寒",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 121,
+              "end_exclusive": 123,
+              "quote": "惡寒"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0082"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "每怒或惡寒頭痛",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 9,
+          "term": "頭痛",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 123,
+              "end_exclusive": 125,
+              "quote": "頭痛"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0025"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "每怒或惡寒頭痛",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 10,
+          "term": "不食",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 127,
+              "end_exclusive": 129,
+              "quote": "不食"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0034"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "或不食作嘔",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 11,
+          "term": "作嘔",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 129,
+              "end_exclusive": 131,
+              "quote": "作嘔"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0033"
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "或不食作嘔",
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "月經如湧",
+          "label": "月经血涌出样描述，不量化出血",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 59,
+              "end_exclusive": 63,
+              "quote": "月經如湧"
+            }
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "手足臂腕起白點漸大",
+          "label": "手足臂腕出现逐渐变大的白点",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 90,
+              "end_exclusive": 99,
+              "quote": "手足臂腕起白點漸大"
+            }
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "月經兩月餘一至",
+          "label": "月经两个月余来一次",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 110,
+              "end_exclusive": 117,
+              "quote": "月經兩月餘一至"
+            }
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "胸乳作脹",
+          "label": "胸及乳房胀",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 133,
+              "end_exclusive": 137,
+              "quote": "胸乳作脹"
+            }
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "腹內作痛",
+          "label": "腹内疼痛",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 139,
+              "end_exclusive": 143,
+              "quote": "腹內作痛"
+            }
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "小便見血",
+          "label": "排尿时见血的描述，不确定血液来源",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 145,
+              "end_exclusive": 149,
+              "quote": "小便見血"
+            }
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "小水不利",
+          "label": "排尿不利的历史描述",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 151,
+              "end_exclusive": 155,
+              "quote": "小水不利"
+            }
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "白帶下注",
+          "label": "白带下流的历史描述",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P098",
+              "start": 157,
+              "end_exclusive": 161,
+              "quote": "白帶下注"
+            }
+          ],
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "初诊、用药后、怒后、年余后以及每怒不同表现分开；每怒之或不作所有症状同时出现。",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V1-P099",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P099",
+          "start": 0,
+          "end_exclusive": 72,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "review_status": "model_full_case_context_review_pending_expert",
+      "mentions": [
+        {
+          "mention_index": 0,
+          "term": "晡熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P099",
+              "start": 25,
+              "end_exclusive": 27,
+              "quote": "晡熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0003"
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "晡熱內熱",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 1,
+          "term": "內熱",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P099",
+              "start": 27,
+              "end_exclusive": 29,
+              "quote": "內熱"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0027"
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "晡熱內熱",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 2,
+          "term": "盜汗",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P099",
+              "start": 32,
+              "end_exclusive": 34,
+              "quote": "盜汗"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0004"
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "自汗盜汗",
+          "default_retrieval": false
+        },
+        {
+          "mention_index": 3,
+          "term": "口乾",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P099",
+              "start": 40,
+              "end_exclusive": 42,
+              "quote": "口乾"
+            }
+          ],
+          "mapping_candidates": [
+            "KE01-M-0005"
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "disposition": "independent",
+          "basis": "口乾咽燥",
+          "default_retrieval": false
+        }
+      ],
+      "new_candidates": [
+        {
+          "quote": "自汗",
+          "label": "自汗的历史表述，保留与盗汗差别",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P099",
+              "start": 30,
+              "end_exclusive": 32,
+              "quote": "自汗"
+            }
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "quote": "咽燥",
+          "label": "咽部干燥",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P099",
+              "start": 42,
+              "end_exclusive": 44,
+              "quote": "咽燥"
+            }
+          ],
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "candidate_kind": "symptom_or_sign_expression",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "自汗和盗汗分别保留；此前误用药物后表现，未证实因果。",
+      "clinical_use_eligible": false
+    }
+  ]
+}
