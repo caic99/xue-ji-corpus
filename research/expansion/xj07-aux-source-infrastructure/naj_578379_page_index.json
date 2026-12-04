@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-04",
+  "title": "外科経験方巻１",
+  "institution": "National Archives of Japan",
+  "reference_code": "302-0001-0036",
+  "item_url": "https://www.digital.archives.go.jp/item/en/578379",
+  "manifest_url": "https://www.digital.archives.go.jp/api/iiif/578379/manifest.json",
+  "reuse_policy": "https://www.digital.archives.go.jp/secondary-use",
+  "index_provenance": "本次浏览器实际打开的 IIIF Presentation 2 清单，按 sequences[0].canvases 顺序登记该条目全部图源",
+  "canvas_count": 27,
+  "verified_download_count": 0,
+  "file_status_note": "前轮首末图在浏览器中可解码。本轮浏览器在尝试保存第一幅时断开，未取得可核验文件。实际图幅覆盖、卷端和缺叶待核。",
+  "prior_validation": "https://github.com/caic99/xue-ji-corpus/actions/runs/47255447343",
+  "pages": [
+    {
+      "sequence": 1,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127620600",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127620600/iiif/M1000000000000091685_0036.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 2,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127620700",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127620700/iiif/M1000000000000091685_0037.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 3,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127620800",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127620800/iiif/M1000000000000091685_0038.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 4,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127620900",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127620900/iiif/M1000000000000091685_0039.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 5,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127621000",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127621000/iiif/M1000000000000091685_0040.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 6,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127621100",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127621100/iiif/M1000000000000091685_0041.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 7,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127621200",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127621200/iiif/M1000000000000091685_0042.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 8,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127621300",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127621300/iiif/M1000000000000091685_0043.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 9,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127621400",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127621400/iiif/M1000000000000091685_0044.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 10,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127621500",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127621500/iiif/M1000000000000091685_0045.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 11,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127621600",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127621600/iiif/M1000000000000091685_0046.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 12,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127621700",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127621700/iiif/M1000000000000091685_0047.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 13,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127621800",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127621800/iiif/M1000000000000091685_0048.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 14,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127621900",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127621900/iiif/M1000000000000091685_0049.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 15,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127622000",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127622000/iiif/M1000000000000091685_0050.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 16,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127622100",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127622100/iiif/M1000000000000091685_0051.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 17,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127622200",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127622200/iiif/M1000000000000091685_0052.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 18,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127622300",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127622300/iiif/M1000000000000091685_0053.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 19,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127622400",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127622400/iiif/M1000000000000091685_0054.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 20,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127622500",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127622500/iiif/M1000000000000091685_0055.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 21,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127622600",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127622600/iiif/M1000000000000091685_0056.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 22,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127622700",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127622700/iiif/M1000000000000091685_0057.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 23,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127622800",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127622800/iiif/M1000000000000091685_0058.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 24,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127622900",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127622900/iiif/M1000000000000091685_0059.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 25,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127623000",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127623000/iiif/M1000000000000091685_0060.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 26,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127623100",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127623100/iiif/M1000000000000091685_0061.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "sequence": 27,
+      "canvas": "https://www.digital.archives.go.jp/api/iiif/578379/canvas/C103127623200",
+      "image_url": "https://www.digital.archives.go.jp/api/content/item/da12/C103127623200/iiif/M1000000000000091685_0062.jp2/full/max/0/native.jpg",
+      "bytes": null,
+      "sha256": null
+    }
+  ]
+}
