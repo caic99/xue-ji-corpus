@@ -35,7 +35,7 @@
     "isolated_ci_run": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46919784684",
     "isolated_ci_status": "completed",
     "isolated_ci_conclusion": "success",
-    "schema_validation": "Draft202012Validator.check_schema and validate(data) passed in run 47309733286; subsequent overlay witness field check failed and repaired; rerun pending",
+    "schema_validation": "Draft202012Validator.check_schema and validate(data) passed; corrected continuation02 run 47309998998 and combined continuation03 run 47311061779 completed success",
     "latest_verified_upstream_head": "965a3d1201ce91ea522140e74d33f4692b496235",
     "latest_verified_upstream_workflow": "validate-corpus: completed/success",
     "pinned_to_head_delta": "CHECKPOINT.md, README.md, state.json, registered_witness_check_v0_3.json only; consolidated data and validators unchanged; witness JSON not covered by pinned CI",
@@ -43,10 +43,10 @@
     "last_data_validator_commit": "80b8322aaeb993b3e1613b7d824ada09aac6e627"
   },
   "next": [
-    "check both isolated runs 47309998998 and 47311061779; repair any actual failures and record exact revision",
-    "continue from XJ-LYJY-C-V1-P084; full case review and selected new expression candidates; 220 cases, 490 literal mentions, 52 no-hit cases remain",
-    "prioritize no-hit cases and independent original images for 11 witness variants; retain all previous overlays",
-    "extend authoritative mapping inventory only after evidence scope and source checks; independent retrieval evaluation and expert review before admissions"
+    "check actual CI result for validation workflow commit 8c0b2d021e1a3a046e1bb444b570a90d0d9001c0 and record exact target; repair failures",
+    "continue remaining 37 no-hit cases starting XJ-BYCY-C-V5-L0565; sequential review resumes at XJ-LYJY-C-V1-P084; avoid reviewing previously completed overlays twice",
+    "prepare cross-overlay candidate normalization and de-duplication (53 distinct descriptive strings, not concepts); retain glyph variants and context restrictions; require source and semantic scope checks before formal mappings",
+    "independent original image review of 11 witness variants, independent retrieval evaluation, expert review before admission"
   ],
   "pr_status": "open_draft",
   "pr_url": "https://github.com/caic99/xue-ji-corpus/pull/7",
@@ -75,7 +75,7 @@
   "authoritative_data": "consolidated_v0_3.json",
   "research_auto_admitted": 0,
   "clinical_admitted": 0,
-  "continuation": 3,
+  "continuation": 4,
   "continuation02": {
     "context_review": "context_review_batch01_v0_3.json",
     "witness_variant_review": "witness_variant_review_v0_3.json",
@@ -105,8 +105,8 @@
     "data_validation_target": "3408a93011086a0853c7b99552f0dfce69302070",
     "validation_workflow_commit": "766dd5cf3b06fc613554eea62dbb7234eaad03fe",
     "validation_run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47309998998",
-    "validation_run_status": "queued",
-    "validation_run_conclusion": null,
+    "validation_run_status": "completed",
+    "validation_run_conclusion": "success",
     "remote_readback_schema_keyword_subset": {
       "checks": 3167,
       "errors": 0,
@@ -155,10 +155,40 @@
     "data_validation_target": "02dd031d309c99bdec30431bb714f4f1e20de91a",
     "workflow_commit": "490b98c64822cc1d218f5efb3bd558f887240206",
     "validation_run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47311061779",
-    "validation_run_status": "queued",
-    "validation_run_conclusion": null,
-    "prior_repair_run_status": "queued at last observation",
+    "validation_run_status": "completed",
+    "validation_run_conclusion": "success",
+    "prior_repair_run_status": "completed success",
     "remote_readback": "verified 24 disjoint case IDs, all 44 batch02 mention indexes and original spans/mapping references; creation-time exact raw source quotes and context bases verified",
     "scope": "Model context labels, not exhaustive annotation, not independent expert review. Selected new expressions pending mapping. No admission."
+  },
+  "continuation04": {
+    "nohit_review": "nohit_review_batch01_v0_3.json",
+    "batch_cases": 15,
+    "batch_by_book": {
+      "LYJY": 6,
+      "BYCY": 9
+    },
+    "candidate_occurrences": 46,
+    "descriptive_candidate_occurrences": 38,
+    "distinct_descriptive_quotes": 35,
+    "context_only_occurrences": 8,
+    "cross_source_candidates": 1,
+    "potential_near_duplicate_group": "KE01-NH-SIM-01",
+    "cumulative_reviewed_cases": 39,
+    "cumulative_reviewed_existing_mentions": 75,
+    "cumulative_reviewed_no_hit_cases": 17,
+    "cumulative_distinct_unmapped_descriptive_quotes": 53,
+    "remaining_cases": 205,
+    "remaining_original_mentions": 490,
+    "remaining_nohit": 37,
+    "next_nohit_case": "XJ-BYCY-C-V5-L0565",
+    "next_sequential_case": "XJ-LYJY-C-V1-P084",
+    "mapping_count_unchanged": 109,
+    "validation_script": "validate_nohit_batch01.py",
+    "data_validation_target": "b61b42721e9ea5e310fe43bb0984f888cbb0c5d4",
+    "validation_workflow_commit": "8c0b2d021e1a3a046e1bb444b570a90d0d9001c0",
+    "validation_run_status": "push completed; run not yet listed",
+    "validation_run_conclusion": null,
+    "scope": "Selected historical expressions, not exhaustive annotation; 35 distinct new raw strings are not 35 new concepts; all mapping/admission flags disabled; no expert or independent scan review."
   }
 }
