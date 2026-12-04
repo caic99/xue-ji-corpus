@@ -1,5 +1,5 @@
 {
-  "batch": "XJ07-B02c",
+  "batch": "XJ07-B03a-NAJ",
   "date": "2026-12-04",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/xj07-surgery-expansion",
@@ -84,15 +84,31 @@
       "variants": 47,
       "second_reader": 0,
       "remaining": 12
+    },
+    "NAJ_WKJYF": {
+      "pdf_sha256": "11c5f5dc630b1095269ced4a970c0dd1422f029a73925a00d6733c3ad91f873d",
+      "pdf_bytes": 26708288,
+      "pages": 27,
+      "half_leaves": 52,
+      "aux_commit": "b927d5317787844793df605e7ebf0b8cfb1588da",
+      "coverage_level": "visual page/section alignment",
+      "candidate_units": 16,
+      "explicit_first_person": 1,
+      "implicit_series": 13,
+      "prior_anecdote": 1,
+      "third_party": 1,
+      "character_collation_complete": 0,
+      "repeat_search_complete": 0,
+      "expert_reviewed": 0
     }
   },
   "next": [
-    "承应本001–010字形二读与011–022逐列转录",
-    "核对本提交CI",
-    "卷上穷尽分类及卷中下提取；嘉靖书影待AUX"
+    "NAJ 16候选逐字独立转录、异文复核与八书1,532案重出检索；全卷逐半叶字符级核查",
+    "回到承应本011–022逐列转录，保持B02c已交付前十案",
+    "核查新CI及其他底本交付"
   ],
   "commit_note": "本文件随成果原子提交；实际提交SHA从分支及远端核验取得，不自引用",
-  "previous_commit": "409f8ed8bf6c19630458b700191cbdd421ab01a1",
+  "previous_commit": "e6c1d630cf8cc536ad44ae4fccf67b26fa2968df",
   "aux_receipt": {
     "commit": "527f6b492505453674222c76a3d3e2f800e34a98",
     "images_opened": 13,

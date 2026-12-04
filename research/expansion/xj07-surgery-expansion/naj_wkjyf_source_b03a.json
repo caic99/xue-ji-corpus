@@ -1,0 +1,51 @@
+{
+  "witness_id": "NAJ-578379",
+  "title": "外科經驗方",
+  "catalog": "302-0001-0036",
+  "item_url": "https://www.digital.archives.go.jp/item/en/578379",
+  "manifest_url": "https://www.digital.archives.go.jp/api/iiif/578379/manifest.json",
+  "reuse_policy": "https://www.digital.archives.go.jp/secondary-use",
+  "pdf_sha256": "11c5f5dc630b1095269ced4a970c0dd1422f029a73925a00d6733c3ad91f873d",
+  "pdf_bytes": 26708288,
+  "pdf_pages": 27,
+  "actual_pdf_hash_verified": true,
+  "scope_start": "1L",
+  "scope_end": "27R",
+  "aux_commit": "b927d5317787844793df605e7ebf0b8cfb1588da",
+  "source_index_path": "research/expansion/xj07-aux-source-infrastructure/naj_578379_page_index.json",
+  "electronic": {
+    "source_id": "jicheng-WKJYF",
+    "title": "外科經驗方",
+    "original_title": "外科經驗方",
+    "source_project": "中醫笈成",
+    "declared_base": "明刊本，檔頭未列館藏號",
+    "fixed_commit": "4e95fff6c57bad2401bff023b64c1d59caa41503",
+    "original_path": "pages/book/外科經驗方/index.html",
+    "archive_path": "research/expansion/xj07-aux-source-infrastructure/electronic_snapshots/jicheng/WKJYF.html",
+    "access_url": "https://gitlab.com/jicheng/jc.data/-/blob/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E5%A4%96%E7%A7%91%E7%B6%93%E9%A9%97%E6%96%B9/index.html",
+    "download_url": "https://gitlab.com/jicheng/jc.data/-/raw/4e95fff6c57bad2401bff023b64c1d59caa41503/pages/book/%E5%A4%96%E7%A7%91%E7%B6%93%E9%A9%97%E6%96%B9/index.html?inline=false",
+    "format": "html",
+    "retrieved_date": "2026-12-03",
+    "status": "exact_source_blob",
+    "completeness": "完整 Git blob，單檔，按病門編排",
+    "rights_id": "jicheng-WKJYF",
+    "bytes": 30529,
+    "sha256": "81082be5d1aec507b8dd6a2c3d1e91ede0e7cc0ea7ed659bcb8a96eec94cd81c",
+    "git_blob_sha1": "5edbaa8817841c99be226e4325f4e1de403d9148",
+    "receipt_blob_verified": true
+  },
+  "checks": {
+    "records": 16,
+    "unique": 16,
+    "half_leaves": 52,
+    "source_spans_exact": true,
+    "shared_spans_exact": true,
+    "primary_spans_nonoverlap": true,
+    "roles": {
+      "prior_anecdote_unspecified": 1,
+      "explicit_first_person": 1,
+      "first_person_series_implicit": 13,
+      "third_party_explicit": 1
+    }
+  }
+}
