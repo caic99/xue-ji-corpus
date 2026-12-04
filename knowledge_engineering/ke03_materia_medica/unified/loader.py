@@ -101,8 +101,17 @@ def validate():
     assert i["counts"]==expected_counts
     assert expected_counts["legacy_mentions"]==7447 and expected_counts["crosswalk"]==21
     acq=view.acquisition_status()
-    assert acq["verified_scan_spans"]==0 and all(not x["entry_verified"] for x in acq["pharmacopoeia"]["queue"])
-    assert all(x["local_sha256"] is None and x["page_locator"] is None for x in acq["historical_witnesses"])
+    # The v0.4 index is immutable; acquisition register evolves independently.
+    assert all(not x["entry_verified"] for x in acq["pharmacopoeia"]["queue"])
+    assert all(x["local_sha256"] is None for x in acq["historical_witnesses"])
+    if acq.get("historical_visual_evidence"):
+        entry=acq["historical_visual_evidence"]
+        evidence=ROOT/entry["file"]
+        assert git_blob(evidence)==entry["blob"]
+        assert acq["verified_scan_spans"]==len(read_json(evidence)["records"])
+        assert all(x["review"]=="model_visual_checked_original_pdf_render_pending_human_expert" for x in read_json(evidence)["records"])
+    else:
+        assert acq["verified_scan_spans"]==0
     assert {x["concept_id"] for x in acq["pharmacopoeia"]["queue"]}<=ids
     try:
         ResearchView()
