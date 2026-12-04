@@ -1,0 +1,38 @@
+{
+  "status": "success",
+  "execution": "GitHub Actions on fork isolated CI-only branch",
+  "tested_ke02_source_commit": "37c17629fdd2e5eced9ab85b07a50909d9154aa0",
+  "ci_commit": "e9cfd32d08b596b0c2f67b8f4d8ceacc7d80e364",
+  "branch": "research/ke02-python-acceptance",
+  "run_id": 46920661429,
+  "job_id": 143600857124,
+  "run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46920661429",
+  "job_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46920661429/job/143600857124",
+  "python": "3.11",
+  "jsonschema": "4.26.0",
+  "fixed_source_git_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "steps": {
+    "fixed_source_hash": "success",
+    "v01": "success",
+    "v02": "success",
+    "v03": "success",
+    "reject_without_research_flag": "success"
+  },
+  "log_excerpt": [
+    "JSON Schema PASS",
+    "PASS 1242 23 23 807 13",
+    "PASS 122 35 57 41 8",
+    "ValueError: KE-02 is research-only; explicit opt-in required"
+  ],
+  "loader_counts": {
+    "groups": 1242,
+    "concepts": 58,
+    "versions": 58,
+    "relations": 48,
+    "usage": 807,
+    "references": 57,
+    "clauses": 41,
+    "issues": 8
+  },
+  "scope_limit": "This run covers the B03 code/data snapshot plus CI-only workflow, not the new B04a sidecars or upstream validate-corpus."
+}

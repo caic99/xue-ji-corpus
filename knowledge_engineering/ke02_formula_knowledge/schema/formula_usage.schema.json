@@ -1,0 +1,207 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "case_id",
+    "name",
+    "evidence",
+    "context_evidence",
+    "role",
+    "treating_person",
+    "modification_raw",
+    "sequence",
+    "composition",
+    "dose",
+    "method",
+    "version_id",
+    "candidate_concept_ids",
+    "name_cluster_only",
+    "status",
+    "review",
+    "default_retrieval"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^KE02-U-"
+    },
+    "case_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "start",
+        "end",
+        "quote",
+        "rights",
+        "source_status",
+        "source_url",
+        "scan_url"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string"
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rights": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scan_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "context_evidence": {
+      "anyOf": [
+        {
+          "type": "object",
+          "required": [
+            "source_id",
+            "start",
+            "end",
+            "quote",
+            "rights",
+            "source_status",
+            "source_url",
+            "scan_url"
+          ],
+          "properties": {
+            "source_id": {
+              "type": "string"
+            },
+            "start": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "end": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "quote": {
+              "type": "string",
+              "minLength": 1
+            },
+            "rights": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source_status": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source_url": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "scan_url": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "role": {
+      "enum": [
+        "mention_only_role_unresolved",
+        "actual_reported",
+        "proposed_not_documented_as_administered",
+        "other_person_actual_reported"
+      ]
+    },
+    "treating_person": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "modification_raw": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sequence": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "composition": {
+      "type": "null"
+    },
+    "dose": {
+      "type": "null"
+    },
+    "method": {
+      "type": "null"
+    },
+    "version_id": {
+      "type": "null"
+    },
+    "candidate_concept_ids": {
+      "type": "array"
+    },
+    "name_cluster_only": {
+      "type": "boolean"
+    },
+    "status": {
+      "type": "string"
+    },
+    "review": {
+      "type": "string"
+    },
+    "default_retrieval": {
+      "const": false
+    }
+  },
+  "additionalProperties": false
+}

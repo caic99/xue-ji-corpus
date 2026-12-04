@@ -1,0 +1,6 @@
+{
+  "status": "passed_JS_generation_assertions",
+  "tests": 6,
+  "source_span_checks": "bounds checked for all group units and case spans; exact extracted slices; selected ingredient and case evidence checked",
+  "limitations": "Python validator and JSON Schema engine not run in current connector runtime; not historical image or clinical validation"
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "group_id",
+    "name",
+    "kind",
+    "group_status",
+    "classification",
+    "version_id",
+    "candidate_reference_target",
+    "default_retrieval"
+  ],
+  "properties": {
+    "group_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "formula_group_candidate",
+        "non_formula_diagram"
+      ]
+    },
+    "group_status": {
+      "enum": [
+        "needs_review",
+        "source_research_with_caveats"
+      ]
+    },
+    "classification": {
+      "enum": [
+        null,
+        "explicit",
+        "relative",
+        "explicit_multispan",
+        "relative_multispan",
+        "explicit_cross_reference",
+        "name_only"
+      ]
+    },
+    "version_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "candidate_reference_target": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "default_retrieval": {
+      "const": false
+    }
+  },
+  "additionalProperties": false
+}

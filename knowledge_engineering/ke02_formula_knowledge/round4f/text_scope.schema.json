@@ -1,0 +1,301 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "version_id",
+    "group_id",
+    "name",
+    "upstream_commit",
+    "source_version_commit",
+    "review",
+    "composition_kind",
+    "group_status",
+    "dose_scope_candidates",
+    "processing_candidates",
+    "relative_operations",
+    "method_evidence",
+    "note",
+    "drug_entity_resolution",
+    "default_retrieval",
+    "legacy_composition_evidence",
+    "composition_clauses",
+    "ingredient_mentions"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "group_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "upstream_commit": {
+      "const": "0b6208d000c0ef2823456a970f60b14782183dfa"
+    },
+    "source_version_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "review": {
+      "const": "AI_textual_scope_review_not_image_or_expert_adjudication"
+    },
+    "composition_kind": {
+      "enum": [
+        "relative",
+        "explicit_multispan",
+        "relative_multispan"
+      ]
+    },
+    "group_status": {
+      "enum": [
+        "needs_review",
+        "source_research_with_caveats"
+      ]
+    },
+    "dose_scope_candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "clause_evidence",
+          "dose_token_evidence",
+          "candidate_members",
+          "scope_status"
+        ],
+        "properties": {
+          "clause_evidence": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/evidence"
+            },
+            "minItems": 1
+          },
+          "dose_token_evidence": {
+            "$ref": "#/$defs/evidence"
+          },
+          "candidate_members": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "raw",
+                "evidence"
+              ],
+              "properties": {
+                "raw": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "evidence": {
+                  "$ref": "#/$defs/evidence"
+                }
+              },
+              "additionalProperties": false
+            },
+            "minItems": 1
+          },
+          "scope_status": {
+            "enum": [
+              "AI_text_candidate_not_scan_confirmed",
+              "unresolved_punctuation_scope",
+              "unresolved_witness_dose_variant"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "processing_candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ingredient_raw",
+          "ingredient_evidence",
+          "processing_evidence",
+          "scope_status"
+        ],
+        "properties": {
+          "ingredient_raw": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ingredient_evidence": {
+            "$ref": "#/$defs/evidence"
+          },
+          "processing_evidence": {
+            "$ref": "#/$defs/evidence"
+          },
+          "scope_status": {
+            "enum": [
+              "AI_text_candidate_not_scan_confirmed",
+              "unresolved_punctuation_scope",
+              "unresolved_witness_dose_variant"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "relative_operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "role",
+          "evidence",
+          "resolved_entity_id"
+        ],
+        "properties": {
+          "role": {
+            "enum": [
+              "base_formula_written_abbreviation",
+              "local_reference_text",
+              "combine_operator",
+              "remove_operator",
+              "add_operator",
+              "added_drug_mention",
+              "removed_drug_mention",
+              "base_formula_written_name"
+            ]
+          },
+          "evidence": {
+            "$ref": "#/$defs/evidence"
+          },
+          "resolved_entity_id": {
+            "type": "null"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "method_evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "drug_entity_resolution": {
+      "type": "null"
+    },
+    "default_retrieval": {
+      "const": false
+    },
+    "legacy_composition_evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      },
+      "minItems": 1
+    },
+    "composition_clauses": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence"
+      },
+      "minItems": 1
+    },
+    "ingredient_mentions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "raw": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "$ref": "#/$defs/evidence"
+          },
+          "role": {
+            "enum": [
+              "explicit_ingredient_mention",
+              "added_drug_mention"
+            ]
+          }
+        },
+        "required": [
+          "raw",
+          "evidence",
+          "role"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "start",
+        "end",
+        "quote",
+        "source_url",
+        "scan_url",
+        "source_status",
+        "rights"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scan_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rights": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

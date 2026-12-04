@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "version_id",
+    "group_id",
+    "evidence",
+    "raw",
+    "role",
+    "ke03_commit",
+    "ke03_mention_status",
+    "ke03_formula_ref_match",
+    "candidate_concept_ids",
+    "link_status",
+    "resolved_drug_entity_id",
+    "default_retrieval"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "group_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence": {
+      "$ref": "#/$defs/evidence"
+    },
+    "raw": {
+      "type": "string",
+      "minLength": 1
+    },
+    "role": {
+      "enum": [
+        "ingredient_or_added_mention",
+        "removed_drug_mention"
+      ]
+    },
+    "ke03_commit": {
+      "const": "a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f"
+    },
+    "ke03_mention_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ke03_formula_ref_match": {
+      "type": "boolean"
+    },
+    "candidate_concept_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "link_status": {
+      "enum": [
+        "no_exact_span_match",
+        "span_match_group_unconfirmed",
+        "exact_span_candidate_only",
+        "span_match_no_concept"
+      ]
+    },
+    "resolved_drug_entity_id": {
+      "type": "null"
+    },
+    "default_retrieval": {
+      "const": false
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "start",
+        "end",
+        "quote",
+        "source_url",
+        "scan_url",
+        "source_status",
+        "rights"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scan_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rights": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
