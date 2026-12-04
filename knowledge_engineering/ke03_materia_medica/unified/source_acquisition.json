@@ -15,7 +15,7 @@
     "launch_notice": "https://www.cpi.ac.cn/zx/xyzl/202607/t20260728_430340.html",
     "effective_date": "2025-10-01",
     "announcement": "https://app.www.gov.cn/govdata/gov/202503/26/525844/article.html",
-    "status": "seven_official_monograph_definitions_read_automated_fact_candidates_pending_manual_field_review",
+    "status": "official_b05_12_query_pages_11_latin_token_sets_pending_context_review",
     "access_test": "web reader returns zero readable lines; search index confirms 陈皮 title only; free consultation does not imply bulk reuse",
     "queue": [
       {
@@ -113,7 +113,24 @@
       "unique_historical_candidates": 6,
       "scientific_names_extracted": 0,
       "full_text_redistributed": false
-    }
+    },
+    "scientific_token_evidence": {
+      "file": "round3/modern_chp_scientific_b05.json",
+      "blob": "049699e1b3415c04237ce3192bc12b7bedc92b1d",
+      "run_id": 47309528973,
+      "records": 12,
+      "latin_token_records": 11,
+      "manual_field_review_pending": true,
+      "amendments_reviewed": false,
+      "entry_type_pending": "茯神"
+    },
+    "additional_priority_queries": [
+      "龙眼肉",
+      "酸枣仁",
+      "远志",
+      "茯神",
+      "橘红"
+    ]
   },
   "historical_witnesses": [
     {
@@ -492,6 +509,15 @@
           16
         ],
         "target_body_locator": null
+      },
+      "durable_archive_task": {
+        "run_id": 47314333915,
+        "workflow_commit": "9144fae224056f2631b6c86c482bd7b72c008fc9",
+        "status": "queued_at_checkpoint",
+        "target_tag": "ke03-source-kyushu-4491619-v1",
+        "reuse_terms_url": "https://www.lib.kyushu-u.ac.jp/ja/reuse",
+        "rights_metadata_url": "https://ndlsearch.ndl.go.jp/books/R100000092-I2324_4491619",
+        "notes": "Only official public-domain Kyushu unchanged JPEG images; no other institutions' scans or CHP text; not full asset archive until release byte readback passes."
       }
     },
     {
@@ -644,6 +670,23 @@
       "kyushu_jpegs_archived": 13,
       "nlc_pdf_archived": true,
       "visual_body_anchor_count": 4
+    },
+    {
+      "run_id": 47309528973,
+      "report": "round3/modern_chp_scientific_b05.json",
+      "status": "completed_success_definition_tokens",
+      "queries": 12,
+      "scientific_name_token_records": 11,
+      "entry_type_pending": [
+        "茯神"
+      ],
+      "manual_field_review_pending": true
+    },
+    {
+      "run_id": 47314333915,
+      "workflow_commit": "9144fae224056f2631b6c86c482bd7b72c008fc9",
+      "status": "queued_at_checkpoint",
+      "scope": "PD Kyushu 4491619: reuse 17 verified JPEGs, acquire 53, durable release and readback"
     }
   ],
   "verified_scan_scope": "四处短锚点；模型原始影像目视核对，非人工专家审定、非整卷校勘",
