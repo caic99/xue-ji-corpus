@@ -22,9 +22,10 @@
       "other_subject": 2,
       "outcome": 6,
       "historical_sign": 2,
-      "theory_only": 2,
       "hypothetical": 1,
-      "normal_observation": 1
+      "normal_observation": 1,
+      "unresolved_case_reference": 1,
+      "historical_aggregate": 1
     },
     "cumulative_reviewed_nohit_cases": 54,
     "remaining_nohit_cases": 0,
@@ -853,8 +854,8 @@
               "quote": "患亦同前"
             }
           ],
-          "kind": "theory_only",
-          "assertion": "not_observation",
+          "kind": "unresolved_case_reference",
+          "assertion": "unresolved_scope",
           "phase": "unknown",
           "subject": "case_patient",
           "mapping_eligibility": "none",
@@ -1740,8 +1741,8 @@
               "quote": "七惡蜂起"
             }
           ],
-          "kind": "theory_only",
-          "assertion": "not_observation",
+          "kind": "historical_aggregate",
+          "assertion": "unresolved_scope",
           "phase": "during_intervention",
           "subject": "case_patient",
           "mapping_eligibility": "none",
