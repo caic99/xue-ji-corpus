@@ -1,5 +1,5 @@
 {
-  "batch": "XJ07-B02b",
+  "batch": "XJ07-B02c",
   "date": "2026-12-04",
   "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
   "branch": "research/xj07-surgery-expansion",
@@ -64,15 +64,35 @@
       "independent_diplomatic_transcriptions": 0,
       "expert": 0
     },
-    "publication_metadata": "one offending research note reworded; original checker unchanged; new CI pending"
+    "publication_metadata": "one offending research note reworded; original checker unchanged; new CI pending",
+    "prior_remote_ci": {
+      "head": "409f8ed8bf6c19630458b700191cbdd421ab01a1",
+      "run": 47291855255,
+      "result": "success"
+    },
+    "aux_actual_program_runs": {
+      "commit": "e9e07f5be29018c59a99534b1d07034f874285fc",
+      "source_main_head": "3fce0e9c5fb75a5ca87a48e3e0fe7ce3c25c67b8",
+      "validate_candidates": "exit_0",
+      "validate_readings": "exit_0",
+      "repeat_search": "exit_0",
+      "local_full_workflow": "not_run"
+    },
+    "NCL_column_transcription": {
+      "candidates": 10,
+      "columns": 51,
+      "variants": 47,
+      "second_reader": 0,
+      "remaining": 12
+    }
   },
   "next": [
-    "承应本各案逐列独立转录与字形细校，和嘉靖本对勘；保留四库冻结原文",
-    "核对新提交CI及发布元数据结果",
-    "按固定七份快照补全卷上非案分类、卷中卷下提取"
+    "承应本001–010字形二读与011–022逐列转录",
+    "核对本提交CI",
+    "卷上穷尽分类及卷中下提取；嘉靖书影待AUX"
   ],
   "commit_note": "本文件随成果原子提交；实际提交SHA从分支及远端核验取得，不自引用",
-  "previous_commit": "3fce0e9c5fb75a5ca87a48e3e0fe7ce3c25c67b8",
+  "previous_commit": "409f8ed8bf6c19630458b700191cbdd421ab01a1",
   "aux_receipt": {
     "commit": "527f6b492505453674222c76a3d3e2f800e34a98",
     "images_opened": 13,
