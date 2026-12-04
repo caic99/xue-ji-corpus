@@ -1,0 +1,371 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "0.3.1-modern-evidence-sidecar"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "parent_data_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "corpus_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "candidate_batch_blob": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "policy": {
+      "type": "object",
+      "properties": {
+        "default_reasoning": {
+          "const": false
+        },
+        "clinical_use": {
+          "const": false
+        },
+        "modern_source_identity_separate": {
+          "const": true
+        },
+        "source_bytes_archived": {
+          "const": false
+        },
+        "commercial_clearance": {
+          "const": false
+        },
+        "main_dataset_unchanged": {
+          "const": true
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "default_reasoning",
+        "clinical_use",
+        "modern_source_identity_separate",
+        "source_bytes_archived",
+        "commercial_clearance",
+        "main_dataset_unchanged",
+        "scope"
+      ],
+      "additionalProperties": false
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^KE03-MOD-HK-[0-9]{2}$"
+          },
+          "concept_id": {
+            "type": "string",
+            "pattern": "^KE03-H-[0-9]{4}$"
+          },
+          "chinese_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "drug_latin": {
+            "type": "string",
+            "minLength": 1
+          },
+          "taxon_as_printed": {
+            "type": "string",
+            "minLength": 1
+          },
+          "family_as_printed": {
+            "type": "string",
+            "minLength": 1
+          },
+          "part": {
+            "type": "string",
+            "minLength": 1
+          },
+          "initial_processing": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "authority": {
+                "const": "香港特别行政区政府卫生署"
+              },
+              "title": {
+                "const": "Hong Kong Chinese Materia Medica Standards"
+              },
+              "volume": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "language": {
+                "const": "en"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "pdf_page_1based": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "printed_page": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "sections": {
+                "const": [
+                  "1. NAMES",
+                  "2. SOURCE"
+                ]
+              },
+              "verification": {
+                "const": "official_pdf_page_visually_checked"
+              },
+              "checked": {
+                "type": "string",
+                "format": "date"
+              },
+              "rights_url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "rights": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "authority",
+              "title",
+              "volume",
+              "language",
+              "url",
+              "pdf_page_1based",
+              "printed_page",
+              "sections",
+              "verification",
+              "checked",
+              "rights_url",
+              "rights"
+            ],
+            "additionalProperties": false
+          },
+          "relation_to_historical_concept": {
+            "enum": [
+              "exact_modern_name_only",
+              "differential_comparator_only"
+            ]
+          },
+          "historical_identity": {
+            "const": "unconfirmed"
+          },
+          "accepted_taxon": {
+            "type": "null"
+          },
+          "safety_status": {
+            "const": "unassessed_not_safe"
+          },
+          "default_reasoning": {
+            "const": false
+          },
+          "clinical_use": {
+            "const": false
+          },
+          "taxon_scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "boundary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "taxonomic_note": {
+            "type": "object",
+            "properties": {
+              "source_name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "comparison_name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "accepted_by_powo": {
+                "type": "string",
+                "minLength": 1
+              },
+              "comparison_source": {
+                "type": "string",
+                "format": "uri"
+              },
+              "accepted_source": {
+                "type": "string",
+                "format": "uri"
+              },
+              "checked": {
+                "type": "string",
+                "format": "date"
+              },
+              "status": {
+                "const": "candidate_name_reconciliation_not_resolved"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "source_name",
+              "comparison_name",
+              "accepted_by_powo",
+              "comparison_source",
+              "accepted_source",
+              "checked",
+              "status",
+              "note"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "concept_id",
+          "chinese_name",
+          "drug_latin",
+          "taxon_as_printed",
+          "family_as_printed",
+          "part",
+          "initial_processing",
+          "source",
+          "relation_to_historical_concept",
+          "historical_identity",
+          "accepted_taxon",
+          "safety_status",
+          "default_reasoning",
+          "clinical_use"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 6,
+      "uniqueItems": true,
+      "maxItems": 6
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "concept_id": {
+            "type": "string",
+            "pattern": "^KE03-H-[0-9]{4}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "concept_id",
+          "name",
+          "reason"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 2,
+      "uniqueItems": true
+    },
+    "chp2025": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "authority": {
+          "type": "string",
+          "minLength": 1
+        },
+        "checked": {
+          "type": "string",
+          "format": "date"
+        },
+        "status": {
+          "const": "official_portal_located_entry_text_unavailable_in_current_reader"
+        },
+        "announcement": {
+          "type": "string",
+          "format": "uri"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "url",
+        "authority",
+        "checked",
+        "status",
+        "announcement",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "source_pdf_visual_pages": {
+          "const": 6
+        },
+        "unique_modern_records": {
+          "const": 6
+        },
+        "linked_candidate_concepts": {
+          "const": 5
+        },
+        "historical_identity_confirmed": {
+          "const": 0
+        },
+        "independent_schema_ci": {
+          "const": "not_yet_run"
+        }
+      },
+      "required": [
+        "source_pdf_visual_pages",
+        "unique_modern_records",
+        "linked_candidate_concepts",
+        "historical_identity_confirmed",
+        "independent_schema_ci"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "version",
+    "date",
+    "parent_data_commit",
+    "corpus_commit",
+    "candidate_batch_blob",
+    "policy",
+    "records",
+    "unresolved",
+    "chp2025",
+    "validation"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,85 @@
+{
+  "version": "0.4.1-acquisition-result",
+  "date": "2026-12-04",
+  "source_workflow": {
+    "run_id": 47292283489,
+    "job_id": 144903307027,
+    "workflow_commit": "a610b6c5e1d1a84cc46540ee9cc72673207551f3",
+    "artifact_id": 15820432401
+  },
+  "records": [
+    {
+      "id": "CHP2025",
+      "url": "https://2025.chp.org.cn/",
+      "kind": "html",
+      "status": "portal_html_retrieved_no_monograph_verification",
+      "bytes": 1086,
+      "sha256": "f052cbaafe593aa46a7090de34ccbfc4f70fc6d8e7c9987334c1b8ad5372303e",
+      "visual_review": false,
+      "redistributed": false,
+      "http_status": 200,
+      "final_url": "https://2025.chp.org.cn/",
+      "content_type": "text/html"
+    },
+    {
+      "id": "NCL06212",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/NCL-06212_1_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%89%89.pdf",
+      "kind": "pdf",
+      "status": "not_retrieved",
+      "bytes": 0,
+      "sha256": null,
+      "visual_review": false,
+      "redistributed": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "NLC18358",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/NLC892-412004000777-148987_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%89%89_%E7%AC%AC1%E5%86%8A.pdf",
+      "kind": "pdf",
+      "status": "not_retrieved",
+      "bytes": 0,
+      "sha256": null,
+      "visual_review": false,
+      "redistributed": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "KYU4491619",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/4491619.json",
+      "kind": "iiif",
+      "status": "iiif_manifest_bytes_verified_no_image_review",
+      "bytes": 70160,
+      "sha256": "a71a553eac197fdd55fb47624a9ac292108284182505113d0278afdc6de85115",
+      "visual_review": false,
+      "redistributed": false,
+      "http_status": 200,
+      "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/4491619.json",
+      "content_type": "application/json",
+      "canvases": 70
+    },
+    {
+      "id": "CADAL06048808",
+      "url": "https://archive.org/download/06048808.cn/06048808.cn.pdf",
+      "kind": "pdf",
+      "status": "pdf_bytes_verified_not_visually_reviewed",
+      "bytes": 7192716,
+      "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
+      "visual_review": false,
+      "redistributed": false,
+      "http_status": 200,
+      "final_url": "https://dn790007.ca.archive.org/0/items/06048808.cn/06048808.cn.pdf",
+      "content_type": "application/pdf",
+      "pdf_pages": 152
+    }
+  ],
+  "interpretation": {
+    "portal_html": 1,
+    "pdf_verified": 1,
+    "iiif_manifest_verified": 1,
+    "failed": 2,
+    "monographs_verified": 0,
+    "visual_spans_verified": 0,
+    "source_bytes_persisted": false
+  },
+  "note": "Parsed from actual job logs. HTTP 404 is server response; exact paths also match Commons original-file links. No claim of typo or source deletion. Original data register retained as historical snapshot."
+}

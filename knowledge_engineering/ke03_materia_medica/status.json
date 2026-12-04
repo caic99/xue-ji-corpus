@@ -1,0 +1,221 @@
+{
+  "version": "0.2.1",
+  "base": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "parent": "f9a20a6da16c3037053bf3e61e313e6e14c99da0",
+  "branch": "research/ke03-materia-medica",
+  "counts": {
+    "source_records": 5361,
+    "works": 8,
+    "cases": 1532,
+    "formula_groups": 1242,
+    "concepts": 40,
+    "identity": 39,
+    "preparation": 24,
+    "theory": 0,
+    "safety": 30,
+    "sources": 23,
+    "lexicon": 282,
+    "positive": 219,
+    "linked_mentions": 7447,
+    "distinct_cases": 871,
+    "distinct_formula_groups": 908,
+    "scan_index_cases": 110
+  },
+  "link_summary": {
+    "total": 7447,
+    "within_case": 2131,
+    "within_formula": 4491,
+    "within_noncase": 5316,
+    "unlinked": 0,
+    "case_with_scan_index": 311,
+    "nested_candidate": 552,
+    "top_level_literal": 6895,
+    "unique_cases": 871,
+    "unique_formulas": 908
+  },
+  "tests": [
+    {
+      "name": "bad source span",
+      "passed": true
+    },
+    {
+      "name": "wrong case",
+      "passed": true
+    },
+    {
+      "name": "wrong formula",
+      "passed": true
+    },
+    {
+      "name": "wrong scan",
+      "passed": true
+    },
+    {
+      "name": "wrong concept",
+      "passed": true
+    },
+    {
+      "name": "unsafe theory",
+      "passed": true
+    },
+    {
+      "name": "missing source",
+      "passed": true
+    },
+    {
+      "name": "wrong data type",
+      "passed": true
+    },
+    {
+      "name": "wrong date",
+      "passed": true
+    }
+  ],
+  "validation": {
+    "upstream_ci_previous": {
+      "run_id": 46886110655,
+      "sha": "f5035c413331113e5030bc1dfb96b517c7cf318c",
+      "conclusion": "success",
+      "url": "https://github.com/caic99/xue-ji-corpus/actions/runs/46886110655"
+    },
+    "local_git": "DNS resolution failed on retry; no local clone",
+    "js_original_validator_errors": 0,
+    "js_link_validator_errors": 0,
+    "schema_keyword_checker_errors": 0,
+    "independent_jsonschema": "not executed",
+    "current_ci": "pending after corrective commit",
+    "corrected_mentions_reconciled_to_inventory": true
+  },
+  "phase": "research_candidate",
+  "remaining": [
+    "unknown names, single character abbreviations and cross-line mentions",
+    "manual disambiguation and formula-title vs ingredient classification",
+    "glyph-level scan alignment",
+    "historical materia medica and 2025 PRC monographs",
+    "KE02 integration",
+    "clinical and commercial clearance"
+  ],
+  "parser_correction": {
+    "reason": "Earlier global regex absorbed following book's editorial metadata into last source record; upstream books() splits on book headings first.",
+    "changed_source_boundaries": [
+      {
+        "source_id": "XJ-NKZY-V2-P368",
+        "old_length": 2346,
+        "new_length": 11
+      },
+      {
+        "source_id": "XJ-NKCZ-V2-P334",
+        "old_length": 2101,
+        "new_length": 15
+      },
+      {
+        "source_id": "XJ-ZTLY-V2-P215",
+        "old_length": 1999,
+        "new_length": 17
+      },
+      {
+        "source_id": "XJ-KCLY-H13-P204",
+        "old_length": 1908,
+        "new_length": 51
+      },
+      {
+        "source_id": "XJ-LZWKFH-V8-P151",
+        "old_length": 2235,
+        "new_length": 54
+      },
+      {
+        "source_id": "XJ-WKSY-V4-P417",
+        "old_length": 2486,
+        "new_length": 163
+      },
+      {
+        "source_id": "XJ-LYJY-V3-P221",
+        "old_length": 2532,
+        "new_length": 180
+      }
+    ],
+    "changed_term_counts": [
+      {
+        "term": "當歸",
+        "previous": 538,
+        "corrected": 536
+      },
+      {
+        "term": "川芎",
+        "previous": 247,
+        "corrected": 245
+      }
+    ],
+    "removed_non_source_hits": [
+      {
+        "source_id": "XJ-WKSY-V4-P417",
+        "start": 761,
+        "end": 763,
+        "raw": "川芎",
+        "concept_candidates": [
+          "KE03-H-0010"
+        ],
+        "case_refs": [],
+        "formula_refs": [],
+        "text_unit_refs": [],
+        "scan_case_refs": [],
+        "status": "standalone_literal_candidate",
+        "nested_in": [],
+        "source_retrieval": "source_research_with_caveats",
+        "structured_retrieval": []
+      },
+      {
+        "source_id": "XJ-WKSY-V4-P417",
+        "start": 1768,
+        "end": 1770,
+        "raw": "川芎",
+        "concept_candidates": [
+          "KE03-H-0010"
+        ],
+        "case_refs": [],
+        "formula_refs": [],
+        "text_unit_refs": [],
+        "scan_case_refs": [],
+        "status": "standalone_literal_candidate",
+        "nested_in": [],
+        "source_retrieval": "source_research_with_caveats",
+        "structured_retrieval": []
+      },
+      {
+        "source_id": "XJ-WKSY-V4-P417",
+        "start": 759,
+        "end": 761,
+        "raw": "當歸",
+        "concept_candidates": [
+          "KE03-H-0002"
+        ],
+        "case_refs": [],
+        "formula_refs": [],
+        "text_unit_refs": [],
+        "scan_case_refs": [],
+        "status": "standalone_literal_candidate",
+        "nested_in": [],
+        "source_retrieval": "source_research_with_caveats",
+        "structured_retrieval": []
+      },
+      {
+        "source_id": "XJ-WKSY-V4-P417",
+        "start": 1766,
+        "end": 1768,
+        "raw": "當歸",
+        "concept_candidates": [
+          "KE03-H-0002"
+        ],
+        "case_refs": [],
+        "formula_refs": [],
+        "text_unit_refs": [],
+        "scan_case_refs": [],
+        "status": "standalone_literal_candidate",
+        "nested_in": [],
+        "source_retrieval": "source_research_with_caveats",
+        "structured_retrieval": []
+      }
+    ],
+    "raw_source_data_unchanged": true
+  }
+}

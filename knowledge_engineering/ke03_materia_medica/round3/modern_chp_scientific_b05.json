@@ -1,0 +1,626 @@
+{
+  "version": "0.4.3-chp-scientific-token-evidence",
+  "date": "2026-12-04",
+  "input_commit": "3c998bbd3ab2f9006816dd833efde2cdf1cde4c8",
+  "source_run": 47309528973,
+  "source_job": 144961008490,
+  "workflow_commit": "e84eafc84406612d66d0a1b812c9f9ba1bc39c32",
+  "policy": {
+    "full_text_redistributed": false,
+    "clinical_use": false,
+    "default_reasoning": false,
+    "identity_resolved": false,
+    "manual_field_review_pending": true,
+    "amendments_reviewed": false
+  },
+  "records": [
+    {
+      "id": "KE03-CHP-B05-01",
+      "concept_id": "KE03-H-0041",
+      "name": "陈皮",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=293",
+      "source_authority": "国家药典委员会",
+      "edition": "2025年版一部（入口检索范围，实际条目层级待核）",
+      "latin_segments": [
+        "Citrus reticulata Blanco"
+      ],
+      "italic_segments": [
+        "Citrus reticulata",
+        "Citrus reticulata",
+        "Citrus reticulata",
+        "Citrus reticulata",
+        "Citrus reticulata"
+      ],
+      "family_tokens": [
+        "本品为芸香科"
+      ],
+      "part_tokens": [
+        "干燥成熟果皮"
+      ],
+      "scientific_name_status": "definition_token_candidate_pending_context_review",
+      "relation_to_historical_concept": "exact_modern_name_candidate",
+      "context_flags": [],
+      "review": "automated_official_ui_definition_token_extraction_pending_field_review",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-CHP-B05-02",
+      "concept_id": "KE03-H-0042",
+      "name": "五味子",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=96",
+      "source_authority": "国家药典委员会",
+      "edition": "2025年版一部（入口检索范围，实际条目层级待核）",
+      "latin_segments": [
+        "Schisandra chinensis(Turcz.)Baill."
+      ],
+      "italic_segments": [
+        "Schisandra chinensis"
+      ],
+      "family_tokens": [
+        "本品为木兰科"
+      ],
+      "part_tokens": [
+        "干燥成熟果实"
+      ],
+      "scientific_name_status": "definition_token_candidate_pending_context_review",
+      "relation_to_historical_concept": "exact_modern_name_candidate",
+      "context_flags": [],
+      "review": "automated_official_ui_definition_token_extraction_pending_field_review",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-CHP-B05-03",
+      "concept_id": "KE03-H-0042",
+      "name": "南五味子",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=381",
+      "source_authority": "国家药典委员会",
+      "edition": "2025年版一部（入口检索范围，实际条目层级待核）",
+      "latin_segments": [
+        "Schisandra sphenanthera Rehd. et Wils."
+      ],
+      "italic_segments": [
+        "Schisandra sphenanthera"
+      ],
+      "family_tokens": [
+        "本品为木兰科"
+      ],
+      "part_tokens": [
+        "干燥成熟果实"
+      ],
+      "scientific_name_status": "definition_token_candidate_pending_context_review",
+      "relation_to_historical_concept": "differential_comparator_only",
+      "context_flags": [],
+      "review": "automated_official_ui_definition_token_extraction_pending_field_review",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-CHP-B05-04",
+      "concept_id": "KE03-H-0043",
+      "name": "肉桂",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=209",
+      "source_authority": "国家药典委员会",
+      "edition": "2025年版一部（入口检索范围，实际条目层级待核）",
+      "latin_segments": [
+        "Cinnamomum cassia Presl"
+      ],
+      "italic_segments": [
+        "Cinnamomum cassia"
+      ],
+      "family_tokens": [
+        "本品为樟科"
+      ],
+      "part_tokens": [
+        "干燥树皮"
+      ],
+      "scientific_name_status": "definition_token_candidate_pending_context_review",
+      "relation_to_historical_concept": "exact_modern_name_candidate",
+      "context_flags": [],
+      "review": "automated_official_ui_definition_token_extraction_pending_field_review",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-CHP-B05-05",
+      "concept_id": "KE03-H-0044",
+      "name": "泽泻",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=355",
+      "source_authority": "国家药典委员会",
+      "edition": "2025年版一部（入口检索范围，实际条目层级待核）",
+      "latin_segments": [
+        "Alisma orientale(Sam.)Juzep.",
+        "Alisma plantago-aquatica Linn."
+      ],
+      "italic_segments": [
+        "Alisma orientale",
+        "Alisma plantago-aquatica"
+      ],
+      "family_tokens": [
+        "本品为泽泻科"
+      ],
+      "part_tokens": [
+        "干燥块茎"
+      ],
+      "scientific_name_status": "definition_token_candidate_pending_context_review",
+      "relation_to_historical_concept": "exact_modern_name_candidate",
+      "context_flags": [
+        "multiple_latin_segments_relationship_pending"
+      ],
+      "review": "automated_official_ui_definition_token_extraction_pending_field_review",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-CHP-B05-06",
+      "concept_id": "KE03-H-0045",
+      "name": "山药",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=39",
+      "source_authority": "国家药典委员会",
+      "edition": "2025年版一部（入口检索范围，实际条目层级待核）",
+      "latin_segments": [
+        "Dioscorea opposita Thunb."
+      ],
+      "italic_segments": [
+        "Dioscorea opposita"
+      ],
+      "family_tokens": [
+        "本品为薯蓣科"
+      ],
+      "part_tokens": [
+        "干燥根茎",
+        "干燥根"
+      ],
+      "scientific_name_status": "definition_token_candidate_pending_context_review",
+      "relation_to_historical_concept": "exact_modern_name_candidate",
+      "context_flags": [
+        "part_tokens_substring_overlap_not_independent"
+      ],
+      "review": "automated_official_ui_definition_token_extraction_pending_field_review",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-CHP-B05-07",
+      "concept_id": "KE03-H-0046",
+      "name": "山茱萸",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=38",
+      "source_authority": "国家药典委员会",
+      "edition": "2025年版一部（入口检索范围，实际条目层级待核）",
+      "latin_segments": [
+        "Cornus officinalis Sieb. et Zucc."
+      ],
+      "italic_segments": [
+        "Cornus officinalis"
+      ],
+      "family_tokens": [
+        "本品为山茱萸科"
+      ],
+      "part_tokens": [
+        "成熟果肉"
+      ],
+      "scientific_name_status": "definition_token_candidate_pending_context_review",
+      "relation_to_historical_concept": "exact_modern_name_candidate",
+      "context_flags": [],
+      "review": "automated_official_ui_definition_token_extraction_pending_field_review",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-CHP-B05-08",
+      "concept_id": "KE03-H-0048",
+      "name": "龙眼肉",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=141",
+      "source_authority": "国家药典委员会",
+      "edition": "2025年版一部（入口检索范围，实际条目层级待核）",
+      "latin_segments": [
+        "Dimocarpus longan Lour."
+      ],
+      "italic_segments": [
+        "Dimocarpus longan"
+      ],
+      "family_tokens": [
+        "本品为无患子科"
+      ],
+      "part_tokens": [
+        "假种皮"
+      ],
+      "scientific_name_status": "definition_token_candidate_pending_context_review",
+      "relation_to_historical_concept": "exact_modern_name_candidate",
+      "context_flags": [],
+      "review": "automated_official_ui_definition_token_extraction_pending_field_review",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-CHP-B05-09",
+      "concept_id": "KE03-H-0049",
+      "name": "酸枣仁",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=583",
+      "source_authority": "国家药典委员会",
+      "edition": "2025年版一部（入口检索范围，实际条目层级待核）",
+      "latin_segments": [
+        "Ziziphus jujuba Mill. var. spinosa(Bunge)Hu ex H. F. Chou"
+      ],
+      "italic_segments": [
+        "Ziziphus jujuba",
+        "spinosa"
+      ],
+      "family_tokens": [
+        "本品为鼠李科"
+      ],
+      "part_tokens": [
+        "干燥成熟种子"
+      ],
+      "scientific_name_status": "definition_token_candidate_pending_context_review",
+      "relation_to_historical_concept": "exact_modern_name_candidate",
+      "context_flags": [],
+      "review": "automated_official_ui_definition_token_extraction_pending_field_review",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-CHP-B05-10",
+      "concept_id": "KE03-H-0050",
+      "name": "远志",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=242",
+      "source_authority": "国家药典委员会",
+      "edition": "2025年版一部（入口检索范围，实际条目层级待核）",
+      "latin_segments": [
+        "Polygala tenuifolia Willd.",
+        "Polygala sibirica L."
+      ],
+      "italic_segments": [
+        "Polygala tenuifolia",
+        "Polygala sibirica"
+      ],
+      "family_tokens": [
+        "本品为远志科"
+      ],
+      "part_tokens": [
+        "干燥根"
+      ],
+      "scientific_name_status": "definition_token_candidate_pending_context_review",
+      "relation_to_historical_concept": "exact_modern_name_candidate",
+      "context_flags": [
+        "multiple_latin_segments_relationship_pending"
+      ],
+      "review": "automated_official_ui_definition_token_extraction_pending_field_review",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-CHP-B05-11",
+      "concept_id": "KE03-H-0051",
+      "name": "茯神",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=1526",
+      "source_authority": "国家药典委员会",
+      "edition": "2025年版一部（入口检索范围，实际条目层级待核）",
+      "latin_segments": [],
+      "italic_segments": [],
+      "family_tokens": [],
+      "part_tokens": [],
+      "scientific_name_status": "not_extracted_entry_type_pending",
+      "relation_to_historical_concept": "exact_modern_name_candidate",
+      "context_flags": [
+        "entry_type_and_parent_entry_pending",
+        "no_source_fields_extracted"
+      ],
+      "review": "automated_official_ui_definition_token_extraction_pending_field_review",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-CHP-B05-12",
+      "concept_id": "KE03-H-0052",
+      "name": "橘红",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=604",
+      "source_authority": "国家药典委员会",
+      "edition": "2025年版一部（入口检索范围，实际条目层级待核）",
+      "latin_segments": [
+        "Citrus reticulata Blanco"
+      ],
+      "italic_segments": [
+        "Citrus reticulata",
+        "Citrus reticulata",
+        "Citrus reticulata"
+      ],
+      "family_tokens": [
+        "本品为芸香科"
+      ],
+      "part_tokens": [
+        "外层果皮"
+      ],
+      "scientific_name_status": "definition_token_candidate_pending_context_review",
+      "relation_to_historical_concept": "exact_modern_name_candidate",
+      "context_flags": [],
+      "review": "automated_official_ui_definition_token_extraction_pending_field_review",
+      "historical_identity": "unconfirmed",
+      "default_reasoning": false,
+      "clinical_use": false
+    }
+  ],
+  "raw_extraction_report": {
+    "edition": "2025一部",
+    "entries": [
+      {
+        "name": "陈皮",
+        "status": "definition_tokens_read",
+        "clinical_use": false,
+        "historical_identity": "unconfirmed",
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=293",
+        "visible_chars": 2950,
+        "latin_segments": [
+          "Citrus reticulata Blanco"
+        ],
+        "family_tokens": [
+          "本品为芸香科"
+        ],
+        "part_tokens": [
+          "干燥成熟果皮"
+        ],
+        "definition_found": true,
+        "italic_segments": [
+          "Citrus reticulata",
+          "Citrus reticulata",
+          "Citrus reticulata",
+          "Citrus reticulata",
+          "Citrus reticulata"
+        ]
+      },
+      {
+        "name": "五味子",
+        "status": "definition_tokens_read",
+        "clinical_use": false,
+        "historical_identity": "unconfirmed",
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=96",
+        "visible_chars": 1850,
+        "latin_segments": [
+          "Schisandra chinensis(Turcz.)Baill."
+        ],
+        "family_tokens": [
+          "本品为木兰科"
+        ],
+        "part_tokens": [
+          "干燥成熟果实"
+        ],
+        "definition_found": true,
+        "italic_segments": [
+          "Schisandra chinensis"
+        ]
+      },
+      {
+        "name": "南五味子",
+        "status": "definition_tokens_read",
+        "clinical_use": false,
+        "historical_identity": "unconfirmed",
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=381",
+        "visible_chars": 1505,
+        "latin_segments": [
+          "Schisandra sphenanthera Rehd. et Wils."
+        ],
+        "family_tokens": [
+          "本品为木兰科"
+        ],
+        "part_tokens": [
+          "干燥成熟果实"
+        ],
+        "definition_found": true,
+        "italic_segments": [
+          "Schisandra sphenanthera"
+        ]
+      },
+      {
+        "name": "肉桂",
+        "status": "definition_tokens_read",
+        "clinical_use": false,
+        "historical_identity": "unconfirmed",
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=209",
+        "visible_chars": 1637,
+        "latin_segments": [
+          "Cinnamomum cassia Presl"
+        ],
+        "family_tokens": [
+          "本品为樟科"
+        ],
+        "part_tokens": [
+          "干燥树皮"
+        ],
+        "definition_found": true,
+        "italic_segments": [
+          "Cinnamomum cassia"
+        ]
+      },
+      {
+        "name": "泽泻",
+        "status": "definition_tokens_read",
+        "clinical_use": false,
+        "historical_identity": "unconfirmed",
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=355",
+        "visible_chars": 1962,
+        "latin_segments": [
+          "Alisma orientale(Sam.)Juzep.",
+          "Alisma plantago-aquatica Linn."
+        ],
+        "family_tokens": [
+          "本品为泽泻科"
+        ],
+        "part_tokens": [
+          "干燥块茎"
+        ],
+        "definition_found": true,
+        "italic_segments": [
+          "Alisma orientale",
+          "Alisma plantago-aquatica"
+        ]
+      },
+      {
+        "name": "山药",
+        "status": "definition_tokens_read",
+        "clinical_use": false,
+        "historical_identity": "unconfirmed",
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=39",
+        "visible_chars": 1729,
+        "latin_segments": [
+          "Dioscorea opposita Thunb."
+        ],
+        "family_tokens": [
+          "本品为薯蓣科"
+        ],
+        "part_tokens": [
+          "干燥根茎",
+          "干燥根"
+        ],
+        "definition_found": true,
+        "italic_segments": [
+          "Dioscorea opposita"
+        ]
+      },
+      {
+        "name": "山茱萸",
+        "status": "definition_tokens_read",
+        "clinical_use": false,
+        "historical_identity": "unconfirmed",
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=38",
+        "visible_chars": 2020,
+        "latin_segments": [
+          "Cornus officinalis Sieb. et Zucc."
+        ],
+        "family_tokens": [
+          "本品为山茱萸科"
+        ],
+        "part_tokens": [
+          "成熟果肉"
+        ],
+        "definition_found": true,
+        "italic_segments": [
+          "Cornus officinalis"
+        ]
+      },
+      {
+        "name": "龙眼肉",
+        "status": "definition_tokens_read",
+        "clinical_use": false,
+        "historical_identity": "unconfirmed",
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=141",
+        "visible_chars": 908,
+        "latin_segments": [
+          "Dimocarpus longan Lour."
+        ],
+        "family_tokens": [
+          "本品为无患子科"
+        ],
+        "part_tokens": [
+          "假种皮"
+        ],
+        "definition_found": true,
+        "italic_segments": [
+          "Dimocarpus longan"
+        ]
+      },
+      {
+        "name": "酸枣仁",
+        "status": "definition_tokens_read",
+        "clinical_use": false,
+        "historical_identity": "unconfirmed",
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=583",
+        "visible_chars": 2254,
+        "latin_segments": [
+          "Ziziphus jujuba Mill. var. spinosa(Bunge)Hu ex H. F. Chou"
+        ],
+        "family_tokens": [
+          "本品为鼠李科"
+        ],
+        "part_tokens": [
+          "干燥成熟种子"
+        ],
+        "definition_found": true,
+        "italic_segments": [
+          "Ziziphus jujuba",
+          "spinosa"
+        ]
+      },
+      {
+        "name": "远志",
+        "status": "definition_tokens_read",
+        "clinical_use": false,
+        "historical_identity": "unconfirmed",
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=242",
+        "visible_chars": 2482,
+        "latin_segments": [
+          "Polygala tenuifolia Willd.",
+          "Polygala sibirica L."
+        ],
+        "family_tokens": [
+          "本品为远志科"
+        ],
+        "part_tokens": [
+          "干燥根"
+        ],
+        "definition_found": true,
+        "italic_segments": [
+          "Polygala tenuifolia",
+          "Polygala sibirica"
+        ]
+      },
+      {
+        "name": "茯神",
+        "status": "definition_tokens_read",
+        "clinical_use": false,
+        "historical_identity": "unconfirmed",
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=1526",
+        "visible_chars": 3464,
+        "latin_segments": [],
+        "family_tokens": [],
+        "part_tokens": [],
+        "definition_found": true,
+        "italic_segments": []
+      },
+      {
+        "name": "橘红",
+        "status": "definition_tokens_read",
+        "clinical_use": false,
+        "historical_identity": "unconfirmed",
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=604",
+        "visible_chars": 1393,
+        "latin_segments": [
+          "Citrus reticulata Blanco"
+        ],
+        "family_tokens": [
+          "本品为芸香科"
+        ],
+        "part_tokens": [
+          "外层果皮"
+        ],
+        "definition_found": true,
+        "italic_segments": [
+          "Citrus reticulata",
+          "Citrus reticulata",
+          "Citrus reticulata"
+        ]
+      }
+    ],
+    "full_text_redistributed": false,
+    "historical_identity_resolved": false,
+    "manual_review_pending": true
+  },
+  "limitations": [
+    "Latin segments reflect automated tokens not fully adjudicated definitions",
+    "Multiple Latin names may be alternate botanical sources or synonyms; relationship not resolved",
+    "No accepted modern taxonomy asserted",
+    "Fushen entry type not verified",
+    "No full monograph text or commercial reuse authorization"
+  ]
+}

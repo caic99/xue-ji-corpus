@@ -1,0 +1,1377 @@
+{
+  "version": "0.2.1",
+  "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "corpus_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "scan_manifest_blob": "866b5b6bce1a22e5835a27e14770e5cc7a8276ed",
+  "terms": [
+    "柴胡",
+    "當歸",
+    "甘草",
+    "炙甘草",
+    "生甘草",
+    "甘草節",
+    "人參",
+    "山梔",
+    "梔子",
+    "茯苓",
+    "芍藥",
+    "白芍",
+    "赤芍",
+    "白朮",
+    "黃耆",
+    "川芎",
+    "黃連",
+    "防風",
+    "丹皮",
+    "牡丹皮",
+    "黃芩",
+    "升麻",
+    "黃柏",
+    "桔梗",
+    "木香",
+    "大黃",
+    "地黃",
+    "生地",
+    "生地黃",
+    "熟地",
+    "熟地黃",
+    "附子",
+    "炮附子",
+    "製附子",
+    "半夏",
+    "木通",
+    "防己",
+    "犀角",
+    "輕粉",
+    "雄黃",
+    "川烏",
+    "草烏",
+    "白附子",
+    "巴豆",
+    "斑蝥",
+    "辰砂",
+    "砒霜",
+    "砒石",
+    "甘遂",
+    "天南星",
+    "南星",
+    "細辛",
+    "蟾酥",
+    "山豆根"
+  ],
+  "summary": {
+    "total": 7447,
+    "within_case": 2131,
+    "within_formula": 4491,
+    "within_noncase": 5316,
+    "unlinked": 0,
+    "case_with_scan_index": 311,
+    "nested_candidate": 552,
+    "top_level_literal": 6895,
+    "unique_cases": 871,
+    "unique_formulas": 908
+  },
+  "scan_index": {
+    "XJ-BYCY-C-V5-L0021": [
+      {
+        "witness_id": "NCL-06248-0013",
+        "page": 5,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0005.jpg",
+        "image_sha256": "927d0769e7824edc08ccf811c80ac87dc342cef440ab5dcac31fe405090eb6c5",
+        "source_register_ref": "research/scan_reviews/BYCY_target_spots_2026-11-02.json"
+      }
+    ],
+    "XJ-BYCY-C-V5-L0052": [
+      {
+        "witness_id": "NCL-06248-0013",
+        "page": 7,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0007.jpg",
+        "image_sha256": "b114153313f76406b73662dec8bfc0d706805e1678237a27c5f0e31597f785f4",
+        "source_register_ref": "research/scan_reviews/BYCY_target_spots_2026-11-02.json"
+      }
+    ],
+    "XJ-BYCY-C-V5-L0061": [
+      {
+        "witness_id": "NCL-06248-0013",
+        "page": 8,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0008.jpg",
+        "image_sha256": "08c9ddcf5395adfb4bd3916166fea6f79d5678a93c05fcc106f69fd7b6490ea5",
+        "source_register_ref": "research/scan_reviews/BYCY_target_spots_2026-11-02.json"
+      }
+    ],
+    "XJ-BYCY-C-V5-L0185": [
+      {
+        "witness_id": "CADAL06040558",
+        "page": 26,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0026.png",
+        "image_sha256": "69e4ef06316367b8504463227ce942cafa033f7b4b0d3c598ceba5bcf786c882",
+        "source_register_ref": "research/djvu_reviews/BYCY_CADAL_2026-11-05.json"
+      },
+      {
+        "witness_id": "CADAL06040558",
+        "page": 27,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0027.png",
+        "image_sha256": "9e3d28257baea463982c91151cf64100b3c6057ca07e1aec7a13ead107c29662",
+        "source_register_ref": "research/djvu_reviews/BYCY_CADAL_2026-11-05.json"
+      }
+    ],
+    "XJ-BYCY-C-V5-L0203": [
+      {
+        "witness_id": "NCL-06248-0013",
+        "page": 16,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0016.jpg",
+        "image_sha256": "2670c39b6ba817f8c3a1b625de67cf833a97539efe160d33aec5d3b81f037c5e",
+        "source_register_ref": "research/scan_reviews/BYCY_target_spots_2026-11-02.json"
+      },
+      {
+        "witness_id": "NCL-06248-0013",
+        "page": 17,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0017.jpg",
+        "image_sha256": "752b9d2304dbc8910d653c1c8659da01dcb490c6b343d75ec71e8ace24022a17",
+        "source_register_ref": "research/scan_reviews/BYCY_target_spots_2026-11-02.json"
+      }
+    ],
+    "XJ-BYCY-C-V5-L0213": [
+      {
+        "witness_id": "NCL-06248-0013",
+        "page": 17,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0017.jpg",
+        "image_sha256": "752b9d2304dbc8910d653c1c8659da01dcb490c6b343d75ec71e8ace24022a17",
+        "source_register_ref": "research/scan_reviews/BYCY_target_spots_2026-11-02.json"
+      }
+    ],
+    "XJ-BYCY-C-V5-L0234": [
+      {
+        "witness_id": "NCL-06248-0013",
+        "page": 18,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0018.jpg",
+        "image_sha256": "15e2d235fcb858dc08632f088a874846163d2842f57764490a61899b9bc4f565",
+        "source_register_ref": "research/scan_reviews/BYCY_target_spots_2026-11-02.json"
+      }
+    ],
+    "XJ-BYCY-C-V5-L0261": [
+      {
+        "witness_id": "NCL-06248-0013",
+        "page": 20,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0020.jpg",
+        "image_sha256": "dfe55bc1d14b5d4dd7a3c3b724310393a15af9ca3f643c216065051070484c6f",
+        "source_register_ref": "research/scan_reviews/BYCY_target_spots_2026-11-02.json"
+      }
+    ],
+    "XJ-BYCY-C-V5-L0521": [
+      {
+        "witness_id": "NCL-06248-0013",
+        "page": 36,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0036.jpg",
+        "image_sha256": "2032244cb45b4419b1dcfd92aefa77cb02b4fd8b23979ffe58001cf17c7cea64",
+        "source_register_ref": "research/scan_reviews/BYCY_target_spots_2026-11-02.json"
+      }
+    ],
+    "XJ-BYCY-C-V5-L0524": [
+      {
+        "witness_id": "CADAL06040558",
+        "page": 68,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0068.png",
+        "image_sha256": "b869f6230803a30d57ed24c00cb4c0309984129f42dd1f177cd6dc8448dd691a",
+        "source_register_ref": "research/djvu_reviews/BYCY_CADAL_2026-11-05.json"
+      }
+    ],
+    "XJ-BYCY-C-V5-L0527": [
+      {
+        "witness_id": "NCL-06248-0013",
+        "page": 36,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/BYCY/NCL-06248-0013/pdf-0036.jpg",
+        "image_sha256": "2032244cb45b4419b1dcfd92aefa77cb02b4fd8b23979ffe58001cf17c7cea64",
+        "source_register_ref": "research/scan_reviews/BYCY_target_spots_2026-11-02.json"
+      }
+    ],
+    "XJ-BYCY-C-V5-L0558": [
+      {
+        "witness_id": "CADAL06040558",
+        "page": 72,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/BYCY/CADAL06040558/djvu-0072.png",
+        "image_sha256": "f8c3d4fda7ae65ce70bd708550d0cb35d6b1c6306e57f0879a4ecbb46f7f8713",
+        "source_register_ref": "research/djvu_reviews/BYCY_CADAL_2026-11-05.json"
+      }
+    ],
+    "XJ-KCLY-C-H1-P005-1": [
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 4,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0004.jpg",
+        "image_sha256": "ceda3aec935ebee760c541eecb46a1e93e3618e10ffcde02d08affa19e2ea0cd",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-KCLY-C-H1-P006-1": [
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 4,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0004.jpg",
+        "image_sha256": "ceda3aec935ebee760c541eecb46a1e93e3618e10ffcde02d08affa19e2ea0cd",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-KCLY-C-H1-P009-1": [
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 5,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0005.jpg",
+        "image_sha256": "062d31856436cdc77cf48812ed41bb7f2377436960b7e2f572cdde3b6745e6cc",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-KCLY-C-H1-P010-1": [
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 5,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0005.jpg",
+        "image_sha256": "062d31856436cdc77cf48812ed41bb7f2377436960b7e2f572cdde3b6745e6cc",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 6,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0006.jpg",
+        "image_sha256": "ef09489a5ab86d82f01e1834f4b96e576e41228b2164ed207634b66bb570b3d2",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-KCLY-C-H2-P004-1": [
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 8,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0008.jpg",
+        "image_sha256": "d1c2dc4191eaf005562e1c99f9d5cfca368065e44fd0a5e00b635f767112dc75",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-KCLY-C-H2-P005-1": [
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 8,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0008.jpg",
+        "image_sha256": "d1c2dc4191eaf005562e1c99f9d5cfca368065e44fd0a5e00b635f767112dc75",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-KCLY-C-H2-P008-1": [
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 8,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0008.jpg",
+        "image_sha256": "d1c2dc4191eaf005562e1c99f9d5cfca368065e44fd0a5e00b635f767112dc75",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-KCLY-C-H3-P005-1": [
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 11,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0011.jpg",
+        "image_sha256": "008b2ed7ceff920a6757cbd66211828d0029191532a8f30639c140c2652dcfd0",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-KCLY-C-H4-P008-1": [
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 16,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0016.jpg",
+        "image_sha256": "8950cd3eef9e61bd761c7e9ef61047184d0501f4134c94c7e04d5a52dfa11a8a",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-LYJY-C-V1-P064": [
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 26,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0026.jpg",
+        "image_sha256": "4f109b2408b032a483faf0e2c4d6b452e40a33bcfe44719836615d4bd0a2194d",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      },
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 27,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0027.jpg",
+        "image_sha256": "fcab824784966f70dc9ce9703e33808f3ac8bb36e43a6547938d5f014558bd11",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-LYJY-C-V1-P075": [
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 30,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0030.jpg",
+        "image_sha256": "91a2c90a966956462ee9fd3246a06886804d4ecfc8983017cf59a752c15c2acf",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-LYJY-C-V1-P078": [
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 31,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0031.jpg",
+        "image_sha256": "363876dc925d362b911699dd80a86c1263c5672969dc8c1a5f8b8c610b342bdd",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-LYJY-C-V1-P081": [
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 32,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0032.jpg",
+        "image_sha256": "ce0bb3d3f95dbe46c3535d047fd8f4d18a6f71d9558774cd1e7e512828db12aa",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-LYJY-C-V1-P082": [
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 32,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0032.jpg",
+        "image_sha256": "ce0bb3d3f95dbe46c3535d047fd8f4d18a6f71d9558774cd1e7e512828db12aa",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-LYJY-C-V1-P090": [
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 34,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0034.jpg",
+        "image_sha256": "e05de19f060888f575aca39af53306cb7b07a40b2aaa13bad8f4ae8921d0ebee",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-LYJY-C-V1-P091": [
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 34,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0034.jpg",
+        "image_sha256": "e05de19f060888f575aca39af53306cb7b07a40b2aaa13bad8f4ae8921d0ebee",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      },
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 35,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0035.jpg",
+        "image_sha256": "3a7840fb977c7e6bb32a146e2c0e4c71dcd2c15c8d63945c15f980904e7a916b",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-LYJY-C-V1-P092": [
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 35,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0035.jpg",
+        "image_sha256": "3a7840fb977c7e6bb32a146e2c0e4c71dcd2c15c8d63945c15f980904e7a916b",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-LYJY-C-V1-P093": [
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 35,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0035.jpg",
+        "image_sha256": "3a7840fb977c7e6bb32a146e2c0e4c71dcd2c15c8d63945c15f980904e7a916b",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-LYJY-C-V1-P094": [
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 35,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0035.jpg",
+        "image_sha256": "3a7840fb977c7e6bb32a146e2c0e4c71dcd2c15c8d63945c15f980904e7a916b",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      },
+      {
+        "witness_id": "RYUKOKU-690-9-365-W-1",
+        "page": 33,
+        "status": "rights_unresolved",
+        "image_path": null,
+        "image_sha256": null,
+        "source_register_ref": "research/iiif_reviews/LYJY_V1_P094_RYUKOKU_2026-11-12.json"
+      }
+    ],
+    "XJ-LYJY-C-V1-P096": [
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 36,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0036.jpg",
+        "image_sha256": "e44a6b5df067cddb426417900512dc80c57c0c63382888a81ebfd32c8a0abe22",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-LYJY-C-V1-P097": [
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 36,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0036.jpg",
+        "image_sha256": "e44a6b5df067cddb426417900512dc80c57c0c63382888a81ebfd32c8a0abe22",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-LYJY-C-V2-P002": [
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 43,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0043.jpg",
+        "image_sha256": "bb86c7aff333ac78139ad2381f73c1b62a9a8911adc39aca8c81f3850b9f1747",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-LYJY-C-V2-P013": [
+      {
+        "witness_id": "NCL-06248-0010",
+        "page": 47,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LYJY/NCL-06248-0010/pdf-0047.jpg",
+        "image_sha256": "daccbb868db42dbf1e8f0c2ccd08c6d17d3bbc998e740da567a23b955e49a872",
+        "source_register_ref": "research/scan_reviews/LYJY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-LZWKFH-C-V2-P006-1": [
+      {
+        "witness_id": "UTOKYO-V11-1104",
+        "page": 22,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-1-0022.jpg",
+        "image_sha256": "6b61e19ba5c50d68c74ee1f2961cd4e5b9c867c5ea71fc67df5604990d9fce50",
+        "source_register_ref": "research/iiif_reviews/LZWKFH_utokyo_manifest_book1.json"
+      }
+    ],
+    "XJ-LZWKFH-C-V2-P015-1": [
+      {
+        "witness_id": "UTOKYO-V11-1104",
+        "page": 23,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-1-0023.jpg",
+        "image_sha256": "a1ba1c7792524f39e70be52660f0c84532394cd1ff418ff31ef3e19952735911",
+        "source_register_ref": "research/iiif_reviews/LZWKFH_utokyo_manifest_book1.json"
+      }
+    ],
+    "XJ-LZWKFH-C-V3-P069-1": [
+      {
+        "witness_id": "UTOKYO-V11-1104",
+        "page": 12,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-2-0012.jpg",
+        "image_sha256": "e285fd7bcbf7d7e24cffc51faf2b39ff4feeae8d21e6f36dff40ec4d84fc078c",
+        "source_register_ref": "research/iiif_reviews/LZWKFH_utokyo_manifest_vol3_2026-11-11.json"
+      }
+    ],
+    "XJ-LZWKFH-C-V3-P088-1": [
+      {
+        "witness_id": "UTOKYO-V11-1104",
+        "page": 16,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-2-0016.jpg",
+        "image_sha256": "cd06ee8c35d49ab345227efaa675bcecfce8dda88f90195918a827ce2b22dd6e",
+        "source_register_ref": "research/iiif_reviews/LZWKFH_utokyo_manifest_vol3_2026-11-11.json"
+      }
+    ],
+    "XJ-LZWKFH-C-V3-P091-1": [
+      {
+        "witness_id": "UTOKYO-V11-1104",
+        "page": 17,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-2-0017.jpg",
+        "image_sha256": "863cf0bf817bf896099cf44745471debf5428a3a91f198b6c669ca830660c7ca",
+        "source_register_ref": "research/iiif_reviews/LZWKFH_utokyo_manifest_vol3_2026-11-11.json"
+      }
+    ],
+    "XJ-LZWKFH-C-V5-P030-1": [
+      {
+        "witness_id": "UTOKYO-V11-1104",
+        "page": 10,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-3-0010.jpg",
+        "image_sha256": "68bdc0e0c82e780488dcb7b0da88759ae1150efaeda5457b3e0c98f0c8928ea0",
+        "source_register_ref": "research/iiif_reviews/LZWKFH_utokyo_manifest_2026-11-01.json"
+      }
+    ],
+    "XJ-LZWKFH-C-V5-P183-1": [
+      {
+        "witness_id": "UTOKYO-V11-1104",
+        "page": 33,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-3-0033.jpg",
+        "image_sha256": "378dcc400d93469d7830b02719a3c778189ec6154d99828895473d65ac85c895",
+        "source_register_ref": "research/iiif_reviews/LZWKFH_utokyo_manifest_2026-11-01.json"
+      }
+    ],
+    "XJ-LZWKFH-C-V7-P117-1": [
+      {
+        "witness_id": "UTOKYO-V11-1104",
+        "page": 14,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-4-0014.jpg",
+        "image_sha256": "3e3e4fe1ce76f28a4741328a2e9c6979c44c135bf08a2de6d31dcefb3f850abf",
+        "source_register_ref": "research/iiif_reviews/LZWKFH_utokyo_manifest_book4.json"
+      }
+    ],
+    "XJ-LZWKFH-C-V8-P086-1": [
+      {
+        "witness_id": "UTOKYO-V11-1104",
+        "page": 31,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-4-0031.jpg",
+        "image_sha256": "3a32b78934a65d686e1b22e910be29b851d08cc3a61683bae5f9d68eac3c9fe8",
+        "source_register_ref": "research/iiif_reviews/LZWKFH_utokyo_manifest_book4.json"
+      }
+    ],
+    "XJ-LZWKFH-C-V8-P113-1": [
+      {
+        "witness_id": "UTOKYO-V11-1104",
+        "page": 33,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-4-0033.jpg",
+        "image_sha256": "46750246efe9dc51a39d3f62774480146db6856e9320c4618c37b23fa16a6c59",
+        "source_register_ref": "research/iiif_reviews/LZWKFH_utokyo_manifest_book4.json"
+      }
+    ],
+    "XJ-LZWKFH-C-V8-P118-1": [
+      {
+        "witness_id": "UTOKYO-V11-1104",
+        "page": 34,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/LZWKFH/UTOKYO-V11-1104/part-4-0034.jpg",
+        "image_sha256": "04d2ca1bf66cc1b919f6d30d6e86c6cfaf61cf82ccb66fb531859ac23114d041",
+        "source_register_ref": "research/iiif_reviews/LZWKFH_utokyo_manifest_book4.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P010-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 7,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0007.jpg",
+        "image_sha256": "a2e89e75b6420b1b503a76b89d395d68c3f1dc7957e7ad8d3fb43307f463c881",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 8,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0008.jpg",
+        "image_sha256": "1dff41b06012837611db801310aecaa8adc4f5358a144e94d5fa2d89013bb498",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P011-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 8,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0008.jpg",
+        "image_sha256": "1dff41b06012837611db801310aecaa8adc4f5358a144e94d5fa2d89013bb498",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P022-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 11,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0011.jpg",
+        "image_sha256": "266b4fe40ae0119e72d9d00304edb0cbfc119b74e044529fa9ea410ba6beef0f",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 12,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0012.jpg",
+        "image_sha256": "73f43e7bc9a3d7b17d8f1ec6fb08e78050129c194217bb6656caae9bbd970dad",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P024-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 12,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0012.jpg",
+        "image_sha256": "73f43e7bc9a3d7b17d8f1ec6fb08e78050129c194217bb6656caae9bbd970dad",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P033-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 15,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0015.jpg",
+        "image_sha256": "4d0acce423456291c6569e42daa4ef60a34e8bd63153719d095535c6201cf4c4",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 16,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0016.jpg",
+        "image_sha256": "3fa89af34a5e95b8ec2ae743bedfb706fbb7fd81c63a6d13812812d0f48423fb",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P037-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 16,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0016.jpg",
+        "image_sha256": "3fa89af34a5e95b8ec2ae743bedfb706fbb7fd81c63a6d13812812d0f48423fb",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P038-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 16,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0016.jpg",
+        "image_sha256": "3fa89af34a5e95b8ec2ae743bedfb706fbb7fd81c63a6d13812812d0f48423fb",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 17,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0017.jpg",
+        "image_sha256": "ff49e18e2c26c5a2958dadb5c8ff2382368b792f52f7476b7df319824d3c2356",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P096-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 35,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0035.jpg",
+        "image_sha256": "6947c09c83ec7a86ed51a6493cfa2cd6aa11683d5866507d7f323abfc3123d9f",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P103-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 37,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0037.jpg",
+        "image_sha256": "2c480d35f0f7c04e3f32326e4cdcd842fe64b0ddee22f95e06500663fbfbd109",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P105-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 38,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0038.jpg",
+        "image_sha256": "d445ded47a488e39b807d60938568fda5440b12b860f7e61dd461d5e8220429c",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P106-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 38,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0038.jpg",
+        "image_sha256": "d445ded47a488e39b807d60938568fda5440b12b860f7e61dd461d5e8220429c",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P111-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 40,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0040.jpg",
+        "image_sha256": "d7fd85f37d082010bd5c55cfd7f8614df772acd2f6e5aff5a0966ba30bfb8415",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 41,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0041.jpg",
+        "image_sha256": "8b56b2ca18bc5658db499d55e4d304d18e034e97abeea8648e37c02ab8723c3e",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P113-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 41,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0041.jpg",
+        "image_sha256": "8b56b2ca18bc5658db499d55e4d304d18e034e97abeea8648e37c02ab8723c3e",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P119-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 42,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0042.jpg",
+        "image_sha256": "96a24e95f8d17b5532261df983bc16e1c554b94fc4610755de86627a54d3df98",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P146-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 49,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0049.jpg",
+        "image_sha256": "f2e248db993e33800abab7065c6500122f9c8ddbbcc21455e4990dfc1c9e71ff",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P147-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 49,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0049.jpg",
+        "image_sha256": "f2e248db993e33800abab7065c6500122f9c8ddbbcc21455e4990dfc1c9e71ff",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 50,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0050.jpg",
+        "image_sha256": "204f36c40ab686e31442033971b8cf96c15376bbfc675929514152fbdcdafd93",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V1-P155-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 52,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0052.jpg",
+        "image_sha256": "575935a6102654c8aa60566e219de66222ccdd8d4cfa8229f8809a31930bcf73",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKCZ-C-V2-P048-1": [
+      {
+        "witness_id": "NCL-06248-0009",
+        "page": 81,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKCZ/NCL-06248-0009/pdf-0081.jpg",
+        "image_sha256": "257f15d5769b4b4b4fd47915d1f34266fab6971d4ade0f182a669d633b6c2c45",
+        "source_register_ref": "research/scan_reviews/NKCZ_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKZY-C-V1-P002-1": [
+      {
+        "witness_id": "NCL-06248-0008",
+        "page": 5,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0005.jpg",
+        "image_sha256": "664426897d4325db6e052f9331edc13b7231072f39bb8e45d2dff67060bd7ced",
+        "source_register_ref": "research/scan_reviews/NKZY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKZY-C-V1-P008-1": [
+      {
+        "witness_id": "NCL-06248-0008",
+        "page": 7,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0007.jpg",
+        "image_sha256": "be736043b93c82442da3458b4ed9e34784e3952c24feb8808f0309d7aea38994",
+        "source_register_ref": "research/scan_reviews/NKZY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKZY-C-V1-P021-1": [
+      {
+        "witness_id": "NCL-06248-0008",
+        "page": 10,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0010.jpg",
+        "image_sha256": "235df2c900efbec066c45d410e2cd493d2aba8b4e39c08dbebc7a0cffa88feb3",
+        "source_register_ref": "research/scan_reviews/NKZY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKZY-C-V1-P046-1": [
+      {
+        "witness_id": "NCL-06248-0008",
+        "page": 18,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0018.jpg",
+        "image_sha256": "a14d263f5cf3ba1568ddd8ca5adb76d896d4fe25f91407e0750fae7f378fcc18",
+        "source_register_ref": "research/scan_reviews/NKZY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKZY-C-V1-P062-1": [
+      {
+        "witness_id": "NCL-06248-0008",
+        "page": 23,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0023.jpg",
+        "image_sha256": "8eef5b1fd115b408980f1715cbb8b6a2b44a129945377ec7dfe526af0dc9ebcc",
+        "source_register_ref": "research/scan_reviews/NKZY_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "NCL-06248-0008",
+        "page": 24,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0024.jpg",
+        "image_sha256": "e7713ef3d49378f092c5e2c8780b4d6fb0f0712dcd1df7359a4ec47d3a53aa46",
+        "source_register_ref": "research/scan_reviews/NKZY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKZY-C-V1-P098-1": [
+      {
+        "witness_id": "NCL-06248-0008",
+        "page": 37,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0037.jpg",
+        "image_sha256": "ae9eef9842b3db248696a6e6afbb1026be564f0a75ff6632d1c71c164d9590ce",
+        "source_register_ref": "research/scan_reviews/NKZY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKZY-C-V1-P107-1": [
+      {
+        "witness_id": "NCL-06248-0008",
+        "page": 40,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0040.jpg",
+        "image_sha256": "79cc3022942253190759f57bdebcb5646ccf393c69e8cc594d7dd1c506058108",
+        "source_register_ref": "research/scan_reviews/NKZY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKZY-C-V1-P120-1": [
+      {
+        "witness_id": "NCL-06248-0008",
+        "page": 42,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0042.jpg",
+        "image_sha256": "719034fe49a0ce5c942923986f725ce0e8e1fd78fa84d67b1775f1cf12978306",
+        "source_register_ref": "research/scan_reviews/NKZY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKZY-C-V2-P051-1": [
+      {
+        "witness_id": "NCL-06248-0008",
+        "page": 67,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0067.jpg",
+        "image_sha256": "1fedeeb052d294b0a07d71ef75d2f80a80825100d7859465a6c1e203bc3d183d",
+        "source_register_ref": "research/scan_reviews/NKZY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-NKZY-C-V2-P078-1": [
+      {
+        "witness_id": "NCL-06248-0008",
+        "page": 73,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0073.jpg",
+        "image_sha256": "5e5edf8c35fed35b360ed4afdcb515547ea6e303ebce1a40749b3782cd34ce44",
+        "source_register_ref": "research/scan_reviews/NKZY_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "NCL-06248-0008",
+        "page": 74,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/NKZY/NCL-06248-0008/pdf-0074.jpg",
+        "image_sha256": "ac7f5d1912df928808505b9eb53858920d96b1fec0cf456639224654d4d2db87",
+        "source_register_ref": "research/scan_reviews/NKZY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-WKSY-C-V1-P048-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 23,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0023.jpg",
+        "image_sha256": "fb7acb8aba97e7d7f8c92f23226f9a2563406a06c74d4d37952f2da15038cc75",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-WKSY-C-V1-P051-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 24,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0024.jpg",
+        "image_sha256": "adf512a3d1ba5e543ab296e93f983c6c0f54c3e6ad98d9be4ad8fe3e0312e489",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-WKSY-C-V1-P085-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 38,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0038.jpg",
+        "image_sha256": "369738b74b2792a916f76e7a74a36608aead90e4c476a6554f31de0c1c6172fe",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-WKSY-C-V1-P091-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 40,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0040.jpg",
+        "image_sha256": "afb9c842ad98990e596a71862b4e3dbce96aa0431bfcf8c932c0b8b8b20145f1",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-WKSY-C-V1-P095-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 42,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0042.jpg",
+        "image_sha256": "6b7bfe0612919f907d3fdbca77497bbad253a5bd044a550193e875581979002b",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-WKSY-C-V2-P012-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 48,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0048.jpg",
+        "image_sha256": "a9321cd404817de662a0803a417114565eff156d34aea45f2a292393d7009142",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-WKSY-C-V2-P121-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 82,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0082.jpg",
+        "image_sha256": "29667f4d9fa2a9d8954df876280c6005d3ed737ff43125e709db78f33ea0a078",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      },
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 83,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0083.jpg",
+        "image_sha256": "64485282cd043f208611ec82e7cb7cdd20b694b988bf8b54c35b6213e94256bc",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-WKSY-C-V2-P122-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 83,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0083.jpg",
+        "image_sha256": "64485282cd043f208611ec82e7cb7cdd20b694b988bf8b54c35b6213e94256bc",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-WKSY-C-V2-P126-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 84,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0084.jpg",
+        "image_sha256": "c1262eaf9cce03466c5cb5f26d6f7614a9993595316537be095409a69d4d857f",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-WKSY-C-V3-P017-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 99,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0099.jpg",
+        "image_sha256": "f20ef693efbca6ddc83ab1796e7d813064ae58f789d5673f9bad70cf5d66587b",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      },
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 100,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0100.jpg",
+        "image_sha256": "55e5980e434bd822e12bbd68c4ed7ebc79ef61ffc3d230ef6d805ba4b0740605",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-WKSY-C-V3-P026-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 103,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0103.jpg",
+        "image_sha256": "098e36ccd8083e1dc1cc4fc38e88833440a455b49ca46955289e7e6f2192b05f",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      },
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 104,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0104.jpg",
+        "image_sha256": "4e46e25f69b917cd942ecd769d88e1663e62952ede90e298ab949721f4e751a1",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-WKSY-C-V3-P039-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 107,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0107.jpg",
+        "image_sha256": "4c2e5c0d68074adf5353a00f3a267cb3bfca278418c4141df8505f1d7c0cb22b",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      },
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 108,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0108.jpg",
+        "image_sha256": "e671ba1393fdb40709745968203d77b1d884248a3b95920fd1d336867fb5a31e",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-WKSY-C-V3-P053-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 111,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0111.jpg",
+        "image_sha256": "f104f0d1498d5ca7c10235b7937e99a26d46f872f4141b7532a7ad434beee087",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-WKSY-C-V3-P063-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 113,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0113.jpg",
+        "image_sha256": "83e8afdabf50ec4a73e3d0b4db4d538f22b72c828fdf5f33af05b43d38cdee87",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      },
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 114,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0114.jpg",
+        "image_sha256": "91e916bb8cdaa89af7c565a808252970a675a479c0bb4ede6e7dc85341f6cd9e",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-WKSY-C-V3-P149-1": [
+      {
+        "witness_id": "NCL-06248-0005",
+        "page": 137,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/WKSY/NCL-06248-0005/pdf-0137.jpg",
+        "image_sha256": "7b2fd52e1f373ae9d81af4fce750a2bf3d248b87f61cb0184c3b7aed6a1ab3ae",
+        "source_register_ref": "research/scan_reviews/WKSY_target_spots_2026-10-28.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P021-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 12,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0012.jpg",
+        "image_sha256": "eef7b8facf93960bc9fc0eb30bc14216432b27ac0999d16aec9eec777d420b64",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P022-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 12,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0012.jpg",
+        "image_sha256": "eef7b8facf93960bc9fc0eb30bc14216432b27ac0999d16aec9eec777d420b64",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 13,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0013.jpg",
+        "image_sha256": "b82a7433a132e672263d4da4887ed904c2cafd34951423df8f5c3240c9d7e876",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P034-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 16,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0016.jpg",
+        "image_sha256": "3444c0059ac7946cc8a41f24d90463955162d0e3e2aad8418e75aa7d55fc919b",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P036-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 17,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0017.jpg",
+        "image_sha256": "aaeed655678ad5e71d296aeb351a07c6bdb20e776d2aeb7f9700cb5e7feb0bb2",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "WASEDA-ya09-00584-0040",
+        "page": 11,
+        "status": "rights_unresolved",
+        "image_path": null,
+        "image_sha256": null,
+        "source_register_ref": "research/witness_reviews/ZTLY_P036_WASEDA_2026-11-18.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P037-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 17,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0017.jpg",
+        "image_sha256": "aaeed655678ad5e71d296aeb351a07c6bdb20e776d2aeb7f9700cb5e7feb0bb2",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 18,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0018.jpg",
+        "image_sha256": "634e60550f21399c1cb56824df56ff0892358539ce246f5f5aeb816b2a3e9f5e",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P038-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 18,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0018.jpg",
+        "image_sha256": "634e60550f21399c1cb56824df56ff0892358539ce246f5f5aeb816b2a3e9f5e",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P039-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 18,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0018.jpg",
+        "image_sha256": "634e60550f21399c1cb56824df56ff0892358539ce246f5f5aeb816b2a3e9f5e",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P040-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 19,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0019.jpg",
+        "image_sha256": "0715deeff0269e3cf700e31b4534675b2e4792d1a047ce92a4281ba4a76f3633",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P054-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 24,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0024.jpg",
+        "image_sha256": "6e9490f5c611876b655d6c1b18bdce1ce5cbbfe8f0947e53d0302f516f3bd5e6",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P057-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 25,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0025.jpg",
+        "image_sha256": "26b70669f7e2a61e0dd1c6de42e0931d7c43ffc10dae27a93056991cc16d97e0",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P068-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 27,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0027.jpg",
+        "image_sha256": "8a625a9ec2ff16f90bd109ac1175841ab481791114b8407ccc303a6d4d8f9105",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 28,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0028.jpg",
+        "image_sha256": "3306cf1b1f2cdb5c34f73bc853000a7eea32719cc82e503019927d7909b7d810",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P090-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 33,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0033.jpg",
+        "image_sha256": "8b4e0a025a571d9cab0231a80910b6d277a4707578a4c38bfb370f1d6a4bea6d",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P091-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 34,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0034.jpg",
+        "image_sha256": "d03d5b9a2dd67adf586780814426be42bb48c74e1d0bd78d9382773a887952ee",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P102-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 36,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0036.jpg",
+        "image_sha256": "173a343fc9c8113809dae27378f9f3e7bab1e1b386b49583da572b907a32d727",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P109-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 38,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0038.jpg",
+        "image_sha256": "46c722239b8774ebe8df8cd12173f88e08b22e235a388b38c908e09e2451581b",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 39,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0039.jpg",
+        "image_sha256": "8a91db8c42cb4b04a7a44a699e8c2106064138be2e1714145aea03f2c6067229",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-ZTLY-C-V1-P112-1": [
+      {
+        "witness_id": "NCL-06248-0011",
+        "page": 40,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/ZTLY/NCL-06248-0011/pdf-0040.jpg",
+        "image_sha256": "eb301c6dc0d05a6ef4c6c6f2d243ea99f033fe2755bad0caa2255aab5e82563d",
+        "source_register_ref": "research/scan_reviews/ZTLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-KCLY-C-H2-P012-1": [
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 9,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0009.jpg",
+        "image_sha256": "a469c6f9c0f4de05c566bbfef93d464e8c91ff0ba867b2dd13b71d6172695577",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-KCLY-C-H3-P023-1": [
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 13,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0013.jpg",
+        "image_sha256": "852d8e340d52b30aa8737b595e680f5669ff5d0cc6bd197358e04d4a34382481",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-KCLY-C-H5-P011-1": [
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 20,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0020.jpg",
+        "image_sha256": "eee222e9853a5bcafec4f6dd44ef4d10a0f6f7d5ae942410cd73923abc203112",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-KCLY-C-H6-P013-1": [
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 23,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0023.jpg",
+        "image_sha256": "95c0e591dc090cc8828d1ac7b62d48b8640197fa310410ead8f3454265f78683",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      }
+    ],
+    "XJ-KCLY-C-H6-P018-1": [
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 24,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0024.jpg",
+        "image_sha256": "16ddad0a79352e35e796b89dc06de0799798a0a846688482aeb432cd28d76c0c",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      },
+      {
+        "witness_id": "NCL-06248-0014",
+        "page": 25,
+        "status": "archived",
+        "image_path": "research/scan_images/pages/KCLY/NCL-06248-0014/pdf-0025.jpg",
+        "image_sha256": "7f36be03172192484fbc92bf879b5901d279e9016f6b34b7c1f413369390b992",
+        "source_register_ref": "research/scan_reviews/KCLY_target_spots_2026-10-27.json"
+      }
+    ]
+  },
+  "scope": "literal candidates only; nested candidates flagged not suppressed; case/formula association by containment, not ingredient identification; scan refs at case level only, not verified glyph; no cross-line matching; v0.2.1 parser splits by book headings before source extraction."
+}

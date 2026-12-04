@@ -1,0 +1,110 @@
+{
+  "version": "0.4.4-resume-audit",
+  "date": "2026-12-04",
+  "audited_commit": "201f5bad177edc3306c458763b1a0a59521dd18e",
+  "branch": "research/ke03-materia-medica",
+  "pr": 9,
+  "corpus_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "latest_research_view": "unified/view_v044.py",
+  "input_blobs": {
+    "round3/qualified_forms_batch02.json": "a42c682703e8e72064898460f211cd89e99b867b",
+    "unified/archive_and_context_b06.json": "ce4bed13c1adc9d12b3810ec6a648686e1e4f06a",
+    "round3/modern_chp_scientific_b05.json": "049699e1b3415c04237ce3192bc12b7bedc92b1d",
+    "unified/view_v044.py": "ace73a9b159df02e81c372bede4856edb4d60d22"
+  },
+  "counts": {
+    "source_records": 5361,
+    "concept_cards": 52,
+    "literal_terms": 78,
+    "qualified_forms": 8,
+    "literal_span_candidates": 8331,
+    "ke02_crosswalk_candidates": 327,
+    "prior_exact_span_matches": 322,
+    "qualified_form_matches": 5,
+    "identity_resolutions": 0,
+    "archive_original_jpeg_pages": 70,
+    "chp_token_query_records": 12,
+    "chp_context_rechecks": 6
+  },
+  "verification": {
+    "readback_checks": {
+      "forms_unique": true,
+      "span_keys_unique": true,
+      "form_counts_match": true,
+      "crosswalk_unique_and_linked": true,
+      "combined_count": true,
+      "archive_counts": true,
+      "archive_not_visual": true,
+      "clinical_guards": true,
+      "context_queries": true,
+      "official_token_records": true
+    },
+    "scope": "Connector JSON readback integrity checks only; not whole-corpus literal re-execution or original-image visual review.",
+    "full_corpus_ci": {
+      "fork": [
+        47315668700,
+        47315650218
+      ],
+      "upstream": [
+        47315664876
+      ],
+      "conclusion": "success"
+    },
+    "archive_run": {
+      "id": 47314333915,
+      "conclusion": "success",
+      "screening_artifact_id": 15830132326,
+      "expired": false,
+      "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-source-kyushu-4491619-v1",
+      "recorded_zip_sha256": "c98520f9a860dbc589cc0eb24874e47a1a47cb4bb33f4cb17491ae8e9c4c4029",
+      "byte_readback": "previous run record; not independently redownloaded this turn"
+    },
+    "chp_context_run": {
+      "id": 47314806823,
+      "conclusion": "success"
+    },
+    "v044_independent_python": "not confirmed at audited HEAD; ordinary validate-corpus is not KE03-specific validation"
+  },
+  "ke02": {
+    "crosswalk_snapshot": "50695df952d08122fcc84024b365459098887246",
+    "latest_pr8_head": "a3cc5093e32ad20fcd9148f1e85c07651998f6d9",
+    "latest_head_not_yet_reconciled": true
+  },
+  "next": [
+    {
+      "id": "B07-1",
+      "task": "Execute view_v044.py --ke02-previous and --ke02-current against pinned inputs; capture job/log and source digests",
+      "status": "pending"
+    },
+    {
+      "id": "B07-2",
+      "task": "Read original Kyushu JPEGs from durable archive; verify page 17 right 桂, page 20 left 桂心, page 21 right 牡桂; transcribe only verified local spans and retain uncertainty",
+      "status": "pending",
+      "release": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-source-kyushu-4491619-v1"
+    },
+    {
+      "id": "B07-3",
+      "task": "Review exact official entry headings and complete definition fields, prioritize 茯神 entry type and six B06 context checks; no bulk monograph redistribution",
+      "status": "pending"
+    },
+    {
+      "id": "B07-4",
+      "task": "Reconcile KE02 newer pinned head to prior 327 rows; preserve 5 unresolved forms, no automatic normalization",
+      "status": "pending"
+    },
+    {
+      "id": "B07-5",
+      "task": "Unify acquisition status and latest research-view pointer while preserving pinned legacy index/status blobs; extend remaining historical sources and term inventory only after acceptance",
+      "status": "pending"
+    }
+  ],
+  "policy": {
+    "research_only": true,
+    "clinical_use": false,
+    "default_retrieval": false,
+    "default_reasoning": false,
+    "identity_resolved": false,
+    "automatic_normalization": false,
+    "upstream_source_unchanged": true
+  }
+}

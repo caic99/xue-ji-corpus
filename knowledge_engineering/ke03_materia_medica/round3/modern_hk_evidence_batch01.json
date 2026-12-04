@@ -1,0 +1,258 @@
+{
+  "version": "0.3.1-modern-evidence-sidecar",
+  "date": "2026-12-03",
+  "parent_data_commit": "e42a48fc502e0a863e9ec79c13228fa2a7c62b1a",
+  "corpus_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "candidate_batch_blob": "8fcf93b3d5784e65a0ebafd1e519ed56b1b3821c",
+  "policy": {
+    "default_reasoning": false,
+    "clinical_use": false,
+    "modern_source_identity_separate": true,
+    "source_bytes_archived": false,
+    "commercial_clearance": false,
+    "main_dataset_unchanged": true,
+    "scope": "仅现代标准名称、来源和初加工事实；不收录临床功效、剂量、药典检验限度或安全结论"
+  },
+  "records": [
+    {
+      "id": "KE03-MOD-HK-01",
+      "concept_id": "KE03-H-0041",
+      "chinese_name": "陳皮",
+      "drug_latin": "Citri Reticulatae Pericarpium",
+      "taxon_as_printed": "Citrus reticulata Blanco",
+      "family_as_printed": "Rutaceae",
+      "part": "成熟果皮（干燥）",
+      "initial_processing": "成熟果剥皮、晒干或低温干燥；标准区分陈皮与广陈皮。",
+      "source": {
+        "authority": "香港特别行政区政府卫生署",
+        "title": "Hong Kong Chinese Materia Medica Standards",
+        "volume": 8,
+        "language": "en",
+        "url": "https://www.cmro.gov.hk/files/hkcmms/vol8/pdf_e/Citri_Reticulatae_Pericarpium_v8_e.pdf",
+        "pdf_page_1based": 2,
+        "printed_page": 100,
+        "sections": [
+          "1. NAMES",
+          "2. SOURCE"
+        ],
+        "verification": "official_pdf_page_visually_checked",
+        "checked": "2026-12-03",
+        "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+        "rights": "独立事实摘要和链接；政府资料非商业署名使用；第三方权利及商业使用另核；未保存或再授权PDF字节"
+      },
+      "relation_to_historical_concept": "exact_modern_name_only",
+      "historical_identity": "unconfirmed",
+      "accepted_taxon": null,
+      "safety_status": "unassessed_not_safe",
+      "default_reasoning": false,
+      "clinical_use": false,
+      "taxon_scope": "includes cultivars"
+    },
+    {
+      "id": "KE03-MOD-HK-02",
+      "concept_id": "KE03-H-0042",
+      "chinese_name": "五味子",
+      "drug_latin": "Schisandrae Chinensis Fructus",
+      "taxon_as_printed": "Schisandra chinensis (Turcz.) Baill.",
+      "family_as_printed": "Magnoliaceae",
+      "part": "成熟果实（干燥）",
+      "initial_processing": "去果梗和杂质，晒干或经蒸后干燥。",
+      "source": {
+        "authority": "香港特别行政区政府卫生署",
+        "title": "Hong Kong Chinese Materia Medica Standards",
+        "volume": 4,
+        "language": "en",
+        "url": "https://www.cmro.gov.hk/files/hkcmms/vol4/pdf_e/Schisandrae_Chinensis_Fructus_v4_e.pdf",
+        "pdf_page_1based": 2,
+        "printed_page": 248,
+        "sections": [
+          "1. NAMES",
+          "2. SOURCE"
+        ],
+        "verification": "official_pdf_page_visually_checked",
+        "checked": "2026-12-03",
+        "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+        "rights": "独立事实摘要和链接；政府资料非商业署名使用；第三方权利及商业使用另核；未保存或再授权PDF字节"
+      },
+      "relation_to_historical_concept": "exact_modern_name_only",
+      "historical_identity": "unconfirmed",
+      "accepted_taxon": null,
+      "safety_status": "unassessed_not_safe",
+      "default_reasoning": false,
+      "clinical_use": false,
+      "boundary": "古籍五味子未确定南北基原"
+    },
+    {
+      "id": "KE03-MOD-HK-03",
+      "concept_id": "KE03-H-0042",
+      "chinese_name": "南五味子",
+      "drug_latin": "Schisandrae Sphenantherae Fructus",
+      "taxon_as_printed": "Schisandra sphenanthera Rehd. et Wils.",
+      "family_as_printed": "Magnoliaceae",
+      "part": "成熟果实（干燥）",
+      "initial_processing": "去果梗及杂质后晒干。",
+      "source": {
+        "authority": "香港特别行政区政府卫生署",
+        "title": "Hong Kong Chinese Materia Medica Standards",
+        "volume": 4,
+        "language": "en",
+        "url": "https://www.cmro.gov.hk/files/hkcmms/vol4/pdf_e/Schisandrae_Sphenantherae_Fructus_v4_e.pdf",
+        "pdf_page_1based": 2,
+        "printed_page": 260,
+        "sections": [
+          "1. NAMES",
+          "2. SOURCE"
+        ],
+        "verification": "official_pdf_page_visually_checked",
+        "checked": "2026-12-03",
+        "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+        "rights": "独立事实摘要和链接；政府资料非商业署名使用；第三方权利及商业使用另核；未保存或再授权PDF字节"
+      },
+      "relation_to_historical_concept": "differential_comparator_only",
+      "historical_identity": "unconfirmed",
+      "accepted_taxon": null,
+      "safety_status": "unassessed_not_safe",
+      "default_reasoning": false,
+      "clinical_use": false,
+      "boundary": "独立现代标准；比较对象，不是古籍五味子的已确认别名"
+    },
+    {
+      "id": "KE03-MOD-HK-04",
+      "concept_id": "KE03-H-0043",
+      "chinese_name": "肉桂",
+      "drug_latin": "Cinnamomi Cortex",
+      "taxon_as_printed": "Cinnamomum cassia Presl",
+      "family_as_printed": "Lauraceae",
+      "part": "茎皮（干燥）",
+      "initial_processing": "树皮采收后阴干。",
+      "source": {
+        "authority": "香港特别行政区政府卫生署",
+        "title": "Hong Kong Chinese Materia Medica Standards",
+        "volume": 6,
+        "language": "en",
+        "url": "https://www.cmro.gov.hk/files/hkcmms/vol6/pdf_e/Cinnamomi_Cortex_v6_e.pdf",
+        "pdf_page_1based": 2,
+        "printed_page": 226,
+        "sections": [
+          "1. NAMES",
+          "2. SOURCE"
+        ],
+        "verification": "official_pdf_page_visually_checked",
+        "checked": "2026-12-03",
+        "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+        "rights": "独立事实摘要和链接；政府资料非商业署名使用；第三方权利及商业使用另核；未保存或再授权PDF字节"
+      },
+      "relation_to_historical_concept": "exact_modern_name_only",
+      "historical_identity": "unconfirmed",
+      "accepted_taxon": null,
+      "safety_status": "unassessed_not_safe",
+      "default_reasoning": false,
+      "clinical_use": false,
+      "boundary": "不自动映射历史桂心 KE03-H-0047"
+    },
+    {
+      "id": "KE03-MOD-HK-05",
+      "concept_id": "KE03-H-0044",
+      "chinese_name": "澤瀉",
+      "drug_latin": "Rhizoma Alismatis",
+      "taxon_as_printed": "Alismatis orientalis (Sam.) Juzep.",
+      "family_as_printed": "Alismataceae",
+      "part": "块茎（干燥）",
+      "initial_processing": "清洗、干燥，去须根与粗外层组织。",
+      "source": {
+        "authority": "香港特别行政区政府卫生署",
+        "title": "Hong Kong Chinese Materia Medica Standards",
+        "volume": 1,
+        "language": "en",
+        "url": "https://www.cmro.gov.hk/files/hkcmms/vol1/pdf_e/Rhizoma_Alismatis_v1_e.pdf",
+        "pdf_page_1based": 2,
+        "printed_page": 104,
+        "sections": [
+          "1. NAMES",
+          "2. SOURCE"
+        ],
+        "verification": "official_pdf_page_visually_checked",
+        "checked": "2026-12-03",
+        "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+        "rights": "独立事实摘要和链接；政府资料非商业署名使用；第三方权利及商业使用另核；未保存或再授权PDF字节"
+      },
+      "relation_to_historical_concept": "exact_modern_name_only",
+      "historical_identity": "unconfirmed",
+      "accepted_taxon": null,
+      "safety_status": "unassessed_not_safe",
+      "default_reasoning": false,
+      "clinical_use": false,
+      "taxonomic_note": {
+        "source_name": "Alismatis orientalis (Sam.) Juzep.",
+        "comparison_name": "Alisma orientale (Sam.) Juz.",
+        "accepted_by_powo": "Alisma plantago-aquatica subsp. orientale",
+        "comparison_source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58233-1",
+        "accepted_source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60444562-2",
+        "checked": "2026-12-03",
+        "status": "candidate_name_reconciliation_not_resolved",
+        "note": "港标拼写原样保留；Kew 将比较名列为亚种异名，另有分类体系承认种级名称。不自动证明港标原拼写与比较名同一。"
+      }
+    },
+    {
+      "id": "KE03-MOD-HK-06",
+      "concept_id": "KE03-H-0046",
+      "chinese_name": "山茱萸",
+      "drug_latin": "Corni Fructus",
+      "taxon_as_printed": "Cornus officinalis Sieb. et Zucc.",
+      "family_as_printed": "Cornaceae",
+      "part": "成熟果肉（干燥）",
+      "initial_processing": "果实热水处理、去核、干燥。",
+      "source": {
+        "authority": "香港特别行政区政府卫生署",
+        "title": "Hong Kong Chinese Materia Medica Standards",
+        "volume": 4,
+        "language": "en",
+        "url": "https://www.cmro.gov.hk/files/hkcmms/vol4/pdf_e/Corni_Fructus_v4_e.pdf",
+        "pdf_page_1based": 2,
+        "printed_page": 100,
+        "sections": [
+          "1. NAMES",
+          "2. SOURCE"
+        ],
+        "verification": "official_pdf_page_visually_checked",
+        "checked": "2026-12-03",
+        "rights_url": "https://www.cmro.gov.hk/html/gb/notices/notices.html",
+        "rights": "独立事实摘要和链接；政府资料非商业署名使用；第三方权利及商业使用另核；未保存或再授权PDF字节"
+      },
+      "relation_to_historical_concept": "exact_modern_name_only",
+      "historical_identity": "unconfirmed",
+      "accepted_taxon": null,
+      "safety_status": "unassessed_not_safe",
+      "default_reasoning": false,
+      "clinical_use": false,
+      "boundary": "现代果肉定义可用于山茱萸肉 KE03-V03-F01 的比较，不确认历史具体制法"
+    }
+  ],
+  "unresolved": [
+    {
+      "concept_id": "KE03-H-0045",
+      "name": "山藥",
+      "reason": "本次港标公开目录未定位对应独立专论；不等同于确认未收载"
+    },
+    {
+      "concept_id": "KE03-H-0047",
+      "name": "桂心",
+      "reason": "历史词形，未确认现代独立标准；不并入肉桂"
+    }
+  ],
+  "chp2025": {
+    "url": "https://2025.chp.org.cn/",
+    "authority": "国家药典委员会",
+    "checked": "2026-12-03",
+    "status": "official_portal_located_entry_text_unavailable_in_current_reader",
+    "announcement": "https://app.www.gov.cn/govdata/gov/202503/26/525844/article.html",
+    "note": "仍仅沿用已核目录，不以香港标准或第三方网页替代大陆药典正文。"
+  },
+  "validation": {
+    "source_pdf_visual_pages": 6,
+    "unique_modern_records": 6,
+    "linked_candidate_concepts": 5,
+    "historical_identity_confirmed": 0,
+    "independent_schema_ci": "not_yet_run"
+  }
+}

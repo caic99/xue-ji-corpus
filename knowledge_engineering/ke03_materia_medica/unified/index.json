@@ -1,0 +1,2370 @@
+{
+  "version": "0.4.0-research-index",
+  "date": "2026-12-04",
+  "input_commit": "1a5690fa34488cb0a7f03847f730792b4abee222",
+  "corpus_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "policy": {
+    "research_only": true,
+    "default_reasoning": false,
+    "clinical_use": false,
+    "exact_name_candidates_only": true,
+    "no_historical_modern_identity_resolution": true,
+    "no_automatic_variant_merge": true,
+    "legacy_mention_coverage": "v0.2.1 only; new cards not yet reindexed across corpus",
+    "crosswalk": "candidate only; 21 rows not added to legacy mention count"
+  },
+  "input_files": {
+    "data.json": "7f0e7c8bc808fb2776ed2efe83b93dc525a7bdb0",
+    "round3/candidate_batch01.json": "8fcf93b3d5784e65a0ebafd1e519ed56b1b3821c",
+    "round3/modern_hk_evidence_batch01.json": "59693245293b84b91174d334dfe21f2db987fcdc",
+    "status.json": "13cd616da5219e0c3d9cd61b09146ed9c8fcb95f",
+    "mentions_v2.jsonl": "0242234b80c35ebc79592bea8a1574ade5b096c1",
+    "mention_links_v2.json": "6c5e990d315b0a3fec3189311b7cd89afb758e33"
+  },
+  "counts": {
+    "concepts": 47,
+    "legacy_identity": 39,
+    "legacy_preparation": 24,
+    "theory": 0,
+    "legacy_safety": 30,
+    "forms": 4,
+    "modern_evidence": 6,
+    "crosswalk": 21,
+    "inventory": 282,
+    "legacy_mentions": 7447,
+    "name_keys": 89
+  },
+  "concepts": [
+    {
+      "id": "KE03-H-0001",
+      "name": "柴胡",
+      "raw_name": "柴胡",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0001"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0001-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0002",
+      "name": "当归",
+      "raw_name": "當歸",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0002"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0002-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0003",
+      "name": "甘草",
+      "raw_name": "甘草",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0003"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0003-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0004",
+      "name": "人参",
+      "raw_name": "人參",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0004"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0004-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0005",
+      "name": "山栀",
+      "raw_name": "山梔",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0005"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0006",
+      "name": "茯苓",
+      "raw_name": "茯苓",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0006"
+      },
+      "forms": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "forms",
+          "id": "KE03-V03-F03"
+        }
+      ],
+      "legacy_layers": {
+        "herb_identity": [],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-NKZY-F-V1-P171-XJ-NKZY-V1-P173-29-ingredient_or_added_mention"
+        },
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-NKCZ-F-V2-P108-XJ-NKCZ-V2-P109-6-ingredient_or_added_mention"
+        },
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-LZWKFH-F-V5-P167-XJ-LZWKFH-V5-P168-41-ingredient_or_added_mention"
+        }
+      ],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0007",
+      "name": "芍药",
+      "raw_name": "芍藥",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0007"
+      },
+      "forms": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "forms",
+          "id": "KE03-V03-F04"
+        }
+      ],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0007-I1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0007-I2"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-NKCZ-F-V2-P108-XJ-NKCZ-V2-P109-28-ingredient_or_added_mention"
+        }
+      ],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0008",
+      "name": "白术",
+      "raw_name": "白朮",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0008"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0008-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0009",
+      "name": "黄耆",
+      "raw_name": "黃耆",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0009"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0009-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0010",
+      "name": "川芎",
+      "raw_name": "川芎",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0010"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0010-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0011",
+      "name": "黄连",
+      "raw_name": "黃連",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0011"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0011-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0012",
+      "name": "防风",
+      "raw_name": "防風",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0012"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0012-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0013",
+      "name": "丹皮",
+      "raw_name": "丹皮",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0013"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0013-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0014",
+      "name": "黄芩",
+      "raw_name": "黃芩",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0014"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0014-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0015",
+      "name": "升麻",
+      "raw_name": "升麻",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0015"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0015-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0016",
+      "name": "黄柏",
+      "raw_name": "黃柏",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0016"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0016-I1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0016-I2"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0017",
+      "name": "桔梗",
+      "raw_name": "桔梗",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0017"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0017-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0018",
+      "name": "木香",
+      "raw_name": "木香",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0018"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0018-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0019",
+      "name": "大黄",
+      "raw_name": "大黃",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0019"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0019-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0020",
+      "name": "地黄",
+      "raw_name": "地黃",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0020"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0020-I1"
+          }
+        ],
+        "herb_preparation": [
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0020-P1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0020-P2"
+          }
+        ],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0021",
+      "name": "附子",
+      "raw_name": "附子",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0021"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0021-I1"
+          }
+        ],
+        "herb_preparation": [
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0021-P1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0021-P2"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0021-P3"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0021-P4"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0021-P5"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0021-P6"
+          }
+        ],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0021-S1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0021-S2"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0022",
+      "name": "半夏",
+      "raw_name": "半夏",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0022"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0022-I1"
+          }
+        ],
+        "herb_preparation": [
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0022-P1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0022-P2"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0022-P3"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0022-P4"
+          }
+        ],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0022-S1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0022-S2"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0023",
+      "name": "木通",
+      "raw_name": "木通",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0023"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0023-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0023-S1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0023-S2"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0024",
+      "name": "防己",
+      "raw_name": "防己",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0024"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0024-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0024-S1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0024-S2"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0024-S3"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0025",
+      "name": "犀角",
+      "raw_name": "犀角",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0025"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0025-S1"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0026",
+      "name": "轻粉",
+      "raw_name": "輕粉",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0026"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0026-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0026-S1"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0027",
+      "name": "雄黄",
+      "raw_name": "雄黃",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0027"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0027-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0027-S1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0027-S2"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0028",
+      "name": "川乌",
+      "raw_name": "川烏",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0028"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0028-I1"
+          }
+        ],
+        "herb_preparation": [
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0028-P1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0028-P2"
+          }
+        ],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0028-S1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0028-S2"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0029",
+      "name": "草乌",
+      "raw_name": "草烏",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0029"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0029-I1"
+          }
+        ],
+        "herb_preparation": [
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0029-P1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0029-P2"
+          }
+        ],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0029-S1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0029-S2"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0030",
+      "name": "白附子",
+      "raw_name": "白附子",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0030"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0030-I1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0030-I2"
+          }
+        ],
+        "herb_preparation": [
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0030-P1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0030-P2"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0030-P3"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0030-P4"
+          }
+        ],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0030-S1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0030-S2"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0031",
+      "name": "巴豆",
+      "raw_name": "巴豆",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0031"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0031-I1"
+          }
+        ],
+        "herb_preparation": [
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0031-P1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0031-P2"
+          }
+        ],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0031-S1"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0032",
+      "name": "斑蝥",
+      "raw_name": "斑蝥",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0032"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0032-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0032-S1"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0033",
+      "name": "辰砂",
+      "raw_name": "辰砂",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0033"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0033-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0033-S1"
+          },
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0033-S2"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0034",
+      "name": "砒霜",
+      "raw_name": "砒霜",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0034"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0034-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0034-S1"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0035",
+      "name": "砒石",
+      "raw_name": "砒石",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0035"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0035-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0035-S1"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0036",
+      "name": "甘遂",
+      "raw_name": "甘遂",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0036"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0036-I1"
+          }
+        ],
+        "herb_preparation": [
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0036-P1"
+          }
+        ],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0036-S1"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0037",
+      "name": "天南星",
+      "raw_name": "天南星",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0037"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0037-I1"
+          }
+        ],
+        "herb_preparation": [
+          {
+            "file": "data.json",
+            "layer": "herb_preparation",
+            "id": "KE03-H-0037-P1"
+          }
+        ],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0037-S1"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0038",
+      "name": "细辛",
+      "raw_name": "細辛",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0038"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0038-S1"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0039",
+      "name": "蟾酥",
+      "raw_name": "蟾酥",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0039"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0039-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0039-S1"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0040",
+      "name": "山豆根",
+      "raw_name": "山豆根",
+      "concept": {
+        "file": "data.json",
+        "layer": "herb_concept",
+        "id": "KE03-H-0040"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [
+          {
+            "file": "data.json",
+            "layer": "herb_identity",
+            "id": "KE03-H-0040-I1"
+          }
+        ],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": [
+          {
+            "file": "data.json",
+            "layer": "herb_safety",
+            "id": "KE03-H-0040-S1"
+          }
+        ]
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [],
+      "historical_source_refs": [],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0041",
+      "name": "陈皮",
+      "raw_name": "陳皮",
+      "concept": {
+        "file": "round3/candidate_batch01.json",
+        "layer": "cards",
+        "id": "KE03-H-0041"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [
+        {
+          "file": "round3/modern_hk_evidence_batch01.json",
+          "layer": "records",
+          "id": "KE03-MOD-HK-01"
+        }
+      ],
+      "crosswalk_candidates": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-NKCZ-F-V2-P104-XJ-NKCZ-V2-P105-48-ingredient_or_added_mention"
+        },
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-WKSY-F-V4-P176-XJ-WKSY-V4-P177-28-ingredient_or_added_mention"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "sources",
+          "id": "H1"
+        }
+      ],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0042",
+      "name": "五味子",
+      "raw_name": "五味子",
+      "concept": {
+        "file": "round3/candidate_batch01.json",
+        "layer": "cards",
+        "id": "KE03-H-0042"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [
+        {
+          "file": "round3/modern_hk_evidence_batch01.json",
+          "layer": "records",
+          "id": "KE03-MOD-HK-02"
+        },
+        {
+          "file": "round3/modern_hk_evidence_batch01.json",
+          "layer": "records",
+          "id": "KE03-MOD-HK-03"
+        }
+      ],
+      "crosswalk_candidates": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-WKSY-F-V4-P173-XJ-WKSY-V4-P173-21-ingredient_or_added_mention"
+        },
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-LZWKFH-F-V5-P167-XJ-LZWKFH-V5-P168-50-ingredient_or_added_mention"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "sources",
+          "id": "H2"
+        }
+      ],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0043",
+      "name": "肉桂",
+      "raw_name": "肉桂",
+      "concept": {
+        "file": "round3/candidate_batch01.json",
+        "layer": "cards",
+        "id": "KE03-H-0043"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [
+        {
+          "file": "round3/modern_hk_evidence_batch01.json",
+          "layer": "records",
+          "id": "KE03-MOD-HK-04"
+        }
+      ],
+      "crosswalk_candidates": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-NKCZ-F-V2-P111-XJ-NKCZ-V2-P111-58-removed_drug_mention"
+        },
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-NKZY-F-V1-P153-XJ-NKZY-V1-P153-13-ingredient_or_added_mention"
+        },
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-NKCZ-F-V2-P108-XJ-NKCZ-V2-P109-39-ingredient_or_added_mention"
+        },
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-NKZY-F-V1-P170-XJ-NKZY-V1-P170-60-ingredient_or_added_mention"
+        },
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-NKCZ-F-V2-P133-XJ-NKCZ-V2-P133-11-ingredient_or_added_mention"
+        },
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-WKSY-F-V4-P173-XJ-WKSY-V4-P173-18-ingredient_or_added_mention"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "sources",
+          "id": "H3"
+        }
+      ],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0044",
+      "name": "泽泻",
+      "raw_name": "澤瀉",
+      "concept": {
+        "file": "round3/candidate_batch01.json",
+        "layer": "cards",
+        "id": "KE03-H-0044"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [
+        {
+          "file": "round3/modern_hk_evidence_batch01.json",
+          "layer": "records",
+          "id": "KE03-MOD-HK-05"
+        }
+      ],
+      "crosswalk_candidates": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-NKZY-F-V1-P171-XJ-NKZY-V1-P173-33-ingredient_or_added_mention"
+        },
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-LZWKFH-F-V5-P167-XJ-LZWKFH-V5-P168-32-ingredient_or_added_mention"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "sources",
+          "id": "H2"
+        }
+      ],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0045",
+      "name": "山药",
+      "raw_name": "山藥",
+      "concept": {
+        "file": "round3/candidate_batch01.json",
+        "layer": "cards",
+        "id": "KE03-H-0045"
+      },
+      "forms": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "forms",
+          "id": "KE03-V03-F02"
+        }
+      ],
+      "legacy_layers": {
+        "herb_identity": [],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-NKZY-F-V1-P171-XJ-NKZY-V1-P173-16-ingredient_or_added_mention"
+        },
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-LZWKFH-F-V5-P167-XJ-LZWKFH-V5-P168-0-ingredient_or_added_mention"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "sources",
+          "id": "H2"
+        }
+      ],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0046",
+      "name": "山茱萸",
+      "raw_name": "山茱萸",
+      "concept": {
+        "file": "round3/candidate_batch01.json",
+        "layer": "cards",
+        "id": "KE03-H-0046"
+      },
+      "forms": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "forms",
+          "id": "KE03-V03-F01"
+        }
+      ],
+      "legacy_layers": {
+        "herb_identity": [],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [
+        {
+          "file": "round3/modern_hk_evidence_batch01.json",
+          "layer": "records",
+          "id": "KE03-MOD-HK-06"
+        }
+      ],
+      "crosswalk_candidates": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-NKZY-F-V1-P171-XJ-NKZY-V1-P173-11-ingredient_or_added_mention"
+        },
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-LZWKFH-F-V5-P167-XJ-LZWKFH-V5-P168-17-ingredient_or_added_mention"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "sources",
+          "id": "H2"
+        }
+      ],
+      "default_reasoning": false,
+      "clinical_use": false
+    },
+    {
+      "id": "KE03-H-0047",
+      "name": "桂心",
+      "raw_name": "桂心",
+      "concept": {
+        "file": "round3/candidate_batch01.json",
+        "layer": "cards",
+        "id": "KE03-H-0047"
+      },
+      "forms": [],
+      "legacy_layers": {
+        "herb_identity": [],
+        "herb_preparation": [],
+        "materia_medica_claim": [],
+        "herb_safety": []
+      },
+      "modern_evidence": [],
+      "crosswalk_candidates": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "links",
+          "id": "KE02-K3-XJ-LZWKFH-F-V5-P167-XJ-LZWKFH-V5-P168-7-ingredient_or_added_mention"
+        }
+      ],
+      "historical_source_refs": [
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "sources",
+          "id": "H1"
+        },
+        {
+          "file": "round3/candidate_batch01.json",
+          "layer": "sources",
+          "id": "H3"
+        }
+      ],
+      "default_reasoning": false,
+      "clinical_use": false
+    }
+  ],
+  "exact_name_index": {
+    "柴胡": [
+      {
+        "id": "KE03-H-0001",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "當歸": [
+      {
+        "id": "KE03-H-0002",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "当归": [
+      {
+        "id": "KE03-H-0002",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "甘草": [
+      {
+        "id": "KE03-H-0003",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "炙甘草": [
+      {
+        "id": "KE03-H-0003",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "生甘草": [
+      {
+        "id": "KE03-H-0003",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "甘草節": [
+      {
+        "id": "KE03-H-0003",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "人參": [
+      {
+        "id": "KE03-H-0004",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "人参": [
+      {
+        "id": "KE03-H-0004",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "山梔": [
+      {
+        "id": "KE03-H-0005",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "山栀": [
+      {
+        "id": "KE03-H-0005",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "梔子": [
+      {
+        "id": "KE03-H-0005",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "茯苓": [
+      {
+        "id": "KE03-H-0006",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "芍藥": [
+      {
+        "id": "KE03-H-0007",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "芍药": [
+      {
+        "id": "KE03-H-0007",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "白芍": [
+      {
+        "id": "KE03-H-0007",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "赤芍": [
+      {
+        "id": "KE03-H-0007",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "白朮": [
+      {
+        "id": "KE03-H-0008",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "白术": [
+      {
+        "id": "KE03-H-0008",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "白術": [
+      {
+        "id": "KE03-H-0008",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "黃耆": [
+      {
+        "id": "KE03-H-0009",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "黄耆": [
+      {
+        "id": "KE03-H-0009",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "黃芪": [
+      {
+        "id": "KE03-H-0009",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "川芎": [
+      {
+        "id": "KE03-H-0010",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "黃連": [
+      {
+        "id": "KE03-H-0011",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "黄连": [
+      {
+        "id": "KE03-H-0011",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "防風": [
+      {
+        "id": "KE03-H-0012",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "防风": [
+      {
+        "id": "KE03-H-0012",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "丹皮": [
+      {
+        "id": "KE03-H-0013",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "牡丹皮": [
+      {
+        "id": "KE03-H-0013",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "黃芩": [
+      {
+        "id": "KE03-H-0014",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "黄芩": [
+      {
+        "id": "KE03-H-0014",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "升麻": [
+      {
+        "id": "KE03-H-0015",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "黃柏": [
+      {
+        "id": "KE03-H-0016",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "黄柏": [
+      {
+        "id": "KE03-H-0016",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "黃檗": [
+      {
+        "id": "KE03-H-0016",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "桔梗": [
+      {
+        "id": "KE03-H-0017",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "木香": [
+      {
+        "id": "KE03-H-0018",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "大黃": [
+      {
+        "id": "KE03-H-0019",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "大黄": [
+      {
+        "id": "KE03-H-0019",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "地黃": [
+      {
+        "id": "KE03-H-0020",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "地黄": [
+      {
+        "id": "KE03-H-0020",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "生地": [
+      {
+        "id": "KE03-H-0020",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "生地黃": [
+      {
+        "id": "KE03-H-0020",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "熟地": [
+      {
+        "id": "KE03-H-0020",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "熟地黃": [
+      {
+        "id": "KE03-H-0020",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "附子": [
+      {
+        "id": "KE03-H-0021",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "炮附子": [
+      {
+        "id": "KE03-H-0021",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "製附子": [
+      {
+        "id": "KE03-H-0021",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "半夏": [
+      {
+        "id": "KE03-H-0022",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "木通": [
+      {
+        "id": "KE03-H-0023",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "防己": [
+      {
+        "id": "KE03-H-0024",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "犀角": [
+      {
+        "id": "KE03-H-0025",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "輕粉": [
+      {
+        "id": "KE03-H-0026",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "轻粉": [
+      {
+        "id": "KE03-H-0026",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "雄黃": [
+      {
+        "id": "KE03-H-0027",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "雄黄": [
+      {
+        "id": "KE03-H-0027",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "川烏": [
+      {
+        "id": "KE03-H-0028",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "川乌": [
+      {
+        "id": "KE03-H-0028",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "草烏": [
+      {
+        "id": "KE03-H-0029",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "草乌": [
+      {
+        "id": "KE03-H-0029",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "白附子": [
+      {
+        "id": "KE03-H-0030",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "巴豆": [
+      {
+        "id": "KE03-H-0031",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "斑蝥": [
+      {
+        "id": "KE03-H-0032",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "辰砂": [
+      {
+        "id": "KE03-H-0033",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "朱砂": [
+      {
+        "id": "KE03-H-0033",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "砒霜": [
+      {
+        "id": "KE03-H-0034",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "砒石": [
+      {
+        "id": "KE03-H-0035",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "甘遂": [
+      {
+        "id": "KE03-H-0036",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "天南星": [
+      {
+        "id": "KE03-H-0037",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "南星": [
+      {
+        "id": "KE03-H-0037",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "細辛": [
+      {
+        "id": "KE03-H-0038",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "细辛": [
+      {
+        "id": "KE03-H-0038",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "蟾酥": [
+      {
+        "id": "KE03-H-0039",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "山豆根": [
+      {
+        "id": "KE03-H-0040",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "陳皮": [
+      {
+        "id": "KE03-H-0041",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "陈皮": [
+      {
+        "id": "KE03-H-0041",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "五味子": [
+      {
+        "id": "KE03-H-0042",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "肉桂": [
+      {
+        "id": "KE03-H-0043",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "澤瀉": [
+      {
+        "id": "KE03-H-0044",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "泽泻": [
+      {
+        "id": "KE03-H-0044",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "山藥": [
+      {
+        "id": "KE03-H-0045",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "山药": [
+      {
+        "id": "KE03-H-0045",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "山茱萸": [
+      {
+        "id": "KE03-H-0046",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "桂心": [
+      {
+        "id": "KE03-H-0047",
+        "kind": "concept_name_candidate"
+      }
+    ],
+    "山茱萸肉": [
+      {
+        "id": "KE03-V03-F01",
+        "kind": "qualified_form_candidate",
+        "target_candidate": "KE03-H-0046"
+      }
+    ],
+    "乾山藥": [
+      {
+        "id": "KE03-V03-F02",
+        "kind": "qualified_form_candidate",
+        "target_candidate": "KE03-H-0045"
+      }
+    ],
+    "白茯苓": [
+      {
+        "id": "KE03-V03-F03",
+        "kind": "qualified_form_candidate",
+        "target_candidate": "KE03-H-0006"
+      }
+    ],
+    "白芍藥": [
+      {
+        "id": "KE03-V03-F04",
+        "kind": "qualified_form_candidate",
+        "target_candidate": "KE03-H-0007"
+      }
+    ]
+  },
+  "source_acquisition_file": "unified/source_acquisition.json",
+  "limitations": [
+    "No full corpus reindex for new seven cards or four qualified forms",
+    "No modern monograph evidence for mainland CHP 2025",
+    "No new historic scan reading",
+    "No clinical or commercial clearance"
+  ]
+}

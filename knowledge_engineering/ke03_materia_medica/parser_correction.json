@@ -1,0 +1,123 @@
+{
+  "reason": "Earlier global regex absorbed following book's editorial metadata into last source record; upstream books() splits on book headings first.",
+  "changed_source_boundaries": [
+    {
+      "source_id": "XJ-NKZY-V2-P368",
+      "old_length": 2346,
+      "new_length": 11
+    },
+    {
+      "source_id": "XJ-NKCZ-V2-P334",
+      "old_length": 2101,
+      "new_length": 15
+    },
+    {
+      "source_id": "XJ-ZTLY-V2-P215",
+      "old_length": 1999,
+      "new_length": 17
+    },
+    {
+      "source_id": "XJ-KCLY-H13-P204",
+      "old_length": 1908,
+      "new_length": 51
+    },
+    {
+      "source_id": "XJ-LZWKFH-V8-P151",
+      "old_length": 2235,
+      "new_length": 54
+    },
+    {
+      "source_id": "XJ-WKSY-V4-P417",
+      "old_length": 2486,
+      "new_length": 163
+    },
+    {
+      "source_id": "XJ-LYJY-V3-P221",
+      "old_length": 2532,
+      "new_length": 180
+    }
+  ],
+  "changed_term_counts": [
+    {
+      "term": "當歸",
+      "previous": 538,
+      "corrected": 536
+    },
+    {
+      "term": "川芎",
+      "previous": 247,
+      "corrected": 245
+    }
+  ],
+  "removed_non_source_hits": [
+    {
+      "source_id": "XJ-WKSY-V4-P417",
+      "start": 761,
+      "end": 763,
+      "raw": "川芎",
+      "concept_candidates": [
+        "KE03-H-0010"
+      ],
+      "case_refs": [],
+      "formula_refs": [],
+      "text_unit_refs": [],
+      "scan_case_refs": [],
+      "status": "standalone_literal_candidate",
+      "nested_in": [],
+      "source_retrieval": "source_research_with_caveats",
+      "structured_retrieval": []
+    },
+    {
+      "source_id": "XJ-WKSY-V4-P417",
+      "start": 1768,
+      "end": 1770,
+      "raw": "川芎",
+      "concept_candidates": [
+        "KE03-H-0010"
+      ],
+      "case_refs": [],
+      "formula_refs": [],
+      "text_unit_refs": [],
+      "scan_case_refs": [],
+      "status": "standalone_literal_candidate",
+      "nested_in": [],
+      "source_retrieval": "source_research_with_caveats",
+      "structured_retrieval": []
+    },
+    {
+      "source_id": "XJ-WKSY-V4-P417",
+      "start": 759,
+      "end": 761,
+      "raw": "當歸",
+      "concept_candidates": [
+        "KE03-H-0002"
+      ],
+      "case_refs": [],
+      "formula_refs": [],
+      "text_unit_refs": [],
+      "scan_case_refs": [],
+      "status": "standalone_literal_candidate",
+      "nested_in": [],
+      "source_retrieval": "source_research_with_caveats",
+      "structured_retrieval": []
+    },
+    {
+      "source_id": "XJ-WKSY-V4-P417",
+      "start": 1766,
+      "end": 1768,
+      "raw": "當歸",
+      "concept_candidates": [
+        "KE03-H-0002"
+      ],
+      "case_refs": [],
+      "formula_refs": [],
+      "text_unit_refs": [],
+      "scan_case_refs": [],
+      "status": "standalone_literal_candidate",
+      "nested_in": [],
+      "source_retrieval": "source_research_with_caveats",
+      "structured_retrieval": []
+    }
+  ],
+  "raw_source_data_unchanged": true
+}

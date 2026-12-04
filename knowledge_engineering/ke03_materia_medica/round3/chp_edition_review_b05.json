@@ -1,0 +1,66 @@
+{
+  "version": "0.4.3-edition-review",
+  "checked": "2026-12-04",
+  "scope": "one published errata table and original 2025 promulgation catalogue; not exhaustive surveillance",
+  "edition": "2025",
+  "official_announcement": "https://app.www.gov.cn/govdata/gov/202503/26/525844/article.html",
+  "effective_date": "2025-10-01",
+  "errata": {
+    "issuer": "国家药典委员会",
+    "document_title": "关于2025年版《中国药典》勘误的函",
+    "official_notice": "https://www.chp.org.cn/#/newsDetail?id=99773494-c3f1-4753-ac27-ea3fa4fd95a7",
+    "signed_date": "2025-09-30",
+    "public_institute_copy": "https://hubyjs.org.cn/view/6241.html",
+    "pdf": "https://hubyjs.org.cn/upload/20251013/68ec4d73c5d73.pdf",
+    "pages_visual_checked": [
+      1,
+      2
+    ],
+    "rows": 7,
+    "part1_names": [
+      "薏苡仁",
+      "血栓心脉宁片",
+      "片仔癀",
+      "六应丸"
+    ],
+    "b05_queried_names": [
+      "陈皮",
+      "五味子",
+      "南五味子",
+      "肉桂",
+      "泽泻",
+      "山药",
+      "山茱萸",
+      "龙眼肉",
+      "酸枣仁",
+      "远志",
+      "茯神",
+      "橘红"
+    ],
+    "direct_named_matches": [],
+    "conclusion": "本表没有上述12名的直接更正项目；不能排除其他勘误、增补本或间接通则影响。地方转载页日期与正式通知日期不一致，保留正式通知日期及来源。"
+  },
+  "fushen": {
+    "concept_id": "KE03-H-0051",
+    "b05_url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=1526",
+    "promulgation_catalogue": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1742899061887079524.pdf",
+    "catalogue_page_1based": 4,
+    "visual_checked": true,
+    "listed_nearby_names": [
+      "茯苓",
+      "茯苓皮",
+      "茺蔚子"
+    ],
+    "exact_search_result": "no 茯神 match in PDF text",
+    "conclusion": "未见独立茯神药材/饮片名目；B05网页命中不能视为独立药材标准，保留页面条目性质待核。",
+    "regional_standard_draft": "https://yjj.scjgj.fujian.gov.cn/zwgk/gstg/tzgg/202412/t20241205_6588539.htm",
+    "regional_status": "2024-12-05 草案公示，非现行标准证明",
+    "historical_identity": "unconfirmed"
+  },
+  "policy": {
+    "clinical_use": false,
+    "default_reasoning": false,
+    "identity_resolved": false,
+    "full_text_redistributed": false
+  }
+}

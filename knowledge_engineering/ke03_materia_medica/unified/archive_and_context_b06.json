@@ -1,0 +1,325 @@
+{
+  "version": "0.4.4-archive-and-definition-context",
+  "date": "2026-12-04",
+  "archive": {
+    "pages": 70,
+    "reused": 17,
+    "new": 53,
+    "zip_sha256": "c98520f9a860dbc589cc0eb24874e47a1a47cb4bb33f4cb17491ae8e9c4c4029",
+    "zip_bytes": 182716754,
+    "manifest_sha256": "a71a553eac197fdd55fb47624a9ac292108284182505113d0278afdc6de85115",
+    "image_index_sha256": "acfb09f78a827f13d5219118ee9942abdc5ae4b602cc8ebf774d631248ad8159",
+    "visual_body_review": false,
+    "run_id": 47314333915,
+    "job_id": 144977372046,
+    "workflow_commit": "9144fae224056f2631b6c86c482bd7b72c008fc9",
+    "release_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/tag/ke03-source-kyushu-4491619-v1",
+    "asset_url": "https://github.com/rilakkuromi/xue-ji-corpus/releases/download/ke03-source-kyushu-4491619-v1/kyushu-4491619-vol34-original-jpeg.zip",
+    "source": "本草綱目 第34卷（九州大学附属図書館所蔵）",
+    "source_catalogue": "https://ndlsearch.ndl.go.jp/books/R100000092-I2324_4491619",
+    "rights": "Public Domain; source attribution required; unchanged public IIIF JPEG; no other institutions' sources included",
+    "rights_url": "https://www.lib.kyushu-u.ac.jp/ja/reuse",
+    "release_readback_byte_equal": true,
+    "screening_artifact_id": 15830132326,
+    "screening_zip_sha256": "b2f8d99583ef292d948697123a64b6f4da1fe217bdd1e4a9e34235129e35ac85",
+    "screening_zip_local_hash_matches": true,
+    "page_index_local_hash_matches": true,
+    "derived_thumbnail_locator": [
+      {
+        "page_1based": 17,
+        "half": "right",
+        "observed": "桂 条起首",
+        "review": "derived_thumbnail_visual_locator_only"
+      },
+      {
+        "page_1based": 20,
+        "half": "left",
+        "observed": "桂心 小条",
+        "review": "derived_thumbnail_visual_locator_only"
+      },
+      {
+        "page_1based": 21,
+        "half": "right",
+        "observed": "牡桂 小条",
+        "review": "derived_thumbnail_visual_locator_only"
+      }
+    ],
+    "original_body_anchor_verified": false
+  },
+  "chp": {
+    "run_id": 47314806823,
+    "job_id": 144978996373,
+    "workflow_commit": "f8ef11fa0033dc4d13563e78ab0e0adae5386de1",
+    "report": {
+      "edition": "2025 official online reader",
+      "records": [
+        {
+          "query": "泽泻",
+          "entry_id": 355,
+          "clinical_use": false,
+          "historical_identity": "unconfirmed",
+          "status": "definition_context_tokens_read",
+          "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=355",
+          "visible_chars": 1962,
+          "opening_heading_candidates": [
+            "/  数据库 /  词条详情",
+            "中华人民共和国药典(2025年版)一部",
+            "在线阅读",
+            "首页",
+            "目录",
+            "前言",
+            "第十二届药典委员会委员名单",
+            "常设机构参与编写工作人员"
+          ],
+          "exact_name_opening_line": false,
+          "section_markers": {
+            "处方": false,
+            "制法": false,
+            "性状": true,
+            "鉴别": true,
+            "检查": true,
+            "含量测定": true,
+            "饮片": true
+          },
+          "first_sentence_latin_tokens": [
+            "Alisma orientale(Sam.)Juzep.",
+            "Alisma plantago-aquatica Linn."
+          ],
+          "first_sentence_part_tokens": [
+            "干燥块茎"
+          ],
+          "first_sentence_family_tokens": [
+            "本品为泽泻科"
+          ],
+          "between_taxa_connectives": [
+            "或"
+          ]
+        },
+        {
+          "query": "山药",
+          "entry_id": 39,
+          "clinical_use": false,
+          "historical_identity": "unconfirmed",
+          "status": "definition_context_tokens_read",
+          "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=39",
+          "visible_chars": 1729,
+          "opening_heading_candidates": [
+            "/  数据库 /  词条详情",
+            "中华人民共和国药典(2025年版)一部",
+            "在线阅读",
+            "首页",
+            "目录",
+            "前言",
+            "第十二届药典委员会委员名单",
+            "常设机构参与编写工作人员"
+          ],
+          "exact_name_opening_line": false,
+          "section_markers": {
+            "处方": false,
+            "制法": false,
+            "性状": true,
+            "鉴别": true,
+            "检查": true,
+            "含量测定": false,
+            "饮片": true
+          },
+          "first_sentence_latin_tokens": [
+            "Dioscorea opposita Thunb."
+          ],
+          "first_sentence_part_tokens": [
+            "干燥根茎"
+          ],
+          "first_sentence_family_tokens": [
+            "本品为薯蓣科"
+          ]
+        },
+        {
+          "query": "远志",
+          "entry_id": 242,
+          "clinical_use": false,
+          "historical_identity": "unconfirmed",
+          "status": "definition_context_tokens_read",
+          "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=242",
+          "visible_chars": 2463,
+          "opening_heading_candidates": [
+            "/  数据库 /  词条详情",
+            "在线阅读",
+            "首页",
+            "目录",
+            "前言",
+            "第十二届药典委员会委员名单",
+            "常设机构参与编写工作人员",
+            "中国药典沿革"
+          ],
+          "exact_name_opening_line": false,
+          "section_markers": {
+            "处方": false,
+            "制法": false,
+            "性状": true,
+            "鉴别": true,
+            "检查": true,
+            "含量测定": true,
+            "饮片": true
+          },
+          "first_sentence_latin_tokens": [
+            "Polygala tenuifolia Willd.",
+            "Polygala sibirica L."
+          ],
+          "first_sentence_part_tokens": [
+            "干燥根"
+          ],
+          "first_sentence_family_tokens": [
+            "本品为远志科"
+          ],
+          "between_taxa_connectives": [
+            "或"
+          ]
+        },
+        {
+          "query": "茯神",
+          "entry_id": 1526,
+          "clinical_use": false,
+          "historical_identity": "unconfirmed",
+          "status": "definition_context_tokens_read",
+          "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=1526",
+          "visible_chars": 3464,
+          "opening_heading_candidates": [
+            "/  数据库 /  词条详情",
+            "中华人民共和国药典(2025年版)一部",
+            "在线阅读",
+            "首页",
+            "目录",
+            "前言",
+            "第十二届药典委员会委员名单",
+            "常设机构参与编写工作人员"
+          ],
+          "exact_name_opening_line": false,
+          "section_markers": {
+            "处方": true,
+            "制法": true,
+            "性状": true,
+            "鉴别": true,
+            "检查": true,
+            "含量测定": true,
+            "饮片": true
+          },
+          "first_sentence_latin_tokens": [],
+          "first_sentence_part_tokens": [],
+          "first_sentence_family_tokens": []
+        },
+        {
+          "query": "陈皮",
+          "entry_id": 293,
+          "clinical_use": false,
+          "historical_identity": "unconfirmed",
+          "status": "definition_context_tokens_read",
+          "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=293",
+          "visible_chars": 2950,
+          "opening_heading_candidates": [
+            "/  数据库 /  词条详情",
+            "中华人民共和国药典(2025年版)一部",
+            "在线阅读",
+            "首页",
+            "目录",
+            "前言",
+            "第十二届药典委员会委员名单",
+            "常设机构参与编写工作人员"
+          ],
+          "exact_name_opening_line": false,
+          "section_markers": {
+            "处方": false,
+            "制法": false,
+            "性状": true,
+            "鉴别": true,
+            "检查": true,
+            "含量测定": true,
+            "饮片": true
+          },
+          "first_sentence_latin_tokens": [
+            "Citrus reticulata Blanco"
+          ],
+          "first_sentence_part_tokens": [
+            "干燥成熟果皮"
+          ],
+          "first_sentence_family_tokens": [
+            "本品为芸香科"
+          ]
+        },
+        {
+          "query": "橘红",
+          "entry_id": 604,
+          "clinical_use": false,
+          "historical_identity": "unconfirmed",
+          "status": "definition_context_tokens_read",
+          "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=604",
+          "visible_chars": 1260,
+          "opening_heading_candidates": [
+            "/  数据库 /  词条详情",
+            "中华人民共和国药典(2025年版)一部",
+            "在线阅读",
+            "首页",
+            "目录",
+            "暂无内容",
+            "橘红",
+            "上一个 下一个"
+          ],
+          "exact_name_opening_line": true,
+          "section_markers": {
+            "处方": false,
+            "制法": false,
+            "性状": true,
+            "鉴别": true,
+            "检查": true,
+            "含量测定": true,
+            "饮片": true
+          },
+          "first_sentence_latin_tokens": [
+            "Citrus reticulata Blanco"
+          ],
+          "first_sentence_part_tokens": [
+            "外层果皮"
+          ],
+          "first_sentence_family_tokens": [
+            "本品为芸香科"
+          ]
+        }
+      ],
+      "full_text_redistributed": false,
+      "manual_review_pending": true
+    },
+    "interpretation": [
+      {
+        "name": "泽泻",
+        "finding": "定义首句含两个拉丁名，中间有或；记录为药典原载可选来源，而非现代分类学同义关系确认。",
+        "status": "automated_context_candidate"
+      },
+      {
+        "name": "远志",
+        "finding": "两个拉丁名中间有或；保留多来源候选。",
+        "status": "automated_context_candidate"
+      },
+      {
+        "name": "山药",
+        "finding": "首句非重叠提取仅干燥根茎，纠正B05干燥根的子串重叠。",
+        "status": "automated_context_candidate"
+      },
+      {
+        "name": "茯神",
+        "finding": "页面含处方、制法标记且无来源定义的科名、药用部位和拉丁名；不能认定独立药材标准；具体条目标题仍未确定。",
+        "status": "entry_type_conflict_unresolved"
+      },
+      {
+        "name": "陈皮与橘红",
+        "finding": "相同植物名、不同定义药用部位，禁止合并。",
+        "status": "automated_context_candidate"
+      }
+    ]
+  },
+  "policy": {
+    "clinical_use": false,
+    "default_reasoning": false,
+    "identity_resolved": false,
+    "full_chp_text_redistributed": false,
+    "expert_review_pending": true
+  }
+}
