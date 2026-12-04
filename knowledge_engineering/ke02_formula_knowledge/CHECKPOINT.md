@@ -38,3 +38,7 @@ GitHub Actions 独立分支 research/ke02-python-acceptance，CI commit e9cfd32d
 
 ## B04d / v0.3.4 (2026-12-04)
 新增10个单跨度明示组成版本，累计40/58，剩18；33剂量辖域、28炮制、10制服法证据，71条KE03候选跨度关联（63精确候选、8未匹配），累计247条（201/46）。固定原文和KE03提交不变。新增两处文本疑点：XJ-ZTLY-F-V2-P042共享剂量被单味剂量插断，保留非连续候选及 unresolved_punctuation_scope；XJ-KCLY-F-H13-P053原文黃連不改為黃芩，后续加减条件不并入基本组成及服法。既有8项书影疑点及B04c疑点不关闭。新增 round4d/validate.py 扩展固定证据、累计关联及疑点校验，生成JS检查与远端回读通过，实际Python验收待结果。修复后全库复验 run 47291520883，当前结论 pending。原始研究层仍关闭默认检索。下一批 B04e 先完成剩余9个单跨度明示版本；后续9个相对组成或多跨度版本应采用明确证据数组和相对操作，不得强制填入单跨度Schema。详见 state.json 与 round4d/validation.json。
+
+## B04e / v0.3.5 (2026-12-04)
+全库修复复验 run 47291520883 success；B04d 专项 run 47291897567/job 144902038739 success，PASS scope_rows=40, witness_open=8, exact_span_candidate_only=201, no_exact_span_match=46, evidence_checks=1212, negative_schema_tests=4。
+本批新增9个单跨度明示版本，累计49/58，剩9；25剂量辖域、19炮制、9制法证据、60条KE03候选跨度关联（45精确候选、15未匹配），累计307条（246/61）。固定原文与KE03提交不变。XJ-LZWKFH-F-V5-P056 生地黃和 XJ-LZWKFH-F-V7-P148 八味歸脾湯的茯神及未见當歸、遠志按底稿保留，待书影；XJ-ZTLY-F-V2-P020、P030制法与衍生加味条款严格分开。不新增书影，不关闭原8项疑点。新增 round4e/validate.py，生成JS检查与远端回读通过，专项Python待验收。下一批 B04f 处理5个相对组成、2个明示多跨度、2个相对多跨度；需要保留多证据数组、相对操作与原始行界，尤其旧候选未提取的增药词元应独立保留证据，不扩充无据药味或推定具体基方。原始研究层仍关闭默认检索。详见 state.json 与 round4e/validation.json。
