@@ -97,7 +97,6 @@
     "coverage_note": "Exact raw group-label mentions within individual source spans, longest match, not all aliases or unnamed prescriptions. Label buckets not identity counts. No clinical default access."
   },
   "remaining": [
-    "B04c Python and Schema acceptance",
     "8 existing independent witness rechecks plus B04c abbreviated dose text caveat",
     "28 remaining version textual scope reviews",
     "796 unresolved usage roles",
@@ -303,5 +302,25 @@
     "scope_rows": 20,
     "evidence_checks": 490,
     "negative_schema_tests": 4
+  },
+  "b04c_python_acceptance": {
+    "status": "success",
+    "source_commit": "4d579693e221e0bbe026471e63bd762992f4e02d",
+    "ci_commit": "c372ce3cc9c240daf0ccaaceb9bed3f620333460",
+    "run_id": 47075491260,
+    "job_id": 144145518123,
+    "scope_rows": 30,
+    "evidence_checks": 857,
+    "negative_schema_tests": 4,
+    "link_counts": {
+      "exact_span_candidate_only": 138,
+      "no_exact_span_match": 38
+    }
+  },
+  "publication_boundary_repair": {
+    "prior_failed_run": 47075491240,
+    "path": "knowledge_engineering/ke02_formula_knowledge/CHECKPOINT.md",
+    "repair_commit": "220b1e365926c0036435beb90a564ae72ce54bb3",
+    "full_ci": "pending"
   }
 }
