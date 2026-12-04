@@ -13,7 +13,7 @@
     "launch_notice": "https://www.cpi.ac.cn/zx/xyzl/202607/t20260728_430340.html",
     "effective_date": "2025-10-01",
     "announcement": "https://app.www.gov.cn/govdata/gov/202503/26/525844/article.html",
-    "status": "official_monograph_ui_access_restored_source_fact_review_pending",
+    "status": "seven_official_monograph_definitions_read_automated_fact_candidates_pending_manual_field_review",
     "access_test": "web reader returns zero readable lines; search index confirms 陈皮 title only; free consultation does not imply bulk reuse",
     "queue": [
       {
@@ -22,47 +22,65 @@
         "entry_verified": false,
         "monograph_url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=293",
         "source_excerpt": null,
-        "rights_verified": false
+        "rights_verified": false,
+        "entry_ui_verified": true,
+        "definition_fact_candidate_id": "KE03-MOD-CHP-01",
+        "entry_verified_scope": "完整定义字段及人工复核尚未完成"
       },
       {
         "concept_id": "KE03-H-0042",
         "name": "五味子",
         "entry_verified": false,
-        "monograph_url": null,
+        "monograph_url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=96",
         "source_excerpt": null,
-        "rights_verified": false
+        "rights_verified": false,
+        "entry_ui_verified": true,
+        "definition_fact_candidate_id": "KE03-MOD-CHP-02",
+        "entry_verified_scope": "完整定义字段及人工复核尚未完成"
       },
       {
         "concept_id": "KE03-H-0043",
         "name": "肉桂",
         "entry_verified": false,
-        "monograph_url": null,
+        "monograph_url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=209",
         "source_excerpt": null,
-        "rights_verified": false
+        "rights_verified": false,
+        "entry_ui_verified": true,
+        "definition_fact_candidate_id": "KE03-MOD-CHP-04",
+        "entry_verified_scope": "完整定义字段及人工复核尚未完成"
       },
       {
         "concept_id": "KE03-H-0044",
         "name": "泽泻",
         "entry_verified": false,
-        "monograph_url": null,
+        "monograph_url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=355",
         "source_excerpt": null,
-        "rights_verified": false
+        "rights_verified": false,
+        "entry_ui_verified": true,
+        "definition_fact_candidate_id": "KE03-MOD-CHP-05",
+        "entry_verified_scope": "完整定义字段及人工复核尚未完成"
       },
       {
         "concept_id": "KE03-H-0045",
         "name": "山药",
         "entry_verified": false,
-        "monograph_url": null,
+        "monograph_url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=39",
         "source_excerpt": null,
-        "rights_verified": false
+        "rights_verified": false,
+        "entry_ui_verified": true,
+        "definition_fact_candidate_id": "KE03-MOD-CHP-06",
+        "entry_verified_scope": "完整定义字段及人工复核尚未完成"
       },
       {
         "concept_id": "KE03-H-0046",
         "name": "山茱萸",
         "entry_verified": false,
-        "monograph_url": null,
+        "monograph_url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=38",
         "source_excerpt": null,
-        "rights_verified": false
+        "rights_verified": false,
+        "entry_ui_verified": true,
+        "definition_fact_candidate_id": "KE03-MOD-CHP-07",
+        "entry_verified_scope": "完整定义字段及人工复核尚未完成"
       }
     ],
     "comparators": [
@@ -84,6 +102,15 @@
       "entry_url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=293",
       "visible_chars": 2949,
       "report": "unified/acquisition_run_47294634140.json"
+    },
+    "definition_evidence": {
+      "file": "round3/modern_chp_evidence_batch01.json",
+      "blob": "c58bc9d1435932325b65cb11160330c79ca048e5",
+      "run_id": 47295230636,
+      "records": 7,
+      "unique_historical_candidates": 6,
+      "scientific_names_extracted": 0,
+      "full_text_redistributed": false
     }
   },
   "historical_witnesses": [
@@ -377,8 +404,11 @@
     {
       "run_id": 47295230636,
       "workflow_commit": "baf42120bad40f6b20ef632fa19c985e77c14351",
-      "status": "queued_at_checkpoint",
-      "scope": "six priority official monographs plus 南五味子 comparator, Kyushu pages 4–16, NLC12210 volume one PDF"
+      "status": "partial_success_chp_completed_witness_pending",
+      "scope": "six priority official monographs plus 南五味子 comparator, Kyushu pages 4–16, NLC12210 volume one PDF",
+      "chp_report": "round3/modern_chp_evidence_batch01.json",
+      "chp_definition_candidate_count": 7,
+      "chp_manual_field_review_pending": true
     }
   ]
 }
