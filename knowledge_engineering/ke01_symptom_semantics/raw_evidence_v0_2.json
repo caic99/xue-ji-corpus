@@ -1,0 +1,2818 @@
+{
+  "baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "corpus_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "summary": {
+    "source_records": 5361,
+    "cases": 1532,
+    "by_book": {
+      "NKZY": {
+        "cases": 216,
+        "nonempty": 216,
+        "missing": 0,
+        "empty": 0,
+        "mismatch": 0,
+        "source_records": 546,
+        "needs_review": 7
+      },
+      "NKCZ": {
+        "cases": 185,
+        "nonempty": 185,
+        "missing": 0,
+        "empty": 0,
+        "mismatch": 0,
+        "source_records": 593,
+        "needs_review": 0
+      },
+      "WKSY": {
+        "cases": 277,
+        "nonempty": 274,
+        "missing": 0,
+        "empty": 3,
+        "mismatch": 0,
+        "source_records": 853,
+        "needs_review": 0
+      },
+      "LZWKFH": {
+        "cases": 445,
+        "nonempty": 445,
+        "missing": 0,
+        "empty": 0,
+        "mismatch": 0,
+        "source_records": 1170,
+        "needs_review": 0
+      },
+      "KCLY": {
+        "cases": 81,
+        "nonempty": 81,
+        "missing": 0,
+        "empty": 0,
+        "mismatch": 0,
+        "source_records": 322,
+        "needs_review": 0
+      },
+      "ZTLY": {
+        "cases": 84,
+        "nonempty": 83,
+        "missing": 0,
+        "empty": 1,
+        "mismatch": 0,
+        "source_records": 329,
+        "needs_review": 0
+      },
+      "LYJY": {
+        "cases": 125,
+        "nonempty": 0,
+        "missing": 125,
+        "empty": 0,
+        "mismatch": 0,
+        "source_records": 409,
+        "needs_review": 0
+      },
+      "BYCY": {
+        "cases": 119,
+        "nonempty": 0,
+        "missing": 119,
+        "empty": 0,
+        "mismatch": 0,
+        "source_records": 1139,
+        "needs_review": 0
+      }
+    },
+    "quote_status": {
+      "field_missing": 244,
+      "field_empty": 4,
+      "exact_in_case": 1284,
+      "needs_quote_review": 0
+    },
+    "raw_verified": 47,
+    "raw_pending": [],
+    "case_span_corrections": 4,
+    "correction_pass": "3 local glyph pairs added after first pass; 47 exact frozen span readbacks",
+    "registered_witness_literal_matches": 43,
+    "witness_not_literal_or_missing": [
+      {
+        "mapping": "KE01-M-0008",
+        "raw": "兩足熱",
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "status": "variant_or_not_literal",
+        "scan": "一婦人月經不調兩足發熱年餘後而身亦熱勞則足腿酸疼又年餘唇腫痛裂又半年唇裂血出形體瘦倦飲食無味月水不通唇下腫如黑棗余曰此肝脾血虛火症彼不信用通經等藥而死"
+      },
+      {
+        "mapping": "KE01-M-0009",
+        "raw": "勞則足腿痠疼",
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "status": "variant_or_not_literal",
+        "scan": "一婦人月經不調兩足發熱年餘後而身亦熱勞則足腿酸疼又年餘唇腫痛裂又半年唇裂血出形體瘦倦飲食無味月水不通唇下腫如黑棗余曰此肝脾血虛火症彼不信用通經等藥而死"
+      },
+      {
+        "mapping": "KE01-M-0010",
+        "raw": "唇腫裂痛",
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "status": "variant_or_not_literal",
+        "scan": "一婦人月經不調兩足發熱年餘後而身亦熱勞則足腿酸疼又年餘唇腫痛裂又半年唇裂血出形體瘦倦飲食無味月水不通唇下腫如黑棗余曰此肝脾血虛火症彼不信用通經等藥而死"
+      },
+      {
+        "mapping": "KE01-M-0011",
+        "raw": "唇裂出血",
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "status": "variant_or_not_literal",
+        "scan": "一婦人月經不調兩足發熱年餘後而身亦熱勞則足腿酸疼又年餘唇腫痛裂又半年唇裂血出形體瘦倦飲食無味月水不通唇下腫如黑棗余曰此肝脾血虛火症彼不信用通經等藥而死"
+      }
+    ],
+    "witness_limit": "string presence in registered model reading only; not proof of position, no independent image reread"
+  },
+  "span_corrections": [
+    {
+      "case_id": "XJ-BYCY-C-V5-L0046",
+      "previous": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "start": 0,
+          "end_exclusive": 13
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 5,
+          "end_exclusive": 6
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "start": 1,
+          "end_exclusive": 2
+        }
+      ],
+      "corrected": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "start": 0,
+          "end_exclusive": 13
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "previous": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 0,
+          "end_exclusive": 90
+        },
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 24,
+          "end_exclusive": 25
+        },
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 33,
+          "end_exclusive": 35
+        },
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 42,
+          "end_exclusive": 44
+        }
+      ],
+      "corrected": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 0,
+          "end_exclusive": 90
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-WKSY-C-V2-P122-1",
+      "previous": [
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "start": 0,
+          "end_exclusive": 95
+        },
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "start": 33,
+          "end_exclusive": 34
+        },
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "start": 62,
+          "end_exclusive": 63
+        },
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "start": 91,
+          "end_exclusive": 92
+        }
+      ],
+      "corrected": [
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "start": 0,
+          "end_exclusive": 95
+        }
+      ]
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0028",
+      "previous": [
+        {
+          "source_id": "XJ-BYCY-V5-L0028",
+          "start": 20,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0029",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0030",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0031",
+          "start": 0,
+          "end_exclusive": 18
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0030",
+          "start": 12,
+          "end_exclusive": 13
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0030",
+          "start": 16,
+          "end_exclusive": 17
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0031",
+          "start": 3,
+          "end_exclusive": 4
+        }
+      ],
+      "corrected": [
+        {
+          "source_id": "XJ-BYCY-V5-L0028",
+          "start": 20,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0029",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0030",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0031",
+          "start": 0,
+          "end_exclusive": 18
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "mapping_id": "KE01-M-0001",
+      "case_id": "XJ-BYCY-C-V5-L0046",
+      "normalized_quote": "脓水清稀",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 10,
+          "end_exclusive": 14,
+          "quote": "膿水清稀"
+        }
+      ],
+      "raw_attested": "膿水清稀",
+      "raw_candidate": "膿水清稀",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "start": 0,
+          "end_exclusive": 13
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 55,
+      "simplified_body_length": 55,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "path": "research/samples/print_case_bycy_v5_l0046_2026-11-02.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0002",
+      "case_id": "XJ-BYCY-C-V5-L0046",
+      "normalized_quote": "肌体骨立",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 14,
+          "end_exclusive": 18,
+          "quote": "肌體骨立"
+        }
+      ],
+      "raw_attested": "肌體骨立",
+      "raw_candidate": "肌體骨立",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "start": 0,
+          "end_exclusive": 13
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 55,
+      "simplified_body_length": 55,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "path": "research/samples/print_case_bycy_v5_l0046_2026-11-02.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0003",
+      "case_id": "XJ-BYCY-C-V5-L0046",
+      "normalized_quote": "晡热",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 18,
+          "end_exclusive": 20,
+          "quote": "晡熱"
+        }
+      ],
+      "raw_attested": "晡熱",
+      "raw_candidate": "晡熱",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "start": 0,
+          "end_exclusive": 13
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 55,
+      "simplified_body_length": 55,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "path": "research/samples/print_case_bycy_v5_l0046_2026-11-02.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0004",
+      "case_id": "XJ-BYCY-C-V5-L0046",
+      "normalized_quote": "盗\n\n汗",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 20,
+          "end_exclusive": 21,
+          "quote": "盜"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "start": 0,
+          "end_exclusive": 1,
+          "quote": "汗"
+        }
+      ],
+      "raw_attested": "盜汗",
+      "raw_candidate": "盜汗",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "start": 0,
+          "end_exclusive": 13
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 55,
+      "simplified_body_length": 55,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "path": "research/samples/print_case_bycy_v5_l0046_2026-11-02.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0005",
+      "case_id": "XJ-BYCY-C-V5-L0046",
+      "normalized_quote": "口干",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "start": 1,
+          "end_exclusive": 3,
+          "quote": "口乾"
+        }
+      ],
+      "raw_attested": "口乾",
+      "raw_candidate": "口乾",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "start": 0,
+          "end_exclusive": 13
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 55,
+      "simplified_body_length": 55,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "path": "research/samples/print_case_bycy_v5_l0046_2026-11-02.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0006",
+      "case_id": "XJ-BYCY-C-V5-L0046",
+      "normalized_quote": "咳痰",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "start": 3,
+          "end_exclusive": 5,
+          "quote": "欬痰"
+        }
+      ],
+      "raw_attested": "欬痰",
+      "raw_candidate": "欬痰",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "start": 0,
+          "end_exclusive": 21
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "start": 0,
+          "end_exclusive": 13
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-BYCY-V5-L0046",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0047",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0048",
+          "status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 55,
+      "simplified_body_length": 55,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-BYCY-C-V5-L0046",
+        "path": "research/samples/print_case_bycy_v5_l0046_2026-11-02.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "0a0ba9e24e5b263e9ab447f50dda6f2bf5a2cbb5",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0007",
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "normalized_quote": "月经不调",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 3,
+          "end_exclusive": 7,
+          "quote": "月經不調"
+        }
+      ],
+      "raw_attested": "月經不調",
+      "raw_candidate": "月經不調",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 0,
+          "end_exclusive": 90
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "status": "source_research_with_caveats",
+          "section": "",
+          "volume": "繭唇一"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 74,
+      "simplified_body_length": 74,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0008",
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "normalized_quote": "两足热",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 8,
+          "end_exclusive": 11,
+          "quote": "兩足熱"
+        }
+      ],
+      "raw_attested": "兩足熱",
+      "raw_candidate": "兩足熱",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 0,
+          "end_exclusive": 90
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "status": "source_research_with_caveats",
+          "section": "",
+          "volume": "繭唇一"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 74,
+      "simplified_body_length": 74,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": false,
+        "scan_transcription_status": "variant_or_not_literal_requires_review"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0009",
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "normalized_quote": "劳则足腿酸疼",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 20,
+          "end_exclusive": 26,
+          "quote": "勞則足腿痠疼"
+        }
+      ],
+      "raw_attested": "勞則足腿痠疼",
+      "raw_candidate": "勞則足腿痠疼",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 0,
+          "end_exclusive": 90
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "status": "source_research_with_caveats",
+          "section": "",
+          "volume": "繭唇一"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 74,
+      "simplified_body_length": 74,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": false,
+        "scan_transcription_status": "variant_or_not_literal_requires_review"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0010",
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "normalized_quote": "唇肿裂痛",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 31,
+          "end_exclusive": 35,
+          "quote": "唇腫裂痛"
+        }
+      ],
+      "raw_attested": "唇腫裂痛",
+      "raw_candidate": "唇腫裂痛",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 0,
+          "end_exclusive": 90
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "status": "source_research_with_caveats",
+          "section": "",
+          "volume": "繭唇一"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 74,
+      "simplified_body_length": 74,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": false,
+        "scan_transcription_status": "variant_or_not_literal_requires_review"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0011",
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "normalized_quote": "唇裂出血",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 40,
+          "end_exclusive": 44,
+          "quote": "唇裂出血"
+        }
+      ],
+      "raw_attested": "唇裂出血",
+      "raw_candidate": "唇裂出血",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 0,
+          "end_exclusive": 90
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "status": "source_research_with_caveats",
+          "section": "",
+          "volume": "繭唇一"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 74,
+      "simplified_body_length": 74,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": false,
+        "scan_transcription_status": "variant_or_not_literal_requires_review"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0012",
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "normalized_quote": "饮食无味",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 50,
+          "end_exclusive": 54,
+          "quote": "飲食無味"
+        }
+      ],
+      "raw_attested": "飲食無味",
+      "raw_candidate": "飲食無味",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 0,
+          "end_exclusive": 90
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "status": "source_research_with_caveats",
+          "section": "",
+          "volume": "繭唇一"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 74,
+      "simplified_body_length": 74,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0013",
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "normalized_quote": "月水不通",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 55,
+          "end_exclusive": 59,
+          "quote": "月水不通"
+        }
+      ],
+      "raw_attested": "月水不通",
+      "raw_candidate": "月水不通",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 0,
+          "end_exclusive": 90
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "status": "source_research_with_caveats",
+          "section": "",
+          "volume": "繭唇一"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 74,
+      "simplified_body_length": 74,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0014",
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "normalized_quote": "唇下肿如黑枣",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 60,
+          "end_exclusive": 66,
+          "quote": "唇下腫如黑棗"
+        }
+      ],
+      "raw_attested": "唇下腫如黑棗",
+      "raw_candidate": "唇下腫如黑棗",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 0,
+          "end_exclusive": 90
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "status": "source_research_with_caveats",
+          "section": "",
+          "volume": "繭唇一"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 74,
+      "simplified_body_length": 74,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-KCLY-C-H1-P012-1",
+        "path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0015",
+      "case_id": "XJ-LYJY-C-V1-P064",
+      "normalized_quote": "面发紫疙瘩",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "start": 3,
+          "end_exclusive": 8,
+          "quote": "面發紫疙瘩"
+        }
+      ],
+      "raw_attested": "面發紫疙瘩",
+      "raw_candidate": "面發紫疙瘩",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "start": 0,
+          "end_exclusive": 179
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "status": "source_research_with_caveats",
+          "section": "本症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 150,
+      "simplified_body_length": 150,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6918eb9a7bee951c1c50fa92795019e775eef3a8",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0016",
+      "case_id": "XJ-LYJY-C-V1-P064",
+      "normalized_quote": "脓水淋漓",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "start": 9,
+          "end_exclusive": 13,
+          "quote": "膿水淋漓"
+        }
+      ],
+      "raw_attested": "膿水淋漓",
+      "raw_candidate": "膿水淋漓",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "start": 0,
+          "end_exclusive": 179
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "status": "source_research_with_caveats",
+          "section": "本症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 150,
+      "simplified_body_length": 150,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6918eb9a7bee951c1c50fa92795019e775eef3a8",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0017",
+      "case_id": "XJ-LYJY-C-V1-P064",
+      "normalized_quote": "睡中搐搦",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "start": 14,
+          "end_exclusive": 18,
+          "quote": "睡中搐搦"
+        }
+      ],
+      "raw_attested": "睡中搐搦",
+      "raw_candidate": "睡中搐搦",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "start": 0,
+          "end_exclusive": 179
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "status": "source_research_with_caveats",
+          "section": "本症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 150,
+      "simplified_body_length": 150,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6918eb9a7bee951c1c50fa92795019e775eef3a8",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0018",
+      "case_id": "XJ-LYJY-C-V1-P064",
+      "normalized_quote": "遍身麻木",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "start": 19,
+          "end_exclusive": 23,
+          "quote": "遍身麻木"
+        }
+      ],
+      "raw_attested": "遍身麻木",
+      "raw_candidate": "遍身麻木",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "start": 0,
+          "end_exclusive": 179
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "status": "source_research_with_caveats",
+          "section": "本症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 150,
+      "simplified_body_length": 150,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6918eb9a7bee951c1c50fa92795019e775eef3a8",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0019",
+      "case_id": "XJ-LYJY-C-V1-P064",
+      "normalized_quote": "劳怒则痒",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "start": 29,
+          "end_exclusive": 33,
+          "quote": "勞怒則癢"
+        }
+      ],
+      "raw_attested": "勞怒則癢",
+      "raw_candidate": "勞怒則癢",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "start": 0,
+          "end_exclusive": 179
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "status": "source_research_with_caveats",
+          "section": "本症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 150,
+      "simplified_body_length": 150,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6918eb9a7bee951c1c50fa92795019e775eef3a8",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0020",
+      "case_id": "XJ-LYJY-C-V1-P064",
+      "normalized_quote": "痒",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "start": 32,
+          "end_exclusive": 33,
+          "quote": "癢"
+        }
+      ],
+      "raw_attested": "癢",
+      "raw_candidate": "癢",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "start": 0,
+          "end_exclusive": 179
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-LYJY-V1-P064",
+          "status": "source_research_with_caveats",
+          "section": "本症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 150,
+      "simplified_body_length": 150,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LYJY-C-V1-P064",
+        "path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P064.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "6918eb9a7bee951c1c50fa92795019e775eef3a8",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0021",
+      "case_id": "XJ-LZWKFH-C-V4-P086-1",
+      "normalized_quote": "小腹肿痛",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-LZWKFH-V4-P086",
+          "start": 3,
+          "end_exclusive": 7,
+          "quote": "小腹腫痛"
+        }
+      ],
+      "raw_attested": "小腹腫痛",
+      "raw_candidate": "小腹腫痛",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-LZWKFH-V4-P086",
+          "start": 0,
+          "end_exclusive": 43
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-LZWKFH-V4-P086",
+          "status": "source_research_with_caveats",
+          "section": "腸癰",
+          "volume": "卷四"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 36,
+      "simplified_body_length": 36,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LZWKFH-C-V4-P086-1",
+        "path": "research/samples/iiif_case_lzwkfh_v4_p086.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "19d9fbb02b0664ac367b902a9b044f9c9b868ce9",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0022",
+      "case_id": "XJ-LZWKFH-C-V4-P086-1",
+      "normalized_quote": "小便如淋",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-LZWKFH-V4-P086",
+          "start": 8,
+          "end_exclusive": 12,
+          "quote": "小便如淋"
+        }
+      ],
+      "raw_attested": "小便如淋",
+      "raw_candidate": "小便如淋",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-LZWKFH-V4-P086",
+          "start": 0,
+          "end_exclusive": 43
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-LZWKFH-V4-P086",
+          "status": "source_research_with_caveats",
+          "section": "腸癰",
+          "volume": "卷四"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 36,
+      "simplified_body_length": 36,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-LZWKFH-C-V4-P086-1",
+        "path": "research/samples/iiif_case_lzwkfh_v4_p086.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "19d9fbb02b0664ac367b902a9b044f9c9b868ce9",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0023",
+      "case_id": "XJ-NKCZ-C-V1-P106-1",
+      "normalized_quote": "项结核",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 3,
+          "end_exclusive": 6,
+          "quote": "項結核"
+        }
+      ],
+      "raw_attested": "項結核",
+      "raw_candidate": "項結核",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 0,
+          "end_exclusive": 59
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "status": "source_research_with_caveats",
+          "section": "瘰癧",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review; additional reviewed local glyph pairs 項/项、脹/胀、稜/棱",
+      "raw_body_length": 49,
+      "simplified_body_length": 49,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0024",
+      "case_id": "XJ-NKCZ-C-V1-P106-1",
+      "normalized_quote": "寒热",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 7,
+          "end_exclusive": 9,
+          "quote": "寒熱"
+        }
+      ],
+      "raw_attested": "寒熱",
+      "raw_candidate": "寒熱",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 0,
+          "end_exclusive": 59
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "status": "source_research_with_caveats",
+          "section": "瘰癧",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 49,
+      "simplified_body_length": 49,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0025",
+      "case_id": "XJ-NKCZ-C-V1-P106-1",
+      "normalized_quote": "头痛",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 9,
+          "end_exclusive": 11,
+          "quote": "頭痛"
+        }
+      ],
+      "raw_attested": "頭痛",
+      "raw_candidate": "頭痛",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 0,
+          "end_exclusive": 59
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "status": "source_research_with_caveats",
+          "section": "瘰癧",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 49,
+      "simplified_body_length": 49,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0026",
+      "case_id": "XJ-NKCZ-C-V1-P106-1",
+      "normalized_quote": "胁乳胀痛",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 12,
+          "end_exclusive": 16,
+          "quote": "脅乳脹痛"
+        }
+      ],
+      "raw_attested": "脅乳脹痛",
+      "raw_candidate": "脅乳脹痛",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 0,
+          "end_exclusive": 59
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "status": "source_research_with_caveats",
+          "section": "瘰癧",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review; additional reviewed local glyph pairs 項/项、脹/胀、稜/棱",
+      "raw_body_length": 49,
+      "simplified_body_length": 49,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0027",
+      "case_id": "XJ-NKCZ-C-V1-P106-1",
+      "normalized_quote": "内热",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 17,
+          "end_exclusive": 19,
+          "quote": "內熱"
+        }
+      ],
+      "raw_attested": "內熱",
+      "raw_candidate": "內熱",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 0,
+          "end_exclusive": 59
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "status": "source_research_with_caveats",
+          "section": "瘰癧",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 49,
+      "simplified_body_length": 49,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0028",
+      "case_id": "XJ-NKCZ-C-V1-P106-1",
+      "normalized_quote": "口苦",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 19,
+          "end_exclusive": 21,
+          "quote": "口苦"
+        }
+      ],
+      "raw_attested": "口苦",
+      "raw_candidate": "口苦",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 0,
+          "end_exclusive": 59
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "status": "source_research_with_caveats",
+          "section": "瘰癧",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 49,
+      "simplified_body_length": 49,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0029",
+      "case_id": "XJ-NKCZ-C-V1-P106-1",
+      "normalized_quote": "小便频数",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 22,
+          "end_exclusive": 26,
+          "quote": "小便頻數"
+        }
+      ],
+      "raw_attested": "小便頻數",
+      "raw_candidate": "小便頻數",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "start": 0,
+          "end_exclusive": 59
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKCZ-V1-P106",
+          "status": "source_research_with_caveats",
+          "section": "瘰癧",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 49,
+      "simplified_body_length": 49,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P106-1",
+        "path": "research/samples/print_case_nkcz_v1_p106_2026-10-30.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "9ee2ece8f5c42932eba5c35f5a1f3b2c7aa57093",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0030",
+      "case_id": "XJ-NKCZ-C-V1-P010-1",
+      "normalized_quote": "两眉棱痛",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P010",
+          "start": 3,
+          "end_exclusive": 7,
+          "quote": "兩眉稜痛"
+        }
+      ],
+      "raw_attested": "兩眉稜痛",
+      "raw_candidate": "兩眉稜痛",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P010",
+          "start": 0,
+          "end_exclusive": 52
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKCZ-V1-P010",
+          "status": "source_research_with_caveats",
+          "section": "經候不調",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review; additional reviewed local glyph pairs 項/项、脹/胀、稜/棱",
+      "raw_body_length": 42,
+      "simplified_body_length": 42,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P010-1",
+        "path": "research/samples/print_case_nkcz_v1_p010_1_2026-11-09.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "106a6e7d2df137ed93a6af70e564bd136f74640d",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0031",
+      "case_id": "XJ-NKCZ-C-V1-P010-1",
+      "normalized_quote": "面青",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P010",
+          "start": 13,
+          "end_exclusive": 15,
+          "quote": "面青"
+        }
+      ],
+      "raw_attested": "面青",
+      "raw_candidate": "面青",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKCZ-V1-P010",
+          "start": 0,
+          "end_exclusive": 52
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKCZ-V1-P010",
+          "status": "source_research_with_caveats",
+          "section": "經候不調",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 42,
+      "simplified_body_length": 42,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKCZ-C-V1-P010-1",
+        "path": "research/samples/print_case_nkcz_v1_p010_1_2026-11-09.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "106a6e7d2df137ed93a6af70e564bd136f74640d",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0032",
+      "case_id": "XJ-NKZY-C-V1-P098-1",
+      "normalized_quote": "腹痛",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P098",
+          "start": 11,
+          "end_exclusive": 13,
+          "quote": "腹痛"
+        }
+      ],
+      "raw_attested": "腹痛",
+      "raw_candidate": "腹痛",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P098",
+          "start": 0,
+          "end_exclusive": 97
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKZY-V1-P098",
+          "status": "source_research_with_caveats",
+          "section": "九、脾胃虧損停食痢疾等症",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（自著敘事）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 78,
+      "simplified_body_length": 78,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKZY-C-V1-P098-1",
+        "path": "research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e4063d04c3dea63a5dc226c2e89768b4155ba482",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0033",
+      "case_id": "XJ-NKZY-C-V1-P098-1",
+      "normalized_quote": "作呕",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P098",
+          "start": 14,
+          "end_exclusive": 16,
+          "quote": "作嘔"
+        }
+      ],
+      "raw_attested": "作嘔",
+      "raw_candidate": "作嘔",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P098",
+          "start": 0,
+          "end_exclusive": 97
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKZY-V1-P098",
+          "status": "source_research_with_caveats",
+          "section": "九、脾胃虧損停食痢疾等症",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（自著敘事）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 78,
+      "simplified_body_length": 78,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKZY-C-V1-P098-1",
+        "path": "research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e4063d04c3dea63a5dc226c2e89768b4155ba482",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0034",
+      "case_id": "XJ-NKZY-C-V1-P098-1",
+      "normalized_quote": "不食",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P098",
+          "start": 17,
+          "end_exclusive": 19,
+          "quote": "不食"
+        }
+      ],
+      "raw_attested": "不食",
+      "raw_candidate": "不食",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P098",
+          "start": 0,
+          "end_exclusive": 97
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKZY-V1-P098",
+          "status": "source_research_with_caveats",
+          "section": "九、脾胃虧損停食痢疾等症",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（自著敘事）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 78,
+      "simplified_body_length": 78,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKZY-C-V1-P098-1",
+        "path": "research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e4063d04c3dea63a5dc226c2e89768b4155ba482",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0035",
+      "case_id": "XJ-NKZY-C-V1-P098-1",
+      "normalized_quote": "手按腹痛稍止",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P098",
+          "start": 25,
+          "end_exclusive": 31,
+          "quote": "手按腹痛稍止"
+        }
+      ],
+      "raw_attested": "手按腹痛稍止",
+      "raw_candidate": "手按腹痛稍止",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P098",
+          "start": 0,
+          "end_exclusive": 97
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKZY-V1-P098",
+          "status": "source_research_with_caveats",
+          "section": "九、脾胃虧損停食痢疾等症",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（自著敘事）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 78,
+      "simplified_body_length": 78,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKZY-C-V1-P098-1",
+        "path": "research/samples/print_case_nkzy_v1_p098_1_2026-12-01.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e4063d04c3dea63a5dc226c2e89768b4155ba482",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0036",
+      "case_id": "XJ-NKZY-C-V1-P020-1",
+      "normalized_quote": "舌本强硬",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P020",
+          "start": 7,
+          "end_exclusive": 11,
+          "quote": "舌本強硬"
+        }
+      ],
+      "raw_attested": "舌本強硬",
+      "raw_candidate": "舌本強硬",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P020",
+          "start": 0,
+          "end_exclusive": 47
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKZY-V1-P020",
+          "status": "source_research_with_caveats",
+          "section": "一、元氣虧損內傷外感等症",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "needs_review",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 37,
+      "simplified_body_length": 37,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKZY-C-V1-P020-1",
+        "path": "research/samples/print_case_nkzy_v1_p020_1_2026-11-19.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "7268a6c0d397b115a8a7a4c0757b850bf91442c1",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0037",
+      "case_id": "XJ-NKZY-C-V1-P020-1",
+      "normalized_quote": "语言不清",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P020",
+          "start": 12,
+          "end_exclusive": 16,
+          "quote": "語言不清"
+        }
+      ],
+      "raw_attested": "語言不清",
+      "raw_candidate": "語言不清",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-NKZY-V1-P020",
+          "start": 0,
+          "end_exclusive": 47
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-NKZY-V1-P020",
+          "status": "source_research_with_caveats",
+          "section": "一、元氣虧損內傷外感等症",
+          "volume": "卷上"
+        }
+      ],
+      "case_retrieval_status": "needs_review",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 37,
+      "simplified_body_length": 37,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-NKZY-C-V1-P020-1",
+        "path": "research/samples/print_case_nkzy_v1_p020_1_2026-11-19.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "7268a6c0d397b115a8a7a4c0757b850bf91442c1",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0038",
+      "case_id": "XJ-WKSY-C-V2-P122-1",
+      "normalized_quote": "色焮赤作痛",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "start": 7,
+          "end_exclusive": 12,
+          "quote": "色焮赤作痛"
+        }
+      ],
+      "raw_attested": "色焮赤作痛",
+      "raw_candidate": "色焮赤作痛",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "start": 0,
+          "end_exclusive": 95
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "status": "source_research_with_caveats",
+          "section": "論天泡瘡（十六）",
+          "volume": "卷二"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 80,
+      "simplified_body_length": 80,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-WKSY-C-V2-P122-1",
+        "path": "research/samples/print_case_wksy_v2_p122_1_2026-11-09.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "02a36e08c7a6283f029b80adbba56239bae96799",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0039",
+      "case_id": "XJ-WKSY-C-V2-P122-1",
+      "normalized_quote": "舌痛",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "start": 28,
+          "end_exclusive": 30,
+          "quote": "舌痛"
+        }
+      ],
+      "raw_attested": "舌痛",
+      "raw_candidate": "舌痛",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "start": 0,
+          "end_exclusive": 95
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-WKSY-V2-P122",
+          "status": "source_research_with_caveats",
+          "section": "論天泡瘡（十六）",
+          "volume": "卷二"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 80,
+      "simplified_body_length": 80,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-WKSY-C-V2-P122-1",
+        "path": "research/samples/print_case_wksy_v2_p122_1_2026-11-09.json",
+        "commit": "be3391e298527799dccb4812f6e3adba85266937",
+        "blob": "02a36e08c7a6283f029b80adbba56239bae96799",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0040",
+      "case_id": "XJ-ZTLY-C-V1-P022-1",
+      "normalized_quote": "头额出汗",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P022",
+          "start": 5,
+          "end_exclusive": 9,
+          "quote": "頭額出汗"
+        }
+      ],
+      "raw_attested": "頭額出汗",
+      "raw_candidate": "頭額出汗",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P022",
+          "start": 0,
+          "end_exclusive": 159
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-ZTLY-V1-P022",
+          "status": "source_research_with_caveats",
+          "section": "撲傷之症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 125,
+      "simplified_body_length": 125,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P022-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "fbff6cac9cc04ab2d1310e08ef05df41702989e9",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0041",
+      "case_id": "XJ-ZTLY-C-V1-P022-1",
+      "normalized_quote": "气短",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P022",
+          "start": 12,
+          "end_exclusive": 14,
+          "quote": "氣短"
+        }
+      ],
+      "raw_attested": "氣短",
+      "raw_candidate": "氣短",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P022",
+          "start": 0,
+          "end_exclusive": 159
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-ZTLY-V1-P022",
+          "status": "source_research_with_caveats",
+          "section": "撲傷之症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 125,
+      "simplified_body_length": 125,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P022-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "fbff6cac9cc04ab2d1310e08ef05df41702989e9",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0042",
+      "case_id": "XJ-ZTLY-C-V1-P022-1",
+      "normalized_quote": "烦躁",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P022",
+          "start": 15,
+          "end_exclusive": 17,
+          "quote": "煩躁"
+        }
+      ],
+      "raw_attested": "煩躁",
+      "raw_candidate": "煩躁",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P022",
+          "start": 0,
+          "end_exclusive": 159
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-ZTLY-V1-P022",
+          "status": "source_research_with_caveats",
+          "section": "撲傷之症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 125,
+      "simplified_body_length": 125,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P022-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "fbff6cac9cc04ab2d1310e08ef05df41702989e9",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0043",
+      "case_id": "XJ-ZTLY-C-V1-P022-1",
+      "normalized_quote": "骨痛",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P022",
+          "start": 17,
+          "end_exclusive": 19,
+          "quote": "骨痛"
+        }
+      ],
+      "raw_attested": "骨痛",
+      "raw_candidate": "骨痛",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P022",
+          "start": 0,
+          "end_exclusive": 159
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-ZTLY-V1-P022",
+          "status": "source_research_with_caveats",
+          "section": "撲傷之症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 125,
+      "simplified_body_length": 125,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P022-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P022-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "fbff6cac9cc04ab2d1310e08ef05df41702989e9",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0044",
+      "case_id": "XJ-ZTLY-C-V1-P028-1",
+      "normalized_quote": "发热",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P028",
+          "start": 12,
+          "end_exclusive": 14,
+          "quote": "發熱"
+        }
+      ],
+      "raw_attested": "發熱",
+      "raw_candidate": "發熱",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P028",
+          "start": 0,
+          "end_exclusive": 69
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-ZTLY-V1-P028",
+          "status": "source_research_with_caveats",
+          "section": "撲傷之症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 57,
+      "simplified_body_length": 57,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P028-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e1a6c0dca166313713aaa4c19eb016daa596ca98",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0045",
+      "case_id": "XJ-ZTLY-C-V1-P028-1",
+      "normalized_quote": "口干作渴",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P028",
+          "start": 15,
+          "end_exclusive": 19,
+          "quote": "口乾作渴"
+        }
+      ],
+      "raw_attested": "口乾作渴",
+      "raw_candidate": "口乾作渴",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P028",
+          "start": 0,
+          "end_exclusive": 69
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-ZTLY-V1-P028",
+          "status": "source_research_with_caveats",
+          "section": "撲傷之症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 57,
+      "simplified_body_length": 57,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P028-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e1a6c0dca166313713aaa4c19eb016daa596ca98",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0046",
+      "case_id": "XJ-ZTLY-C-V1-P028-1",
+      "normalized_quote": "四肢倦怠",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P028",
+          "start": 25,
+          "end_exclusive": 29,
+          "quote": "四肢倦怠"
+        }
+      ],
+      "raw_attested": "四肢倦怠",
+      "raw_candidate": "四肢倦怠",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P028",
+          "start": 0,
+          "end_exclusive": 69
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-ZTLY-V1-P028",
+          "status": "source_research_with_caveats",
+          "section": "撲傷之症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 57,
+      "simplified_body_length": 57,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P028-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e1a6c0dca166313713aaa4c19eb016daa596ca98",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    },
+    {
+      "mapping_id": "KE01-M-0047",
+      "case_id": "XJ-ZTLY-C-V1-P028-1",
+      "normalized_quote": "饮食不甘",
+      "raw_term_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P028",
+          "start": 20,
+          "end_exclusive": 24,
+          "quote": "飲食不甘"
+        }
+      ],
+      "raw_attested": "飲食不甘",
+      "raw_candidate": "飲食不甘",
+      "source_case_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P028",
+          "start": 0,
+          "end_exclusive": 69
+        }
+      ],
+      "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+      "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "source_path": "outputs/薛己核心医案_结构化样本.md",
+      "source_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/outputs/薛己核心医案_结构化样本.md",
+      "source_statuses": [
+        {
+          "source_id": "XJ-ZTLY-V1-P028",
+          "status": "source_research_with_caveats",
+          "section": "撲傷之症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "case_retrieval_status": "source_research_with_caveats",
+      "narrator": "薛己（所在自著敘事；親診角色另見原文）",
+      "method": "same-length punctuation-stripped ordinal and explicit local glyph equivalence; direct exact raw substring rechecked; not independent scan review",
+      "raw_body_length": 57,
+      "simplified_body_length": 57,
+      "status": "frozen_raw_span_verified",
+      "default_retrieval": false,
+      "expert_review": "pending",
+      "registered_witness": {
+        "case_id": "XJ-ZTLY-C-V1-P028-1",
+        "path": "research/case_image_reviews/ZTLY/XJ-ZTLY-C-V1-P028-1.json",
+        "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+        "blob": "e1a6c0dca166313713aaa4c19eb016daa596ca98",
+        "review_status": "pending",
+        "raw_literal_found_in_scan_transcription": true,
+        "scan_transcription_status": "literal_found_not_position_verified"
+      }
+    }
+  ]
+}

@@ -1,0 +1,972 @@
+{
+  "version": "0.3.0",
+  "baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "method": "literal presence of frozen term in previously registered model scan reading; not independent image check, not word-position check; variant rows require adjudication",
+  "summary": {
+    "checked": 62,
+    "matched": 55,
+    "variant_or_not_literal": 7,
+    "unavailable": 0,
+    "first_batch_checked_previously": 47,
+    "first_batch_literal_matches": 43
+  },
+  "rows": [
+    {
+      "mapping_id": "KE01-M-0048",
+      "case_id": "XJ-BYCY-C-V5-L0061",
+      "raw_attested": "項患五核",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0061_2026-11-02.json",
+      "witness_blob": "0d52a4e9a6fdc47e2aa8d1933fbe97c882638a2b",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0049",
+      "case_id": "XJ-BYCY-C-V5-L0061",
+      "raw_attested": "時常寒熱",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0061_2026-11-02.json",
+      "witness_blob": "0d52a4e9a6fdc47e2aa8d1933fbe97c882638a2b",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0050",
+      "case_id": "XJ-KCLY-C-H1-P011-1",
+      "raw_attested": "大便乾澀",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json",
+      "witness_blob": "ed974d2b96641c7b58bd6d2f2a3f46ded8824cba",
+      "human_adjudication": "pending",
+      "status": "variant_or_not_literal_requires_review",
+      "raw_literal_found": false,
+      "recorded_differences": [
+        {
+          "working": "澀",
+          "scan": "澁",
+          "source_ref": "XJ-KCLY-H1-P011",
+          "source_start_char": 16
+        },
+        {
+          "working": "澀",
+          "scan": "澁",
+          "source_ref": "XJ-KCLY-H1-P011",
+          "source_start_char": 71
+        }
+      ],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0051",
+      "case_id": "XJ-KCLY-C-H1-P011-1",
+      "raw_attested": "下唇漸腫",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json",
+      "witness_blob": "ed974d2b96641c7b58bd6d2f2a3f46ded8824cba",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0052",
+      "case_id": "XJ-KCLY-C-H1-P011-1",
+      "raw_attested": "小便赤澀",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json",
+      "witness_blob": "ed974d2b96641c7b58bd6d2f2a3f46ded8824cba",
+      "human_adjudication": "pending",
+      "status": "variant_or_not_literal_requires_review",
+      "raw_literal_found": false,
+      "recorded_differences": [
+        {
+          "working": "澀",
+          "scan": "澁",
+          "source_ref": "XJ-KCLY-H1-P011",
+          "source_start_char": 16
+        },
+        {
+          "working": "澀",
+          "scan": "澁",
+          "source_ref": "XJ-KCLY-H1-P011",
+          "source_start_char": 71
+        }
+      ],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0053",
+      "case_id": "XJ-KCLY-C-H1-P011-1",
+      "raw_attested": "唇出血水",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json",
+      "witness_blob": "ed974d2b96641c7b58bd6d2f2a3f46ded8824cba",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0054",
+      "case_id": "XJ-KCLY-C-H1-P011-1",
+      "raw_attested": "大便黑塊",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json",
+      "witness_blob": "ed974d2b96641c7b58bd6d2f2a3f46ded8824cba",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0055",
+      "case_id": "XJ-LYJY-C-V1-P072",
+      "raw_attested": "汗出不止",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P072.json",
+      "witness_blob": "6a3429bef67d5846cf3a751e76cf8c42224e907d",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0056",
+      "case_id": "XJ-LYJY-C-V1-P072",
+      "raw_attested": "喘嗽",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P072.json",
+      "witness_blob": "6a3429bef67d5846cf3a751e76cf8c42224e907d",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0057",
+      "case_id": "XJ-LYJY-C-V1-P072",
+      "raw_attested": "腹鳴",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P072.json",
+      "witness_blob": "6a3429bef67d5846cf3a751e76cf8c42224e907d",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0058",
+      "case_id": "XJ-LYJY-C-V1-P072",
+      "raw_attested": "足冷",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P072.json",
+      "witness_blob": "6a3429bef67d5846cf3a751e76cf8c42224e907d",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0059",
+      "case_id": "XJ-LYJY-C-V1-P072",
+      "raw_attested": "肢體抽搐",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P072.json",
+      "witness_blob": "6a3429bef67d5846cf3a751e76cf8c42224e907d",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0060",
+      "case_id": "XJ-LZWKFH-C-V2-P006-1",
+      "raw_attested": "潰後發熱",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/iiif_case_lzwkfh_v2_p006_1.json",
+      "witness_blob": "afb113a9d59dc35cc8cf4b1ce4a470ee495d083a",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0061",
+      "case_id": "XJ-LZWKFH-C-V2-P006-1",
+      "raw_attested": "頭微痛",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/iiif_case_lzwkfh_v2_p006_1.json",
+      "witness_blob": "afb113a9d59dc35cc8cf4b1ce4a470ee495d083a",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0062",
+      "case_id": "XJ-NKCZ-C-V1-P022-1",
+      "raw_attested": "淋瀝無期",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p022_1_2026-11-30.json",
+      "witness_blob": "ed7dfa8479b1b97392cbc63275dded398ead4a9b",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0063",
+      "case_id": "XJ-NKCZ-C-V1-P022-1",
+      "raw_attested": "肌體倦瘦",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p022_1_2026-11-30.json",
+      "witness_blob": "ed7dfa8479b1b97392cbc63275dded398ead4a9b",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0064",
+      "case_id": "XJ-NKCZ-C-V1-P022-1",
+      "raw_attested": "盜汗如洗",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p022_1_2026-11-30.json",
+      "witness_blob": "ed7dfa8479b1b97392cbc63275dded398ead4a9b",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0065",
+      "case_id": "XJ-NKCZ-C-V1-P022-1",
+      "raw_attested": "日晡熱甚",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkcz_v1_p022_1_2026-11-30.json",
+      "witness_blob": "ed7dfa8479b1b97392cbc63275dded398ead4a9b",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0066",
+      "case_id": "XJ-NKZY-C-V1-P021-1",
+      "raw_attested": "舌本強",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkzy_v1_p021_1_2026-11-19.json",
+      "witness_blob": "3c22529adb1b68f71ed6fc45f834d67a656fb75a",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0067",
+      "case_id": "XJ-NKZY-C-V1-P021-1",
+      "raw_attested": "手臂麻",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_nkzy_v1_p021_1_2026-11-19.json",
+      "witness_blob": "3c22529adb1b68f71ed6fc45f834d67a656fb75a",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0068",
+      "case_id": "XJ-WKSY-C-V1-P082-1",
+      "raw_attested": "不能成膿",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_wksy_v1_p082_1_2026-12-01.json",
+      "witness_blob": "c72c10804e3492b55dc65791d5385d99ece81e95",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0069",
+      "case_id": "XJ-WKSY-C-V1-P082-1",
+      "raw_attested": "大便結燥",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_wksy_v1_p082_1_2026-12-01.json",
+      "witness_blob": "c72c10804e3492b55dc65791d5385d99ece81e95",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0070",
+      "case_id": "XJ-WKSY-C-V1-P082-1",
+      "raw_attested": "瀉不止",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/samples/print_case_wksy_v1_p082_1_2026-12-01.json",
+      "witness_blob": "c72c10804e3492b55dc65791d5385d99ece81e95",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0071",
+      "case_id": "XJ-ZTLY-C-V1-P034-1",
+      "raw_attested": "外皮傷破",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_ztly_v1_p034_1_2026-11-24.json",
+      "witness_blob": "d124f8761e5ce53e03907ca5c2b9c296711931e0",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0072",
+      "case_id": "XJ-ZTLY-C-V1-P034-1",
+      "raw_attested": "瘀血如注",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_ztly_v1_p034_1_2026-11-24.json",
+      "witness_blob": "d124f8761e5ce53e03907ca5c2b9c296711931e0",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0073",
+      "case_id": "XJ-ZTLY-C-V1-P034-1",
+      "raw_attested": "內肉糜爛黯腫",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_ztly_v1_p034_1_2026-11-24.json",
+      "witness_blob": "d124f8761e5ce53e03907ca5c2b9c296711931e0",
+      "human_adjudication": "pending",
+      "status": "variant_or_not_literal_requires_review",
+      "raw_literal_found": false,
+      "recorded_differences": [
+        {
+          "working": "內",
+          "scan": "内",
+          "source_ref": "XJ-ZTLY-V1-P034",
+          "source_start_char": 20
+        }
+      ],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0074",
+      "case_id": "XJ-ZTLY-C-V1-P034-1",
+      "raw_attested": "昏憒",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_ztly_v1_p034_1_2026-11-24.json",
+      "witness_blob": "d124f8761e5ce53e03907ca5c2b9c296711931e0",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0075",
+      "case_id": "XJ-ZTLY-C-V1-P034-1",
+      "raw_attested": "遍身強痛",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_ztly_v1_p034_1_2026-11-24.json",
+      "witness_blob": "d124f8761e5ce53e03907ca5c2b9c296711931e0",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0076",
+      "case_id": "XJ-KCLY-C-H1-P011-1",
+      "raw_attested": "咳唾痰涎",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json",
+      "witness_blob": "ed974d2b96641c7b58bd6d2f2a3f46ded8824cba",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0077",
+      "case_id": "XJ-KCLY-C-H1-P011-1",
+      "raw_attested": "小便淋瀝",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_kcly_h1_p011_2026-10-28.json",
+      "witness_blob": "ed974d2b96641c7b58bd6d2f2a3f46ded8824cba",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0078",
+      "case_id": "XJ-BYCY-C-V5-L0234",
+      "raw_attested": "面赤",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0234_2026-11-04.json",
+      "witness_blob": "2853fa4e96d3ce556acf272c66a7c4f2ee12d536",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0079",
+      "case_id": "XJ-BYCY-C-V5-L0234",
+      "raw_attested": "腹脹",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0234_2026-11-04.json",
+      "witness_blob": "2853fa4e96d3ce556acf272c66a7c4f2ee12d536",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0080",
+      "case_id": "XJ-BYCY-C-V5-L0234",
+      "raw_attested": "痰喘",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0234_2026-11-04.json",
+      "witness_blob": "2853fa4e96d3ce556acf272c66a7c4f2ee12d536",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0081",
+      "case_id": "XJ-BYCY-C-V5-L0234",
+      "raw_attested": "倦怠",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0234_2026-11-04.json",
+      "witness_blob": "2853fa4e96d3ce556acf272c66a7c4f2ee12d536",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0082",
+      "case_id": "XJ-BYCY-C-V5-L0234",
+      "raw_attested": "惡寒",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0234_2026-11-04.json",
+      "witness_blob": "2853fa4e96d3ce556acf272c66a7c4f2ee12d536",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0083",
+      "case_id": "XJ-BYCY-C-V5-L0119",
+      "raw_attested": "年餘不斂",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/djvu_cases_bycy.json",
+      "witness_blob": "7e3dc8c07bea692881cff69d40aa2a0f2193e5f1",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0084",
+      "case_id": "XJ-BYCY-C-V5-L0546",
+      "raw_attested": "頭揺",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/djvu_cases_bycy.json",
+      "witness_blob": "7e3dc8c07bea692881cff69d40aa2a0f2193e5f1",
+      "human_adjudication": "pending",
+      "status": "variant_or_not_literal_requires_review",
+      "raw_literal_found": false,
+      "recorded_differences": [
+        {
+          "working": "𤣥",
+          "scan": "玄",
+          "source_ref": null,
+          "source_start_char": null
+        },
+        {
+          "working": "嵗",
+          "scan": "歲",
+          "source_ref": null,
+          "source_start_char": null
+        },
+        {
+          "working": "揺",
+          "scan": "搖",
+          "source_ref": null,
+          "source_start_char": null
+        },
+        {
+          "working": "㣲",
+          "scan": "微",
+          "source_ref": null,
+          "source_start_char": null
+        }
+      ],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0085",
+      "case_id": "XJ-BYCY-C-V5-L0546",
+      "raw_attested": "消瘦",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/djvu_cases_bycy.json",
+      "witness_blob": "7e3dc8c07bea692881cff69d40aa2a0f2193e5f1",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0086",
+      "case_id": "XJ-BYCY-C-V5-L0185",
+      "raw_attested": "隂囊赤腫",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/djvu_cases_bycy.json",
+      "witness_blob": "7e3dc8c07bea692881cff69d40aa2a0f2193e5f1",
+      "human_adjudication": "pending",
+      "status": "variant_or_not_literal_requires_review",
+      "raw_literal_found": false,
+      "recorded_differences": [
+        {
+          "working": "叅",
+          "scan": "參",
+          "source_ref": null,
+          "source_start_char": null
+        },
+        {
+          "working": "隂",
+          "scan": "陰",
+          "source_ref": null,
+          "source_start_char": null
+        },
+        {
+          "working": "欝",
+          "scan": "鬱",
+          "source_ref": null,
+          "source_start_char": null
+        },
+        {
+          "working": "㵼",
+          "scan": "瀉",
+          "source_ref": null,
+          "source_start_char": null
+        },
+        {
+          "working": "夘",
+          "scan": "卯",
+          "source_ref": null,
+          "source_start_char": null
+        },
+        {
+          "working": "黒",
+          "scan": "黑",
+          "source_ref": null,
+          "source_start_char": null
+        },
+        {
+          "working": "黒",
+          "scan": "黑",
+          "source_ref": null,
+          "source_start_char": null
+        },
+        {
+          "working": "黄",
+          "scan": "黃",
+          "source_ref": null,
+          "source_start_char": null
+        }
+      ],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0087",
+      "case_id": "XJ-BYCY-C-V5-L0185",
+      "raw_attested": "兩眼瞤動",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/djvu_cases_bycy.json",
+      "witness_blob": "7e3dc8c07bea692881cff69d40aa2a0f2193e5f1",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0088",
+      "case_id": "XJ-BYCY-C-V5-L0185",
+      "raw_attested": "頭面黯腫如大斗",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/djvu_cases_bycy.json",
+      "witness_blob": "7e3dc8c07bea692881cff69d40aa2a0f2193e5f1",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0089",
+      "case_id": "XJ-BYCY-C-V5-L0052",
+      "raw_attested": "經事不調",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0052_2026-11-04.json",
+      "witness_blob": "a5490c9d36c6730d7a1923e0ebb8b5aa421307a3",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0090",
+      "case_id": "XJ-BYCY-C-V5-L0052",
+      "raw_attested": "有核如榛如豆",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0052_2026-11-04.json",
+      "witness_blob": "a5490c9d36c6730d7a1923e0ebb8b5aa421307a3",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0091",
+      "case_id": "XJ-BYCY-C-V5-L0052",
+      "raw_attested": "其色不變",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0052_2026-11-04.json",
+      "witness_blob": "a5490c9d36c6730d7a1923e0ebb8b5aa421307a3",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0092",
+      "case_id": "XJ-BYCY-C-V5-L0052",
+      "raw_attested": "不按自痛",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0052_2026-11-04.json",
+      "witness_blob": "a5490c9d36c6730d7a1923e0ebb8b5aa421307a3",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0093",
+      "case_id": "XJ-BYCY-C-V5-L0052",
+      "raw_attested": "經水過期",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/be3391e298527799dccb4812f6e3adba85266937/research/samples/print_case_bycy_v5_l0052_2026-11-04.json",
+      "witness_blob": "a5490c9d36c6730d7a1923e0ebb8b5aa421307a3",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0094",
+      "case_id": "XJ-LYJY-C-V1-P075",
+      "raw_attested": "遍身疙瘩",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P075.json",
+      "witness_blob": "27fa827e7bbb90ca0bd8cbc39d1ea2cef69d7bac",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0095",
+      "case_id": "XJ-LYJY-C-V1-P075",
+      "raw_attested": "搔起白屑",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P075.json",
+      "witness_blob": "27fa827e7bbb90ca0bd8cbc39d1ea2cef69d7bac",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0096",
+      "case_id": "XJ-LYJY-C-V1-P075",
+      "raw_attested": "面目焮腫",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P075.json",
+      "witness_blob": "27fa827e7bbb90ca0bd8cbc39d1ea2cef69d7bac",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0097",
+      "case_id": "XJ-LYJY-C-V1-P075",
+      "raw_attested": "成瘡結痂",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P075.json",
+      "witness_blob": "27fa827e7bbb90ca0bd8cbc39d1ea2cef69d7bac",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0098",
+      "case_id": "XJ-LYJY-C-V1-P075",
+      "raw_attested": "眼赤出淚",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P075.json",
+      "witness_blob": "27fa827e7bbb90ca0bd8cbc39d1ea2cef69d7bac",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0099",
+      "case_id": "XJ-LYJY-C-V1-P080",
+      "raw_attested": "惡寒頭暈",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P080.json",
+      "witness_blob": "f9c474d48add7d9466a32ee3fc9e8bd8c49e19f0",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0100",
+      "case_id": "XJ-LYJY-C-V1-P080",
+      "raw_attested": "食少體倦",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P080.json",
+      "witness_blob": "f9c474d48add7d9466a32ee3fc9e8bd8c49e19f0",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0101",
+      "case_id": "XJ-LYJY-C-V1-P081",
+      "raw_attested": "面起赤暈",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P081.json",
+      "witness_blob": "d231a78753fe43f836fa52998655a06f73b9fe7d",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0102",
+      "case_id": "XJ-LYJY-C-V1-P081",
+      "raw_attested": "時或發腫",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P081.json",
+      "witness_blob": "d231a78753fe43f836fa52998655a06f73b9fe7d",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0103",
+      "case_id": "XJ-LYJY-C-V1-P081",
+      "raw_attested": "內熱體倦",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P081.json",
+      "witness_blob": "d231a78753fe43f836fa52998655a06f73b9fe7d",
+      "human_adjudication": "pending",
+      "status": "variant_or_not_literal_requires_review",
+      "raw_literal_found": false,
+      "recorded_differences": [
+        {
+          "working": "擘",
+          "scan": "臂",
+          "source_ref": "XJ-LYJY-V1-P081",
+          "source_start_char": 13
+        },
+        {
+          "working": "內",
+          "scan": "内",
+          "source_ref": "XJ-LYJY-V1-P081",
+          "source_start_char": 28
+        },
+        {
+          "working": "脈",
+          "scan": "脉",
+          "source_ref": "XJ-LYJY-V1-P081",
+          "source_start_char": 33
+        },
+        {
+          "working": "黃",
+          "scan": "黄",
+          "source_ref": "XJ-LYJY-V1-P081",
+          "source_start_char": 53
+        }
+      ],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0104",
+      "case_id": "XJ-LYJY-C-V1-P087",
+      "raw_attested": "遍身生瘡",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P087.json",
+      "witness_blob": "9ec4b70f06961eb651eae234c9ed0404ca2adde9",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0105",
+      "case_id": "XJ-LYJY-C-V1-P087",
+      "raw_attested": "兩足發熱",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P087.json",
+      "witness_blob": "9ec4b70f06961eb651eae234c9ed0404ca2adde9",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0106",
+      "case_id": "XJ-LYJY-C-V1-P087",
+      "raw_attested": "形體消瘦",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P087.json",
+      "witness_blob": "9ec4b70f06961eb651eae234c9ed0404ca2adde9",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0107",
+      "case_id": "XJ-LYJY-C-V1-P086",
+      "raw_attested": "懷抱久郁",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P086.json",
+      "witness_blob": "2e2b4fe4cea38b375d14de6a91b9b2c8c8093146",
+      "human_adjudication": "pending",
+      "status": "variant_or_not_literal_requires_review",
+      "raw_literal_found": false,
+      "recorded_differences": [
+        {
+          "working": "郁",
+          "scan": "鬱",
+          "source_ref": "XJ-LYJY-V1-P086",
+          "source_start_char": 6
+        },
+        {
+          "working": "脈",
+          "scan": "脉",
+          "source_ref": "XJ-LYJY-V1-P086",
+          "source_start_char": 40
+        },
+        {
+          "working": "髮",
+          "scan": "發",
+          "source_ref": "XJ-LYJY-V1-P086",
+          "source_start_char": 106
+        }
+      ],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0108",
+      "case_id": "XJ-LYJY-C-V1-P086",
+      "raw_attested": "寒熱作渴",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P086.json",
+      "witness_blob": "2e2b4fe4cea38b375d14de6a91b9b2c8c8093146",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    },
+    {
+      "mapping_id": "KE01-M-0109",
+      "case_id": "XJ-LYJY-C-V1-P086",
+      "raw_attested": "肢體倦怠",
+      "witness_alignment_url": "https://github.com/caic99/xue-ji-corpus/blob/0b6208d000c0ef2823456a970f60b14782183dfa/research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P086.json",
+      "witness_blob": "2e2b4fe4cea38b375d14de6a91b9b2c8c8093146",
+      "human_adjudication": "pending",
+      "status": "literal_found_not_position_verified",
+      "raw_literal_found": true,
+      "recorded_differences": [],
+      "default_retrieval": false,
+      "error": null
+    }
+  ]
+}

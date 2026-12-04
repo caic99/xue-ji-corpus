@@ -1,0 +1,690 @@
+{
+  "description": "synthetic exact-alias context smoke test; no clinical NLP benchmark; default temporal assumption flagged; no syndrome or formula output; not connected to production retrieval",
+  "dictionary_size": 77,
+  "results": [
+    {
+      "id": "KE01-CX-001",
+      "query": "我下午发烧",
+      "expected": {
+        "assertion": "present",
+        "subject": "self",
+        "time": "current",
+        "eligible": true
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "下午发烧",
+            "concept_id": "KE01-S-0003",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "present",
+            "research_query_eligible": true,
+            "start": 1,
+            "end": 5,
+            "clause": "我下午发烧"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-002",
+      "query": "我没有下午发烧",
+      "expected": {
+        "assertion": "absent",
+        "subject": "self",
+        "time": "current",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "下午发烧",
+            "concept_id": "KE01-S-0003",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "absent",
+            "research_query_eligible": false,
+            "start": 3,
+            "end": 7,
+            "clause": "我没有下午发烧"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-003",
+      "query": "我以前下午发烧",
+      "expected": {
+        "assertion": "present",
+        "subject": "self",
+        "time": "past",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "下午发烧",
+            "concept_id": "KE01-S-0003",
+            "subject": "self",
+            "time": "past",
+            "time_basis": "explicit_marker",
+            "assertion": "present",
+            "research_query_eligible": false,
+            "start": 3,
+            "end": 7,
+            "clause": "我以前下午发烧"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-004",
+      "query": "我下午发烧，现在好了",
+      "expected": {
+        "assertion": "resolved",
+        "subject": "self",
+        "time": "current",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "下午发烧",
+            "concept_id": "KE01-S-0003",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "resolved",
+            "research_query_eligible": false,
+            "start": 1,
+            "end": 5,
+            "clause": "我下午发烧",
+            "guard_reason": "cross_clause_resolution_or_ambiguous_scope"
+          }
+        ],
+        "unmatched": [
+          "现在好了"
+        ]
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-005",
+      "query": "妈妈下午发烧",
+      "expected": {
+        "assertion": "present",
+        "subject": "other",
+        "time": "current",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "下午发烧",
+            "concept_id": "KE01-S-0003",
+            "subject": "other",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "present",
+            "research_query_eligible": false,
+            "start": 2,
+            "end": 6,
+            "clause": "妈妈下午发烧"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-006",
+      "query": "我会不会下午发烧",
+      "expected": {
+        "assertion": "uncertain",
+        "subject": "self",
+        "time": "current",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "下午发烧",
+            "concept_id": "KE01-S-0003",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "uncertain",
+            "research_query_eligible": false,
+            "start": 4,
+            "end": 8,
+            "clause": "我会不会下午发烧"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-007",
+      "query": "我嘴巴发苦，但没有脑袋疼",
+      "expected": {
+        "assertion": "present",
+        "subject": "self",
+        "time": "current",
+        "eligible": true
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "嘴巴发苦",
+            "concept_id": "KE01-S-0028",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "present",
+            "research_query_eligible": true,
+            "start": 1,
+            "end": 5,
+            "clause": "我嘴巴发苦"
+          },
+          {
+            "text": "脑袋疼",
+            "concept_id": "KE01-S-0025",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "absent",
+            "research_query_eligible": false,
+            "start": 2,
+            "end": 5,
+            "clause": "没有脑袋疼"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-008",
+      "query": "我一直出汗停不下来",
+      "expected": {
+        "assertion": "present",
+        "subject": "self",
+        "time": "current",
+        "eligible": true
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "一直出汗停不下来",
+            "concept_id": "KE01-S-0055",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "present",
+            "research_query_eligible": true,
+            "start": 1,
+            "end": 9,
+            "clause": "我一直出汗停不下来"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-009",
+      "query": "我腹泻停不下来",
+      "expected": {
+        "assertion": "present",
+        "subject": "self",
+        "time": "current",
+        "eligible": true
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "腹泻停不下来",
+            "concept_id": "KE01-S-0070",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "present",
+            "research_query_eligible": true,
+            "start": 1,
+            "end": 7,
+            "clause": "我腹泻停不下来"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-010",
+      "query": "患者没有形成脓",
+      "expected": {
+        "assertion": "absent",
+        "subject": "patient",
+        "time": "current",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "没有形成脓",
+            "concept_id": "KE01-S-0068",
+            "subject": "patient",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "absent",
+            "research_query_eligible": false,
+            "start": 2,
+            "end": 7,
+            "clause": "患者没有形成脓"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-011",
+      "query": "我觉得气不够用",
+      "expected": {
+        "assertion": "present",
+        "subject": "self",
+        "time": "current",
+        "eligible": true
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "觉得气不够用",
+            "concept_id": "KE01-S-0041",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "present",
+            "research_query_eligible": true,
+            "start": 1,
+            "end": 7,
+            "clause": "我觉得气不够用"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-012",
+      "query": "发冷又发热",
+      "expected": {
+        "assertion": "present",
+        "subject": "unknown",
+        "time": "current",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "发冷又发热",
+            "concept_id": "KE01-S-0024",
+            "subject": "unknown",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "present",
+            "research_query_eligible": false,
+            "start": 0,
+            "end": 5,
+            "clause": "发冷又发热"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-013",
+      "query": "我浑身发麻已经消失",
+      "expected": {
+        "assertion": "resolved",
+        "subject": "self",
+        "time": "current",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "浑身发麻",
+            "concept_id": "KE01-S-0018",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "resolved",
+            "research_query_eligible": false,
+            "start": 1,
+            "end": 5,
+            "clause": "我浑身发麻已经消失"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-014",
+      "query": "我妈脑袋疼，我嘴巴发苦",
+      "expected": {
+        "assertion": "present",
+        "subject": "other",
+        "time": "current",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "脑袋疼",
+            "concept_id": "KE01-S-0025",
+            "subject": "other",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "present",
+            "research_query_eligible": false,
+            "start": 2,
+            "end": 5,
+            "clause": "我妈脑袋疼"
+          },
+          {
+            "text": "嘴巴发苦",
+            "concept_id": "KE01-S-0028",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "present",
+            "research_query_eligible": true,
+            "start": 1,
+            "end": 5,
+            "clause": "我嘴巴发苦"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-015",
+      "query": "我甲状腺结节",
+      "expected": {
+        "assertion": null,
+        "subject": null,
+        "time": null,
+        "eligible": false
+      },
+      "got": {
+        "mentions": [],
+        "unmatched": [
+          "我甲状腺结节"
+        ]
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-016",
+      "query": "医生说气虚",
+      "expected": {
+        "assertion": null,
+        "subject": null,
+        "time": null,
+        "eligible": false
+      },
+      "got": {
+        "mentions": [],
+        "unmatched": [
+          "医生说气虚"
+        ]
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-017",
+      "query": "我昨晚睡不着",
+      "expected": {
+        "assertion": null,
+        "subject": null,
+        "time": null,
+        "eligible": false
+      },
+      "got": {
+        "mentions": [],
+        "unmatched": [
+          "我昨晚睡不着"
+        ]
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-018",
+      "query": "我以前脑袋疼，现在我嘴巴发苦",
+      "expected": {
+        "assertion": "present",
+        "subject": "self",
+        "time": "past",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "脑袋疼",
+            "concept_id": "KE01-S-0025",
+            "subject": "self",
+            "time": "past",
+            "time_basis": "explicit_marker",
+            "assertion": "present",
+            "research_query_eligible": false,
+            "start": 3,
+            "end": 6,
+            "clause": "我以前脑袋疼"
+          },
+          {
+            "text": "嘴巴发苦",
+            "concept_id": "KE01-S-0028",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "explicit_marker",
+            "assertion": "present",
+            "research_query_eligible": true,
+            "start": 3,
+            "end": 7,
+            "clause": "现在我嘴巴发苦"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-019",
+      "query": "我如果下午发烧",
+      "expected": {
+        "assertion": "uncertain",
+        "subject": "self",
+        "time": "current",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "下午发烧",
+            "concept_id": "KE01-S-0003",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "uncertain",
+            "research_query_eligible": false,
+            "start": 3,
+            "end": 7,
+            "clause": "我如果下午发烧"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-020",
+      "query": "我尿尿滴滴答答",
+      "expected": {
+        "assertion": "present",
+        "subject": "self",
+        "time": "current",
+        "eligible": true
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "尿尿滴滴答答",
+            "concept_id": "KE01-S-0077",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "present",
+            "research_query_eligible": true,
+            "start": 1,
+            "end": 7,
+            "clause": "我尿尿滴滴答答"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-021",
+      "query": "我没有下午发烧和脑袋疼",
+      "expected": {
+        "assertion": "absent",
+        "subject": "self",
+        "time": "current",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "下午发烧",
+            "concept_id": "KE01-S-0003",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "absent",
+            "research_query_eligible": false,
+            "start": 3,
+            "end": 7,
+            "clause": "我没有下午发烧和脑袋疼"
+          },
+          {
+            "text": "脑袋疼",
+            "concept_id": "KE01-S-0025",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "uncertain",
+            "research_query_eligible": false,
+            "start": 8,
+            "end": 11,
+            "guard_reason": "multi_mention_scope_ambiguous",
+            "clause": "我没有下午发烧和脑袋疼"
+          }
+        ],
+        "unmatched": []
+      },
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "id": "KE01-CX-022",
+      "query": "我下午发烧，脑袋疼，现在都好了",
+      "expected": {
+        "assertion": "uncertain",
+        "subject": "self",
+        "time": "current",
+        "eligible": false
+      },
+      "got": {
+        "mentions": [
+          {
+            "text": "下午发烧",
+            "concept_id": "KE01-S-0003",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "uncertain",
+            "research_query_eligible": false,
+            "start": 1,
+            "end": 5,
+            "clause": "我下午发烧",
+            "guard_reason": "cross_clause_resolution_or_ambiguous_scope"
+          },
+          {
+            "text": "脑袋疼",
+            "concept_id": "KE01-S-0025",
+            "subject": "self",
+            "time": "current",
+            "time_basis": "default_presenting_context_not_explicit",
+            "assertion": "uncertain",
+            "research_query_eligible": false,
+            "start": 0,
+            "end": 3,
+            "clause": "脑袋疼",
+            "guard_reason": "cross_clause_resolution_or_ambiguous_scope"
+          }
+        ],
+        "unmatched": [
+          "现在都好了"
+        ]
+      },
+      "passed": true,
+      "status": "pass"
+    }
+  ],
+  "passed": 22,
+  "failures": 0,
+  "previous_failure_fixed": "KE01-CX-004 cross-clause resolution; ambiguous multi-mention scope conservatively withheld",
+  "limitations": [
+    "exact alias matching only",
+    "limited clause and subject patterns",
+    "unrecognized expressions abstain",
+    "default presenting time is an assumption, not a sourced fact",
+    "no independent test set or clinical validation",
+    "cannot guarantee all negation and cross-clause scope patterns"
+  ]
+}
