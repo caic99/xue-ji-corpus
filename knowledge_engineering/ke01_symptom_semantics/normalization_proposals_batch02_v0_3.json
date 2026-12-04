@@ -1,0 +1,638 @@
+{
+  "version": "0.3.1-normalization-draft",
+  "batch": 2,
+  "baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "consolidated_blob": "c2b1e8d7742dc1ff1f9acf4075ee84b6ef839d8c",
+  "input_files": [
+    {
+      "name": "nohit_review_batch01_v0_3.json",
+      "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3"
+    },
+    {
+      "name": "nohit_review_batch02_v0_3.json",
+      "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad"
+    },
+    {
+      "name": "normalization_proposals_batch01_v0_3.json",
+      "blob": "39a88a22743fdd74d4b028b2d1d3592c784065e2"
+    }
+  ],
+  "relation_direction": "new historical expression relative to existing concept scope; near is not exact; narrower/broader/partial/related do not allow automatic equivalence; new is provisional only",
+  "method": "Continuation batch02: 12 distinct raw strings selected from outstanding no-hit overlays; all linked occurrences in these two overlays retained. Explicit non-equivalence and scope restrictions; no new formal mappings or merges. Prior batch01 excluded.",
+  "summary": {
+    "inventory_distinct_quotes": 93,
+    "reviewed_quotes": 12,
+    "existing_concept_comparison": 9,
+    "provisional_new_concept_candidates": 3,
+    "relation_counts": {
+      "partial": 4,
+      "broader": 1,
+      "related": 4,
+      "new": 3
+    },
+    "evidence_occurrences": 15,
+    "cumulative_reviewed_quotes": 42,
+    "remaining_quotes": 51,
+    "formal_mapping_additions": 0
+  },
+  "rows": [
+    {
+      "proposal_id": "KE01-NORM02-001",
+      "raw_quote": "熱渴",
+      "proposed_label": "热感伴口渴",
+      "relation_to_existing_concept": "partial",
+      "target": {
+        "mapping_id": "KE01-M-0108",
+        "concept_id": "KE01-S-0108",
+        "ancient_id": "KE01-A-0108",
+        "existing_label": "寒热伴口渴",
+        "existing_scope": "未注明交替模式",
+        "existing_raw": "寒熱作渴"
+      },
+      "provisional_concept": null,
+      "scope": "热与渴并见；不补入寒感、交替寒热或客观体温。",
+      "modern_query_variants": [
+        {
+          "text": "觉得热又口渴",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-LYJY-C-V1-P100",
+          "candidate_index": 2,
+          "candidate_id": "KE01-NH01-01-03",
+          "quote": "熱渴",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P100",
+              "start": 13,
+              "end_exclusive": 15,
+              "quote": "熱渴"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        },
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-LYJY-C-V2-P045",
+          "candidate_index": 2,
+          "candidate_id": "KE01-NH01-04-03",
+          "quote": "熱渴",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P045",
+              "start": 13,
+              "end_exclusive": 15,
+              "quote": "熱渴"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM02-002",
+      "raw_quote": "頭暈",
+      "proposed_label": "头晕",
+      "relation_to_existing_concept": "broader",
+      "target": {
+        "mapping_id": "KE01-M-0099",
+        "concept_id": "KE01-S-0099",
+        "ancient_id": "KE01-A-0099",
+        "existing_label": "畏寒伴头晕",
+        "existing_scope": "原文愈后，联合描述",
+        "existing_raw": "惡寒頭暈"
+      },
+      "provisional_concept": null,
+      "scope": "仅头晕，不附加畏寒或愈后时相；不区分旋转性眩晕、头昏或近晕厥。",
+      "modern_query_variants": [
+        {
+          "text": "头晕",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-LYJY-C-V1-P100",
+          "candidate_index": 3,
+          "candidate_id": "KE01-NH01-01-04",
+          "quote": "頭暈",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P100",
+              "start": 15,
+              "end_exclusive": 17,
+              "quote": "頭暈"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        },
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-LYJY-C-V2-P046",
+          "candidate_index": 2,
+          "candidate_id": "KE01-NH01-05-03",
+          "quote": "頭暈",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P046",
+              "start": 21,
+              "end_exclusive": 23,
+              "quote": "頭暈"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        },
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0231",
+          "candidate_index": 3,
+          "candidate_id": "KE01-NH02-13-04",
+          "quote": "頭暈",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0232",
+              "start": 10,
+              "end_exclusive": 12,
+              "quote": "頭暈"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM02-003",
+      "raw_quote": "頭眩",
+      "proposed_label": "头眩",
+      "relation_to_existing_concept": "related",
+      "target": {
+        "mapping_id": "KE01-M-0099",
+        "concept_id": "KE01-S-0099",
+        "ancient_id": "KE01-A-0099",
+        "existing_label": "畏寒伴头晕",
+        "existing_scope": "原文愈后，联合描述",
+        "existing_raw": "惡寒頭暈"
+      },
+      "provisional_concept": null,
+      "scope": "历史头眩表达，未定旋转感；不能与畏寒伴头晕或现代眩晕诊断等同。",
+      "modern_query_variants": [
+        {
+          "text": "头发晕",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-LYJY-C-V2-P045",
+          "candidate_index": 3,
+          "candidate_id": "KE01-NH01-04-04",
+          "quote": "頭眩",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P045",
+              "start": 15,
+              "end_exclusive": 17,
+              "quote": "頭眩"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM02-004",
+      "raw_quote": "患處焮腫",
+      "proposed_label": "患处焮热样肿胀",
+      "relation_to_existing_concept": "partial",
+      "target": {
+        "mapping_id": "KE01-M-0038",
+        "concept_id": "KE01-S-0038",
+        "ancient_id": "KE01-A-0038",
+        "existing_label": "患处红热疼痛",
+        "existing_scope": "焮兼有局部热盛描述；无温度测量",
+        "existing_raw": "色焮赤作痛"
+      },
+      "provisional_concept": null,
+      "scope": "保留焮与肿；不补入红色或疼痛，未测温。",
+      "modern_query_variants": [
+        {
+          "text": "患处热而肿",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-LYJY-C-V2-P036",
+          "candidate_index": 0,
+          "candidate_id": "KE01-NH01-03-01",
+          "quote": "患處焮腫",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P036",
+              "start": 21,
+              "end_exclusive": 25,
+              "quote": "患處焮腫"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM02-005",
+      "raw_quote": "經水兩三月一行",
+      "proposed_label": "月经约两三个月一次",
+      "relation_to_existing_concept": "related",
+      "target": {
+        "mapping_id": "KE01-M-0093",
+        "concept_id": "KE01-S-0093",
+        "ancient_id": "KE01-A-0093",
+        "existing_label": "月经时间异常",
+        "existing_scope": "不擅断经期延长或推迟",
+        "existing_raw": "經水過期"
+      },
+      "provisional_concept": null,
+      "scope": "保留原文频率，不把周期描述直接等同单次经水过期或现代诊断。",
+      "modern_query_variants": [
+        {
+          "text": "两三个月来一次月经",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-LYJY-C-V2-P036",
+          "candidate_index": 1,
+          "candidate_id": "KE01-NH01-03-02",
+          "quote": "經水兩三月一行",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P036",
+              "start": 26,
+              "end_exclusive": 33,
+              "quote": "經水兩三月一行"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM02-006",
+      "raw_quote": "四肢拳攣",
+      "proposed_label": "四肢屈曲拘挛",
+      "relation_to_existing_concept": "related",
+      "target": {
+        "mapping_id": "KE01-M-0059",
+        "concept_id": "KE01-S-0059",
+        "ancient_id": "KE01-A-0059",
+        "existing_label": "肢体抽搐",
+        "existing_scope": "不等同癫痫",
+        "existing_raw": "肢體抽搐"
+      },
+      "provisional_concept": null,
+      "scope": "拘挛不等于阵发抽搐；不诊断癫痫或确定肌张力机制。",
+      "modern_query_variants": [
+        {
+          "text": "四肢蜷曲拘紧",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-LYJY-C-V2-P036",
+          "candidate_index": 4,
+          "candidate_id": "KE01-NH01-03-05",
+          "quote": "四肢拳攣",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P036",
+              "start": 71,
+              "end_exclusive": 75,
+              "quote": "四肢拳攣"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM02-007",
+      "raw_quote": "十指拳攣",
+      "proposed_label": "十指屈曲拘挛",
+      "relation_to_existing_concept": "new",
+      "target": null,
+      "provisional_concept": "KE01-PROV02-007",
+      "scope": "十指及屈曲拘挛均保留，不等同肢体抽搐；与四肢拳攣仅供以后层级审议。",
+      "modern_query_variants": [
+        {
+          "text": "十根手指蜷曲拘紧",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-LYJY-C-V2-P069",
+          "candidate_index": 2,
+          "candidate_id": "KE01-NH01-06-03",
+          "quote": "十指拳攣",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P069",
+              "start": 49,
+              "end_exclusive": 53,
+              "quote": "十指拳攣"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM02-008",
+      "raw_quote": "腿膝腫痛",
+      "proposed_label": "腿膝肿痛",
+      "relation_to_existing_concept": "new",
+      "target": null,
+      "provisional_concept": "KE01-PROV02-008",
+      "scope": "腿膝部位肿痛并见；不限定关节内病变或病因。",
+      "modern_query_variants": [
+        {
+          "text": "腿和膝盖肿痛",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-BYCY-C-V5-L0425",
+          "candidate_index": 0,
+          "candidate_id": "KE01-NH01-08-01",
+          "quote": "腿膝腫痛",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0425",
+              "start": 6,
+              "end_exclusive": 10,
+              "quote": "腿膝腫痛"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM02-009",
+      "raw_quote": "兩目赤腫痛不可當",
+      "proposed_label": "双眼红肿剧痛",
+      "relation_to_existing_concept": "new",
+      "target": null,
+      "provisional_concept": "KE01-PROV02-009",
+      "scope": "双眼、红、肿、剧痛均保留；与首批两目赤腫候选有范围差异，不合并，不诊断眼病。",
+      "modern_query_variants": [
+        {
+          "text": "两眼又红又肿痛得厉害",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-BYCY-C-V5-L0430",
+          "candidate_index": 0,
+          "candidate_id": "KE01-NH01-10-01",
+          "quote": "兩目赤腫痛不可當",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0430",
+              "start": 4,
+              "end_exclusive": 12,
+              "quote": "兩目赤腫痛不可當"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM02-010",
+      "raw_quote": "隂囊焮腫",
+      "proposed_label": "阴囊焮热样肿胀",
+      "relation_to_existing_concept": "partial",
+      "target": {
+        "mapping_id": "KE01-M-0086",
+        "concept_id": "KE01-S-0086",
+        "ancient_id": "KE01-A-0086",
+        "existing_label": "阴囊红肿",
+        "existing_scope": "不推断病因",
+        "existing_raw": "隂囊赤腫"
+      },
+      "provisional_concept": null,
+      "scope": "阴囊部位及肿胀重叠，但焮热不自动等同红色；不推断感染。",
+      "modern_query_variants": [
+        {
+          "text": "阴囊热而肿",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-BYCY-C-V5-L0555",
+          "candidate_index": 3,
+          "candidate_id": "KE01-NH01-14-04",
+          "quote": "隂囊焮腫",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0556",
+              "start": 7,
+              "end_exclusive": 11,
+              "quote": "隂囊焮腫"
+            }
+          ],
+          "phase": "during_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM02-011",
+      "raw_quote": "小便黄澁",
+      "proposed_label": "尿色黄伴排尿涩滞",
+      "relation_to_existing_concept": "partial",
+      "target": {
+        "mapping_id": "KE01-M-0052",
+        "concept_id": "KE01-S-0052",
+        "ancient_id": "KE01-A-0052",
+        "existing_label": "尿色赤且排尿涩滞",
+        "existing_scope": "不推断血尿或尿痛",
+        "existing_raw": "小便赤澀"
+      },
+      "provisional_concept": null,
+      "scope": "黄色与赤色不同，澁保留为历史排尿描述，不推断尿痛、血尿或尿潴留。",
+      "modern_query_variants": [
+        {
+          "text": "尿黄而且排尿不畅涩",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch01_v0_3.json",
+          "blob": "712435fd7a87d2da7a1dc413368f24c5e670d9a3",
+          "case_id": "XJ-BYCY-C-V5-L0560",
+          "candidate_index": 1,
+          "candidate_id": "KE01-NH01-15-02",
+          "quote": "小便黄澁",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0560",
+              "start": 7,
+              "end_exclusive": 11,
+              "quote": "小便黄澁"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "proposal_id": "KE01-NORM02-012",
+      "raw_quote": "遍身皆赤",
+      "proposed_label": "全身发红",
+      "relation_to_existing_concept": "related",
+      "target": {
+        "mapping_id": "KE01-M-0078",
+        "concept_id": "KE01-S-0078",
+        "ancient_id": "KE01-A-0078",
+        "existing_label": "面部发红",
+        "existing_scope": "历史色词；非皮肤疾病诊断",
+        "existing_raw": "面赤"
+      },
+      "provisional_concept": null,
+      "scope": "全身范围不等于面部发红，原文不明皮疹形态；不推断红斑性疾病。",
+      "modern_query_variants": [
+        {
+          "text": "全身皮肤发红",
+          "origin": "synthetic_ai_not_patient"
+        }
+      ],
+      "evidence": [
+        {
+          "file": "nohit_review_batch02_v0_3.json",
+          "blob": "7783b5b1b237d2215ad2fe561f0f6382cf3277ad",
+          "case_id": "XJ-BYCY-C-V5-L0201-1",
+          "candidate_index": 0,
+          "candidate_id": "KE01-NH02-07-01",
+          "quote": "遍身皆赤",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0201",
+              "start": 3,
+              "end_exclusive": 7,
+              "quote": "遍身皆赤"
+            }
+          ],
+          "phase": "pre_intervention",
+          "assertion": "present"
+        }
+      ],
+      "review_status": "model_draft_pending_evidence_and_expert",
+      "simplified_and_witness_status": "not_independently_verified_for_new_occurrence",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    }
+  ]
+}
