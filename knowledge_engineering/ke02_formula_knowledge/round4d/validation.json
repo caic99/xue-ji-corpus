@@ -1,0 +1,35 @@
+{
+  "batch": "B04d",
+  "parent": "76bb142e7ad20e74e62fea234cd4af53106ace2f",
+  "source_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "ke03_commit": "a2669b01d5b1bebaa62aa3b96e63f6e792b19b3f",
+  "scope_rows": 10,
+  "cumulative_reviewed_versions": 40,
+  "remaining_version_text_review": 18,
+  "dose_scope_candidates": 33,
+  "processing_candidates": 28,
+  "method_evidence_count": 10,
+  "ke03_candidate_links": 71,
+  "ke03_link_status": {
+    "exact_span_candidate_only": 63,
+    "no_exact_span_match": 8
+  },
+  "open_witness_issues": 8,
+  "new_images_viewed": 0,
+  "clinical_default": false,
+  "validation_method": "JavaScript fixed-corpus exact spans and B04 schema keywords; Python acceptance pending",
+  "assertions": 9990,
+  "version_ids": [
+    "KE02-V-XJ-LZWKFH-F-V2-P019",
+    "KE02-V-XJ-KCLY-F-H13-P106",
+    "KE02-V-XJ-ZTLY-F-V2-P042",
+    "KE02-V-XJ-WKSY-F-V4-P201",
+    "KE02-V-XJ-LYJY-F-V3-P054",
+    "KE02-V-XJ-WKSY-F-V4-P090",
+    "KE02-V-XJ-LZWKFH-F-V5-P038",
+    "KE02-V-XJ-KCLY-F-H13-P053",
+    "KE02-V-XJ-ZTLY-F-V2-P004",
+    "KE02-V-XJ-LYJY-F-V3-P089"
+  ]
+}
