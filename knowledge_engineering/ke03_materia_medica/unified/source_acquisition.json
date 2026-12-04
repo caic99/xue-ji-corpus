@@ -5,7 +5,9 @@
     "clinical_use": false,
     "default_reasoning": false,
     "document_bytes_archived": false,
-    "rights_scope": "metadata, links and independent summaries; no bulk redistribution without source-specific review"
+    "rights_scope": "metadata, links and independent summaries; no bulk redistribution without source-specific review",
+    "temporary_artifacts_contain_originals": true,
+    "document_bytes_archived_scope": "永久仓库未保存原始字节；临时GitHub Actions artifacts保存九州大学17张原图和NLC12210卷一"
   },
   "pharmacopoeia": {
     "edition": "2025 一部",
@@ -169,7 +171,7 @@
       "asset_url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/4491619.json",
       "local_sha256": null,
       "rights": "NDL书目登记 public domain；馆方具体引用条件另核",
-      "status": "manifest_and_four_public_domain_images_archived",
+      "status": "manifest_and_17_public_domain_images_archived_in_two_temporary_artifacts",
       "page_locator": null,
       "scope": "桂、桂心；后出比较见证",
       "remote_retrieval": {
@@ -282,6 +284,214 @@
         ],
         "body_definition_verified": false,
         "clinical_use": false
+      },
+      "additional_retrieval": {
+        "run_id": 47295230636,
+        "artifact_id": 15822380359,
+        "artifact_expires": "2027-03-04T08:10:27Z",
+        "pages": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "samples": [
+          {
+            "page": 4,
+            "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861682.tiff/full/max/0/default.jpg",
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p4",
+            "status": "image_bytes_verified",
+            "file": "kyushu-page-004.jpg",
+            "sha256": "d8ab591fa93839b1ec813aa310ab06d28a5a8c641fb90c6c19c235690c61e0b2",
+            "bytes": 2400303,
+            "size": [
+              7360,
+              4912
+            ]
+          },
+          {
+            "page": 5,
+            "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861683.tiff/full/max/0/default.jpg",
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p5",
+            "status": "image_bytes_verified",
+            "file": "kyushu-page-005.jpg",
+            "sha256": "112d74d5362fbb300f53708911f21be7941e33da42a3470a9cfc19e8a23c8e85",
+            "bytes": 2512221,
+            "size": [
+              7360,
+              4912
+            ]
+          },
+          {
+            "page": 6,
+            "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861684.tiff/full/max/0/default.jpg",
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p6",
+            "status": "image_bytes_verified",
+            "file": "kyushu-page-006.jpg",
+            "sha256": "dcea2f96fdb0d169d3c4a97c9a7970d9eb04967d43c570c62d89c0afdb8344fd",
+            "bytes": 2533044,
+            "size": [
+              7360,
+              4912
+            ]
+          },
+          {
+            "page": 7,
+            "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861685.tiff/full/max/0/default.jpg",
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p7",
+            "status": "image_bytes_verified",
+            "file": "kyushu-page-007.jpg",
+            "sha256": "41ddc5790a697c16ffdf3060f8cbed5175b64748704432039607eff04b9b408c",
+            "bytes": 2546303,
+            "size": [
+              7360,
+              4912
+            ]
+          },
+          {
+            "page": 8,
+            "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861686.tiff/full/max/0/default.jpg",
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p8",
+            "status": "image_bytes_verified",
+            "file": "kyushu-page-008.jpg",
+            "sha256": "f54885016bedb4d08f1f44b064e50741ac110b11553e9c7594adcc12b2f2fa2c",
+            "bytes": 2569237,
+            "size": [
+              7360,
+              4912
+            ]
+          },
+          {
+            "page": 9,
+            "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861687.tiff/full/max/0/default.jpg",
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p9",
+            "status": "image_bytes_verified",
+            "file": "kyushu-page-009.jpg",
+            "sha256": "41b8105445918aedc34dae73ba92716c508c2834a212403b859e5f0c651d9146",
+            "bytes": 2560254,
+            "size": [
+              7360,
+              4912
+            ]
+          },
+          {
+            "page": 10,
+            "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861688.tiff/full/max/0/default.jpg",
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p10",
+            "status": "image_bytes_verified",
+            "file": "kyushu-page-010.jpg",
+            "sha256": "0733045b4f75e8ab59218a8e9520605d7aa04fcb3fb6fb0fc4d5fa5a4a15188d",
+            "bytes": 2621209,
+            "size": [
+              7360,
+              4912
+            ]
+          },
+          {
+            "page": 11,
+            "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861689.tiff/full/max/0/default.jpg",
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p11",
+            "status": "image_bytes_verified",
+            "file": "kyushu-page-011.jpg",
+            "sha256": "7f04707d0a5f1ef15b828ecfa822ae5d0dcb1fe9fc481a09480eedfe6aaf289f",
+            "bytes": 2572367,
+            "size": [
+              7360,
+              4912
+            ]
+          },
+          {
+            "page": 12,
+            "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861690.tiff/full/max/0/default.jpg",
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p12",
+            "status": "image_bytes_verified",
+            "file": "kyushu-page-012.jpg",
+            "sha256": "c4d9a779d2725386c559685634affad0c16e409f1bfe1901e1ae5f8c33f7c2eb",
+            "bytes": 2576582,
+            "size": [
+              7360,
+              4912
+            ]
+          },
+          {
+            "page": 13,
+            "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861691.tiff/full/max/0/default.jpg",
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p13",
+            "status": "image_bytes_verified",
+            "file": "kyushu-page-013.jpg",
+            "sha256": "58ea25100bd85d01cec278232d75e8c5460efe5c67f8ede4ad00e8d0d2b3e0ec",
+            "bytes": 2502536,
+            "size": [
+              7360,
+              4912
+            ]
+          },
+          {
+            "page": 14,
+            "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861692.tiff/full/max/0/default.jpg",
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p14",
+            "status": "image_bytes_verified",
+            "file": "kyushu-page-014.jpg",
+            "sha256": "929d28c2fc3182952c340d52bae0f95ea1f5e7e9e8a98e89ca915b3b47fd9d8c",
+            "bytes": 2604897,
+            "size": [
+              7360,
+              4912
+            ]
+          },
+          {
+            "page": 15,
+            "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861693.tiff/full/max/0/default.jpg",
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p15",
+            "status": "image_bytes_verified",
+            "file": "kyushu-page-015.jpg",
+            "sha256": "312829f91196f041681fa53ef2e7368a46f817d72f6955364f7d8bf6c7cc6c07",
+            "bytes": 2595664,
+            "size": [
+              7360,
+              4912
+            ]
+          },
+          {
+            "page": 16,
+            "url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861694.tiff/full/max/0/default.jpg",
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p16",
+            "status": "image_bytes_verified",
+            "file": "kyushu-page-016.jpg",
+            "sha256": "08a6447e691e08786a60f73810cad61f3d3dafb9b253afe6865ceed9236151cb",
+            "bytes": 2643090,
+            "size": [
+              7360,
+              4912
+            ]
+          }
+        ],
+        "readback_sha256_matched": true,
+        "screened_pages": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "target_body_locator": null
       }
     },
     {
@@ -328,9 +538,21 @@
       "mirror": "https://commons.wikimedia.org/wiki/File:NLC892-412004000784-402251_經史證類大觀本草_三十一卷_宗文書院元大德六年刻本_第2冊.pdf",
       "reported_pages": 33,
       "local_sha256": null,
-      "page_locator": null,
+      "page_locator": {
+        "pdf_page_1based": [
+          25,
+          27
+        ],
+        "evidence_ids": [
+          "KE03-HIST-NLC12210-001",
+          "KE03-HIST-NLC12210-002",
+          "KE03-HIST-NLC12210-003",
+          "KE03-HIST-NLC12210-004"
+        ],
+        "scope": "short model visual anchors only"
+      },
       "rights": "Commons PD-scan/PDM; item-specific original institution terms pending",
-      "status": "pdf_bytes_verified_not_visually_reviewed",
+      "status": "volume_one_pdf_archived_temporary_artifact_visual_anchors_verified",
       "scope": "卷之一；与残本18358不同，不互换页码",
       "remote_retrieval": {
         "run_id": 47294145771,
@@ -340,7 +562,15 @@
         "pdf_pages": 33,
         "api_sha1": "fde1775dfb9977cf8e3154bdd11b238dc67d6344"
       },
-      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/NLC892-412004000784-402251_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E4%B8%89%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%AE%97%E6%96%87%E6%9B%B8%E9%99%A2%E5%85%83%E5%A4%A7%E5%BE%B7%E5%85%AD%E5%B9%B4%E5%88%BB%E6%9C%AC_%E7%AC%AC2%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/NLC892-412004000784-402251_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E4%B8%89%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%AE%97%E6%96%87%E6%9B%B8%E9%99%A2%E5%85%83%E5%A4%A7%E5%BE%B7%E5%85%AD%E5%B9%B4%E5%88%BB%E6%9C%AC_%E7%AC%AC2%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "artifact": {
+        "id": 15822380359,
+        "expires": "2027-03-04T08:10:27Z",
+        "sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
+        "pages": 33,
+        "readback_sha256_matched": true,
+        "scope": "原始完整卷一PDF，临时artifact，不是repo永久归档"
+      }
     }
   ],
   "historical_tasks": [
@@ -373,7 +603,7 @@
       "target": "卷一相关条及各味本草条；确认卷页并逐字核验"
     }
   ],
-  "verified_scan_spans": 0,
+  "verified_scan_spans": 4,
   "remote_runs": [
     {
       "run_id": 47292283489,
@@ -404,11 +634,27 @@
     {
       "run_id": 47295230636,
       "workflow_commit": "baf42120bad40f6b20ef632fa19c985e77c14351",
-      "status": "partial_success_chp_completed_witness_pending",
+      "status": "completed_success_both_jobs",
       "scope": "six priority official monographs plus 南五味子 comparator, Kyushu pages 4–16, NLC12210 volume one PDF",
       "chp_report": "round3/modern_chp_evidence_batch01.json",
       "chp_definition_candidate_count": 7,
-      "chp_manual_field_review_pending": true
+      "chp_manual_field_review_pending": true,
+      "witness_report": "unified/historical_visual_evidence_b04.json",
+      "witness_artifact_id": 15822380359,
+      "kyushu_jpegs_archived": 13,
+      "nlc_pdf_archived": true,
+      "visual_body_anchor_count": 4
     }
-  ]
+  ],
+  "verified_scan_scope": "四处短锚点；模型原始影像目视核对，非人工专家审定、非整卷校勘",
+  "historical_visual_evidence": {
+    "file": "unified/historical_visual_evidence_b04.json",
+    "blob": "09d663f0c2a97d5519a2dfc6ec365d23509e47c6",
+    "records": 4,
+    "pages": [
+      25,
+      27
+    ],
+    "human_review_pending": true
+  }
 }
