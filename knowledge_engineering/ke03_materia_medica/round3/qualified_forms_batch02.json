@@ -1,0 +1,1755 @@
+{
+  "version": "0.4.4-qualified-form-candidate-overlay",
+  "date": "2026-12-04",
+  "input_commit": "60c907d47288978c8f307dd8b88a8be6a9c3fe2a",
+  "corpus_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "corpus_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "ke02_commit": "50695df952d08122fcc84024b365459098887246",
+  "input_blobs": {
+    "data.json": "7f0e7c8bc808fb2776ed2efe83b93dc525a7bdb0",
+    "round3/candidate_batch01.json": "8fcf93b3d5784e65a0ebafd1e519ed56b1b3821c",
+    "round3/candidate_batch02.json": "e593f6f78210bd02f3bde513bf87da2b6b20cfac",
+    "unified/literal_reindex_v042.json": "4083fd15a10192409c406b82771871d28334b198",
+    "mentions_v2.jsonl": "0242234b80c35ebc79592bea8a1574ade5b096c1"
+  },
+  "policy": {
+    "clinical_use": false,
+    "default_retrieval": false,
+    "default_reasoning": false,
+    "identity_resolved": false,
+    "automatic_normalization": false,
+    "forms_only": true,
+    "baseline_immutable": true
+  },
+  "forms": [
+    {
+      "id": "KE03-V04-F05",
+      "raw_name": "黄茋",
+      "target_candidate": "KE03-H-0009",
+      "relation": "transcription_variant_candidate",
+      "scope_note": "《保婴撮要》工作转录原字；茋与耆/芪字形关系、底本字形及转录误差待书影核查；禁止自动替换。",
+      "identity_status": "unresolved",
+      "review": "model_candidate_pending_scan_expert",
+      "default_reasoning": false,
+      "clinical_use": false,
+      "examples": [
+        {
+          "source_id": "XJ-BYCY-V5-L0490",
+          "start": 12,
+          "end": 14,
+          "quote": "黄茋",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "類便秘者潤燥湯清之膿潰者黄茋散托之",
+          "review": "transcription_span_only_not_scan_verified"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0583",
+          "start": 17,
+          "end": 19,
+          "quote": "黄茋",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "　當歸(酒拌/)川芎　　黄茋(鹽水拌/炒)",
+          "review": "transcription_span_only_not_scan_verified"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0772",
+          "start": 9,
+          "end": 11,
+          "quote": "黄茋",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "　　白芍藥(炒/)黄茋　　熟地黄(用生者酒拌蒸",
+          "review": "transcription_span_only_not_scan_verified"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0778",
+          "start": 20,
+          "end": 22,
+          "quote": "黄茋",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": ")當歸(酒洗/)白术　　黄茋(炒/)",
+          "review": "transcription_span_only_not_scan_verified"
+        }
+      ],
+      "literal_count": 14,
+      "by_book": {
+        "BYCY": 14
+      }
+    },
+    {
+      "id": "KE03-V04-F06",
+      "raw_name": "白术",
+      "target_candidate": "KE03-H-0008",
+      "relation": "script_variant_candidate",
+      "scope_note": "保留原字术，与白朮/白術作文字层比较，不自动推断基原。",
+      "identity_status": "unresolved",
+      "review": "model_candidate_pending_scan_expert",
+      "default_reasoning": false,
+      "clinical_use": false,
+      "examples": [
+        {
+          "source_id": "XJ-BYCY-V5-L0113",
+          "start": 9,
+          "end": 11,
+          "quote": "白术",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "血虛於内也四味參苓白术表熱惡寒者陽氣浮於外",
+          "review": "transcription_span_only_not_scan_verified"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0229",
+          "start": 2,
+          "end": 4,
+          "quote": "白术",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "七味白术散次日又以參苓白术散調理",
+          "review": "transcription_span_only_not_scan_verified"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0229",
+          "start": 11,
+          "end": 13,
+          "quote": "白术",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "七味白术散次日又以參苓白术散調理脾胃遂不復",
+          "review": "transcription_span_only_not_scan_verified"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0317",
+          "start": 18,
+          "end": 20,
+          "quote": "白术",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "便不實者脾胃虚弱也用七味白术散",
+          "review": "transcription_span_only_not_scan_verified"
+        }
+      ],
+      "literal_count": 33,
+      "by_book": {
+        "BYCY": 33
+      }
+    },
+    {
+      "id": "KE03-V04-F07",
+      "raw_name": "當歸身",
+      "target_candidate": "KE03-H-0002",
+      "relation": "qualified_part_candidate",
+      "scope_note": "身是历史部位限定，不能仅缩写成當歸；具体药用部位及炮制待考。",
+      "identity_status": "unresolved",
+      "review": "model_candidate_pending_scan_expert",
+      "default_reasoning": false,
+      "clinical_use": false,
+      "examples": [
+        {
+          "source_id": "XJ-NKCZ-V2-P116",
+          "start": 0,
+          "end": 3,
+          "quote": "當歸身",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "當歸身（酒拌，一錢）　黃連　生",
+          "review": "transcription_span_only_not_scan_verified"
+        },
+        {
+          "source_id": "XJ-ZTLY-V2-P052",
+          "start": 54,
+          "end": 57,
+          "quote": "當歸身",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "人參　升麻（）　麥門冬　當歸身　生地黃　神麯（炒）　豬",
+          "review": "transcription_span_only_not_scan_verified"
+        },
+        {
+          "source_id": "XJ-ZTLY-V2-P120",
+          "start": 39,
+          "end": 42,
+          "quote": "當歸身",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "（炒）　陳皮（各七分）　當歸身（酒拌，）　芍藥（酒炒）",
+          "review": "transcription_span_only_not_scan_verified"
+        },
+        {
+          "source_id": "XJ-LZWKFH-V1-P040",
+          "start": 42,
+          "end": 45,
+          "quote": "當歸身",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "柴胡　連翹　羌活　防風　當歸身（酒拌）　甘草（炙）　黃",
+          "review": "transcription_span_only_not_scan_verified"
+        }
+      ],
+      "literal_count": 12,
+      "by_book": {
+        "NKCZ": 1,
+        "ZTLY": 2,
+        "LZWKFH": 6,
+        "WKSY": 1,
+        "BYCY": 2
+      }
+    },
+    {
+      "id": "KE03-V04-F08",
+      "raw_name": "熟地黄",
+      "target_candidate": "KE03-H-0020",
+      "relation": "qualified_processing_and_script_candidate",
+      "scope_note": "保留熟制限定及黄字原形，与熟地黃及地黃分别保留，不默认归并。",
+      "identity_status": "unresolved",
+      "review": "model_candidate_pending_scan_expert",
+      "default_reasoning": false,
+      "clinical_use": false,
+      "examples": [
+        {
+          "source_id": "XJ-BYCY-V5-L0195",
+          "start": 2,
+          "end": 5,
+          "quote": "熟地黄",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "子加熟地黄而愈此症若砭緩則血凝滯或",
+          "review": "transcription_span_only_not_scan_verified"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0584",
+          "start": 2,
+          "end": 5,
+          "quote": "熟地黄",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "　　熟地黄(酒/拌)芍藥(炒各/五",
+          "review": "transcription_span_only_not_scan_verified"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0612",
+          "start": 18,
+          "end": 21,
+          "quote": "熟地黄",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "白茯苓　澤㵼(各三/兩)熟地黄(八兩/杵膏)",
+          "review": "transcription_span_only_not_scan_verified"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0772",
+          "start": 13,
+          "end": 16,
+          "quote": "熟地黄",
+          "commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+          "context": "　白芍藥(炒/)黄茋　　熟地黄(用生者酒拌蒸半/日忌鐵",
+          "review": "transcription_span_only_not_scan_verified"
+        }
+      ],
+      "literal_count": 8,
+      "by_book": {
+        "BYCY": 8
+      }
+    }
+  ],
+  "delta": [
+    {
+      "source_id": "XJ-BYCY-V5-L0490",
+      "start": 12,
+      "end": 14,
+      "raw": "黄茋",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "case_refs": [],
+      "formula_refs": [],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0487"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0583",
+      "start": 17,
+      "end": 19,
+      "raw": "黄茋",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0580"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0580"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0772",
+      "start": 9,
+      "end": 11,
+      "raw": "黄茋",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0769"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0769"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0778",
+      "start": 20,
+      "end": 22,
+      "raw": "黄茋",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0776"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0776"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0783",
+      "start": 9,
+      "end": 11,
+      "raw": "黄茋",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0781"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0781"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0804",
+      "start": 6,
+      "end": 8,
+      "raw": "黄茋",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0802"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0802"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0863",
+      "start": 9,
+      "end": 11,
+      "raw": "黄茋",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0860"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0860"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0873",
+      "start": 6,
+      "end": 8,
+      "raw": "黄茋",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0870"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0870"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0926",
+      "start": 2,
+      "end": 4,
+      "raw": "黄茋",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0923"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0923"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0935",
+      "start": 10,
+      "end": 12,
+      "raw": "黄茋",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0933"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0933"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0956",
+      "start": 16,
+      "end": 18,
+      "raw": "黄茋",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0954"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0954"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0977",
+      "start": 2,
+      "end": 4,
+      "raw": "黄茋",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0975"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0975"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L1103",
+      "start": 0,
+      "end": 2,
+      "raw": "黄茋",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L1103"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L1103"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L1104",
+      "start": 6,
+      "end": 8,
+      "raw": "黄茋",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L1103"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L1103"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0113",
+      "start": 9,
+      "end": 11,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0102"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0229",
+      "start": 2,
+      "end": 4,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [
+        "XJ-BYCY-C-V5-L0227"
+      ],
+      "formula_refs": [],
+      "text_unit_refs": [],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0229",
+      "start": 11,
+      "end": 13,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [
+        "XJ-BYCY-C-V5-L0227"
+      ],
+      "formula_refs": [],
+      "text_unit_refs": [],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0317",
+      "start": 18,
+      "end": 20,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0315"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0319",
+      "start": 4,
+      "end": 6,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0315"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0319",
+      "start": 14,
+      "end": 16,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0315"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0494",
+      "start": 13,
+      "end": 15,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [
+        "XJ-BYCY-C-V5-L0492"
+      ],
+      "formula_refs": [],
+      "text_unit_refs": [],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0585",
+      "start": 10,
+      "end": 12,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0580"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0580"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0686",
+      "start": 6,
+      "end": 8,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0684"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0684"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0719",
+      "start": 9,
+      "end": 11,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0712"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0712"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0767",
+      "start": 2,
+      "end": 4,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0765"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0765"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0778",
+      "start": 16,
+      "end": 18,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0776"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0776"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0783",
+      "start": 17,
+      "end": 19,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0781"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0781"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0804",
+      "start": 14,
+      "end": 16,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0802"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0802"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0853",
+      "start": 6,
+      "end": 8,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0852"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0852"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0868",
+      "start": 10,
+      "end": 12,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0866"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0866"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0873",
+      "start": 19,
+      "end": 21,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0870"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0870"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0876",
+      "start": 2,
+      "end": 4,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0876"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0876"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0876",
+      "start": 11,
+      "end": 13,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0876"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0876"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0878",
+      "start": 6,
+      "end": 8,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0876"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0876"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0888",
+      "start": 2,
+      "end": 4,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0888"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0888"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0891",
+      "start": 2,
+      "end": 4,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0888"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0888"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0900",
+      "start": 10,
+      "end": 12,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0898"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0898"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0915",
+      "start": 2,
+      "end": 4,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0913"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0913"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0921",
+      "start": 2,
+      "end": 4,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0919"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0919"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0924",
+      "start": 9,
+      "end": 11,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0923"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0923"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0929",
+      "start": 18,
+      "end": 20,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0928"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0928"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0934",
+      "start": 6,
+      "end": 8,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0933"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0933"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0942",
+      "start": 2,
+      "end": 4,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0938"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0938"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0964",
+      "start": 6,
+      "end": 8,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0961"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0961"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L1061",
+      "start": 10,
+      "end": 12,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L1059"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L1059"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L1086",
+      "start": 10,
+      "end": 12,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L1085"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L1085"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L1089",
+      "start": 10,
+      "end": 12,
+      "raw": "白术",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L1088"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L1088"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-NKCZ-V2-P116",
+      "start": 0,
+      "end": 3,
+      "raw": "當歸身",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F07"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-NKCZ-F-V2-P115"
+      ],
+      "text_unit_refs": [
+        "XJ-NKCZ-U-V2-P116"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-ZTLY-V2-P052",
+      "start": 54,
+      "end": 57,
+      "raw": "當歸身",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F07"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-ZTLY-F-V2-P051"
+      ],
+      "text_unit_refs": [
+        "XJ-ZTLY-U-V2-P052"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-ZTLY-V2-P120",
+      "start": 39,
+      "end": 42,
+      "raw": "當歸身",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F07"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-ZTLY-F-V2-P119"
+      ],
+      "text_unit_refs": [
+        "XJ-ZTLY-U-V2-P120"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-LZWKFH-V1-P040",
+      "start": 42,
+      "end": 45,
+      "raw": "當歸身",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F07"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-LZWKFH-F-V1-P039"
+      ],
+      "text_unit_refs": [
+        "XJ-LZWKFH-U-V1-P040"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-LZWKFH-V2-P031",
+      "start": 29,
+      "end": 32,
+      "raw": "當歸身",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F07"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-LZWKFH-F-V2-P030"
+      ],
+      "text_unit_refs": [
+        "XJ-LZWKFH-U-V2-P031"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-LZWKFH-V3-P135",
+      "start": 58,
+      "end": 61,
+      "raw": "當歸身",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F07"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-LZWKFH-F-V3-P134"
+      ],
+      "text_unit_refs": [
+        "XJ-LZWKFH-U-V3-P135"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-LZWKFH-V6-P047",
+      "start": 0,
+      "end": 3,
+      "raw": "當歸身",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F07"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-LZWKFH-F-V6-P046"
+      ],
+      "text_unit_refs": [
+        "XJ-LZWKFH-U-V6-P047"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-LZWKFH-V7-P141",
+      "start": 48,
+      "end": 51,
+      "raw": "當歸身",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F07"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-LZWKFH-F-V7-P140"
+      ],
+      "text_unit_refs": [
+        "XJ-LZWKFH-U-V7-P141"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-LZWKFH-V7-P143",
+      "start": 45,
+      "end": 48,
+      "raw": "當歸身",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F07"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-LZWKFH-F-V7-P142"
+      ],
+      "text_unit_refs": [
+        "XJ-LZWKFH-U-V7-P143"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-WKSY-V4-P022",
+      "start": 39,
+      "end": 42,
+      "raw": "當歸身",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F07"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-WKSY-F-V4-P021"
+      ],
+      "text_unit_refs": [
+        "XJ-WKSY-U-V4-P022"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0874",
+      "start": 2,
+      "end": 5,
+      "raw": "當歸身",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F07"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0870"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0870"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L1090",
+      "start": 14,
+      "end": 17,
+      "raw": "當歸身",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F07"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L1088"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L1088"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0195",
+      "start": 2,
+      "end": 5,
+      "raw": "熟地黄",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F08"
+      ],
+      "case_refs": [
+        "XJ-BYCY-C-V5-L0185"
+      ],
+      "formula_refs": [],
+      "text_unit_refs": [],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0584",
+      "start": 2,
+      "end": 5,
+      "raw": "熟地黄",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F08"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0580"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0580"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0612",
+      "start": 18,
+      "end": 21,
+      "raw": "熟地黄",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F08"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0606"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0606"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0772",
+      "start": 13,
+      "end": 16,
+      "raw": "熟地黄",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F08"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0769"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0769"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0785",
+      "start": 2,
+      "end": 5,
+      "raw": "熟地黄",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F08"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0781"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0781"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0896",
+      "start": 2,
+      "end": 5,
+      "raw": "熟地黄",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F08"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0894"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0894"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L0959",
+      "start": 2,
+      "end": 5,
+      "raw": "熟地黄",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F08"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L0957"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L0957"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    },
+    {
+      "source_id": "XJ-BYCY-V5-L1089",
+      "start": 6,
+      "end": 9,
+      "raw": "熟地黄",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F08"
+      ],
+      "case_refs": [],
+      "formula_refs": [
+        "XJ-BYCY-F-V5-L1088"
+      ],
+      "text_unit_refs": [
+        "XJ-BYCY-U-V5-L1088"
+      ],
+      "clinical_use": false,
+      "default_retrieval": false,
+      "nested_in": [],
+      "status": "standalone_literal_candidate"
+    }
+  ],
+  "crosswalk_overrides": [
+    {
+      "ke02_id": "KE02-K3-XJ-BYCY-F-V5-L0870-XJ-BYCY-V5-L0873-6-ingredient_or_added_mention",
+      "batch": "round4f",
+      "group_id": "XJ-BYCY-F-V5-L0870",
+      "role": "ingredient_or_added_mention",
+      "source_id": "XJ-BYCY-V5-L0873",
+      "start": 6,
+      "end": 8,
+      "raw": "黄茋",
+      "previous": "no_exact_span_match",
+      "status": "exact_span_formula_qualified_form_candidate",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "resolved_drug_entity_id": null,
+      "default_retrieval": false,
+      "previous_v043_status": "no_exact_span_formula_match",
+      "clinical_use": false
+    },
+    {
+      "ke02_id": "KE02-K3-XJ-BYCY-F-V5-L0870-XJ-BYCY-V5-L0873-19-ingredient_or_added_mention",
+      "batch": "round4f",
+      "group_id": "XJ-BYCY-F-V5-L0870",
+      "role": "ingredient_or_added_mention",
+      "source_id": "XJ-BYCY-V5-L0873",
+      "start": 19,
+      "end": 21,
+      "raw": "白术",
+      "previous": "no_exact_span_match",
+      "status": "exact_span_formula_qualified_form_candidate",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F06"
+      ],
+      "resolved_drug_entity_id": null,
+      "default_retrieval": false,
+      "previous_v043_status": "no_exact_span_formula_match",
+      "clinical_use": false
+    },
+    {
+      "ke02_id": "KE02-K3-XJ-BYCY-F-V5-L0870-XJ-BYCY-V5-L0874-2-ingredient_or_added_mention",
+      "batch": "round4f",
+      "group_id": "XJ-BYCY-F-V5-L0870",
+      "role": "ingredient_or_added_mention",
+      "source_id": "XJ-BYCY-V5-L0874",
+      "start": 2,
+      "end": 5,
+      "raw": "當歸身",
+      "previous": "no_exact_span_match",
+      "status": "exact_span_formula_qualified_form_candidate",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F07"
+      ],
+      "resolved_drug_entity_id": null,
+      "default_retrieval": false,
+      "previous_v043_status": "no_exact_span_formula_match",
+      "clinical_use": false
+    },
+    {
+      "ke02_id": "KE02-K3-XJ-BYCY-F-V5-L0957-XJ-BYCY-V5-L0959-2-ingredient_or_added_mention",
+      "batch": "round4f",
+      "group_id": "XJ-BYCY-F-V5-L0957",
+      "role": "ingredient_or_added_mention",
+      "source_id": "XJ-BYCY-V5-L0959",
+      "start": 2,
+      "end": 5,
+      "raw": "熟地黄",
+      "previous": "no_exact_span_match",
+      "status": "exact_span_formula_qualified_form_candidate",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F08"
+      ],
+      "resolved_drug_entity_id": null,
+      "default_retrieval": false,
+      "previous_v043_status": "no_exact_span_formula_match",
+      "clinical_use": false
+    },
+    {
+      "ke02_id": "KE02-K3-XJ-BYCY-F-V5-L0954-XJ-BYCY-V5-L0956-16-ingredient_or_added_mention",
+      "batch": "round4f",
+      "group_id": "XJ-BYCY-F-V5-L0954",
+      "role": "ingredient_or_added_mention",
+      "source_id": "XJ-BYCY-V5-L0956",
+      "start": 16,
+      "end": 18,
+      "raw": "黄茋",
+      "previous": "no_exact_span_match",
+      "status": "exact_span_formula_qualified_form_candidate",
+      "concept_candidates": [],
+      "form_candidates": [
+        "KE03-V04-F05"
+      ],
+      "resolved_drug_entity_id": null,
+      "default_retrieval": false,
+      "previous_v043_status": "no_exact_span_formula_match",
+      "clinical_use": false
+    }
+  ],
+  "counts": {
+    "source_records": 5361,
+    "prior_mentions": 8264,
+    "new_form_mentions": 67,
+    "combined_candidates": 8331,
+    "new_qualified_forms": 4,
+    "total_qualified_forms": 8,
+    "prior_ke02_rows": 327,
+    "prior_exact_candidate_matches": 322,
+    "additional_qualified_form_links": 5,
+    "unmatched_after_qualified_form_overlay": 0,
+    "identity_resolutions": 0
+  },
+  "limitations": [
+    "Only exact literal candidates, no spelling correction",
+    "黄茋 and mixed forms require original scan review",
+    "No historical part/processing identity confirmation",
+    "327 crosswalk rows retain old records and 5 explicit override pointers; not clinical composition",
+    "Independent validation pending"
+  ]
+}
