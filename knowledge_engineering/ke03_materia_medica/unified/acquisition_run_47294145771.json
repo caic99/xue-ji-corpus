@@ -1,0 +1,141 @@
+{
+  "version": "0.4.1-witness-recovery",
+  "date": "2026-12-04",
+  "run_id": 47294145771,
+  "recovery_job_id": 144909448406,
+  "chp_job_id": 144909448122,
+  "workflow_commit": "2709709f140ae58f23caac68bbfdf9a6a81de0d1",
+  "artifact": {
+    "id": 15821132058,
+    "expires": "2027-03-04T08:02:50Z",
+    "zip_sha256": "f8588953a5d36b47924db826a653175f0ad4f2ac74f97c4d25dc9712f443dd7c",
+    "scope": "report, public-domain Kyushu manifest, page index and four unchanged JPEGs"
+  },
+  "commons": [
+    {
+      "id": "NCL06212",
+      "title": "NCL-06212 1 經史證類大觀本草.pdf",
+      "status": "pdf_bytes_verified_not_visually_reviewed",
+      "sha256": "f1f6fcafee7e040a3614fbf1a45419f68f76ef12a02c37c661bf7b9e1562a6f7",
+      "bytes": 127098513,
+      "official_file_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/NCL-06212_1_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "api_sha1": "0ac7999bce376c03d5777951b7d16dcba7db849c",
+      "pdf_pages": 1000,
+      "final_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/NCL-06212_1_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "id": "NLC18358",
+      "title": "NLC892-412004000777-148987 經史證類大觀本草 第1冊.pdf",
+      "status": "pdf_bytes_verified_not_visually_reviewed",
+      "sha256": "aeca74739e8d604fb3fed0ef771502fad99555da3adfb1095c2da0800860e281",
+      "bytes": 17063759,
+      "official_file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/NLC892-412004000777-148987_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E7%AC%AC1%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "api_sha1": "0af2f2091212476073d2a6f2482e0b9b859c21a4",
+      "pdf_pages": 53,
+      "final_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/NLC892-412004000777-148987_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E7%AC%AC1%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "id": "NLC12210-V1",
+      "title": "NLC892-412004000784-402251 經史證類大觀本草 三十一卷 宗文書院元大德六年刻本 第2冊.pdf",
+      "status": "pdf_bytes_verified_not_visually_reviewed",
+      "sha256": "ccef3a585459545f1a86f6ed6e0c8acabf6dbb8edfc6b123fa4a826f52d721d0",
+      "bytes": 12598608,
+      "official_file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/NLC892-412004000784-402251_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E4%B8%89%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%AE%97%E6%96%87%E6%9B%B8%E9%99%A2%E5%85%83%E5%A4%A7%E5%BE%B7%E5%85%AD%E5%B9%B4%E5%88%BB%E6%9C%AC_%E7%AC%AC2%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "api_sha1": "fde1775dfb9977cf8e3154bdd11b238dc67d6344",
+      "pdf_pages": 33,
+      "final_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/NLC892-412004000784-402251_%E7%B6%93%E5%8F%B2%E8%AD%89%E9%A1%9E%E5%A4%A7%E8%A7%80%E6%9C%AC%E8%8D%89_%E4%B8%89%E5%8D%81%E4%B8%80%E5%8D%B7_%E5%AE%97%E6%96%87%E6%9B%B8%E9%99%A2%E5%85%83%E5%A4%A7%E5%BE%B7%E5%85%AD%E5%B9%B4%E5%88%BB%E6%9C%AC_%E7%AC%AC2%E5%86%8A.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ],
+  "kyushu": {
+    "manifest_sha256": "a71a553eac197fdd55fb47624a9ac292108284182505113d0278afdc6de85115",
+    "canvases": 70,
+    "samples": [
+      {
+        "page_1based": 1,
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p1",
+        "label": {
+          "none": [
+            "1"
+          ]
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861679.tiff/full/max/0/default.jpg",
+        "status": "image_bytes_verified",
+        "file": "page-001.jpg",
+        "sha256": "8793a679a0d2b46f41cfaa456a2fdbe650f18f3b689864e71a5e5618270f892f",
+        "bytes": 2456661,
+        "width": 7360,
+        "height": 4912,
+        "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861679.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page_1based": 2,
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p2",
+        "label": {
+          "none": [
+            "2"
+          ]
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861680.tiff/full/max/0/default.jpg",
+        "status": "image_bytes_verified",
+        "file": "page-002.jpg",
+        "sha256": "5f9848969a7d6e2da06876757568155ad81a586b3797e4e38a0b7fa36a8aea81",
+        "bytes": 2386815,
+        "width": 7360,
+        "height": 4912,
+        "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861680.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page_1based": 3,
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p3",
+        "label": {
+          "none": [
+            "3"
+          ]
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861681.tiff/full/max/0/default.jpg",
+        "status": "image_bytes_verified",
+        "file": "page-003.jpg",
+        "sha256": "f4c796dd52e12c7c225edef168128bc48cc2eba24733cfcc8859225306ed67af",
+        "bytes": 2316540,
+        "width": 7360,
+        "height": 4912,
+        "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861681.tiff/full/max/0/default.jpg"
+      },
+      {
+        "page_1based": 70,
+        "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p70",
+        "label": {
+          "none": [
+            "70"
+          ]
+        },
+        "image_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861748.tiff/full/max/0/default.jpg",
+        "status": "image_bytes_verified",
+        "file": "page-070.jpg",
+        "sha256": "b18f948ae7d5778e823b99215f759c61ee85dc8a3dee933c888465a75ab557c5",
+        "bytes": 2566745,
+        "width": 7360,
+        "height": 4912,
+        "final_url": "https://catalog.lib.kyushu-u.ac.jp/image/iiif/1/820/4491619/861748.tiff/full/max/0/default.jpg"
+      }
+    ],
+    "rights_url": "https://www.lib.kyushu-u.ac.jp/ja/reuse",
+    "catalogue": "https://catalog.lib.kyushu-u.ac.jp/ja/recordID/4491619/",
+    "rights": "public domain per item catalogue; source attribution retained",
+    "status": "manifest_and_page_index_archived"
+  },
+  "cadal": {
+    "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
+    "pages": 152,
+    "text_layer_candidates": [],
+    "visual_review": false,
+    "bytes_archived": false
+  },
+  "visual_review": false,
+  "chp": {
+    "status": "runner_browser_install_failure_before_page_access",
+    "error": "Playwright does not support chromium on ubuntu26.04-x64",
+    "monograph_verified": false
+  },
+  "limits": "Commons PDFs and CADAL were read remotely then discarded; no source bytes persisted except Kyushu artifact; no visual adjudication. API sha1 recorded, not independently compared in B02."
+}
