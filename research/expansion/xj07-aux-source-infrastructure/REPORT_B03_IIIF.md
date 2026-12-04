@@ -17,6 +17,10 @@
 - IIIF 清单 `license` 指向馆方[二次利用政策](https://www.digital.archives.go.jp/secondary-use)。正式归档时保留馆藏及条目出处。台湾国图嘉靖本从 05933 馆目点击阅览，未出现可供保存的影像。B02 另登记了美国国会图书馆卷上公开资源，待从其 IIIF 取图并按题签、藏印与卷端核对是否为同一副本。
 - 本机 `curl -fsS --max-time 9 https://www.digital.archives.go.jp/api/iiif/578379/manifest.json` 退出码 6，提示域名解析失败。上述清单和两幅 JPEG 经浏览器访问确认。新增图像字节、SHA-256 和候选对应叶仍待归档。
 
+## 美国国会图书馆嘉靖本卷上起点
+
+B02 所列第一组公开影像除序与目录外，还覆盖卷上开头。已从馆方 [PDF 物理页 12](https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/18/71/8_/00/1/wdl_18718_001/wdl_18718_001.pdf#page=12) 核见右半为目录尾、左半为卷上卷首及第一篇起文。两组数字对象需接续阅读。馆藏原件的完整 PDF 字节及 22 条嘉靖本跨页定位仍待取得。本轮浏览器访问 LOC IIIF 未返回可解析清单，本机访问 LOC 文件域名仍报 DNS 错误。
+
 ## 给主线的续接入口
 
 先用 B01 的 `case_page_mapping.jsonl` 对读承应本 22 条定位；嘉靖本以 B02 登记的美国国会图书馆卷上对象补证。需要日本馆藏图像时，从对应 IIIF 清单的 `sequences[0].canvases` 依序读取 `images[0].resource["@id"]`。保存每幅的 Canvas URI、实测尺寸、字节数和 SHA-256，再标卷首、卷末和重复或缺失叶。首选以 578379 的 27 幅核一卷范围，其次处理 578375、578376 的七卷边界。
