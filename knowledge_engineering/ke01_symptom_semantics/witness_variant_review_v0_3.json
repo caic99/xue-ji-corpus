@@ -1,0 +1,435 @@
+{
+  "version": "0.3.1-witness-review",
+  "baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "source_data_blob": "c2b1e8d7742dc1ff1f9acf4075ee84b6ef839d8c",
+  "method": "Read six registered witness JSON files, match case ID and exact transcribed substring across column boundaries; preserve original frozen span. Not independent visual image adjudication or source correction.",
+  "summary": {
+    "rows": 11,
+    "unique_witness_files": 6,
+    "registered_readings_located": 11,
+    "independent_image_verified": 0,
+    "expert_accepted": 0
+  },
+  "rows": [
+    {
+      "mapping_id": "KE01-M-0008",
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "frozen_term": "兩足熱",
+      "frozen_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 8,
+          "end_exclusive": 11,
+          "quote": "兩足熱"
+        }
+      ],
+      "registered_reading": "兩足發熱",
+      "registered_witness_path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+      "registered_witness_commit": "be3391e298527799dccb4812f6e3adba85266937",
+      "registered_witness_blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+      "column_spans": [
+        {
+          "column_index": 1,
+          "start_zero_based": 7,
+          "end_exclusive": 11,
+          "location": {
+            "pdf_page": 6,
+            "page_half": "left",
+            "column_from_right": 5
+          },
+          "quote": "兩足發熱"
+        }
+      ],
+      "difference_kind": "addition",
+      "scope_note": "局部足熱，不扩展为全身发热或测量体温。",
+      "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "mapping_id": "KE01-M-0009",
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "frozen_term": "勞則足腿痠疼",
+      "frozen_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 20,
+          "end_exclusive": 26,
+          "quote": "勞則足腿痠疼"
+        }
+      ],
+      "registered_reading": "勞則足腿酸疼",
+      "registered_witness_path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+      "registered_witness_commit": "be3391e298527799dccb4812f6e3adba85266937",
+      "registered_witness_blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+      "column_spans": [
+        {
+          "column_index": 1,
+          "start_zero_based": 18,
+          "end_exclusive": 19,
+          "location": {
+            "pdf_page": 6,
+            "page_half": "left",
+            "column_from_right": 5
+          },
+          "quote": "勞"
+        },
+        {
+          "column_index": 2,
+          "start_zero_based": 0,
+          "end_exclusive": 5,
+          "location": {
+            "pdf_page": 6,
+            "page_half": "left",
+            "column_from_right": 6
+          },
+          "quote": "則足腿酸疼"
+        }
+      ],
+      "difference_kind": "glyph",
+      "scope_note": "保留劳作触发与足腿范围。",
+      "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "mapping_id": "KE01-M-0010",
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "frozen_term": "唇腫裂痛",
+      "frozen_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 31,
+          "end_exclusive": 35,
+          "quote": "唇腫裂痛"
+        }
+      ],
+      "registered_reading": "唇腫痛裂",
+      "registered_witness_path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+      "registered_witness_commit": "be3391e298527799dccb4812f6e3adba85266937",
+      "registered_witness_blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+      "column_spans": [
+        {
+          "column_index": 2,
+          "start_zero_based": 8,
+          "end_exclusive": 12,
+          "location": {
+            "pdf_page": 6,
+            "page_half": "left",
+            "column_from_right": 6
+          },
+          "quote": "唇腫痛裂"
+        }
+      ],
+      "difference_kind": "word_order",
+      "scope_note": "肿、裂、痛三表现共存；不推断发生先后。",
+      "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "mapping_id": "KE01-M-0011",
+      "case_id": "XJ-KCLY-C-H1-P012-1",
+      "frozen_term": "唇裂出血",
+      "frozen_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P012",
+          "start": 40,
+          "end_exclusive": 44,
+          "quote": "唇裂出血"
+        }
+      ],
+      "registered_reading": "唇裂血出",
+      "registered_witness_path": "research/samples/print_case_kcly_h1_p012_2026-10-28.json",
+      "registered_witness_commit": "be3391e298527799dccb4812f6e3adba85266937",
+      "registered_witness_blob": "86fe731d643a90f87cb0c4dd14b0114698ffae07",
+      "column_spans": [
+        {
+          "column_index": 2,
+          "start_zero_based": 15,
+          "end_exclusive": 19,
+          "location": {
+            "pdf_page": 6,
+            "page_half": "left",
+            "column_from_right": 6
+          },
+          "quote": "唇裂血出"
+        }
+      ],
+      "difference_kind": "word_order",
+      "scope_note": "唇裂伴出血，不推断出血原因。",
+      "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "mapping_id": "KE01-M-0050",
+      "case_id": "XJ-KCLY-C-H1-P011-1",
+      "frozen_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P011",
+          "start": 13,
+          "end_exclusive": 17,
+          "quote": "大便乾澀"
+        }
+      ],
+      "registered_reading": "大便乾澁",
+      "registered_witness_path": "research/samples/print_case_kcly_h1_p011_2026-10-28.json",
+      "registered_witness_commit": "be3391e298527799dccb4812f6e3adba85266937",
+      "registered_witness_blob": "ed974d2b96641c7b58bd6d2f2a3f46ded8824cba",
+      "column_spans": [
+        {
+          "column_index": 1,
+          "start_zero_based": 11,
+          "end_exclusive": 15,
+          "location": {
+            "pdf_page": 6,
+            "page_half": "right",
+            "column_from_right": 8
+          },
+          "quote": "大便乾澁"
+        }
+      ],
+      "difference_kind": "glyph",
+      "scope_note": "保留干涩排便描述，不自动诊断。",
+      "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "mapping_id": "KE01-M-0052",
+      "case_id": "XJ-KCLY-C-H1-P011-1",
+      "frozen_spans": [
+        {
+          "source_id": "XJ-KCLY-H1-P011",
+          "start": 68,
+          "end_exclusive": 72,
+          "quote": "小便赤澀"
+        }
+      ],
+      "registered_reading": "小便赤澁",
+      "registered_witness_path": "research/samples/print_case_kcly_h1_p011_2026-10-28.json",
+      "registered_witness_commit": "be3391e298527799dccb4812f6e3adba85266937",
+      "registered_witness_blob": "ed974d2b96641c7b58bd6d2f2a3f46ded8824cba",
+      "column_spans": [
+        {
+          "column_index": 3,
+          "start_zero_based": 17,
+          "end_exclusive": 19,
+          "location": {
+            "pdf_page": 6,
+            "page_half": "left",
+            "column_from_right": 1
+          },
+          "quote": "小便"
+        },
+        {
+          "column_index": 4,
+          "start_zero_based": 0,
+          "end_exclusive": 2,
+          "location": {
+            "pdf_page": 6,
+            "page_half": "left",
+            "column_from_right": 2
+          },
+          "quote": "赤澁"
+        }
+      ],
+      "difference_kind": "glyph",
+      "scope_note": "保留颜色和排尿涩感，不能自动等同血尿。",
+      "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "mapping_id": "KE01-M-0073",
+      "case_id": "XJ-ZTLY-C-V1-P034-1",
+      "frozen_spans": [
+        {
+          "source_id": "XJ-ZTLY-V1-P034",
+          "start": 20,
+          "end_exclusive": 26,
+          "quote": "內肉糜爛黯腫"
+        }
+      ],
+      "registered_reading": "内肉糜爛黯腫",
+      "registered_witness_path": "research/samples/print_case_ztly_v1_p034_1_2026-11-24.json",
+      "registered_witness_commit": "be3391e298527799dccb4812f6e3adba85266937",
+      "registered_witness_blob": "d124f8761e5ce53e03907ca5c2b9c296711931e0",
+      "column_spans": [
+        {
+          "column_index": 1,
+          "start_zero_based": 16,
+          "end_exclusive": 19,
+          "location": {
+            "pdf_page": 16,
+            "page_half": "left",
+            "column_from_right": 2
+          },
+          "quote": "内肉糜"
+        },
+        {
+          "column_index": 2,
+          "start_zero_based": 0,
+          "end_exclusive": 3,
+          "location": {
+            "pdf_page": 16,
+            "page_half": "left",
+            "column_from_right": 3
+          },
+          "quote": "爛黯腫"
+        }
+      ],
+      "difference_kind": "glyph",
+      "scope_note": "保留受刑创伤部位与复合描述。",
+      "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "mapping_id": "KE01-M-0084",
+      "case_id": "XJ-BYCY-C-V5-L0546",
+      "frozen_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0547",
+          "start": 0,
+          "end_exclusive": 2,
+          "quote": "頭揺"
+        }
+      ],
+      "registered_reading": "頭搖",
+      "registered_witness_path": "research/samples/djvu_cases_bycy.json",
+      "registered_witness_commit": "be3391e298527799dccb4812f6e3adba85266937",
+      "registered_witness_blob": "7e3dc8c07bea692881cff69d40aa2a0f2193e5f1",
+      "column_spans": [
+        {
+          "column_index": 2,
+          "start_zero_based": 0,
+          "end_exclusive": 2,
+          "location": {
+            "djvu_page": 71,
+            "column_from_right": 3
+          },
+          "quote": "頭搖"
+        }
+      ],
+      "difference_kind": "glyph",
+      "scope_note": "头部摇动，不自动映射特定神经系统疾病。",
+      "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "mapping_id": "KE01-M-0086",
+      "case_id": "XJ-BYCY-C-V5-L0185",
+      "frozen_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0185",
+          "start": 13,
+          "end_exclusive": 17,
+          "quote": "隂囊赤腫"
+        }
+      ],
+      "registered_reading": "陰囊赤腫",
+      "registered_witness_path": "research/samples/djvu_cases_bycy.json",
+      "registered_witness_commit": "be3391e298527799dccb4812f6e3adba85266937",
+      "registered_witness_blob": "7e3dc8c07bea692881cff69d40aa2a0f2193e5f1",
+      "column_spans": [
+        {
+          "column_index": 1,
+          "start_zero_based": 13,
+          "end_exclusive": 17,
+          "location": {
+            "djvu_page": 26,
+            "column_from_right": 1
+          },
+          "quote": "陰囊赤腫"
+        }
+      ],
+      "difference_kind": "glyph",
+      "scope_note": "阴囊红肿，不推断感染。",
+      "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "mapping_id": "KE01-M-0103",
+      "case_id": "XJ-LYJY-C-V1-P081",
+      "frozen_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P081",
+          "start": 28,
+          "end_exclusive": 32,
+          "quote": "內熱體倦"
+        }
+      ],
+      "registered_reading": "内熱體倦",
+      "registered_witness_path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P081.json",
+      "registered_witness_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "registered_witness_blob": "d231a78753fe43f836fa52998655a06f73b9fe7d",
+      "column_spans": [
+        {
+          "column_index": 2,
+          "start_zero_based": 4,
+          "end_exclusive": 8,
+          "location": {
+            "pdf_page": 32,
+            "page_half": "right",
+            "column_from_right": 9
+          },
+          "quote": "内熱體倦"
+        }
+      ],
+      "difference_kind": "glyph",
+      "scope_note": "内热与体倦复合描述，不推断证候或客观体温。",
+      "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    },
+    {
+      "mapping_id": "KE01-M-0107",
+      "case_id": "XJ-LYJY-C-V1-P086",
+      "frozen_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P086",
+          "start": 3,
+          "end_exclusive": 7,
+          "quote": "懷抱久郁"
+        }
+      ],
+      "registered_reading": "懷抱久鬱",
+      "registered_witness_path": "research/case_image_reviews/LYJY/XJ-LYJY-C-V1-P086.json",
+      "registered_witness_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+      "registered_witness_blob": "2e2b4fe4cea38b375d14de6a91b9b2c8c8093146",
+      "column_spans": [
+        {
+          "column_index": 1,
+          "start_zero_based": 3,
+          "end_exclusive": 7,
+          "location": {
+            "pdf_page": 33,
+            "page_half": "left",
+            "column_from_right": 4
+          },
+          "quote": "懷抱久鬱"
+        }
+      ],
+      "difference_kind": "glyph",
+      "scope_note": "长期郁结的历史表达，不等同现代精神科诊断。",
+      "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
+      "default_retrieval": false,
+      "research_candidate": false,
+      "clinical_use_eligible": false
+    }
+  ]
+}
