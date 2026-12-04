@@ -1,0 +1,467 @@
+{
+  "version": "0.4.2-chp-definition-evidence",
+  "date": "2026-12-04",
+  "source_workflow": {
+    "run_id": 47295230636,
+    "job_id": 144913025981,
+    "workflow_commit": "baf42120bad40f6b20ef632fa19c985e77c14351",
+    "artifact_id": 15821854917
+  },
+  "policy": {
+    "clinical_use": false,
+    "default_reasoning": false,
+    "historical_identity_resolution": false,
+    "full_text_redistributed": false,
+    "manual_field_review_pending": true
+  },
+  "records": [
+    {
+      "id": "KE03-MOD-CHP-01",
+      "concept_id": "KE03-H-0041",
+      "modern_name": "陈皮",
+      "relation_to_historical_concept": "exact_modern_name_only",
+      "authority": "国家药典委员会",
+      "edition": "2025年版一部",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=293",
+      "section": "药材定义（性状之前）",
+      "family_as_extracted": "芸香科",
+      "part_tokens": [
+        "干燥成熟果皮"
+      ],
+      "processing_or_specification_tokens": [
+        "栽培变种",
+        "广陈皮",
+        "晒干",
+        "低温干燥"
+      ],
+      "scientific_name_as_printed": null,
+      "scientific_name_status": "not_extracted_requires_definition_review",
+      "visible_chars": 2949,
+      "section_markers": {
+        "性状": true,
+        "鉴别": true,
+        "检查": true,
+        "含量测定": true,
+        "饮片": true
+      },
+      "source_run": 47295230636,
+      "source_job": 144913025981,
+      "verification": "official_ui_automated_definition_token_candidate_manual_field_review_pending",
+      "rights": "仅独立事实和官方链接；全文未复制；再分发/商业权利未确认",
+      "historical_identity": "unconfirmed",
+      "clinical_use": false,
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-MOD-CHP-02",
+      "concept_id": "KE03-H-0042",
+      "modern_name": "五味子",
+      "relation_to_historical_concept": "exact_modern_name_only",
+      "authority": "国家药典委员会",
+      "edition": "2025年版一部",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=96",
+      "section": "药材定义（性状之前）",
+      "family_as_extracted": "木兰科",
+      "part_tokens": [
+        "干燥成熟果实"
+      ],
+      "processing_or_specification_tokens": [
+        "晒干",
+        "蒸"
+      ],
+      "scientific_name_as_printed": null,
+      "scientific_name_status": "not_extracted_requires_definition_review",
+      "visible_chars": 1849,
+      "section_markers": {
+        "性状": true,
+        "鉴别": true,
+        "检查": true,
+        "含量测定": true,
+        "饮片": true
+      },
+      "source_run": 47295230636,
+      "source_job": 144913025981,
+      "verification": "official_ui_automated_definition_token_candidate_manual_field_review_pending",
+      "rights": "仅独立事实和官方链接；全文未复制；再分发/商业权利未确认",
+      "historical_identity": "unconfirmed",
+      "clinical_use": false,
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-MOD-CHP-03",
+      "concept_id": "KE03-H-0042",
+      "modern_name": "南五味子",
+      "relation_to_historical_concept": "differential_comparator_only",
+      "authority": "国家药典委员会",
+      "edition": "2025年版一部",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=381",
+      "section": "药材定义（性状之前）",
+      "family_as_extracted": "木兰科",
+      "part_tokens": [
+        "干燥成熟果实"
+      ],
+      "processing_or_specification_tokens": [
+        "晒干"
+      ],
+      "scientific_name_as_printed": null,
+      "scientific_name_status": "not_extracted_requires_definition_review",
+      "visible_chars": 1504,
+      "section_markers": {
+        "性状": true,
+        "鉴别": true,
+        "检查": true,
+        "含量测定": true,
+        "饮片": true
+      },
+      "source_run": 47295230636,
+      "source_job": 144913025981,
+      "verification": "official_ui_automated_definition_token_candidate_manual_field_review_pending",
+      "rights": "仅独立事实和官方链接；全文未复制；再分发/商业权利未确认",
+      "historical_identity": "unconfirmed",
+      "clinical_use": false,
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-MOD-CHP-04",
+      "concept_id": "KE03-H-0043",
+      "modern_name": "肉桂",
+      "relation_to_historical_concept": "exact_modern_name_only",
+      "authority": "国家药典委员会",
+      "edition": "2025年版一部",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=209",
+      "section": "药材定义（性状之前）",
+      "family_as_extracted": "樟科",
+      "part_tokens": [
+        "干燥树皮"
+      ],
+      "processing_or_specification_tokens": [
+        "阴干"
+      ],
+      "scientific_name_as_printed": null,
+      "scientific_name_status": "not_extracted_requires_definition_review",
+      "visible_chars": 1636,
+      "section_markers": {
+        "性状": true,
+        "鉴别": true,
+        "检查": true,
+        "含量测定": true,
+        "饮片": true
+      },
+      "source_run": 47295230636,
+      "source_job": 144913025981,
+      "verification": "official_ui_automated_definition_token_candidate_manual_field_review_pending",
+      "rights": "仅独立事实和官方链接；全文未复制；再分发/商业权利未确认",
+      "historical_identity": "unconfirmed",
+      "clinical_use": false,
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-MOD-CHP-05",
+      "concept_id": "KE03-H-0044",
+      "modern_name": "泽泻",
+      "relation_to_historical_concept": "exact_modern_name_only",
+      "authority": "国家药典委员会",
+      "edition": "2025年版一部",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=355",
+      "section": "药材定义（性状之前）",
+      "family_as_extracted": "泽泻科",
+      "part_tokens": [
+        "干燥块茎"
+      ],
+      "processing_or_specification_tokens": [],
+      "scientific_name_as_printed": null,
+      "scientific_name_status": "not_extracted_requires_definition_review",
+      "visible_chars": 1961,
+      "section_markers": {
+        "性状": true,
+        "鉴别": true,
+        "检查": true,
+        "含量测定": true,
+        "饮片": true
+      },
+      "source_run": 47295230636,
+      "source_job": 144913025981,
+      "verification": "official_ui_automated_definition_token_candidate_manual_field_review_pending",
+      "rights": "仅独立事实和官方链接；全文未复制；再分发/商业权利未确认",
+      "historical_identity": "unconfirmed",
+      "clinical_use": false,
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-MOD-CHP-06",
+      "concept_id": "KE03-H-0045",
+      "modern_name": "山药",
+      "relation_to_historical_concept": "exact_modern_name_only",
+      "authority": "国家药典委员会",
+      "edition": "2025年版一部",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=39",
+      "section": "药材定义（性状之前）",
+      "family_as_extracted": "薯蓣科",
+      "part_tokens": [
+        "干燥根茎"
+      ],
+      "processing_or_specification_tokens": [
+        "晒干"
+      ],
+      "scientific_name_as_printed": null,
+      "scientific_name_status": "not_extracted_requires_definition_review",
+      "visible_chars": 1595,
+      "section_markers": {
+        "性状": true,
+        "鉴别": true,
+        "检查": true,
+        "含量测定": false,
+        "饮片": true
+      },
+      "source_run": 47295230636,
+      "source_job": 144913025981,
+      "verification": "official_ui_automated_definition_token_candidate_manual_field_review_pending",
+      "rights": "仅独立事实和官方链接；全文未复制；再分发/商业权利未确认",
+      "historical_identity": "unconfirmed",
+      "clinical_use": false,
+      "default_reasoning": false
+    },
+    {
+      "id": "KE03-MOD-CHP-07",
+      "concept_id": "KE03-H-0046",
+      "modern_name": "山茱萸",
+      "relation_to_historical_concept": "exact_modern_name_only",
+      "authority": "国家药典委员会",
+      "edition": "2025年版一部",
+      "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=38",
+      "section": "药材定义（性状之前）",
+      "family_as_extracted": "山茱萸科",
+      "part_tokens": [
+        "成熟果肉"
+      ],
+      "processing_or_specification_tokens": [],
+      "scientific_name_as_printed": null,
+      "scientific_name_status": "not_extracted_requires_definition_review",
+      "visible_chars": 2017,
+      "section_markers": {
+        "性状": true,
+        "鉴别": true,
+        "检查": true,
+        "含量测定": true,
+        "饮片": true
+      },
+      "source_run": 47295230636,
+      "source_job": 144913025981,
+      "verification": "official_ui_automated_definition_token_candidate_manual_field_review_pending",
+      "rights": "仅独立事实和官方链接；全文未复制；再分发/商业权利未确认",
+      "historical_identity": "unconfirmed",
+      "clinical_use": false,
+      "default_reasoning": false
+    }
+  ],
+  "raw_extraction_report": {
+    "edition": "2025一部",
+    "entries": [
+      {
+        "name": "陈皮",
+        "status": "official_definition_factual_tokens_extracted",
+        "historical_identity": "unconfirmed",
+        "clinical_use": false,
+        "default_reasoning": false,
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=293",
+        "title": "中华人民共和国药典",
+        "visible_chars": 2949,
+        "section_markers": {
+          "性状": true,
+          "鉴别": true,
+          "检查": true,
+          "含量测定": true,
+          "饮片": true
+        },
+        "family_tokens": [
+          "本品为芸香科"
+        ],
+        "taxon_binomial_tokens": [],
+        "part_tokens": [
+          "干燥成熟果皮"
+        ],
+        "qualifier_tokens": [
+          "栽培变种",
+          "广陈皮",
+          "晒干",
+          "低温干燥"
+        ],
+        "definition_marker": true
+      },
+      {
+        "name": "五味子",
+        "status": "official_definition_factual_tokens_extracted",
+        "historical_identity": "unconfirmed",
+        "clinical_use": false,
+        "default_reasoning": false,
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=96",
+        "title": "中华人民共和国药典",
+        "visible_chars": 1849,
+        "section_markers": {
+          "性状": true,
+          "鉴别": true,
+          "检查": true,
+          "含量测定": true,
+          "饮片": true
+        },
+        "family_tokens": [
+          "本品为木兰科"
+        ],
+        "taxon_binomial_tokens": [],
+        "part_tokens": [
+          "干燥成熟果实"
+        ],
+        "qualifier_tokens": [
+          "晒干",
+          "蒸"
+        ],
+        "definition_marker": true
+      },
+      {
+        "name": "南五味子",
+        "status": "official_definition_factual_tokens_extracted",
+        "historical_identity": "unconfirmed",
+        "clinical_use": false,
+        "default_reasoning": false,
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=381",
+        "title": "中华人民共和国药典",
+        "visible_chars": 1504,
+        "section_markers": {
+          "性状": true,
+          "鉴别": true,
+          "检查": true,
+          "含量测定": true,
+          "饮片": true
+        },
+        "family_tokens": [
+          "本品为木兰科"
+        ],
+        "taxon_binomial_tokens": [],
+        "part_tokens": [
+          "干燥成熟果实"
+        ],
+        "qualifier_tokens": [
+          "晒干"
+        ],
+        "definition_marker": true
+      },
+      {
+        "name": "肉桂",
+        "status": "official_definition_factual_tokens_extracted",
+        "historical_identity": "unconfirmed",
+        "clinical_use": false,
+        "default_reasoning": false,
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=209",
+        "title": "中华人民共和国药典",
+        "visible_chars": 1636,
+        "section_markers": {
+          "性状": true,
+          "鉴别": true,
+          "检查": true,
+          "含量测定": true,
+          "饮片": true
+        },
+        "family_tokens": [
+          "本品为樟科"
+        ],
+        "taxon_binomial_tokens": [],
+        "part_tokens": [
+          "干燥树皮"
+        ],
+        "qualifier_tokens": [
+          "阴干"
+        ],
+        "definition_marker": true
+      },
+      {
+        "name": "泽泻",
+        "status": "official_definition_factual_tokens_extracted",
+        "historical_identity": "unconfirmed",
+        "clinical_use": false,
+        "default_reasoning": false,
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=355",
+        "title": "中华人民共和国药典",
+        "visible_chars": 1961,
+        "section_markers": {
+          "性状": true,
+          "鉴别": true,
+          "检查": true,
+          "含量测定": true,
+          "饮片": true
+        },
+        "family_tokens": [
+          "本品为泽泻科"
+        ],
+        "taxon_binomial_tokens": [],
+        "part_tokens": [
+          "干燥块茎"
+        ],
+        "qualifier_tokens": [],
+        "definition_marker": true
+      },
+      {
+        "name": "山药",
+        "status": "official_definition_factual_tokens_extracted",
+        "historical_identity": "unconfirmed",
+        "clinical_use": false,
+        "default_reasoning": false,
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=39",
+        "title": "中华人民共和国药典",
+        "visible_chars": 1595,
+        "section_markers": {
+          "性状": true,
+          "鉴别": true,
+          "检查": true,
+          "含量测定": false,
+          "饮片": true
+        },
+        "family_tokens": [
+          "本品为薯蓣科"
+        ],
+        "taxon_binomial_tokens": [],
+        "part_tokens": [
+          "干燥根茎"
+        ],
+        "qualifier_tokens": [
+          "晒干"
+        ],
+        "definition_marker": true
+      },
+      {
+        "name": "山茱萸",
+        "status": "official_definition_factual_tokens_extracted",
+        "historical_identity": "unconfirmed",
+        "clinical_use": false,
+        "default_reasoning": false,
+        "url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=38",
+        "title": "中华人民共和国药典",
+        "visible_chars": 2017,
+        "section_markers": {
+          "性状": true,
+          "鉴别": true,
+          "检查": true,
+          "含量测定": true,
+          "饮片": true
+        },
+        "family_tokens": [
+          "本品为山茱萸科"
+        ],
+        "taxon_binomial_tokens": [],
+        "part_tokens": [
+          "成熟果肉"
+        ],
+        "qualifier_tokens": [],
+        "definition_marker": true
+      }
+    ],
+    "full_text_redistributed": false,
+    "rights_verified": false,
+    "manual_field_review_pending": true
+  },
+  "limitations": [
+    "拉丁双名未提取；空字段不能以香港标准推定",
+    "自动词元提取不是逐字人工核验；初加工/规格词不等于完整加工方法",
+    "未核2025版后续勘误或增补",
+    "南五味子仅现代对照，不登记历史五味子同义关系"
+  ]
+}
