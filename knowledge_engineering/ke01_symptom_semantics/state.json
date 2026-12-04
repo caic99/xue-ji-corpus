@@ -35,7 +35,7 @@
     "isolated_ci_run": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/46919784684",
     "isolated_ci_status": "completed",
     "isolated_ci_conclusion": "success",
-    "schema_validation": "custom keyword checks passed; independent Draft202012Validator CI queued",
+    "schema_validation": "Draft202012Validator.check_schema and validate(data) passed in run 47309733286; subsequent overlay witness field check failed and repaired; rerun pending",
     "latest_verified_upstream_head": "965a3d1201ce91ea522140e74d33f4692b496235",
     "latest_verified_upstream_workflow": "validate-corpus: completed/success",
     "pinned_to_head_delta": "CHECKPOINT.md, README.md, state.json, registered_witness_check_v0_3.json only; consolidated data and validators unchanged; witness JSON not covered by pinned CI",
@@ -43,7 +43,7 @@
     "last_data_validator_commit": "80b8322aaeb993b3e1613b7d824ada09aac6e627"
   },
   "next": [
-    "check run 47309733286 for actual schema and overlay validation; repair failures before marking pass",
+    "check run 47309998998 for repaired overlay validation; prior schema validation itself passed; repair any remaining failures",
     "continue full-case semantic review from XJ-LYJY-C-V1-P072 or next unreviewed row in candidate file; preserve existing overlay IDs and exact source spans",
     "review remaining 52 no-hit cases and extract independent candidate expressions; adjudicate 11 witness variants from actual images",
     "independent context evaluation and lexicon expansion toward 300+, expert review before admissions"
@@ -102,9 +102,9 @@
     "expert_accepted": 0,
     "mapping_count_unchanged": 109,
     "validation_script": "validate_continuation02.py",
-    "data_validation_target": "06669a701325a6af51a24791f3c5cd7b10f6a06c",
-    "validation_workflow_commit": "77531d479c3d68ff5c70500e5f179bf294ff3dd6",
-    "validation_run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47309733286",
+    "data_validation_target": "3408a93011086a0853c7b99552f0dfce69302070",
+    "validation_workflow_commit": "766dd5cf3b06fc613554eea62dbb7234eaad03fe",
+    "validation_run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47309998998",
     "validation_run_status": "queued",
     "validation_run_conclusion": null,
     "remote_readback_schema_keyword_subset": {
@@ -112,6 +112,17 @@
       "errors": 0,
       "implementation": "custom JS subset only; not independent JSON Schema validator"
     },
-    "scope": "Model full-case review, not independent expert gold; new candidates not mappings; no automatic admission"
+    "scope": "Model full-case review, not independent expert gold; new candidates not mappings; no automatic admission",
+    "first_validation_run": {
+      "url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47309733286",
+      "status": "completed",
+      "conclusion": "failure",
+      "schema_step_result": "schema and consolidated data valid (confirmed in log); failure later in witness row check",
+      "failure": "KeyError frozen_term: 7 rows lacked convenience field; 7 mappings lack evidence.raw_attested; derive from authoritative ancient_terms and verify exact raw spans",
+      "fix_commits": [
+        "0b27e39acbdef73979c19dff919a56e609fc5d28",
+        "3408a93011086a0853c7b99552f0dfce69302070"
+      ]
+    }
   }
 }
