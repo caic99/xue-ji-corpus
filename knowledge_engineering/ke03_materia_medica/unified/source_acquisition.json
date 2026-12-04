@@ -13,14 +13,14 @@
     "launch_notice": "https://www.cpi.ac.cn/zx/xyzl/202607/t20260728_430340.html",
     "effective_date": "2025-10-01",
     "announcement": "https://app.www.gov.cn/govdata/gov/202503/26/525844/article.html",
-    "status": "official_portal_html_retrieved_monographs_not_verified",
+    "status": "official_monograph_ui_access_restored_source_fact_review_pending",
     "access_test": "web reader returns zero readable lines; search index confirms 陈皮 title only; free consultation does not imply bulk reuse",
     "queue": [
       {
         "concept_id": "KE03-H-0041",
         "name": "陈皮",
         "entry_verified": false,
-        "monograph_url": null,
+        "monograph_url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=293",
         "source_excerpt": null,
         "rights_verified": false
       },
@@ -77,9 +77,13 @@
       "status": "homepage_only"
     },
     "browser_probe": {
-      "run_id": 47294145771,
-      "status": "runner_browser_install_failure_before_page_access",
-      "error": "Playwright does not support chromium on ubuntu26.04-x64"
+      "run_id": 47294634140,
+      "status": "entry_ui_opened",
+      "runner": "ubuntu-24.04",
+      "prior_failure": "Playwright 1.51.0 unsupported on ubuntu26.04-x64",
+      "entry_url": "https://2025.chp.org.cn/#/item?bookId=1&entryId=293",
+      "visible_chars": 2949,
+      "report": "unified/acquisition_run_47294634140.json"
     }
   },
   "historical_witnesses": [
@@ -217,6 +221,40 @@
           }
         ],
         "artifact_expires": "2027-03-04T08:02:50Z"
+      },
+      "directory_visual_review": {
+        "reviewer": "model_visual_review_of_retrieved_original_images",
+        "review_date": "2026-12-04",
+        "artifact_id": 15821132058,
+        "zip_sha256": "f8588953a5d36b47924db826a653175f0ad4f2ac74f97c4d25dc9712f443dd7c",
+        "all_four_image_sha256_matched": true,
+        "observations": [
+          {
+            "page": 1,
+            "scope": "cover",
+            "observed": "本草綱目 三十四"
+          },
+          {
+            "page": 2,
+            "scope": "volume directory start",
+            "observed": "本草綱目木部目錄第三十四卷"
+          },
+          {
+            "page": 3,
+            "scope": "directory only",
+            "canvas": "https://catalog.lib.kyushu-u.ac.jp/image/4491619/canvas/p3",
+            "image_sha256": "f4c796dd52e12c7c225edef168128bc48cc2eba24733cfcc8859225306ed67af",
+            "location": "左半葉香木類目錄；桂、本經",
+            "observed": "木之一 香木類三十五種；桂 本經"
+          },
+          {
+            "page": 70,
+            "scope": "back cover",
+            "observed": "封底"
+          }
+        ],
+        "body_definition_verified": false,
+        "clinical_use": false
       }
     },
     {
@@ -328,6 +366,19 @@
       "monograph_verified": 0,
       "visual_review": 0,
       "artifact_id": 15821132058
+    },
+    {
+      "run_id": 47294634140,
+      "report": "unified/acquisition_run_47294634140.json",
+      "status": "completed_success",
+      "monograph_ui_opened": 1,
+      "monograph_verified": 0
+    },
+    {
+      "run_id": 47295230636,
+      "workflow_commit": "baf42120bad40f6b20ef632fa19c985e77c14351",
+      "status": "queued_at_checkpoint",
+      "scope": "six priority official monographs plus 南五味子 comparator, Kyushu pages 4–16, NLC12210 volume one PDF"
     }
   ]
 }
