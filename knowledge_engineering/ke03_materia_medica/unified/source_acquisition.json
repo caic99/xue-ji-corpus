@@ -13,7 +13,7 @@
     "launch_notice": "https://www.cpi.ac.cn/zx/xyzl/202607/t20260728_430340.html",
     "effective_date": "2025-10-01",
     "announcement": "https://app.www.gov.cn/govdata/gov/202503/26/525844/article.html",
-    "status": "official_free_query_confirmed_text_not_retrieved",
+    "status": "official_portal_html_retrieved_monographs_not_verified",
     "access_test": "web reader returns zero readable lines; search index confirms 陈皮 title only; free consultation does not imply bulk reuse",
     "queue": [
       {
@@ -69,7 +69,13 @@
       "南五味子",
       "广陈皮（核对品名及分项，不预设为独立条目）"
     ],
-    "next_action": "通过官方网页正常检索或正版纸本/机构馆藏核对正文与勘误；记录版次、条目定位、独立事实摘要、权利范围；不得绕过访问控制"
+    "next_action": "通过官方网页正常检索或正版纸本/机构馆藏核对正文与勘误；记录版次、条目定位、独立事实摘要、权利范围；不得绕过访问控制",
+    "remote_retrieval": {
+      "run_id": 47292283489,
+      "bytes": 1086,
+      "sha256": "f052cbaafe593aa46a7090de34ccbfc4f70fc6d8e7c9987334c1b8ad5372303e",
+      "status": "homepage_only"
+    }
   },
   "historical_witnesses": [
     {
@@ -84,9 +90,16 @@
       "reported_sha1": "0ac7999bce376c03d5777951b7d16dcba7db849c",
       "local_sha256": null,
       "rights": "Commons PD-scan/PDM; original institution terms separately review",
-      "status": "catalogue_and_mirror_metadata_read_asset_fetch_failed",
+      "status": "catalogue_and_mirror_metadata_read_remote_http_404",
       "page_locator": null,
-      "scope": "優先卷一合藥分劑等及各藥條；不可將冊數等同該PDF所含卷數"
+      "scope": "優先卷一合藥分劑等及各藥條；不可將冊數等同該PDF所含卷數",
+      "remote_retrieval": {
+        "run_id": 47292283489,
+        "status": "not_retrieved",
+        "sha256": null,
+        "bytes": 0,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "id": "KE03-W-NLC18358",
@@ -98,9 +111,16 @@
       "reported_pages": 53,
       "local_sha256": null,
       "rights": "Commons PD-scan, 水印保留；馆方条件待核",
-      "status": "mirror_metadata_read_asset_fetch_failed",
+      "status": "catalogue_and_mirror_metadata_read_remote_http_404",
       "page_locator": null,
-      "scope": "第一冊为卷二，不能作卷一证据"
+      "scope": "第一冊为卷二，不能作卷一证据",
+      "remote_retrieval": {
+        "run_id": 47292283489,
+        "status": "not_retrieved",
+        "sha256": null,
+        "bytes": 0,
+        "error": "HTTP Error 404: Not Found"
+      }
     },
     {
       "id": "KE03-W-KYU4491619",
@@ -111,9 +131,16 @@
       "asset_url": "https://catalog.lib.kyushu-u.ac.jp/image/manifest/1/820/4491619.json",
       "local_sha256": null,
       "rights": "NDL书目登记 public domain；馆方具体引用条件另核",
-      "status": "catalogue_read_iiif_manifest_fetch_failed",
+      "status": "iiif_manifest_bytes_verified_no_image_review",
       "page_locator": null,
-      "scope": "桂、桂心；后出比较见证"
+      "scope": "桂、桂心；后出比较见证",
+      "remote_retrieval": {
+        "run_id": 47292283489,
+        "status": "iiif_manifest_bytes_verified_no_image_review",
+        "sha256": "a71a553eac197fdd55fb47624a9ac292108284182505113d0278afdc6de85115",
+        "bytes": 70160,
+        "canvases": 70
+      }
     },
     {
       "id": "KE03-W-CADAL06048808",
@@ -126,9 +153,16 @@
       "reported_pages": 152,
       "local_sha256": null,
       "rights": "影印来源明确，具体再分发条款待核",
-      "status": "metadata_and_low_quality_ocr_read_pdf_fetch_failed",
+      "status": "pdf_bytes_verified_not_visually_reviewed",
       "page_locator": null,
-      "scope": "桂、桂心；后出比较见证；OCR不能代替书影"
+      "scope": "桂、桂心；后出比较见证；OCR不能代替书影",
+      "remote_retrieval": {
+        "run_id": 47292283489,
+        "status": "pdf_bytes_verified_not_visually_reviewed",
+        "sha256": "df856603704fe83c4403e55f9bf412798ba8d4ac86157f03164cd47e4027ffbc",
+        "bytes": 7192716,
+        "pdf_pages": 152
+      }
     },
     {
       "id": "KE03-W-NDL2556201",
@@ -143,6 +177,19 @@
       "status": "mirror_metadata_read_asset_not_retrieved",
       "page_locator": null,
       "scope": "桂、桂心；核查卷34边界，后出比较见证"
+    },
+    {
+      "id": "KE03-W-NLC12210-V1",
+      "title": "經史證類大觀本草 卷一",
+      "holder": "中国国家图书馆",
+      "edition": "元大德六年宗文书院刊本，善本12210，32册影像序列的第2册",
+      "mirror": "https://commons.wikimedia.org/wiki/File:NLC892-412004000784-402251_經史證類大觀本草_三十一卷_宗文書院元大德六年刻本_第2冊.pdf",
+      "reported_pages": 33,
+      "local_sha256": null,
+      "page_locator": null,
+      "rights": "Commons PD-scan/PDM; item-specific original institution terms pending",
+      "status": "metadata_read_alternative_witness_fetch_pending",
+      "scope": "卷之一；与残本18358不同，不互换页码"
     }
   ],
   "historical_tasks": [
@@ -175,5 +222,22 @@
       "target": "卷一相关条及各味本草条；确认卷页并逐字核验"
     }
   ],
-  "verified_scan_spans": 0
+  "verified_scan_spans": 0,
+  "remote_runs": [
+    {
+      "run_id": 47292283489,
+      "report": "unified/acquisition_run_47292283489.json",
+      "status": "completed",
+      "pdf_verified": 1,
+      "iiif_manifest_verified": 1,
+      "monograph_verified": 0,
+      "visual_review": 0
+    },
+    {
+      "run_id": 47294145771,
+      "workflow_commit": "2709709f140ae58f23caac68bbfdf9a6a81de0d1",
+      "status": "in_progress_at_checkpoint",
+      "scope": "Commons public imageinfo and alternative NLC12210 vol1, Kyushu samples, CADAL text layer candidate pages, CHP public reader UI"
+    }
+  ]
 }
