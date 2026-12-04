@@ -1,0 +1,1485 @@
+{
+  "version": "0.3.1-nohit-pilot",
+  "batch": 1,
+  "baseline": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "candidate_blob": "93ae800c29ff683ac5f6d8365ae8fc81f6d5dace",
+  "source_revision": "25de288151fa0455c67c24f1e128fd5f0ad397e8",
+  "method": "Read full frozen case body of first 15 previously unreviewed no-hit cases; exact Unicode source offsets, retain cross-line spans and case boundaries. Selected expressions not exhaustive; historical signs and uncertain descriptors not approved mappings; context-only excluded. No expert adjudication.",
+  "summary": {
+    "cases": 15,
+    "by_book": {
+      "LYJY": 6,
+      "BYCY": 9
+    },
+    "candidate_occurrences": 46,
+    "descriptive_candidate_occurrences": 38,
+    "distinct_descriptive_quotes": 35,
+    "context_only_occurrences": 8,
+    "kinds": {
+      "descriptive_uncertain": 9,
+      "symptom": 28,
+      "attribute": 4,
+      "hypothetical": 1,
+      "outcome": 3,
+      "historical_sign": 1
+    },
+    "cross_source_candidates": 1
+  },
+  "rows": [
+    {
+      "case_id": "XJ-LYJY-C-V1-P100",
+      "work_id": "LYJY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V1-P100",
+          "start": 0,
+          "end_exclusive": 41,
+          "source_status": "source_research_with_caveats",
+          "section": "類症治驗",
+          "volume": "上卷"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-01-01",
+          "quote": "身如丹毒",
+          "label": "体表表现如古称丹毒；比况，形态未详",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P100",
+              "start": 3,
+              "end_exclusive": 7,
+              "quote": "身如丹毒"
+            }
+          ],
+          "kind": "descriptive_uncertain",
+          "assertion": "uncertain_semantic_scope",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-01-02",
+          "quote": "搔破如癘",
+          "label": "搔抓破损，外观如古称癘；不诊断麻风",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P100",
+              "start": 8,
+              "end_exclusive": 12,
+              "quote": "搔破如癘"
+            }
+          ],
+          "kind": "descriptive_uncertain",
+          "assertion": "uncertain_semantic_scope",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-01-03",
+          "quote": "熱渴",
+          "label": "热感及口渴；未测体温",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P100",
+              "start": 13,
+              "end_exclusive": 15,
+              "quote": "熱渴"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-01-04",
+          "quote": "頭暈",
+          "label": "头晕；不区分眩晕与头昏",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P100",
+              "start": 15,
+              "end_exclusive": 17,
+              "quote": "頭暈"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-01-05",
+          "quote": "日晡益甚",
+          "label": "下午加重，具体所指症状不明",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V1-P100",
+              "start": 18,
+              "end_exclusive": 22,
+              "quote": "日晡益甚"
+            }
+          ],
+          "kind": "attribute",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "context_only",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "与P045叙事相似，标记潜在近重复；不能认定同一患者。",
+      "near_duplicate_group": "KE01-NH-SIM-01",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V2-P023",
+      "work_id": "LYJY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V2-P023",
+          "start": 0,
+          "end_exclusive": 73,
+          "source_status": "source_research_with_caveats",
+          "section": "續治諸症",
+          "volume": "中卷"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-02-01",
+          "quote": "遍身發癗",
+          "label": "全身出现古称癗的皮肤表现；癗字词义待核，不等同风团",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P023",
+              "start": 3,
+              "end_exclusive": 7,
+              "quote": "遍身發癗"
+            }
+          ],
+          "kind": "descriptive_uncertain",
+          "assertion": "uncertain_semantic_scope",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-02-02",
+          "quote": "日晡益甚",
+          "label": "后续发作下午加重，具体表现未明",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P023",
+              "start": 48,
+              "end_exclusive": 52,
+              "quote": "日晡益甚"
+            }
+          ],
+          "kind": "attribute",
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "context_only",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "保留观察描述，不推断现代诊断或病机。",
+      "near_duplicate_group": null,
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V2-P036",
+      "work_id": "LYJY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V2-P036",
+          "start": 0,
+          "end_exclusive": 158,
+          "source_status": "source_research_with_caveats",
+          "section": "續治諸症",
+          "volume": "中卷"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-03-01",
+          "quote": "患處焮腫",
+          "label": "患处焮热样肿胀",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P036",
+              "start": 21,
+              "end_exclusive": 25,
+              "quote": "患處焮腫"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-03-02",
+          "quote": "經水兩三月一行",
+          "label": "月经约两三个月一次；不推断病因",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P036",
+              "start": 26,
+              "end_exclusive": 33,
+              "quote": "經水兩三月一行"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-03-03",
+          "quote": "筋脈拘急",
+          "label": "医者预言必然出现，不是此处已经观察到的事实",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P036",
+              "start": 52,
+              "end_exclusive": 56,
+              "quote": "筋脈拘急"
+            }
+          ],
+          "kind": "hypothetical",
+          "assertion": "hypothetical",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "context_only",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-03-04",
+          "quote": "身起白屑",
+          "label": "体表出现白色皮屑",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P036",
+              "start": 66,
+              "end_exclusive": 70,
+              "quote": "身起白屑"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-03-05",
+          "quote": "四肢拳攣",
+          "label": "四肢屈曲拘挛",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P036",
+              "start": 71,
+              "end_exclusive": 75,
+              "quote": "四肢拳攣"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-03-06",
+          "quote": "瘡靨脫落",
+          "label": "疮靥脱落的转归记录，不独立作为初诊症状",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P036",
+              "start": 147,
+              "end_exclusive": 151,
+              "quote": "瘡靨脫落"
+            }
+          ],
+          "kind": "outcome",
+          "assertion": "resolved_or_improved",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "context_only",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "疾病标签白癜風、大麻風不转换为现代诊断。筋脉拘急为医者预言，四肢拳攣才是实际后续记录。",
+      "near_duplicate_group": null,
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V2-P045",
+      "work_id": "LYJY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V2-P045",
+          "start": 0,
+          "end_exclusive": 53,
+          "source_status": "source_research_with_caveats",
+          "section": "續治諸症",
+          "volume": "中卷"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-04-01",
+          "quote": "身如丹毒",
+          "label": "体表表现如古称丹毒；比况，不直接诊断",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P045",
+              "start": 3,
+              "end_exclusive": 7,
+              "quote": "身如丹毒"
+            }
+          ],
+          "kind": "descriptive_uncertain",
+          "assertion": "uncertain_semantic_scope",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-04-02",
+          "quote": "搔破淋漓",
+          "label": "搔抓破损后液体淋漓，性质未明",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P045",
+              "start": 8,
+              "end_exclusive": 12,
+              "quote": "搔破淋漓"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-04-03",
+          "quote": "熱渴",
+          "label": "热感及口渴；未测体温",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P045",
+              "start": 13,
+              "end_exclusive": 15,
+              "quote": "熱渴"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-04-04",
+          "quote": "頭眩",
+          "label": "头眩；与头晕相关但不强制等义",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P045",
+              "start": 15,
+              "end_exclusive": 17,
+              "quote": "頭眩"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-04-05",
+          "quote": "日晡益甚",
+          "label": "下午加重，具体所指症状不明",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P045",
+              "start": 18,
+              "end_exclusive": 22,
+              "quote": "日晡益甚"
+            }
+          ],
+          "kind": "attribute",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "context_only",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "与P100叙事相似，保留两案来源，评测时避免跨训练/测试泄漏。",
+      "near_duplicate_group": "KE01-NH-SIM-01",
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V2-P046",
+      "work_id": "LYJY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V2-P046",
+          "start": 0,
+          "end_exclusive": 92,
+          "source_status": "source_research_with_caveats",
+          "section": "續治諸症",
+          "volume": "中卷"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-05-01",
+          "quote": "破而出水",
+          "label": "患处破损并流出液体",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P046",
+              "start": 14,
+              "end_exclusive": 18,
+              "quote": "破而出水"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-05-02",
+          "quote": "煩渴",
+          "label": "烦渴，保留复合描述",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P046",
+              "start": 19,
+              "end_exclusive": 21,
+              "quote": "煩渴"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-05-03",
+          "quote": "頭暈",
+          "label": "头晕",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P046",
+              "start": 21,
+              "end_exclusive": 23,
+              "quote": "頭暈"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-05-04",
+          "quote": "六脈洪數",
+          "label": "历史脉象记录；不自动换算心率",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P046",
+              "start": 29,
+              "end_exclusive": 33,
+              "quote": "六脈洪數"
+            }
+          ],
+          "kind": "historical_sign",
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "前症指代不单独补入症状；六脉洪数仅历史体征。",
+      "near_duplicate_group": null,
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-LYJY-C-V2-P069",
+      "work_id": "LYJY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-LYJY-V2-P069",
+          "start": 0,
+          "end_exclusive": 85,
+          "source_status": "source_research_with_caveats",
+          "section": "續治諸症",
+          "volume": "中卷"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-06-01",
+          "quote": "起疙瘩",
+          "label": "出现皮肤疙瘩",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P069",
+              "start": 33,
+              "end_exclusive": 36,
+              "quote": "起疙瘩"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-06-02",
+          "quote": "搔破出水",
+          "label": "搔抓破损后流出液体",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P069",
+              "start": 37,
+              "end_exclusive": 41,
+              "quote": "搔破出水"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "post_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-06-03",
+          "quote": "十指拳攣",
+          "label": "十指屈曲拘挛",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P069",
+              "start": 49,
+              "end_exclusive": 53,
+              "quote": "十指拳攣"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-06-04",
+          "quote": "膿水津淫",
+          "label": "脓性液体持续渗流；津淫含义范围待核",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P069",
+              "start": 54,
+              "end_exclusive": 58,
+              "quote": "膿水津淫"
+            }
+          ],
+          "kind": "descriptive_uncertain",
+          "assertion": "uncertain_semantic_scope",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-06-05",
+          "quote": "手指如常",
+          "label": "手指恢复如常，转归而非新症状",
+          "source_spans": [
+            {
+              "source_id": "XJ-LYJY-V2-P069",
+              "start": 68,
+              "end_exclusive": 72,
+              "quote": "手指如常"
+            }
+          ],
+          "kind": "outcome",
+          "assertion": "resolved_or_improved",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "context_only",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "保留观察描述，不推断现代诊断或病机。",
+      "near_duplicate_group": null,
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0422",
+      "work_id": "BYCY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0422",
+          "start": 0,
+          "end_exclusive": 21,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0423",
+          "start": 0,
+          "end_exclusive": 4,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-07-01",
+          "quote": "蝕陷",
+          "label": "患处侵蚀、凹陷样改变；原文痘疳语境，具体形态待核",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0422",
+              "start": 8,
+              "end_exclusive": 10,
+              "quote": "蝕陷"
+            }
+          ],
+          "kind": "descriptive_uncertain",
+          "assertion": "uncertain_semantic_scope",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "保留观察描述，不推断现代诊断或病机。",
+      "near_duplicate_group": null,
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0425",
+      "work_id": "BYCY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0425",
+          "start": 0,
+          "end_exclusive": 21,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0426",
+          "start": 0,
+          "end_exclusive": 21,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0427",
+          "start": 0,
+          "end_exclusive": 3,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-08-01",
+          "quote": "腿膝腫痛",
+          "label": "腿膝部位肿痛",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0425",
+              "start": 6,
+              "end_exclusive": 10,
+              "quote": "腿膝腫痛"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-08-02",
+          "quote": "腫痛頓減",
+          "label": "肿痛迅速减轻的转归",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0426",
+              "start": 5,
+              "end_exclusive": 9,
+              "quote": "腫痛頓減"
+            }
+          ],
+          "kind": "outcome",
+          "assertion": "resolved_or_improved",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "context_only",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "保留观察描述，不推断现代诊断或病机。",
+      "near_duplicate_group": null,
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0428",
+      "work_id": "BYCY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0428",
+          "start": 0,
+          "end_exclusive": 21,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0429",
+          "start": 0,
+          "end_exclusive": 17,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-09-01",
+          "quote": "兩臂腿腕焮赤腫強",
+          "label": "双臂及腿腕焮赤、肿胀、强硬样改变；具体部位及强义待核",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0428",
+              "start": 4,
+              "end_exclusive": 12,
+              "quote": "兩臂腿腕焮赤腫強"
+            }
+          ],
+          "kind": "descriptive_uncertain",
+          "assertion": "uncertain_semantic_scope",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-09-02",
+          "quote": "不能舉動",
+          "label": "不能举动，肢体活动受限",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0428",
+              "start": 12,
+              "end_exclusive": 16,
+              "quote": "不能舉動"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "保留观察描述，不推断现代诊断或病机。",
+      "near_duplicate_group": null,
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0430",
+      "work_id": "BYCY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0430",
+          "start": 0,
+          "end_exclusive": 21,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0431",
+          "start": 0,
+          "end_exclusive": 20,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-10-01",
+          "quote": "兩目赤腫痛不可當",
+          "label": "双眼红肿剧痛；不诊断具体眼病",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0430",
+              "start": 4,
+              "end_exclusive": 12,
+              "quote": "兩目赤腫痛不可當"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "保留观察描述，不推断现代诊断或病机。",
+      "near_duplicate_group": null,
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0495",
+      "work_id": "BYCY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0495",
+          "start": 0,
+          "end_exclusive": 21,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0496",
+          "start": 0,
+          "end_exclusive": 21,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0497",
+          "start": 0,
+          "end_exclusive": 12,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-11-01",
+          "quote": "肛門腫痛出血水",
+          "label": "肛门肿痛伴血性液体流出",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0495",
+              "start": 4,
+              "end_exclusive": 11,
+              "quote": "肛門腫痛出血水"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-11-02",
+          "quote": "吐血",
+          "label": "吐出血液；不推定出血部位",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0495",
+              "start": 15,
+              "end_exclusive": 17,
+              "quote": "吐血"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-11-03",
+          "quote": "便血",
+          "label": "排便带血或便时出血；具体形态待核",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0495",
+              "start": 17,
+              "end_exclusive": 19,
+              "quote": "便血"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-11-04",
+          "quote": "皆紫而成塊",
+          "label": "吐血便血均紫色成块，血液性质属性；跨行",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0495",
+              "start": 19,
+              "end_exclusive": 21,
+              "quote": "皆紫"
+            },
+            {
+              "source_id": "XJ-BYCY-V5-L0496",
+              "start": 0,
+              "end_exclusive": 3,
+              "quote": "而成塊"
+            }
+          ],
+          "kind": "attribute",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "context_only",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "末尾血液颜色和形态跨原始记录行，保留两段跨度。",
+      "near_duplicate_group": null,
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0509-1",
+      "work_id": "BYCY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0509",
+          "start": 0,
+          "end_exclusive": 19,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-12-01",
+          "quote": "肛門作痒",
+          "label": "肛门瘙痒；痒与癢为本批需核的字形对应候选",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0509",
+              "start": 3,
+              "end_exclusive": 7,
+              "quote": "肛門作痒"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "本案止于19；同一来源行后半属于下一案，不越界。",
+      "near_duplicate_group": null,
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0509-2",
+      "work_id": "BYCY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0509",
+          "start": 19,
+          "end_exclusive": 21,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0510",
+          "start": 0,
+          "end_exclusive": 21,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0511",
+          "start": 0,
+          "end_exclusive": 4,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-13-01",
+          "quote": "連肛門連隂囊痒",
+          "label": "肛门及阴囊瘙痒，保留原文部位表达",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0510",
+              "start": 2,
+              "end_exclusive": 9,
+              "quote": "連肛門連隂囊痒"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "独立案号，与前案共享来源行但不重叠；连字保留。",
+      "near_duplicate_group": null,
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0555",
+      "work_id": "BYCY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0555",
+          "start": 0,
+          "end_exclusive": 21,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0556",
+          "start": 0,
+          "end_exclusive": 21,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0557",
+          "start": 0,
+          "end_exclusive": 9,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-14-01",
+          "quote": "莖痿",
+          "label": "阴茎痿软样表现；两岁儿童，不推断成人性功能障碍",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0555",
+              "start": 8,
+              "end_exclusive": 10,
+              "quote": "莖痿"
+            }
+          ],
+          "kind": "descriptive_uncertain",
+          "assertion": "uncertain_semantic_scope",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-14-02",
+          "quote": "濕痒",
+          "label": "潮湿伴瘙痒；部位承接前文",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0555",
+              "start": 10,
+              "end_exclusive": 12,
+              "quote": "濕痒"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-14-03",
+          "quote": "出白津",
+          "label": "流出白色液体；来源及性质不确定",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0555",
+              "start": 12,
+              "end_exclusive": 15,
+              "quote": "出白津"
+            }
+          ],
+          "kind": "descriptive_uncertain",
+          "assertion": "uncertain_semantic_scope",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-14-04",
+          "quote": "隂囊焮腫",
+          "label": "阴囊焮热样肿胀",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0556",
+              "start": 7,
+              "end_exclusive": 11,
+              "quote": "隂囊焮腫"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-14-05",
+          "quote": "莖中作痛",
+          "label": "阴茎内部疼痛；具体解剖部位待核",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0556",
+              "start": 11,
+              "end_exclusive": 15,
+              "quote": "莖中作痛"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "during_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "年龄两岁，避免引入成人功能障碍概念。",
+      "near_duplicate_group": null,
+      "clinical_use_eligible": false
+    },
+    {
+      "case_id": "XJ-BYCY-C-V5-L0560",
+      "work_id": "BYCY",
+      "case_source_spans": [
+        {
+          "source_id": "XJ-BYCY-V5-L0560",
+          "start": 0,
+          "end_exclusive": 21,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        },
+        {
+          "source_id": "XJ-BYCY-V5-L0561",
+          "start": 0,
+          "end_exclusive": 7,
+          "source_status": "source_research_with_caveats",
+          "volume": "卷五"
+        }
+      ],
+      "original_literal_mentions": 0,
+      "review_status": "model_full_case_context_review_pending_expert",
+      "candidates": [
+        {
+          "candidate_id": "KE01-NH01-15-01",
+          "quote": "睾丸腫硬",
+          "label": "睾丸部位肿胀、发硬",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0560",
+              "start": 3,
+              "end_exclusive": 7,
+              "quote": "睾丸腫硬"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        },
+        {
+          "candidate_id": "KE01-NH01-15-02",
+          "quote": "小便黄澁",
+          "label": "尿色黄、排尿涩感；保留复合表达",
+          "source_spans": [
+            {
+              "source_id": "XJ-BYCY-V5-L0560",
+              "start": 7,
+              "end_exclusive": 11,
+              "quote": "小便黄澁"
+            }
+          ],
+          "kind": "symptom",
+          "assertion": "present",
+          "phase": "pre_intervention",
+          "subject": "case_patient",
+          "mapping_eligibility": "none",
+          "status": "model_draft_unmapped",
+          "seen_in_prior_overlay": false,
+          "default_retrieval": false,
+          "research_candidate": false,
+          "clinical_use_eligible": false
+        }
+      ],
+      "notes": "保留观察描述，不推断现代诊断或病机。",
+      "near_duplicate_group": null,
+      "clinical_use_eligible": false
+    }
+  ]
+}
