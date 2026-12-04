@@ -46,3 +46,16 @@ GitHub Actions 独立分支 research/ke02-python-acceptance，CI commit e9cfd32d
 ## B04f / v0.3.6 (2026-12-04)
 B04e 专项 run 47294306814/job 144909983573 success，PASS scope_rows=49, witness_open=8, exact_span_candidate_only=246, no_exact_span_match=61, evidence_checks=1498, negative_schema_tests=4。
 本批新增9个复杂版本（5相对、2明示多跨度、2相对多跨度），累计58/58文本候选，无剩余未标注版本。26相对操作词元、6剂量辖域、1炮制、3制法证据，20条KE03候选跨度关联（11精确候选、9未匹配），累计327条（257/70）。新增独立Schema及Python验收程序，保留原始证据数组、行界和异体字，明确区分原有提取证据与新增逐字词元。XJ-BYCY-F-V5-L0870白术跨行共享剂量仅列未决候选；XJ-BYCY-F-V5-L0968并列基方未写合方操作词，不增造。所有相对基方均不解析为具体版本，未展开或补药补剂量。无新增书影、无身份确认、无临床默认检索；旧8项书影疑点及后续文本疑点保持待核。生成时JS检查和远端回读通过，专项Python待验收。下一步B04-W优先登记并查证全部书影疑点（取得图像实际字节后逐条核读），并可独立推进B05剩余796用方角色；不重复58个已标注版本。详见 state.json 与 round4f/validation.json。
+
+## B04f acceptance / B04-W archive inventory check (2026-12-04)
+Fixed research head 50695df952d08122fcc84024b365459098887246; isolated CI head 993665b5401439fe090a4d1a7309fba34f99325c. Actual run 47296495868 / job 144917229786 success. Raw log reports PASS scope_rows=58, complex_rows=9, cumulative_links=327, evidence_checks=118, negative_schema_tests=6; B04f links 11 exact_span_candidate_only and 9 no_exact_span_match. Prior B04e sidecars likewise PASS in this run (49 rows, 1498 evidence checks, 4 negative tests). Upstream PR validate-corpus run 47296460684 and fork push run 47296456005 success for the fixed research head. Acceptance evidence: https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47296495868/job/144917229786 . No new expert or image review.
+
+B04-W: queried the upstream main head 0b6208d000c0ef2823456a970f60b14782183dfa, research/scan_images/manifest.jsonl blob 866b5b6bce1a22e5835a27e14770e5cc7a8276ed (193 records), matching exact witness_id and physical source_page. Results:
+- KE02-Q-001: NCL-06248-0009 p94: zero manifest matches.
+- KE02-Q-002: NCL-06248-0009 p107: zero manifest matches.
+- KE02-Q-006: NCL-06248-0014 p30: zero manifest matches.
+- KE02-Q-007: NCL-06248-0008 p52: zero manifest matches.
+- KE02-Q-003: NCL-06248-0014, target page still unknown; existing archive only provides pages 4,5,6,8,9,11,12,13,16,20,23,24,25; these do not establish a match.
+- KE02-Q-004 and Q-005: UTOKYO-V11-1104 parallel witness archive includes image numbers 8,9,10,12,13,14,16,17,22,23,29,31,33,34,38,39; exact volume and leaf correspondence not established; no target image identified.
+- KE02-Q-008: Waseda ya09-00584-0037 image 0050 is not represented by the archived ya09-00584-0040 image 11; different volume identifier and image number. Obtain the exact image.
+Manifest absence does not imply absence from the holding institution or other working branches. No actual target image viewed, no new hash claimed, all 8 issues and later text caveats remain open. Prior textual scope candidates unchanged; no clinical default retrieval. Next B04-W acquire actual pages from named holdings and locate remaining pages; B05 review 796 unresolved usages in separate sidecars with exact source spans and role/attribution evidence, without changing the frozen 807 original mentions. Original fixed corpus and KE03 snapshot remain unchanged; newer KE03 links require independently versioned crosswalk.
