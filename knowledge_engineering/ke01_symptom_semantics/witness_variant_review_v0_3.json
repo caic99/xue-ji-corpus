@@ -199,7 +199,8 @@
       "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
       "default_retrieval": false,
       "research_candidate": false,
-      "clinical_use_eligible": false
+      "clinical_use_eligible": false,
+      "frozen_term": "大便乾澀"
     },
     {
       "mapping_id": "KE01-M-0052",
@@ -245,7 +246,8 @@
       "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
       "default_retrieval": false,
       "research_candidate": false,
-      "clinical_use_eligible": false
+      "clinical_use_eligible": false,
+      "frozen_term": "小便赤澀"
     },
     {
       "mapping_id": "KE01-M-0073",
@@ -291,7 +293,8 @@
       "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
       "default_retrieval": false,
       "research_candidate": false,
-      "clinical_use_eligible": false
+      "clinical_use_eligible": false,
+      "frozen_term": "內肉糜爛黯腫"
     },
     {
       "mapping_id": "KE01-M-0084",
@@ -325,7 +328,8 @@
       "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
       "default_retrieval": false,
       "research_candidate": false,
-      "clinical_use_eligible": false
+      "clinical_use_eligible": false,
+      "frozen_term": "頭揺"
     },
     {
       "mapping_id": "KE01-M-0086",
@@ -359,7 +363,8 @@
       "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
       "default_retrieval": false,
       "research_candidate": false,
-      "clinical_use_eligible": false
+      "clinical_use_eligible": false,
+      "frozen_term": "隂囊赤腫"
     },
     {
       "mapping_id": "KE01-M-0103",
@@ -394,7 +399,8 @@
       "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
       "default_retrieval": false,
       "research_candidate": false,
-      "clinical_use_eligible": false
+      "clinical_use_eligible": false,
+      "frozen_term": "內熱體倦"
     },
     {
       "mapping_id": "KE01-M-0107",
@@ -429,7 +435,8 @@
       "review_status": "model_transcription_comparison_pending_independent_image_and_expert",
       "default_retrieval": false,
       "research_candidate": false,
-      "clinical_use_eligible": false
+      "clinical_use_eligible": false,
+      "frozen_term": "懷抱久郁"
     }
   ]
 }
