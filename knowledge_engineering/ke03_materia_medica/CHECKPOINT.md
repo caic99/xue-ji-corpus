@@ -15,3 +15,12 @@
 
 ## v0.2.1 解析边界修复
 固定上游源记录不变。独立复查时发现旧全局正则把下一书书级元数据吸入末段；本轮按上游 books() 先分八书再解析，重算全部282词及40概念关联。7条源记录解析边界纠正，2个词频改变，删除4条误入候选关联；实际原文关联7447条，未覆盖结构单元0条。详见 parser_correction.json。原 JS 校验与 schema 关键词检查均0错误，关联按词逐条复核计数一致。上游正文未改。独立 Python jsonschema、本地 Git 仍未执行。最新 CI 随修正提交重新运行。
+
+
+## v0.4.4 continuation audit — 2026-12-04
+Recovered fixed research HEAD `201f5bad177edc3306c458763b1a0a59521dd18e` and PR #9 (open/draft). Current entry point is `unified/view_v044.py`. The historical `status.json` and `unified/index.json` remain intentionally frozen because loaders pin their blobs; do not treat their older counts as current.
+
+- Completed: 52 research candidate cards, 78 literal terms, 8 distinct qualified forms, 8,331 literal-span candidates; KE02 327 candidate rows (322 previous matches plus 5 qualified-form matches; zero identity resolutions). Kyushu volume 34 original JPEG archive has 70 images; archive workflow and CHP context workflow succeeded; only thumbnail locators for 桂、桂心、牡桂, original body review still pending.
+- Saved: `unified/resume_audit_v044.json` at `bd7f71c9823b42a9c91619c79b0996c7bdb72eb1`; source and verification IDs, current counts and B07 task queue recorded there. Legacy files and corpus unchanged.
+- Verified: ten connector readback integrity checks passed, ordinary full-corpus CI at audited HEAD succeeded (fork 47315668700/47315650218; upstream 47315664876). This does not substitute for independent KE03 v0.4.4 Python validation or new original-image download and visual review.
+- Next: B07-1 independent pinned v0.4.4 acceptance; B07-2 original JPEG body anchors; B07-3 exact official CHP headings/definition fields including 茯神; B07-4 reconcile KE02 PR #8 newer HEAD; B07-5 unified acquisition status pointer. No clinical admission, default reasoning or historical/modern identity resolution.
