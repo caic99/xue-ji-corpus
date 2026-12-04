@@ -43,10 +43,10 @@
     "last_data_validator_commit": "80b8322aaeb993b3e1613b7d824ada09aac6e627"
   },
   "next": [
-    "verify run 47311969905 at fixed target b61b42721e9ea5e310fe43bb0984f888cbb0c5d4; repair failures if any",
-    "continue remaining 37 no-hit cases starting XJ-BYCY-C-V5-L0565; sequential review resumes at XJ-LYJY-C-V1-P084; avoid reviewing previously completed overlays twice",
-    "prepare cross-overlay candidate normalization and de-duplication (53 distinct descriptive strings, not concepts); retain glyph variants and context restrictions; require source and semantic scope checks before formal mappings",
-    "independent original image review of 11 witness variants, independent retrieval evaluation, expert review before admission"
+    "verify run 47313184082 at exact pinned target and repair failures if any",
+    "continue remaining 22 no-hit cases at XJ-BYCY-C-V5-L0299; sequential queue resumes at XJ-LYJY-C-V1-P084",
+    "continue normalization of remaining 63 current raw strings, including uncertain historical expressions, explicit scope and evidence; update denominator as new candidates enter",
+    "obtain independent simplified and witness evidence for proposed formal mappings, independent image review of 11 variants, expert evaluation; do not promote without required evidence"
   ],
   "pr_status": "open_draft",
   "pr_url": "https://github.com/caic99/xue-ji-corpus/pull/7",
@@ -75,7 +75,7 @@
   "authoritative_data": "consolidated_v0_3.json",
   "research_auto_admitted": 0,
   "clinical_admitted": 0,
-  "continuation": 4,
+  "continuation": 5,
   "continuation02": {
     "context_review": "context_review_batch01_v0_3.json",
     "witness_variant_review": "witness_variant_review_v0_3.json",
@@ -191,5 +191,40 @@
     "validation_run_conclusion": "success",
     "scope": "Selected historical expressions, not exhaustive annotation; 35 distinct new raw strings are not 35 new concepts; all mapping/admission flags disabled; no expert or independent scan review.",
     "validation_run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47311969905"
+  },
+  "continuation05": {
+    "nohit_review": "nohit_review_batch02_v0_3.json",
+    "batch_cases": 15,
+    "batch_candidate_occurrences": 52,
+    "batch_descriptive_occurrences": 42,
+    "batch_distinct_descriptive_quotes": 41,
+    "batch_new_distinct_descriptive_quotes": 40,
+    "batch_context_only": 10,
+    "batch_cross_source": 2,
+    "batch_cases_without_positive_descriptive_candidates": 1,
+    "cumulative_reviewed_cases": 54,
+    "cumulative_reviewed_existing_mentions": 75,
+    "cumulative_reviewed_nohit_cases": 32,
+    "cumulative_distinct_unmapped_descriptive_quotes": 93,
+    "remaining_cases": 190,
+    "remaining_original_mentions": 490,
+    "remaining_nohit": 22,
+    "next_nohit_case": "XJ-BYCY-C-V5-L0299",
+    "next_sequential_case": "XJ-LYJY-C-V1-P084",
+    "normalization_file": "normalization_proposals_batch01_v0_3.json",
+    "normalization_reviewed_quotes": 30,
+    "normalization_existing_concept_comparisons": 20,
+    "normalization_provisional_new_concepts": 10,
+    "normalization_remaining_quotes": 63,
+    "normalization_evidence_occurrences": 31,
+    "mapping_count_unchanged": 109,
+    "concept_count_unchanged": 104,
+    "validation_script": "validate_nohit02_normalization01.py",
+    "data_validation_target": "71e5e67590db20cebaf8cd39fb553cf041b60dce",
+    "validation_workflow_commit": "b8e31b057511b9bd0ec8203fbbc6a950e153f72f",
+    "validation_run_url": "https://github.com/rilakkuromi/xue-ji-corpus/actions/runs/47313184082",
+    "validation_run_status": "queued",
+    "validation_run_conclusion": null,
+    "scope": "Selected candidate extraction and first scoped normalization proposals; not exhaustive annotation or accepted mappings. Independent simplified/witness checks and expert review pending. No retrieval or clinical admission."
   }
 }
