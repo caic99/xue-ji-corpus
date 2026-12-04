@@ -1,0 +1,3898 @@
+{
+  "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "source_blob": "e8459e27e93711c44357fafcf7d106f97ecaca26",
+  "source_count": 5361,
+  "case_count": 1532,
+  "work_counts": {
+    "XJ-NKZY": 216,
+    "XJ-NKCZ": 185,
+    "XJ-WKSY": 277,
+    "XJ-LZWKFH": 445,
+    "XJ-KCLY": 81,
+    "XJ-ZTLY": 84,
+    "XJ-LYJY": 125,
+    "XJ-BYCY": 119
+  },
+  "results": [
+    {
+      "candidate_id": "XJ07-WKJY-074-001",
+      "case_count_scanned": 1532,
+      "query_length": 182,
+      "query_name": "陳靜",
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P005-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P005",
+              0,
+              42
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.05911,
+          "trigram_dice": 0.04717,
+          "trigram_containment": 0.15152,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "毒散二劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P107-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P107",
+              0,
+              31
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.05765,
+          "trigram_dice": 0.03922,
+          "trigram_containment": 0.16,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "毒散二劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P006-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P006",
+              0,
+              26
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.05107,
+          "trigram_dice": 0.03015,
+          "trigram_containment": 0.15,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "托裡消毒",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V2-P097-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P097",
+              0,
+              55
+            ]
+          ],
+          "person_quote": "司馬李梧山",
+          "name_hit": false,
+          "score": 0.04934,
+          "trigram_dice": 0.04505,
+          "trigram_containment": 0.11628,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "托裡消毒",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P102-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P102",
+              0,
+              39
+            ]
+          ],
+          "person_quote": "一老人",
+          "name_hit": false,
+          "score": 0.0474,
+          "trigram_dice": 0.02857,
+          "trigram_containment": 0.09677,
+          "fivegram_containment": 0.03448,
+          "length": 5,
+          "query_excerpt": "消毒散二劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V3-P010-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V3-P010",
+              0,
+              56
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.04717,
+          "trigram_dice": 0.04444,
+          "trigram_containment": 0.1087,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "托裡消毒",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P031-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P031",
+              0,
+              66
+            ]
+          ],
+          "person_quote": "一老人",
+          "name_hit": false,
+          "score": 0.04682,
+          "trigram_dice": 0.03463,
+          "trigram_containment": 0.07692,
+          "fivegram_containment": 0.04,
+          "length": 6,
+          "query_excerpt": "砭患處出黑血",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V1-P002-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V1-P002",
+              0,
+              43
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.04631,
+          "trigram_dice": 0.03756,
+          "trigram_containment": 0.11765,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "托裡消毒",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-002",
+      "case_count_scanned": 1532,
+      "query_length": 199,
+      "query_name": "陳魯山",
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-WKSY-C-V2-P043-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P043",
+              0,
+              70
+            ]
+          ],
+          "person_quote": "上舍熊棟卿",
+          "name_hit": false,
+          "score": 0.10168,
+          "trigram_dice": 0.08,
+          "trigram_containment": 0.17544,
+          "fivegram_containment": 0.07273,
+          "length": 7,
+          "query_excerpt": "用加減八味丸料",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-KCLY-C-H3-P018-1",
+          "work_ref": "XJ-KCLY",
+          "source_spans": [
+            [
+              "XJ-KCLY-H3-P018",
+              0,
+              32
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.0826,
+          "trigram_dice": 0.0367,
+          "trigram_containment": 0.16,
+          "fivegram_containment": 0.08696,
+          "length": 6,
+          "query_excerpt": "用加減八味丸",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V5-P150-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V5-P150",
+              0,
+              21
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.08122,
+          "trigram_dice": 0.02871,
+          "trigram_containment": 0.1875,
+          "fivegram_containment": 0.07143,
+          "length": 5,
+          "query_excerpt": "加減八味丸",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKZY-C-V2-P075-1",
+          "work_ref": "XJ-NKZY",
+          "source_spans": [
+            [
+              "XJ-NKZY-V2-P075",
+              0,
+              53
+            ]
+          ],
+          "person_quote": "儒者楊啟元",
+          "name_hit": false,
+          "score": 0.08064,
+          "trigram_dice": 0.05907,
+          "trigram_containment": 0.15909,
+          "fivegram_containment": 0.04762,
+          "length": 5,
+          "query_excerpt": "加減八味丸",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-KCLY-C-H2-P009-1",
+          "work_ref": "XJ-KCLY",
+          "source_spans": [
+            [
+              "XJ-KCLY-H2-P009",
+              0,
+              49
+            ]
+          ],
+          "person_quote": "地官李孟卿子",
+          "name_hit": false,
+          "score": 0.07952,
+          "trigram_dice": 0.05195,
+          "trigram_containment": 0.15789,
+          "fivegram_containment": 0.05556,
+          "length": 6,
+          "query_excerpt": "用加減八味丸",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V3-P110-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V3-P110",
+              0,
+              63
+            ]
+          ],
+          "person_quote": "儒者楊舉元",
+          "name_hit": false,
+          "score": 0.07628,
+          "trigram_dice": 0.05691,
+          "trigram_containment": 0.13208,
+          "fivegram_containment": 0.05882,
+          "length": 6,
+          "query_excerpt": "加減八味丸料",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V2-P009-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P009",
+              0,
+              54
+            ]
+          ],
+          "person_quote": "舉人毛石峰子",
+          "name_hit": false,
+          "score": 0.06883,
+          "trigram_dice": 0.04219,
+          "trigram_containment": 0.11364,
+          "fivegram_containment": 0.07143,
+          "length": 7,
+          "query_excerpt": "用加減八味丸料",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKZY-C-V1-P068-1",
+          "work_ref": "XJ-NKZY",
+          "source_spans": [
+            [
+              "XJ-NKZY-V1-P068",
+              0,
+              258
+            ]
+          ],
+          "person_quote": "舉人陳履賢",
+          "name_hit": false,
+          "score": 0.06432,
+          "trigram_dice": 0.07557,
+          "trigram_containment": 0.07772,
+          "fivegram_containment": 0.03627,
+          "length": 7,
+          "query_excerpt": "脈浮大按之微細",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-003",
+      "case_count_scanned": 1532,
+      "query_length": 70,
+      "query_name": null,
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P006-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P006",
+              0,
+              26
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.08485,
+          "trigram_dice": 0.06818,
+          "trigram_containment": 0.15,
+          "fivegram_containment": 0.05556,
+          "length": 5,
+          "query_excerpt": "消毒散而愈",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V1-P082-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V1-P082",
+              0,
+              47
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.06988,
+          "trigram_dice": 0.07619,
+          "trigram_containment": 0.10811,
+          "fivegram_containment": 0.02857,
+          "length": 5,
+          "query_excerpt": "清涼飲一劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P014-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P014",
+              0,
+              38
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.06327,
+          "trigram_dice": 0.06122,
+          "trigram_containment": 0.1,
+          "fivegram_containment": 0.03571,
+          "length": 5,
+          "query_excerpt": "消毒散而愈",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P031-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P031",
+              0,
+              66
+            ]
+          ],
+          "person_quote": "一老人",
+          "name_hit": false,
+          "score": 0.05523,
+          "trigram_dice": 0.06667,
+          "trigram_containment": 0.07692,
+          "fivegram_containment": 0.02,
+          "length": 5,
+          "query_excerpt": "此表裡俱實",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V2-P035-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P035",
+              0,
+              51
+            ]
+          ],
+          "person_quote": "少宰李蒲汀",
+          "name_hit": false,
+          "score": 0.05164,
+          "trigram_dice": 0.05556,
+          "trigram_containment": 0.075,
+          "fivegram_containment": 0.02632,
+          "length": 5,
+          "query_excerpt": "消毒散而愈",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-BYCY-C-V5-L0394",
+          "source_spans": [
+            [
+              "XJ-BYCY-V5-L0394",
+              0,
+              21
+            ],
+            [
+              "XJ-BYCY-V5-L0395",
+              0,
+              21
+            ],
+            [
+              "XJ-BYCY-V5-L0396",
+              0,
+              2
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.0424,
+          "trigram_dice": 0.05455,
+          "trigram_containment": 0.07143,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "毒散而愈",
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-BYCY"
+        },
+        {
+          "case_id": "XJ-BYCY-C-V5-L0422",
+          "source_spans": [
+            [
+              "XJ-BYCY-V5-L0422",
+              0,
+              21
+            ],
+            [
+              "XJ-BYCY-V5-L0423",
+              0,
+              4
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.04152,
+          "trigram_dice": 0.04396,
+          "trigram_containment": 0.08696,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "毒散而愈",
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-BYCY"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P032-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P032",
+              0,
+              30
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.04152,
+          "trigram_dice": 0.04396,
+          "trigram_containment": 0.08696,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "表裡俱",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-004",
+      "case_count_scanned": 1532,
+      "query_length": 43,
+      "query_name": "王器之",
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P044-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P044",
+              0,
+              46
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.56874,
+          "trigram_dice": 0.57143,
+          "trigram_containment": 0.61111,
+          "fivegram_containment": 0.52941,
+          "length": 16,
+          "query_excerpt": "黃連內疏湯二劑少退更與仙方活命飲",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P045-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P045",
+              0,
+              46
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.12691,
+          "trigram_dice": 0.15385,
+          "trigram_containment": 0.16216,
+          "fivegram_containment": 0.05714,
+          "length": 6,
+          "query_excerpt": "與仙方活命飲",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P100-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P100",
+              0,
+              66
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.11067,
+          "trigram_dice": 0.13043,
+          "trigram_containment": 0.14634,
+          "fivegram_containment": 0.05128,
+          "length": 6,
+          "query_excerpt": "與仙方活命飲",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P043-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P043",
+              0,
+              48
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.10652,
+          "trigram_dice": 0.12658,
+          "trigram_containment": 0.13158,
+          "fivegram_containment": 0.05556,
+          "length": 6,
+          "query_excerpt": "與仙方活命飲",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P102-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P102",
+              0,
+              39
+            ]
+          ],
+          "person_quote": "一老人",
+          "name_hit": false,
+          "score": 0.10295,
+          "trigram_dice": 0.11111,
+          "trigram_containment": 0.12903,
+          "fivegram_containment": 0.06897,
+          "length": 6,
+          "query_excerpt": "二劑少退更與",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V4-P033-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V4-P033",
+              0,
+              45
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.09412,
+          "trigram_dice": 0.10526,
+          "trigram_containment": 0.11429,
+          "fivegram_containment": 0.06061,
+          "length": 6,
+          "query_excerpt": "湯二劑少退更",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V7-P010-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V7-P010",
+              0,
+              45
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.09218,
+          "trigram_dice": 0.1039,
+          "trigram_containment": 0.11111,
+          "fivegram_containment": 0.05882,
+          "length": 6,
+          "query_excerpt": "仙方活命飲而",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKCZ-C-V1-P142-1",
+          "work_ref": "XJ-NKCZ",
+          "source_spans": [
+            [
+              "XJ-NKCZ-V1-P142",
+              0,
+              50
+            ]
+          ],
+          "person_quote": "一婦人",
+          "name_hit": false,
+          "score": 0.08523,
+          "trigram_dice": 0.09877,
+          "trigram_containment": 0.1,
+          "fivegram_containment": 0.05263,
+          "length": 6,
+          "query_excerpt": "仙方活命飲而",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-005",
+      "case_count_scanned": 1532,
+      "query_length": 50,
+      "query_name": "劉華甫",
+      "name_hit_count": 4,
+      "matches": [
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P045-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P045",
+              0,
+              46
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.34609,
+          "trigram_dice": 0.37647,
+          "trigram_containment": 0.43243,
+          "fivegram_containment": 0.22857,
+          "length": 7,
+          "query_excerpt": "內托復煎散二劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V1-P002-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V1-P002",
+              0,
+              43
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.17475,
+          "trigram_dice": 0.19512,
+          "trigram_containment": 0.23529,
+          "fivegram_containment": 0.09375,
+          "length": 7,
+          "query_excerpt": "內托復煎散二劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V4-P007-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V4-P007",
+              0,
+              47
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.15264,
+          "trigram_dice": 0.16279,
+          "trigram_containment": 0.18421,
+          "fivegram_containment": 0.11111,
+          "length": 8,
+          "query_excerpt": "仙方活命飲四劑而",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V5-P002-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V5-P002",
+              0,
+              42
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.15083,
+          "trigram_dice": 0.14815,
+          "trigram_containment": 0.18182,
+          "fivegram_containment": 0.12903,
+          "length": 8,
+          "query_excerpt": "仙方活命飲四劑而",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V5-P161-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V5-P161",
+              0,
+              40
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.12531,
+          "trigram_dice": 0.125,
+          "trigram_containment": 0.15625,
+          "fivegram_containment": 0.1,
+          "length": 7,
+          "query_excerpt": "仙方活命飲四劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V1-P009-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V1-P009",
+              0,
+              55
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.12136,
+          "trigram_dice": 0.13043,
+          "trigram_containment": 0.13636,
+          "fivegram_containment": 0.09524,
+          "length": 8,
+          "query_excerpt": "仙方活命飲四劑而",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V4-P005-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V4-P005",
+              0,
+              56
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.11233,
+          "trigram_dice": 0.12903,
+          "trigram_containment": 0.13333,
+          "fivegram_containment": 0.06977,
+          "length": 7,
+          "query_excerpt": "仙方活命飲四劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P100-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P100",
+              0,
+              66
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.10662,
+          "trigram_dice": 0.14141,
+          "trigram_containment": 0.14583,
+          "fivegram_containment": 0.02174,
+          "length": 5,
+          "query_excerpt": "仙方活命飲",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKZY-C-V1-P082-1",
+          "work_ref": "XJ-NKZY",
+          "source_spans": [
+            [
+              "XJ-NKZY-V1-P082",
+              0,
+              64
+            ]
+          ],
+          "person_quote": "進士劉華甫",
+          "name_hit": true,
+          "score": 0.01439,
+          "trigram_dice": 0.02041,
+          "trigram_containment": 0.02083,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "劉華甫",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-KCLY-C-H2-P004-1",
+          "work_ref": "XJ-KCLY",
+          "source_spans": [
+            [
+              "XJ-KCLY-H2-P004",
+              0,
+              86
+            ]
+          ],
+          "person_quote": "進士劉華甫",
+          "name_hit": true,
+          "score": 0.0129,
+          "trigram_dice": 0.01709,
+          "trigram_containment": 0.02083,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "劉華甫",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V3-P053-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V3-P053",
+              0,
+              111
+            ]
+          ],
+          "person_quote": "庶吉士劉華甫",
+          "name_hit": true,
+          "score": 0.01188,
+          "trigram_dice": 0.01481,
+          "trigram_containment": 0.02083,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "劉華甫",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V2-P125-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P125",
+              0,
+              140
+            ]
+          ],
+          "person_quote": "進士劉華甫",
+          "name_hit": true,
+          "score": 0.01076,
+          "trigram_dice": 0.01235,
+          "trigram_containment": 0.02083,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "劉華甫",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-006",
+      "case_count_scanned": 1532,
+      "query_length": 42,
+      "query_name": null,
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P043-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P043",
+              0,
+              48
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.14349,
+          "trigram_dice": 0.17949,
+          "trigram_containment": 0.18421,
+          "fivegram_containment": 0.05556,
+          "length": 5,
+          "query_excerpt": "仙方活命飲",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P045-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P045",
+              0,
+              46
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.12781,
+          "trigram_dice": 0.15584,
+          "trigram_containment": 0.16216,
+          "fivegram_containment": 0.05714,
+          "length": 5,
+          "query_excerpt": "仙方活命飲",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V4-P008-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V4-P008",
+              0,
+              51
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.11996,
+          "trigram_dice": 0.14815,
+          "trigram_containment": 0.15,
+          "fivegram_containment": 0.05263,
+          "length": 6,
+          "query_excerpt": "服仙方活命飲",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P066-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P066",
+              0,
+              42
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.11888,
+          "trigram_dice": 0.13699,
+          "trigram_containment": 0.15152,
+          "fivegram_containment": 0.06452,
+          "length": 6,
+          "query_excerpt": "服仙方活命飲",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V3-P006-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V3-P006",
+              0,
+              70
+            ]
+          ],
+          "person_quote": "一儒者",
+          "name_hit": false,
+          "score": 0.11659,
+          "trigram_dice": 0.14433,
+          "trigram_containment": 0.175,
+          "fivegram_containment": 0.02632,
+          "length": 5,
+          "query_excerpt": "腫焮痛甚此",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P110-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P110",
+              0,
+              45
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.10481,
+          "trigram_dice": 0.13333,
+          "trigram_containment": 0.14286,
+          "fivegram_containment": 0.0303,
+          "length": 5,
+          "query_excerpt": "仙方活命飲",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V1-P047-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V1-P047",
+              0,
+              59
+            ]
+          ],
+          "person_quote": "一儒者",
+          "name_hit": false,
+          "score": 0.09957,
+          "trigram_dice": 0.13793,
+          "trigram_containment": 0.15,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "腫焮痛甚",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V4-P006-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V4-P006",
+              0,
+              57
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.09937,
+          "trigram_dice": 0.11628,
+          "trigram_containment": 0.125,
+          "fivegram_containment": 0.05263,
+          "length": 6,
+          "query_excerpt": "仙方活命飲而",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-007",
+      "case_count_scanned": 1532,
+      "query_length": 47,
+      "query_name": null,
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-NKCZ-C-V2-P055-1",
+          "work_ref": "XJ-NKCZ",
+          "source_spans": [
+            [
+              "XJ-NKCZ-V2-P055",
+              0,
+              28
+            ]
+          ],
+          "person_quote": "一產婦",
+          "name_hit": false,
+          "score": 0.12919,
+          "trigram_dice": 0.1194,
+          "trigram_containment": 0.18182,
+          "fivegram_containment": 0.1,
+          "length": 6,
+          "query_excerpt": "用十全大補湯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P009-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P009",
+              0,
+              36
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.11783,
+          "trigram_dice": 0.13699,
+          "trigram_containment": 0.17857,
+          "fivegram_containment": 0.03846,
+          "length": 5,
+          "query_excerpt": "十全大補湯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LYJY-C-V1-P077",
+          "source_spans": [
+            [
+              "XJ-LYJY-V1-P077",
+              0,
+              84
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.11118,
+          "trigram_dice": 0.12963,
+          "trigram_containment": 0.15556,
+          "fivegram_containment": 0.04651,
+          "length": 6,
+          "query_excerpt": "用十全大補湯",
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-LYJY"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V2-P108-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P108",
+              0,
+              97
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.11104,
+          "trigram_dice": 0.11382,
+          "trigram_containment": 0.15556,
+          "fivegram_containment": 0.06977,
+          "length": 7,
+          "query_excerpt": "用六君子加芎歸",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P051-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P051",
+              0,
+              41
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.10988,
+          "trigram_dice": 0.13158,
+          "trigram_containment": 0.16129,
+          "fivegram_containment": 0.03448,
+          "length": 5,
+          "query_excerpt": "加芎歸五味",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V1-P052-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V1-P052",
+              0,
+              85
+            ]
+          ],
+          "person_quote": "昆庠王子大",
+          "name_hit": false,
+          "score": 0.10762,
+          "trigram_dice": 0.12174,
+          "trigram_containment": 0.15556,
+          "fivegram_containment": 0.04651,
+          "length": 6,
+          "query_excerpt": "用十全大補湯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P050-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P050",
+              0,
+              31
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.10748,
+          "trigram_dice": 0.11594,
+          "trigram_containment": 0.16667,
+          "fivegram_containment": 0.04545,
+          "length": 5,
+          "query_excerpt": "十全大補湯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P068-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P068",
+              0,
+              31
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.10447,
+          "trigram_dice": 0.11429,
+          "trigram_containment": 0.16,
+          "fivegram_containment": 0.04348,
+          "length": 5,
+          "query_excerpt": "十全大補湯",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-008",
+      "case_count_scanned": 1532,
+      "query_length": 33,
+      "query_name": null,
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P009-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P009",
+              0,
+              36
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.25115,
+          "trigram_dice": 0.27119,
+          "trigram_containment": 0.28571,
+          "fivegram_containment": 0.19231,
+          "length": 9,
+          "query_excerpt": "十全大補湯月餘而歛",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKCZ-C-V2-P055-1",
+          "work_ref": "XJ-NKCZ",
+          "source_spans": [
+            [
+              "XJ-NKCZ-V2-P055",
+              0,
+              28
+            ]
+          ],
+          "person_quote": "一產婦",
+          "name_hit": false,
+          "score": 0.20007,
+          "trigram_dice": 0.22642,
+          "trigram_containment": 0.27273,
+          "fivegram_containment": 0.1,
+          "length": 6,
+          "query_excerpt": "用十全大補湯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKCZ-C-V2-P056-1",
+          "work_ref": "XJ-NKCZ",
+          "source_spans": [
+            [
+              "XJ-NKCZ-V2-P056",
+              0,
+              87
+            ]
+          ],
+          "person_quote": "一產婦",
+          "name_hit": false,
+          "score": 0.19859,
+          "trigram_dice": 0.16,
+          "trigram_containment": 0.25806,
+          "fivegram_containment": 0.2069,
+          "length": 10,
+          "query_excerpt": "氣血俱虛也用十全大補",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V7-P007-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V7-P007",
+              0,
+              40
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.19783,
+          "trigram_dice": 0.22222,
+          "trigram_containment": 0.22581,
+          "fivegram_containment": 0.13793,
+          "length": 8,
+          "query_excerpt": "十全大補湯月餘而",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P087-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P087",
+              0,
+              109
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.17726,
+          "trigram_dice": 0.13559,
+          "trigram_containment": 0.25806,
+          "fivegram_containment": 0.17241,
+          "length": 9,
+          "query_excerpt": "用十全大補湯月餘而",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V1-P052-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V1-P052",
+              0,
+              85
+            ]
+          ],
+          "person_quote": "昆庠王子大",
+          "name_hit": false,
+          "score": 0.16021,
+          "trigram_dice": 0.13861,
+          "trigram_containment": 0.22581,
+          "fivegram_containment": 0.13793,
+          "length": 8,
+          "query_excerpt": "虛也用十全大補湯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKZY-C-V1-P018-1",
+          "work_ref": "XJ-NKZY",
+          "source_spans": [
+            [
+              "XJ-NKZY-V1-P018",
+              0,
+              49
+            ]
+          ],
+          "person_quote": "一產婦",
+          "name_hit": false,
+          "score": 0.14513,
+          "trigram_dice": 0.16901,
+          "trigram_containment": 0.19355,
+          "fivegram_containment": 0.06897,
+          "length": 6,
+          "query_excerpt": "用十全大補湯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P068-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P068",
+              0,
+              31
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.1434,
+          "trigram_dice": 0.17857,
+          "trigram_containment": 0.2,
+          "fivegram_containment": 0.04348,
+          "length": 5,
+          "query_excerpt": "十全大補湯",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-009",
+      "case_count_scanned": 1532,
+      "query_length": 62,
+      "query_name": null,
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P055-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P055",
+              0,
+              92
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.4506,
+          "trigram_dice": 0.48889,
+          "trigram_containment": 0.55,
+          "fivegram_containment": 0.31034,
+          "length": 17,
+          "query_excerpt": "仙方活命飲二劑瘡口及砭處出血水而消",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P043-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P043",
+              0,
+              48
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.13534,
+          "trigram_dice": 0.14286,
+          "trigram_containment": 0.18421,
+          "fivegram_containment": 0.08333,
+          "length": 7,
+          "query_excerpt": "仙方活命飲二劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P066-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P066",
+              0,
+              42
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.13255,
+          "trigram_dice": 0.12903,
+          "trigram_containment": 0.18182,
+          "fivegram_containment": 0.09677,
+          "length": 7,
+          "query_excerpt": "仙方活命飲二劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V8-P033-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V8-P033",
+              0,
+              40
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.13255,
+          "trigram_dice": 0.12903,
+          "trigram_containment": 0.18182,
+          "fivegram_containment": 0.09677,
+          "length": 7,
+          "query_excerpt": "仙方活命飲二劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P110-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P110",
+              0,
+              45
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.12697,
+          "trigram_dice": 0.12632,
+          "trigram_containment": 0.17143,
+          "fivegram_containment": 0.09091,
+          "length": 7,
+          "query_excerpt": "仙方活命飲二劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P044-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P044",
+              0,
+              46
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.12439,
+          "trigram_dice": 0.125,
+          "trigram_containment": 0.16667,
+          "fivegram_containment": 0.08824,
+          "length": 7,
+          "query_excerpt": "仙方活命飲二劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P047-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P047",
+              0,
+              49
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.11733,
+          "trigram_dice": 0.12121,
+          "trigram_containment": 0.15385,
+          "fivegram_containment": 0.08108,
+          "length": 7,
+          "query_excerpt": "仙方活命飲二劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V1-P064-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V1-P064",
+              0,
+              65
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.1079,
+          "trigram_dice": 0.125,
+          "trigram_containment": 0.13462,
+          "fivegram_containment": 0.06,
+          "length": 7,
+          "query_excerpt": "仙方活命飲二劑",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-010",
+      "case_count_scanned": 1532,
+      "query_length": 102,
+      "query_name": "周在魯",
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-WKSY-C-V2-P052-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P052",
+              0,
+              110
+            ]
+          ],
+          "person_quote": "儒者周雨峰",
+          "name_hit": false,
+          "score": 0.70237,
+          "trigram_dice": 0.7033,
+          "trigram_containment": 0.75294,
+          "fivegram_containment": 0.65882,
+          "length": 40,
+          "query_excerpt": "銀花白芷二劑肝脈頓退脾脈頓復乃以活命飲二劑膿潰腫消肝脈仍弦此毒雖去而胃氣",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKCZ-C-V1-P052-1",
+          "work_ref": "XJ-NKCZ",
+          "source_spans": [
+            [
+              "XJ-NKCZ-V1-P052",
+              0,
+              70
+            ]
+          ],
+          "person_quote": "一婦人",
+          "name_hit": false,
+          "score": 0.0976,
+          "trigram_dice": 0.09032,
+          "trigram_containment": 0.12069,
+          "fivegram_containment": 0.08929,
+          "length": 9,
+          "query_excerpt": "補中益氣加桔梗貝母",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V3-P160-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V3-P160",
+              0,
+              81
+            ]
+          ],
+          "person_quote": "一婦人",
+          "name_hit": false,
+          "score": 0.09426,
+          "trigram_dice": 0.09877,
+          "trigram_containment": 0.12308,
+          "fivegram_containment": 0.06349,
+          "length": 6,
+          "query_excerpt": "以補中益氣加",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKZY-C-V2-P070-1",
+          "work_ref": "XJ-NKZY",
+          "source_spans": [
+            [
+              "XJ-NKZY-V2-P070",
+              0,
+              53
+            ]
+          ],
+          "person_quote": "朱工部",
+          "name_hit": false,
+          "score": 0.08956,
+          "trigram_dice": 0.08633,
+          "trigram_containment": 0.14286,
+          "fivegram_containment": 0.05,
+          "length": 5,
+          "query_excerpt": "補中益氣加",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V1-P051-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V1-P051",
+              0,
+              92
+            ]
+          ],
+          "person_quote": "銀臺鄭敬齋",
+          "name_hit": false,
+          "score": 0.0858,
+          "trigram_dice": 0.09357,
+          "trigram_containment": 0.10811,
+          "fivegram_containment": 0.05556,
+          "length": 7,
+          "query_excerpt": "脈浮大按之微細",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P003-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P003",
+              0,
+              47
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.07456,
+          "trigram_dice": 0.07407,
+          "trigram_containment": 0.13158,
+          "fivegram_containment": 0.02778,
+          "length": 5,
+          "query_excerpt": "以補中益氣",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKZY-C-V1-P053-1",
+          "work_ref": "XJ-NKZY",
+          "source_spans": [
+            [
+              "XJ-NKZY-V1-P053",
+              0,
+              110
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.07376,
+          "trigram_dice": 0.08511,
+          "trigram_containment": 0.08791,
+          "fivegram_containment": 0.04494,
+          "length": 7,
+          "query_excerpt": "脈浮大按之微細",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKZY-C-V1-P043-1",
+          "work_ref": "XJ-NKZY",
+          "source_spans": [
+            [
+              "XJ-NKZY-V1-P043",
+              0,
+              84
+            ]
+          ],
+          "person_quote": "儀部李北川",
+          "name_hit": false,
+          "score": 0.07227,
+          "trigram_dice": 0.08434,
+          "trigram_containment": 0.10145,
+          "fivegram_containment": 0.02985,
+          "length": 6,
+          "query_excerpt": "以補中益氣加",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-011",
+      "case_count_scanned": 1532,
+      "query_length": 149,
+      "query_name": "高竹真",
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-LZWKFH-C-V4-P005-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V4-P005",
+              0,
+              56
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.05512,
+          "trigram_dice": 0.04211,
+          "trigram_containment": 0.08889,
+          "fivegram_containment": 0.04651,
+          "length": 6,
+          "query_excerpt": "十餘壯尚不知",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P076-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P076",
+              0,
+              38
+            ]
+          ],
+          "person_quote": "一老人",
+          "name_hit": false,
+          "score": 0.05249,
+          "trigram_dice": 0.03448,
+          "trigram_containment": 0.10345,
+          "fivegram_containment": 0.03704,
+          "length": 5,
+          "query_excerpt": "大補之劑而",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P055-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P055",
+              0,
+              58
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.03726,
+          "trigram_dice": 0.03141,
+          "trigram_containment": 0.06522,
+          "fivegram_containment": 0.02273,
+          "length": 5,
+          "query_excerpt": "灸二十餘壯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V1-P064-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V1-P064",
+              0,
+              168
+            ]
+          ],
+          "person_quote": "內翰楊皋湖",
+          "name_hit": false,
+          "score": 0.03528,
+          "trigram_dice": 0.04317,
+          "trigram_containment": 0.04511,
+          "fivegram_containment": 0.01527,
+          "length": 6,
+          "query_excerpt": "堅硬重如負石",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P056-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P056",
+              0,
+              67
+            ]
+          ],
+          "person_quote": "一婦人",
+          "name_hit": false,
+          "score": 0.03323,
+          "trigram_dice": 0.03015,
+          "trigram_containment": 0.05556,
+          "fivegram_containment": 0.01923,
+          "length": 5,
+          "query_excerpt": "灸二十餘壯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V1-P063-2",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V1-P063",
+              170,
+              200
+            ]
+          ],
+          "person_quote": "男子近脅患此",
+          "name_hit": false,
+          "score": 0.03245,
+          "trigram_dice": 0.02381,
+          "trigram_containment": 0.08696,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "大補之劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V8-P110-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V8-P110",
+              0,
+              29
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.03245,
+          "trigram_dice": 0.02381,
+          "trigram_containment": 0.08696,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "大補之劑",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-ZTLY-C-V1-P040-1",
+          "work_ref": "XJ-ZTLY",
+          "source_spans": [
+            [
+              "XJ-ZTLY-V1-P040",
+              0,
+              92
+            ]
+          ],
+          "person_quote": "有一患者",
+          "name_hit": false,
+          "score": 0.03048,
+          "trigram_dice": 0.03687,
+          "trigram_containment": 0.05556,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "所致遂以",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-012",
+      "case_count_scanned": 1532,
+      "query_length": 120,
+      "query_name": "張恒山",
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-LZWKFH-C-V4-P007-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V4-P007",
+              0,
+              47
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.09909,
+          "trigram_dice": 0.07692,
+          "trigram_containment": 0.15789,
+          "fivegram_containment": 0.08333,
+          "length": 7,
+          "query_excerpt": "隔蒜灸三十餘壯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V4-P005-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V4-P005",
+              0,
+              56
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.05539,
+          "trigram_dice": 0.06135,
+          "trigram_containment": 0.11111,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "隔蒜灸",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V4-P009-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V4-P009",
+              0,
+              57
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.04153,
+          "trigram_dice": 0.03727,
+          "trigram_containment": 0.06977,
+          "fivegram_containment": 0.02439,
+          "length": 5,
+          "query_excerpt": "灸三十餘壯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P043-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P043",
+              0,
+              48
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.03704,
+          "trigram_dice": 0.03846,
+          "trigram_containment": 0.07895,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "隔蒜灸",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P047-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P047",
+              0,
+              49
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.03643,
+          "trigram_dice": 0.03822,
+          "trigram_containment": 0.07692,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "痛不可忍",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V3-P114-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V3-P114",
+              0,
+              173
+            ]
+          ],
+          "person_quote": "少宗伯顧東江",
+          "name_hit": false,
+          "score": 0.03586,
+          "trigram_dice": 0.03891,
+          "trigram_containment": 0.04237,
+          "fivegram_containment": 0.02586,
+          "length": 7,
+          "query_excerpt": "隔蒜灸三十餘壯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V4-P008-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V4-P008",
+              0,
+              51
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.03527,
+          "trigram_dice": 0.03774,
+          "trigram_containment": 0.07317,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "隔蒜灸",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V1-P009-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V1-P009",
+              0,
+              55
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.03371,
+          "trigram_dice": 0.03704,
+          "trigram_containment": 0.06818,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "隔蒜灸",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-013",
+      "case_count_scanned": 1532,
+      "query_length": 172,
+      "query_name": "居富",
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-WKSY-C-V2-P066-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P066",
+              0,
+              203
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.29794,
+          "trigram_dice": 0.33533,
+          "trigram_containment": 0.33939,
+          "fivegram_containment": 0.20732,
+          "length": 18,
+          "query_excerpt": "大便不實時常泄氣此元氣下陷以補中益氣",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V6-P012-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V6-P012",
+              0,
+              31
+            ]
+          ],
+          "person_quote": "一老人",
+          "name_hit": false,
+          "score": 0.11631,
+          "trigram_dice": 0.05181,
+          "trigram_containment": 0.20833,
+          "fivegram_containment": 0.13636,
+          "length": 7,
+          "query_excerpt": "以補中益氣湯加",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V6-P029-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V6-P029",
+              0,
+              35
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.10865,
+          "trigram_dice": 0.05128,
+          "trigram_containment": 0.19231,
+          "fivegram_containment": 0.125,
+          "length": 7,
+          "query_excerpt": "以補中益氣湯加",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V5-P165-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V5-P165",
+              0,
+              44
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.0966,
+          "trigram_dice": 0.05882,
+          "trigram_containment": 0.17143,
+          "fivegram_containment": 0.09091,
+          "length": 7,
+          "query_excerpt": "以補中益氣湯加",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V5-P164-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V5-P164",
+              0,
+              39
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.09386,
+          "trigram_dice": 0.05,
+          "trigram_containment": 0.16129,
+          "fivegram_containment": 0.10345,
+          "length": 7,
+          "query_excerpt": "以補中益氣湯加",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V6-P058-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V6-P058",
+              0,
+              44
+            ]
+          ],
+          "person_quote": "一老人",
+          "name_hit": false,
+          "score": 0.08919,
+          "trigram_dice": 0.0495,
+          "trigram_containment": 0.15152,
+          "fivegram_containment": 0.09677,
+          "length": 7,
+          "query_excerpt": "以補中益氣湯加",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V6-P011-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V6-P011",
+              0,
+              46
+            ]
+          ],
+          "person_quote": "一弱人",
+          "name_hit": false,
+          "score": 0.08706,
+          "trigram_dice": 0.04926,
+          "trigram_containment": 0.14706,
+          "fivegram_containment": 0.09375,
+          "length": 7,
+          "query_excerpt": "以補中益氣湯加",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P012-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P012",
+              0,
+              51
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.08381,
+          "trigram_dice": 0.05687,
+          "trigram_containment": 0.14286,
+          "fivegram_containment": 0.075,
+          "length": 7,
+          "query_excerpt": "以補中益氣湯加",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-014",
+      "case_count_scanned": 1532,
+      "query_length": 102,
+      "query_name": null,
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-WKSY-C-V2-P067-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P067",
+              0,
+              114
+            ]
+          ],
+          "person_quote": "白蓮涇陳伯和子",
+          "name_hit": false,
+          "score": 0.41517,
+          "trigram_dice": 0.45263,
+          "trigram_containment": 0.47778,
+          "fivegram_containment": 0.30682,
+          "length": 13,
+          "query_excerpt": "脈並瘡頭出惡血以泄其毒則可",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V7-P065-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V7-P065",
+              0,
+              8
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.05857,
+          "trigram_dice": 0.01905,
+          "trigram_containment": 0.2,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "一男子",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKZY-C-V2-P073-2",
+          "work_ref": "XJ-NKZY",
+          "source_spans": [
+            [
+              "XJ-NKZY-V2-P073",
+              13,
+              22
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.05857,
+          "trigram_dice": 0.01905,
+          "trigram_containment": 0.2,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "一男子",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V3-P068-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V3-P068",
+              0,
+              64
+            ]
+          ],
+          "person_quote": "侍御王兩湖長子",
+          "name_hit": false,
+          "score": 0.04957,
+          "trigram_dice": 0.05298,
+          "trigram_containment": 0.07843,
+          "fivegram_containment": 0.02041,
+          "length": 5,
+          "query_excerpt": "脈洪數按之",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V7-P070-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V7-P070",
+              0,
+              75
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.04485,
+          "trigram_dice": 0.05031,
+          "trigram_containment": 0.0678,
+          "fivegram_containment": 0.01754,
+          "length": 5,
+          "query_excerpt": "脈洪數按之",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKZY-C-V2-P073-1",
+          "work_ref": "XJ-NKZY",
+          "source_spans": [
+            [
+              "XJ-NKZY-V2-P073",
+              0,
+              13
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.04413,
+          "trigram_dice": 0.01869,
+          "trigram_containment": 0.14286,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "一男子",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V2-P031-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P031",
+              0,
+              10
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.04413,
+          "trigram_dice": 0.01869,
+          "trigram_containment": 0.14286,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "一男子",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V6-P003-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V6-P003",
+              0,
+              50
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.03866,
+          "trigram_dice": 0.04317,
+          "trigram_containment": 0.07692,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "針不能入",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-015",
+      "case_count_scanned": 1532,
+      "query_length": 75,
+      "query_name": null,
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-WKSY-C-V2-P003-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P003",
+              0,
+              84
+            ]
+          ],
+          "person_quote": "一婦人",
+          "name_hit": false,
+          "score": 0.41281,
+          "trigram_dice": 0.45714,
+          "trigram_containment": 0.47761,
+          "fivegram_containment": 0.29231,
+          "length": 11,
+          "query_excerpt": "內服清熱外敷寒涼色暗不",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V6-P054-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V6-P054",
+              0,
+              21
+            ]
+          ],
+          "person_quote": "一婦人",
+          "name_hit": false,
+          "score": 0.05379,
+          "trigram_dice": 0.04545,
+          "trigram_containment": 0.13333,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "一婦人患",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-BYCY-C-V5-L0430",
+          "source_spans": [
+            [
+              "XJ-BYCY-V5-L0430",
+              0,
+              21
+            ],
+            [
+              "XJ-BYCY-V5-L0431",
+              0,
+              20
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.05145,
+          "trigram_dice": 0.05357,
+          "trigram_containment": 0.07692,
+          "fivegram_containment": 0.02703,
+          "length": 5,
+          "query_excerpt": "腫痛不可當",
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-BYCY"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V5-P160-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V5-P160",
+              0,
+              42
+            ]
+          ],
+          "person_quote": "一婦人",
+          "name_hit": false,
+          "score": 0.04915,
+          "trigram_dice": 0.05714,
+          "trigram_containment": 0.09375,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "發熱作渴",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V2-P133-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P133",
+              0,
+              24
+            ]
+          ],
+          "person_quote": "一婦人",
+          "name_hit": false,
+          "score": 0.04756,
+          "trigram_dice": 0.04396,
+          "trigram_containment": 0.11111,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "一婦人患",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V3-P151-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V3-P151",
+              0,
+              125
+            ]
+          ],
+          "person_quote": "一婦人",
+          "name_hit": false,
+          "score": 0.04751,
+          "trigram_dice": 0.05814,
+          "trigram_containment": 0.06849,
+          "fivegram_containment": 0.01408,
+          "length": 5,
+          "query_excerpt": "此陽氣虛寒",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKCZ-C-V1-P117-1",
+          "work_ref": "XJ-NKCZ",
+          "source_spans": [
+            [
+              "XJ-NKCZ-V1-P117",
+              0,
+              43
+            ]
+          ],
+          "person_quote": "一婦人",
+          "name_hit": false,
+          "score": 0.04729,
+          "trigram_dice": 0.05607,
+          "trigram_containment": 0.08824,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "發熱作渴",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKZY-C-V1-P090-1",
+          "work_ref": "XJ-NKZY",
+          "source_spans": [
+            [
+              "XJ-NKZY-V1-P090",
+              0,
+              89
+            ]
+          ],
+          "person_quote": "少宗伯顧東江",
+          "name_hit": false,
+          "score": 0.04343,
+          "trigram_dice": 0.05556,
+          "trigram_containment": 0.05634,
+          "fivegram_containment": 0.01449,
+          "length": 5,
+          "query_excerpt": "薑桂各二錢",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-016",
+      "case_count_scanned": 1532,
+      "query_length": 155,
+      "query_name": "胡本中",
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-KCLY-C-H4-P011-1",
+          "work_ref": "XJ-KCLY",
+          "source_spans": [
+            [
+              "XJ-KCLY-H4-P011",
+              0,
+              176
+            ]
+          ],
+          "person_quote": "一婦人",
+          "name_hit": false,
+          "score": 0.76873,
+          "trigram_dice": 0.77816,
+          "trigram_containment": 0.80851,
+          "fivegram_containment": 0.72143,
+          "length": 39,
+          "query_excerpt": "服奪命丹七粒出臭汗瘡熱益甚便秘二日與大黃芩連各三錢升麻白芷山梔薄荷連翹各",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V2-P004-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P004",
+              0,
+              183
+            ]
+          ],
+          "person_quote": "一婦人",
+          "name_hit": false,
+          "score": 0.73073,
+          "trigram_dice": 0.75168,
+          "trigram_containment": 0.76712,
+          "fivegram_containment": 0.66897,
+          "length": 80,
+          "query_excerpt": "服奪命丹七粒出臭汗瘡熱益甚便秘二日與大黃芩連各三錢升麻白芷山梔薄荷連翹各",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V2-P163-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P163",
+              0,
+              75
+            ]
+          ],
+          "person_quote": "一上舍",
+          "name_hit": false,
+          "score": 0.05687,
+          "trigram_dice": 0.04695,
+          "trigram_containment": 0.08197,
+          "fivegram_containment": 0.05085,
+          "length": 7,
+          "query_excerpt": "用清熱消毒之藥",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-BYCY-C-V5-L0495",
+          "source_spans": [
+            [
+              "XJ-BYCY-V5-L0495",
+              0,
+              21
+            ],
+            [
+              "XJ-BYCY-V5-L0496",
+              0,
+              21
+            ],
+            [
+              "XJ-BYCY-V5-L0497",
+              0,
+              12
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.04888,
+          "trigram_dice": 0.03922,
+          "trigram_containment": 0.07692,
+          "fivegram_containment": 0.04,
+          "length": 6,
+          "query_excerpt": "用犀角地黃湯",
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-BYCY"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V2-P124-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P124",
+              0,
+              62
+            ]
+          ],
+          "person_quote": "一儒者",
+          "name_hit": false,
+          "score": 0.04668,
+          "trigram_dice": 0.04926,
+          "trigram_containment": 0.09804,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "消毒之藥",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V3-P028-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V3-P028",
+              0,
+              109
+            ]
+          ],
+          "person_quote": "上舍劉克新",
+          "name_hit": false,
+          "score": 0.04271,
+          "trigram_dice": 0.04132,
+          "trigram_containment": 0.05556,
+          "fivegram_containment": 0.03409,
+          "length": 7,
+          "query_excerpt": "用清熱消毒之藥",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-KCLY-C-H4-P008-1",
+          "work_ref": "XJ-KCLY",
+          "source_spans": [
+            [
+              "XJ-KCLY-H4-P008",
+              0,
+              147
+            ]
+          ],
+          "person_quote": "一膏粱之人",
+          "name_hit": false,
+          "score": 0.04114,
+          "trigram_dice": 0.05224,
+          "trigram_containment": 0.06034,
+          "fivegram_containment": 0.00847,
+          "length": 5,
+          "query_excerpt": "犀角地黃湯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKZY-C-V1-P094-1",
+          "work_ref": "XJ-NKZY",
+          "source_spans": [
+            [
+              "XJ-NKZY-V1-P094",
+              0,
+              59
+            ]
+          ],
+          "person_quote": "通府薛允頫",
+          "name_hit": false,
+          "score": 0.03619,
+          "trigram_dice": 0.03015,
+          "trigram_containment": 0.06383,
+          "fivegram_containment": 0.02222,
+          "length": 5,
+          "query_excerpt": "犀角地黃湯",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-017",
+      "case_count_scanned": 1532,
+      "query_length": 57,
+      "query_name": "張廷儀",
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P066-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P066",
+              0,
+              42
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.12617,
+          "trigram_dice": 0.13636,
+          "trigram_containment": 0.18182,
+          "fivegram_containment": 0.06452,
+          "length": 5,
+          "query_excerpt": "托裡消毒散",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P032-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P032",
+              0,
+              30
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.1182,
+          "trigram_dice": 0.10256,
+          "trigram_containment": 0.17391,
+          "fivegram_containment": 0.09524,
+          "length": 6,
+          "query_excerpt": "托裡消毒散四",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V3-P109-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V3-P109",
+              0,
+              70
+            ]
+          ],
+          "person_quote": "大參李北溪",
+          "name_hit": false,
+          "score": 0.09334,
+          "trigram_dice": 0.10909,
+          "trigram_containment": 0.10909,
+          "fivegram_containment": 0.0566,
+          "length": 7,
+          "query_excerpt": "用托裡消毒散四",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P006-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P006",
+              0,
+              26
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.09017,
+          "trigram_dice": 0.08,
+          "trigram_containment": 0.15,
+          "fivegram_containment": 0.05556,
+          "length": 5,
+          "query_excerpt": "托裡消毒散",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V4-P007-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V4-P007",
+              0,
+              47
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.08962,
+          "trigram_dice": 0.10753,
+          "trigram_containment": 0.13158,
+          "fivegram_containment": 0.02778,
+          "length": 5,
+          "query_excerpt": "仙方活命飲",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V2-P097-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P097",
+              0,
+              55
+            ]
+          ],
+          "person_quote": "司馬李梧山",
+          "name_hit": false,
+          "score": 0.08927,
+          "trigram_dice": 0.10204,
+          "trigram_containment": 0.11628,
+          "fivegram_containment": 0.04762,
+          "length": 6,
+          "query_excerpt": "用托裡消毒散",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V1-P002-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V1-P002",
+              0,
+              43
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.08861,
+          "trigram_dice": 0.08989,
+          "trigram_containment": 0.11765,
+          "fivegram_containment": 0.0625,
+          "length": 6,
+          "query_excerpt": "托裡消毒散四",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P014-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P014",
+              0,
+              38
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.0864,
+          "trigram_dice": 0.09412,
+          "trigram_containment": 0.13333,
+          "fivegram_containment": 0.03571,
+          "length": 5,
+          "query_excerpt": "托裡消毒散",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-018",
+      "case_count_scanned": 1532,
+      "query_length": 74,
+      "query_name": "李通甫",
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-LZWKFH-C-V5-P183-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V5-P183",
+              0,
+              71
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.57483,
+          "trigram_dice": 0.58268,
+          "trigram_containment": 0.67273,
+          "fivegram_containment": 0.48148,
+          "length": 14,
+          "query_excerpt": "之又以前散去防風白芷數劑而痊",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P007-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P007",
+              0,
+              45
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.10504,
+          "trigram_dice": 0.09346,
+          "trigram_containment": 0.14286,
+          "fivegram_containment": 0.09091,
+          "length": 7,
+          "query_excerpt": "六君子湯加當歸",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V8-P033-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V8-P033",
+              0,
+              40
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.09041,
+          "trigram_dice": 0.09524,
+          "trigram_containment": 0.15152,
+          "fivegram_containment": 0.03226,
+          "length": 5,
+          "query_excerpt": "以十宣散加",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P113-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P113",
+              0,
+              176
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.08844,
+          "trigram_dice": 0.07767,
+          "trigram_containment": 0.11111,
+          "fivegram_containment": 0.08571,
+          "length": 10,
+          "query_excerpt": "十宣散加白朮茯苓陳皮",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P067-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P067",
+              0,
+              47
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.07876,
+          "trigram_dice": 0.07407,
+          "trigram_containment": 0.11111,
+          "fivegram_containment": 0.05882,
+          "length": 6,
+          "query_excerpt": "用六君子湯加",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V1-P011-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V1-P011",
+              0,
+              43
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.07587,
+          "trigram_dice": 0.07692,
+          "trigram_containment": 0.125,
+          "fivegram_containment": 0.03333,
+          "length": 5,
+          "query_excerpt": "六君子湯加",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V1-P079-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V1-P079",
+              0,
+              56
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.07435,
+          "trigram_dice": 0.08621,
+          "trigram_containment": 0.11364,
+          "fivegram_containment": 0.02381,
+          "length": 5,
+          "query_excerpt": "六君子湯加",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V6-P102-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V6-P102",
+              0,
+              72
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.07224,
+          "trigram_dice": 0.07692,
+          "trigram_containment": 0.08621,
+          "fivegram_containment": 0.05357,
+          "length": 7,
+          "query_excerpt": "六君子湯加當歸",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-019",
+      "case_count_scanned": 1532,
+      "query_length": 203,
+      "query_name": "邊雲衢",
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-WKSY-C-V1-P034-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V1-P034",
+              0,
+              118
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.28966,
+          "trigram_dice": 0.25,
+          "trigram_containment": 0.3956,
+          "fivegram_containment": 0.26087,
+          "length": 11,
+          "query_excerpt": "痛甚煩躁脈實而嘔為有餘",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V5-P185-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V5-P185",
+              0,
+              71
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.26419,
+          "trigram_dice": 0.1811,
+          "trigram_containment": 0.40351,
+          "fivegram_containment": 0.27273,
+          "length": 12,
+          "query_excerpt": "逆不食腸鳴切痛四肢厥冷脈",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V2-P110-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P110",
+              0,
+              115
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.0887,
+          "trigram_dice": 0.10453,
+          "trigram_containment": 0.16667,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "不潰脈弱",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKZY-C-V1-P070-1",
+          "work_ref": "XJ-NKZY",
+          "source_spans": [
+            [
+              "XJ-NKZY-V1-P070",
+              0,
+              54
+            ]
+          ],
+          "person_quote": "大司馬王浚川",
+          "name_hit": false,
+          "score": 0.04481,
+          "trigram_dice": 0.0332,
+          "trigram_containment": 0.09091,
+          "fivegram_containment": 0.02381,
+          "length": 5,
+          "query_excerpt": "湯一劑頓愈",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-ZTLY-C-V1-P058-1",
+          "work_ref": "XJ-ZTLY",
+          "source_spans": [
+            [
+              "XJ-ZTLY-V1-P058",
+              0,
+              79
+            ]
+          ],
+          "person_quote": "陳侍御",
+          "name_hit": false,
+          "score": 0.03956,
+          "trigram_dice": 0.03077,
+          "trigram_containment": 0.06349,
+          "fivegram_containment": 0.03279,
+          "length": 6,
+          "query_excerpt": "診其脈微細而",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V1-P019-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V1-P019",
+              0,
+              58
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.03369,
+          "trigram_dice": 0.02459,
+          "trigram_containment": 0.06383,
+          "fivegram_containment": 0.02222,
+          "length": 5,
+          "query_excerpt": "香砂六君子",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V3-P007-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V3-P007",
+              0,
+              80
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.03318,
+          "trigram_dice": 0.0303,
+          "trigram_containment": 0.0597,
+          "fivegram_containment": 0.01538,
+          "length": 5,
+          "query_excerpt": "用攻伐之藥",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-ZTLY-C-V1-P107-1",
+          "work_ref": "XJ-ZTLY",
+          "source_spans": [
+            [
+              "XJ-ZTLY-V1-P107",
+              0,
+              129
+            ]
+          ],
+          "person_quote": "上舍王天爵",
+          "name_hit": false,
+          "score": 0.03031,
+          "trigram_dice": 0.03344,
+          "trigram_containment": 0.04902,
+          "fivegram_containment": 0.01,
+          "length": 5,
+          "query_excerpt": "香砂六君子",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-020",
+      "case_count_scanned": 1532,
+      "query_length": 143,
+      "query_name": "史氐",
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-LZWKFH-C-V4-P007-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V4-P007",
+              0,
+              47
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.03482,
+          "trigram_dice": 0.03352,
+          "trigram_containment": 0.07895,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "三十餘壯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V2-P047-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V2-P047",
+              0,
+              49
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.02282,
+          "trigram_dice": 0.02222,
+          "trigram_containment": 0.05128,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "痛不可",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V4-P009-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V4-P009",
+              0,
+              57
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.02141,
+          "trigram_dice": 0.02174,
+          "trigram_containment": 0.04651,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "三十餘壯",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-NKCZ-C-V1-P105-1",
+          "work_ref": "XJ-NKCZ",
+          "source_spans": [
+            [
+              "XJ-NKCZ-V1-P105",
+              0,
+              62
+            ]
+          ],
+          "person_quote": "一癧婦",
+          "name_hit": false,
+          "score": 0.01942,
+          "trigram_dice": 0.02094,
+          "trigram_containment": 0.04,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "三十餘",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V1-P006-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V1-P006",
+              0,
+              67
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.01871,
+          "trigram_dice": 0.02062,
+          "trigram_containment": 0.03774,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "悉退又以",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V1-P016-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V1-P016",
+              0,
+              35
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.01425,
+          "trigram_dice": 0.01183,
+          "trigram_containment": 0.03571,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "三十餘",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V5-P012-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V5-P012",
+              0,
+              38
+            ]
+          ],
+          "person_quote": "一婦",
+          "name_hit": false,
+          "score": 0.01391,
+          "trigram_dice": 0.01176,
+          "trigram_containment": 0.03448,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "三十餘",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V2-P011-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V2-P011",
+              0,
+              106
+            ]
+          ],
+          "person_quote": "一婦人",
+          "name_hit": false,
+          "score": 0.01335,
+          "trigram_dice": 0.01732,
+          "trigram_containment": 0.02222,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "悉退又以",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-021",
+      "case_count_scanned": 1532,
+      "query_length": 44,
+      "query_name": null,
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-BYCY-C-V5-L0288",
+          "work_ref": "XJ-BYCY",
+          "source_spans": [
+            [
+              "XJ-BYCY-V5-L0288",
+              0,
+              21
+            ],
+            [
+              "XJ-BYCY-V5-L0289",
+              0,
+              20
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.03504,
+          "trigram_dice": 0.04938,
+          "trigram_containment": 0.05128,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "遍身生瘡",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LYJY-C-V1-P088",
+          "source_spans": [
+            [
+              "XJ-LYJY-V1-P088",
+              0,
+              55
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.03283,
+          "trigram_dice": 0.04651,
+          "trigram_containment": 0.04762,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "遍身生瘡",
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-LYJY"
+        },
+        {
+          "case_id": "XJ-BYCY-C-V5-L0400",
+          "source_spans": [
+            [
+              "XJ-BYCY-V5-L0400",
+              0,
+              21
+            ],
+            [
+              "XJ-BYCY-V5-L0401",
+              0,
+              21
+            ],
+            [
+              "XJ-BYCY-V5-L0402",
+              0,
+              8
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.0319,
+          "trigram_dice": 0.04444,
+          "trigram_containment": 0.04762,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "遍身生瘡",
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-BYCY"
+        },
+        {
+          "case_id": "XJ-WKSY-C-V3-P090-1",
+          "work_ref": "XJ-WKSY",
+          "source_spans": [
+            [
+              "XJ-WKSY-V3-P090",
+              0,
+              63
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.03126,
+          "trigram_dice": 0.04301,
+          "trigram_containment": 0.04762,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "遍身生瘡",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LYJY-C-V1-P087",
+          "source_spans": [
+            [
+              "XJ-LYJY-V1-P087",
+              0,
+              74
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.02955,
+          "trigram_dice": 0.03922,
+          "trigram_containment": 0.04762,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "遍身生瘡",
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-LYJY"
+        },
+        {
+          "case_id": "XJ-LYJY-C-V2-P059",
+          "source_spans": [
+            [
+              "XJ-LYJY-V2-P059",
+              0,
+              73
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.02955,
+          "trigram_dice": 0.03922,
+          "trigram_containment": 0.04762,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "遍身生瘡",
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-LYJY"
+        },
+        {
+          "case_id": "XJ-LYJY-C-V2-P060",
+          "source_spans": [
+            [
+              "XJ-LYJY-V2-P060",
+              0,
+              76
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.02955,
+          "trigram_dice": 0.03922,
+          "trigram_containment": 0.04762,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "遍身生瘡",
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-LYJY"
+        },
+        {
+          "case_id": "XJ-LYJY-C-V2-P061",
+          "source_spans": [
+            [
+              "XJ-LYJY-V2-P061",
+              0,
+              88
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.02827,
+          "trigram_dice": 0.03636,
+          "trigram_containment": 0.04762,
+          "fivegram_containment": 0,
+          "length": 4,
+          "query_excerpt": "遍身生瘡",
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-LYJY"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    },
+    {
+      "candidate_id": "XJ07-WKJY-074-022",
+      "case_count_scanned": 1532,
+      "query_length": 94,
+      "query_name": null,
+      "name_hit_count": 0,
+      "matches": [
+        {
+          "case_id": "XJ-NKZY-C-V2-P083-1",
+          "work_ref": "XJ-NKZY",
+          "source_spans": [
+            [
+              "XJ-NKZY-V2-P083",
+              0,
+              61
+            ]
+          ],
+          "person_quote": "鍾之英",
+          "name_hit": false,
+          "score": 0.02359,
+          "trigram_dice": 0.02878,
+          "trigram_containment": 0.04255,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "水淋漓",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V3-P008-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V3-P008",
+              0,
+              23
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.02207,
+          "trigram_dice": 0.01818,
+          "trigram_containment": 0.05556,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "托裡散",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-BYCY-C-V5-L0137-2",
+          "source_spans": [
+            [
+              "XJ-BYCY-V5-L0137",
+              14,
+              21
+            ],
+            [
+              "XJ-BYCY-V5-L0138",
+              0,
+              15
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.02127,
+          "trigram_dice": 0.01802,
+          "trigram_containment": 0.05263,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "硬如石",
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-BYCY"
+        },
+        {
+          "case_id": "XJ-NKCZ-C-V2-P006-1",
+          "work_ref": "XJ-NKCZ",
+          "source_spans": [
+            [
+              "XJ-NKCZ-V2-P006",
+              0,
+              28
+            ]
+          ],
+          "person_quote": "一妊娠",
+          "name_hit": false,
+          "score": 0.01926,
+          "trigram_dice": 0.01754,
+          "trigram_containment": 0.04545,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "日而愈",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-BYCY-C-V5-L0482",
+          "source_spans": [
+            [
+              "XJ-BYCY-V5-L0482",
+              0,
+              28
+            ],
+            [
+              "XJ-BYCY-V5-L0483",
+              0,
+              7
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.01769,
+          "trigram_dice": 0.01709,
+          "trigram_containment": 0.04,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "水淋漓",
+          "status": "candidate_only_not_adjudicated",
+          "work_ref": "XJ-BYCY"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V1-P007-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V1-P007",
+              0,
+              31
+            ]
+          ],
+          "person_quote": "一婦人",
+          "name_hit": false,
+          "score": 0.01769,
+          "trigram_dice": 0.01709,
+          "trigram_containment": 0.04,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "托裡散",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-LZWKFH-C-V5-P022-1",
+          "work_ref": "XJ-LZWKFH",
+          "source_spans": [
+            [
+              "XJ-LZWKFH-V5-P022",
+              0,
+              33
+            ]
+          ],
+          "person_quote": "一男子",
+          "name_hit": false,
+          "score": 0.01769,
+          "trigram_dice": 0.01709,
+          "trigram_containment": 0.04,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "日而愈",
+          "status": "candidate_only_not_adjudicated"
+        },
+        {
+          "case_id": "XJ-BYCY-C-V5-L0310",
+          "work_ref": "XJ-BYCY",
+          "source_spans": [
+            [
+              "XJ-BYCY-V5-L0310",
+              0,
+              21
+            ],
+            [
+              "XJ-BYCY-V5-L0311",
+              0,
+              7
+            ]
+          ],
+          "person_quote": "",
+          "name_hit": false,
+          "score": 0.01724,
+          "trigram_dice": 0.01695,
+          "trigram_containment": 0.03846,
+          "fivegram_containment": 0,
+          "length": 3,
+          "query_excerpt": "水淋漓",
+          "status": "candidate_only_not_adjudicated"
+        }
+      ],
+      "retrieval_status": "needs_review"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "batch": "XJ07-B03a-NAJ",
+  "date": "2026-12-04",
+  "upstream_commit": "0b6208d000c0ef2823456a970f60b14782183dfa",
+  "branch": "research/xj07-surgery-expansion",
+  "base_tree": "dc43c1df8fd319ca0263e31f266216915f7a0461",
+  "kanripo_commit": "051f31b57f1d75235813ede19ab715293d124598",
+  "bibliography_works": 3,
+  "electronic_volume_files_read": 3,
+  "target_volumes_nominal": 11,
+  "first_volume_candidates": 19,
+  "other_candidate_units": 3,
+  "whole_scan_verified": 0,
+  "expert_reviewed": 0,
+  "rights": "official organization CC BY-SA 4.0 verified; source exceptions and image rights unconfirmed",
+  "checks": {
+    "candidate_unique_and_nonoverlapping": true,
+    "offsets_generated_from_pinned_text": true,
+    "core_checks": "pending GitHub Actions; local DNS unavailable",
+    "source_sha256_verified_from_base64_bytes": [
+      [
+        "KR3e0070_074",
+        "961a97a71d40a7ab5507c87ddf295569e186467a82439143384821d5c7cea62f"
+      ],
+      [
+        "KR3e0070_075",
+        "007c08f0ac3f5f4101433cbe0479ba9604581d313f446985ac90c35d9e725850"
+      ],
+      [
+        "KR3e0070_076",
+        "303594ae8656360008caa95e8e20fca11a10208f31c99fd434499e13489cd464"
+      ]
+    ],
+    "eight_book_parse": {
+      "sources": 5361,
+      "cases": 1532,
+      "works": {
+        "XJ-NKZY": 216,
+        "XJ-NKCZ": 185,
+        "XJ-WKSY": 277,
+        "XJ-LZWKFH": 445,
+        "XJ-KCLY": 81,
+        "XJ-ZTLY": 84,
+        "XJ-LYJY": 125,
+        "XJ-BYCY": 119
+      }
+    },
+    "query_count": 22,
+    "pairwise_count": 33704,
+    "line_span_count": 122,
+    "work_ref_correction": "200 missing metadata work_ref assigned by stable case_id prefix in expansion only",
+    "manual_text_pair_review": 12,
+    "reading_drafts": {
+      "count": 22,
+      "normalized_character_equivalence": 22,
+      "scan_reviewed": 0,
+      "expert_reviewed": 0
+    },
+    "electronic_variant_observations": 10,
+    "role_subunit_count": 8,
+    "parallel_witness_visual_read": {
+      "count": 22,
+      "images": 13,
+      "independent_diplomatic_transcriptions": 0,
+      "expert": 0
+    },
+    "publication_metadata": "one offending research note reworded; original checker unchanged; new CI pending",
+    "prior_remote_ci": {
+      "head": "409f8ed8bf6c19630458b700191cbdd421ab01a1",
+      "run": 47291855255,
+      "result": "success"
+    },
+    "aux_actual_program_runs": {
+      "commit": "e9e07f5be29018c59a99534b1d07034f874285fc",
+      "source_main_head": "3fce0e9c5fb75a5ca87a48e3e0fe7ce3c25c67b8",
+      "validate_candidates": "exit_0",
+      "validate_readings": "exit_0",
+      "repeat_search": "exit_0",
+      "local_full_workflow": "not_run"
+    },
+    "NCL_column_transcription": {
+      "candidates": 10,
+      "columns": 51,
+      "variants": 47,
+      "second_reader": 0,
+      "remaining": 12
+    },
+    "NAJ_WKJYF": {
+      "pdf_sha256": "11c5f5dc630b1095269ced4a970c0dd1422f029a73925a00d6733c3ad91f873d",
+      "pdf_bytes": 26708288,
+      "pages": 27,
+      "half_leaves": 52,
+      "aux_commit": "b927d5317787844793df605e7ebf0b8cfb1588da",
+      "coverage_level": "visual page/section alignment",
+      "candidate_units": 16,
+      "explicit_first_person": 1,
+      "implicit_series": 13,
+      "prior_anecdote": 1,
+      "third_party": 1,
+      "character_collation_complete": 0,
+      "repeat_search_complete": 0,
+      "expert_reviewed": 0
+    }
+  },
+  "next": [
+    "NAJ 16候选逐字独立转录、异文复核与八书1,532案重出检索；全卷逐半叶字符级核查",
+    "回到承应本011–022逐列转录，保持B02c已交付前十案",
+    "核查新CI及其他底本交付"
+  ],
+  "commit_note": "本文件随成果原子提交；实际提交SHA从分支及远端核验取得，不自引用",
+  "previous_commit": "e6c1d630cf8cc536ad44ae4fccf67b26fa2968df",
+  "aux_receipt": {
+    "commit": "527f6b492505453674222c76a3d3e2f800e34a98",
+    "images_opened": 13,
+    "candidate_ranges_model_read": 22,
+    "electronic_blobs_read": 7
+  }
+}

@@ -1,0 +1,7 @@
+{"page":1,"half":"L","item":"responsibility","NAJ":"薛氏醫按／吳郡薛己／新都吳玄有校","electronic":"作者薛己；明刊本","status":"title_page_visual_evidence","note":"原刻責任題署與現代元資料分開"}
+{"page":2,"half":"L","item":"formula_name","NAJ":"仙方活命飲","electronic":"仙方活命散","status":"visual_candidate","note":"頁2左半方名讀飲，需二讀；異名不擅自合併"}
+{"page":25,"half":"R","item":"direction_phrase","NAJ":"右各另為細末","electronic":"上各另為細末","status":"visual_candidate","note":"方後段落版面起句異文，與病例無關"}
+{"page":26,"half":"R","column":8,"item":"shared_treatment_subject","NAJ":"各進","electronic":"始進","status":"visual_reading_pending_second_reader","note":"各支持兩男子共享處置，非必然始進時間義；保持兩版"}
+{"page":26,"half":"L","column":2,"item":"skin_course","NAJ":null,"electronic":"俱潰","status":"uncertain_glyph","note":"水印與筆畫干擾，未能穩定辨明，不從電子本強補"}
+{"page":26,"half":"L","column":9,"item":"appearance_of_expelled_material","NAJ":"膿狀","electronic":"膽狀","status":"tentative_visual_reading","note":"暫讀膿，待高清二讀，未裁定"}
+{"page":26,"half":"R","column":10,"item":"cross_half_terminal","NAJ":"末字墨損；左半日而瘳","electronic":"即日而瘳","status":"damaged_glyph_pending","note":"不把笈成即視為館藏已獨立確認"}
