@@ -42,3 +42,7 @@ GitHub Actions 独立分支 research/ke02-python-acceptance，CI commit e9cfd32d
 ## B04e / v0.3.5 (2026-12-04)
 全库修复复验 run 47291520883 success；B04d 专项 run 47291897567/job 144902038739 success，PASS scope_rows=40, witness_open=8, exact_span_candidate_only=201, no_exact_span_match=46, evidence_checks=1212, negative_schema_tests=4。
 本批新增9个单跨度明示版本，累计49/58，剩9；25剂量辖域、19炮制、9制法证据、60条KE03候选跨度关联（45精确候选、15未匹配），累计307条（246/61）。固定原文与KE03提交不变。XJ-LZWKFH-F-V5-P056 生地黃和 XJ-LZWKFH-F-V7-P148 八味歸脾湯的茯神及未见當歸、遠志按底稿保留，待书影；XJ-ZTLY-F-V2-P020、P030制法与衍生加味条款严格分开。不新增书影，不关闭原8项疑点。新增 round4e/validate.py，生成JS检查与远端回读通过，专项Python待验收。下一批 B04f 处理5个相对组成、2个明示多跨度、2个相对多跨度；需要保留多证据数组、相对操作与原始行界，尤其旧候选未提取的增药词元应独立保留证据，不扩充无据药味或推定具体基方。原始研究层仍关闭默认检索。详见 state.json 与 round4e/validation.json。
+
+## B04f / v0.3.6 (2026-12-04)
+B04e 专项 run 47294306814/job 144909983573 success，PASS scope_rows=49, witness_open=8, exact_span_candidate_only=246, no_exact_span_match=61, evidence_checks=1498, negative_schema_tests=4。
+本批新增9个复杂版本（5相对、2明示多跨度、2相对多跨度），累计58/58文本候选，无剩余未标注版本。26相对操作词元、6剂量辖域、1炮制、3制法证据，20条KE03候选跨度关联（11精确候选、9未匹配），累计327条（257/70）。新增独立Schema及Python验收程序，保留原始证据数组、行界和异体字，明确区分原有提取证据与新增逐字词元。XJ-BYCY-F-V5-L0870白术跨行共享剂量仅列未决候选；XJ-BYCY-F-V5-L0968并列基方未写合方操作词，不增造。所有相对基方均不解析为具体版本，未展开或补药补剂量。无新增书影、无身份确认、无临床默认检索；旧8项书影疑点及后续文本疑点保持待核。生成时JS检查和远端回读通过，专项Python待验收。下一步B04-W优先登记并查证全部书影疑点（取得图像实际字节后逐条核读），并可独立推进B05剩余796用方角色；不重复58个已标注版本。详见 state.json 与 round4f/validation.json。
